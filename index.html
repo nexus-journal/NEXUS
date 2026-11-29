@@ -509,6 +509,7 @@
     .journal-story p{margin:6px 0 0;color:var(--soft);font-size:10px;line-height:1.5}
     .journal-story-actions{display:flex;align-items:center;gap:11px;margin-top:7px}
     .journal-story-actions a,.journal-story-actions button{padding:0;border:0;background:transparent;color:var(--accent);font-size:9px;font-weight:750}
+    .journal-story-coverage{margin-top:7px;padding:7px 8px;border-left:2px solid rgba(var(--accent-rgb),.45);border-radius:0 7px 7px 0;background:rgba(var(--accent-rgb),.045);color:var(--muted);font-size:9px;line-height:1.45}
     .journal-empty{padding:13px;border:1px dashed var(--line);border-radius:11px;color:var(--muted);font-size:10px;line-height:1.5}
     .journal-editorial-note{margin-top:11px;padding-top:10px;border-top:1px solid rgba(145,164,185,.12);color:var(--muted);font-size:8px;line-height:1.55}
     .daily-journal.is-speaking .audio-art span{animation:audio-wave .7s ease-in-out infinite alternate}
@@ -1136,10 +1137,89 @@
       return chosen;
     }
 
+    /* Editorial deduplication: merge near-identical coverage, not merely identical URLs.
+       A representative article stays readable while alternative outlets remain visible. */
+    const canonicalURLCache = new Map();
+    function canonicalArticleURL(value) {
+      const raw = String(value || "");
+      if (canonicalURLCache.has(raw)) return canonicalURLCache.get(raw);
+      let result = "";
+      try {
+        const url = new URL(safeURL(value));
+        url.hash = "";
+        [...url.searchParams.keys()].forEach(key => {
+          if (/^(utm_.+|fbclid|gclid|mc_cid|mc_eid|ref|source)$/i.test(key)) url.searchParams.delete(key);
+        });
+        url.hostname = url.hostname.replace(/^www\./i, "").toLowerCase();
+        url.pathname = url.pathname.replace(/\/+$/, "") || "/";
+        url.searchParams.sort();
+        result = `${url.hostname}${url.pathname}${url.search}`;
+      } catch (_) {}
+      canonicalURLCache.set(raw, result);
+      return result;
+    }
+    function cleanHeadline(value) {
+      return normalize(value).replace(/\b(video|direct|en direct|a la une|mis a jour)\b/g, " ").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+    }
+    function isSameEditorialStory(first, second) {
+      if (!first || !second || first.id === second.id) return false;
+      const urlA = canonicalArticleURL(first.link || first.id), urlB = canonicalArticleURL(second.link || second.id);
+      if (urlA && urlA === urlB) return true;
+      const dateA = articleDate(first), dateB = articleDate(second);
+      if (dateA && dateB && Math.abs(dateA - dateB) > 4 * 86400000) return false;
+      const titleA = cleanHeadline(first.title), titleB = cleanHeadline(second.title);
+      if (titleA && titleA === titleB && titleA.length >= 16) return true;
+      const tokensA = cachedArticleTokens(first), tokensB = cachedArticleTokens(second);
+      const setA = new Set(tokensA), setB = new Set(tokensB);
+      let shared = 0;
+      setA.forEach(token => { if (setB.has(token)) shared++; });
+      if (shared < 3) return false;
+      const titleScore = overlapScore(tokensA, tokensB);
+      if (titleScore >= .66) return true;
+      const contextScore = overlapScore(cachedArticleTokens(first, true), cachedArticleTokens(second, true));
+      return titleScore >= .49 && contextScore >= .58 && eventSimilarity(first, second) >= .43;
+    }
+    function editorialRepresentativeScore(article) {
+      const detail = Math.min(16, safeText(article.description).length / 70);
+      const ageDays = articleDate(article) ? Math.max(0, (Date.now()-articleDate(article))/86400000) : 99;
+      const freshness = Math.max(0, 3-ageDays);
+      return relevanceScore(article) + detail + freshness;
+    }
+    function dedupeSimilarArticles(input, preserveOrder = false) {
+      const original = uniqueArticles(input);
+      const originalPosition = new Map(original.map((item,index) => [item.id,index]));
+      // Date ordering lets us stop comparing once we leave the four-day matching window.
+      const candidates = [...original].sort((a,b) => articleDate(b)-articleDate(a));
+      const groups = [];
+      for (const article of candidates) {
+        let match = null;
+        const currentDate = articleDate(article);
+        for (const group of groups) {
+          const groupDate = articleDate(group.primary);
+          if (currentDate && groupDate && groupDate-currentDate > 4*86400000) break;
+          if ((currentDate && !groupDate) || (!currentDate && groupDate)) continue;
+          if (isSameEditorialStory(article, group.primary)) { match = group; break; }
+        }
+        if (match) match.members.push(article);
+        else groups.push({ primary: article, members: [article] });
+      }
+      const items = groups.map(group => {
+        const primary = [...group.members].sort((a,b) => editorialRepresentativeScore(b)-editorialRepresentativeScore(a) || articleDate(b)-articleDate(a))[0];
+        const sources = [...new Set(group.members.map(item => safeText(item.source)).filter(Boolean))];
+        const related = group.members.filter(item => item.id !== primary.id);
+        return { ...primary, coverageSources: sources.filter(source => source !== primary.source), coverageArticles: related, coverageCount: group.members.length };
+      });
+      if (preserveOrder) items.sort((a,b) => (originalPosition.get(a.id) ?? 0)-(originalPosition.get(b.id) ?? 0));
+      else items.sort((a,b) => relevanceScore(b)-relevanceScore(a) || articleDate(b)-articleDate(a));
+      return { items, duplicates: original.length - items.length };
+    }
+
     function articleCard(article, options = {}) {
       const saved=articleIsFavorite(article.id), score=scoreParts(article);
       const date=articleDate(article)?formatDate(articleDate(article),{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):"Date non indiquée";
-      const sourceNote=score.sourceCount>1?`<div class="source-hint">Titres rapprochés dans ${score.sourceCount} médias · rapprochement automatique, pas vérification des faits</div>`:"";
+      const sourceNote=article.coverageSources&&article.coverageSources.length
+        ? `<div class="source-hint">Même sujet également publié par ${article.coverageSources.map(escapeHTML).join(", ")} · reprises regroupées automatiquement</div>`
+        : score.sourceCount>1?`<div class="source-hint">Titres rapprochés dans ${score.sourceCount} médias · rapprochement automatique, pas vérification des faits</div>`:"";
       const summary=preferences.showSummaries?`<p class="summary">${escapeHTML(article.description||"Aucun résumé transmis par le flux. Consultez la source originale.")}</p>`:"";
       const removeButton=options.folderId?`<button class="quiet-button" type="button" data-remove-folder-article="${escapeHTML(options.folderId)}|${escapeHTML(article.id)}" aria-label="Retirer du dossier">Retirer</button>`:"";
       return `<article class="article-card ${preferences.showSummaries?"":"no-summary"}">
@@ -1154,12 +1234,13 @@
 
     function renderHome() {
       buildTopicGroups();
-      const dateNow=Date.now(), sourceCount=allSources().length, recent=articles.filter(item=>articleDate(item)>=dateNow-86400000).length;
-      const ranked=rankDiverse(articles.filter(item=>!articleDate(item)||articleDate(item)>=dateNow-30*86400000),Math.max(3,Number(preferences.briefingCount)||5));
-      const featured=ranked[0] || [...articles].sort((a,b)=>articleDate(b)-articleDate(a))[0];
+      const editorial = dedupeSimilarArticles(articles).items;
+      const dateNow=Date.now(), sourceCount=allSources().length, recent=editorial.filter(item=>articleDate(item)>=dateNow-86400000).length;
+      const ranked=rankDiverse(editorial.filter(item=>!articleDate(item)||articleDate(item)>=dateNow-30*86400000),Math.max(3,Number(preferences.briefingCount)||5));
+      const featured=ranked[0] || [...editorial].sort((a,b)=>articleDate(b)-articleDate(a))[0];
       const metrics={metricArticles:articles.length,metricSources:sourceCount,metricEvents:buildTopicGroups().length};
       Object.entries(metrics).forEach(([id,value])=>{const el=document.getElementById(id);if(el)el.textContent=String(value)});
-      document.getElementById("articleCount").textContent=`${articles.length} articles · ${sourceCount} médias · ${recent} en 24 h`;
+      document.getElementById("articleCount").textContent=`${editorial.length} sujets distincts · ${articles.length} publications · ${sourceCount} médias · ${recent} en 24 h`;
       document.getElementById("homeDescription").textContent=articles.length?`${recent} nouvelles publications sur 24 h. Le classement combine fraîcheur, diversité des médias et vos préférences.`:"Le flux n'a pas encore fourni d'articles. Le dernier contenu enregistré reste consultable hors ligne.";
       const featuredTarget=document.getElementById("featuredArticle");
       if(!featured) featuredTarget.innerHTML=`<div class="empty-state"><strong>Aucune actualité disponible</strong>Vérifiez votre connexion ou réessayez l'actualisation.</div>`;
@@ -1173,10 +1254,10 @@
       document.getElementById("multiSourceStories").innerHTML=groups.length?groups.map((group,index)=>`<button class="compact-story" type="button" data-story-group="${index}">
         <strong>${escapeHTML(group.items[0].title)}</strong><span class="story-source-line"><span class="story-count">${group.sources.length} médias</span><span>· ${group.items.length} articles</span><span>· actualisé ${escapeHTML(formatDate(group.latest))}</span></span></button>`).join(""):
         `<div class="about-note">Les rapprochements apparaîtront lorsque plusieurs médias publieront des articles suffisamment proches sur un même sujet.</div>`;
-      const personalized=articles.filter(item=>{const hit=interestMatches(item);return hit.topicHits.length||hit.categoryHit||hit.sourceHit;});
+      const personalized=editorial.filter(item=>{const hit=interestMatches(item);return hit.topicHits.length||hit.categoryHit||hit.sourceHit;});
       document.getElementById("personalizedHeading").hidden=!followedTopics.length&&!followedCategories.length&&!preferredSources.length;
       document.getElementById("personalizedArticles").innerHTML=(followedTopics.length||followedCategories.length||preferredSources.length)?(personalized.length?rankDiverse(personalized,3).map(articleCard).join(""):`<div class="personalized-note">Aucun article ne correspond encore aux préférences sélectionnées. Les autres publications restent disponibles dans Explorer.</div>`):"";
-      const latest=[...articles].sort((a,b)=>articleDate(b)-articleDate(a)).filter(item=>!featured||item.id!==featured.id).slice(0,4);
+      const latest=[...editorial].sort((a,b)=>articleDate(b)-articleDate(a)).filter(item=>!featured||item.id!==featured.id).slice(0,4);
       document.getElementById("homeLatest").innerHTML=latest.length?latest.map(articleCard).join(""):`<div class="empty-state">Les prochaines publications apparaîtront ici.</div>`;
       document.getElementById("quickCategories").innerHTML=allCategories().slice(0,7).map(category=>`<button class="category-chip" type="button" data-quick-category="${escapeHTML(category)}">${escapeHTML(category)}</button>`).join("");
       document.getElementById("lastUpdate").textContent=lastSyncText;
@@ -1184,7 +1265,8 @@
     }
 
     function getEpisodePool() {
-      const dated = [...articles].filter(item => articleDate(item) > 0).sort((a,b) => articleDate(b)-articleDate(a));
+      const deduplicated = dedupeSimilarArticles(articles);
+      const dated = [...deduplicated.items].filter(item => articleDate(item) > 0).sort((a,b) => articleDate(b)-articleDate(a));
       const now = Date.now();
       const windows = [
         { days: 1, label: "dernières 24 heures" },
@@ -1194,10 +1276,10 @@
       ];
       for (const window of windows) {
         const pool = dated.filter(item => articleDate(item) >= now - window.days*86400000);
-        if (pool.length >= 3) return { items: pool, freshnessLabel: window.label, stale: window.days >= 7 };
+        if (pool.length >= 3) return { items: pool, freshnessLabel: window.label, stale: window.days >= 7, duplicates: deduplicated.duplicates };
       }
       const fallback = dated.length ? dated : [...articles];
-      return { items: fallback, freshnessLabel: fallback.length ? "publications disponibles dans le flux" : "aucune publication", stale: true };
+      return { items: fallback, freshnessLabel: fallback.length ? "publications disponibles dans le flux" : "aucune publication", stale: true, duplicates: deduplicated.duplicates };
     }
 
     function splitAudioText(value, maxLength = 205) {
@@ -1237,7 +1319,10 @@
         const source = safeText(article.source || "source non précisée");
         const lead = `${index === 0 ? "Premier sujet" : `Sujet ${index+1}`}. Rubrique ${category}. ${title}.`;
         const body = description ? ` ${description}` : " Le flux ne fournit pas de description détaillée pour cette publication. Consultez le lien original pour obtenir les précisions.";
-        const tail = ` Source : ${source}.`;
+        const otherSources = Array.isArray(article.coverageSources) && article.coverageSources.length
+          ? ` Le même sujet a également été publié par ${article.coverageSources.slice(0,4).join(", ")}. Il s'agit de reprises rapprochées automatiquement, pas d'une confirmation indépendante.`
+          : "";
+        const tail = ` Source : ${source}.${otherSources}`;
         splitAudioText(lead + body + tail).forEach(text => segments.push({ text, storyIndex: index, label: `Sujet ${index+1}` }));
       });
       const close = "C'est la fin de votre édition NEXUS. Pour approfondir un sujet, ouvrez sa publication originale depuis la transcription. Cette synthèse automatique ne remplace pas la lecture des sources et peut ne pas refléter les développements les plus récents. Bonne journée et à bientôt.";
@@ -1293,7 +1378,8 @@
           <div class="journal-story-top"><span class="journal-story-category">${escapeHTML(article.category || "Actualité")}</span><span class="journal-story-source">${escapeHTML(article.source || "Source inconnue")} · ${escapeHTML(date)}</span></div>
           <h3>${escapeHTML(article.title)}</h3>
           ${description ? `<p>${escapeHTML(description)}</p>` : `<p>Le flux ne fournit pas de description détaillée. Consultez la publication originale pour en savoir plus.</p>`}
-          <div class="journal-story-actions"><button type="button" data-read="${escapeHTML(article.id)}">Lire dans NEXUS</button><a href="${escapeHTML(safeURL(article.link))}" target="_blank" rel="noopener noreferrer">Source originale ↗</a></div>
+          ${article.coverageSources&&article.coverageSources.length?`<div class="journal-story-coverage">Reprises similaires regroupées : ${article.coverageSources.map(escapeHTML).join(", ")}. Ce rapprochement automatique ne constitue pas une confirmation des faits.</div>`:""}
+          <div class="journal-story-actions"><button type="button" data-read="${escapeHTML(article.id)}">Lire dans NEXUS</button><a href="${escapeHTML(safeURL(article.link))}" target="_blank" rel="noopener noreferrer">Source originale ↗</a>${(article.coverageArticles||[]).slice(0,2).map(copy=>`<a href="${escapeHTML(safeURL(copy.link))}" target="_blank" rel="noopener noreferrer">${escapeHTML(copy.source||"Autre média")} ↗</a>`).join("")}</div>
         </article>`;
       }).join("");
       copyButton.disabled = false;
@@ -1315,14 +1401,14 @@
       audioSegments = narration.segments;
       audioSegmentIndex = 0;
       audioTranscriptText = [`NEXUS — ${narration.modeLabel} — ${narration.dateLabel}`, ...audioSegments.map(segment => segment.text)].join("\n\n");
-      audioEditionMeta = `${audioStories.length} sujets · ${new Set(audioStories.map(item => item.source).filter(Boolean)).size} médias dans la sélection`;
+      audioEditionMeta = `${audioStories.length} sujets distincts · ${new Set(audioStories.flatMap(item => [item.source, ...(item.coverageSources||[])].filter(Boolean))).size} médias · ${pool.duplicates||0} doublons regroupés`;
       const date = document.getElementById("journalEditionDate");
       date.textContent = narration.stale ? "ÉDITION · FLUX ÉLARGI" : "ÉDITION DU JOUR";
       date.title = `Sélection établie sur les ${narration.freshnessLabel}`;
       document.getElementById("journalLead").textContent = audioStories.length
         ? narration.stale
           ? `Le flux est peu récent ou limité : NEXUS élargit la sélection aux ${narration.freshnessLabel}. Vérifiez les dates avant de considérer ces sujets comme actuels.`
-          : `${audioStories.length} sujets sélectionnés dans les ${narration.freshnessLabel}, selon leur fraîcheur, la diversité des médias et vos préférences.`
+          : `${audioStories.length} sujets sélectionnés dans les ${narration.freshnessLabel}. Les reprises d'un même sujet sont regroupées ; ${pool.duplicates||0} doublons ont été écartés. La sélection tient compte de la fraîcheur, des médias et de vos préférences.`
         : "Le journal se construira dès que le flux d'actualités sera disponible.";
       document.getElementById("audioEpisodeName").textContent = audioMode === "flash" ? "Le point essentiel" : "Le journal complet";
       document.getElementById("audioEpisodeMeta").textContent = audioStories.length ? audioEditionMeta : "En attente de publications";
@@ -1535,7 +1621,8 @@
         target.innerHTML=`<div class="empty-state">Recherche dans les articles actuels, les archives, les favoris et les dossiers.</div>${searchHistory.length?`<div class="settings-subtitle">Recherches récentes</div><div class="history-list">${searchHistory.map(item=>`<button class="history-item" type="button" data-history-search="${escapeHTML(item)}">${escapeHTML(item)}</button>`).join("")}</div>`:""}`;
         return;
       }
-      const parsed=parseSearchQuery(query),combined=allArticlesForSearch().filter(article=>matchesSearch(article,parsed)).sort((a,b)=>searchMatchScore(b,query)-searchMatchScore(a,query)).slice(0,14);
+      const parsed=parseSearchQuery(query),matched=allArticlesForSearch().filter(article=>matchesSearch(article,parsed)).sort((a,b)=>searchMatchScore(b,query)-searchMatchScore(a,query));
+      const combined=dedupeSimilarArticles(matched,true).items.slice(0,14);
       const folderMatches=folders.filter(folder=>normalize(folder.name).includes(normalize(query)));
       const html=combined.map(article=>`<button class="search-result" type="button" data-read="${escapeHTML(article.id)}"><div class="search-context">${articles.some(item=>item.id===article.id)?"Actualité":"Archive"}${articleIsFavorite(article.id)?" · Favori":""}</div><strong>${escapeHTML(article.title)}</strong><small>${escapeHTML(article.source)} · ${escapeHTML(article.category)} · ${escapeHTML(articleDate(article)?formatDate(articleDate(article)):"Date inconnue")}</small></button>`).join("");
       const foldersHtml=folderMatches.map(folder=>`<button class="search-result" type="button" data-search-folder="${escapeHTML(folder.id)}"><div class="search-context">Dossier</div><strong>${escapeHTML(folder.name)}</strong><small>${(folder.articleIds||[]).length} articles</small></button>`).join("");
@@ -1564,12 +1651,12 @@
       else if(sort==="oldest")matches.sort((a,b)=>articleDate(a)-articleDate(b));
       else if(sort==="sources")matches.sort((a,b)=>relatedSources(b).length-relatedSources(a).length||articleDate(b)-articleDate(a));
       else matches.sort((a,b)=>relevanceScore(b)-relevanceScore(a)||articleDate(b)-articleDate(a));
-      return matches;
+      return dedupeSimilarArticles(matches, true);
     }
     function renderExplore() {
       renderCategoryFilters();updateSourceFilter();
-      const filtered=getFilteredArticles();
-      document.getElementById("exploreCount").textContent=`${filtered.length} résultat${filtered.length>1?"s":""}`;
+      const result=getFilteredArticles(), filtered=result.items;
+      document.getElementById("exploreCount").textContent=`${filtered.length} sujet${filtered.length>1?"s":""}${result.duplicates?` · ${result.duplicates} doublon${result.duplicates>1?"s":""} regroupé${result.duplicates>1?"s":""}`:""}`;
       document.getElementById("exploreArticles").innerHTML=filtered.length?filtered.slice(0,visibleCount).map(articleCard).join(""):`<div class="empty-state"><strong>Aucun résultat</strong>Essayez un autre mot-clé, média, date ou rubrique.</div>`;
       document.getElementById("loadMoreButton").hidden=filtered.length<=visibleCount;
     }
@@ -1583,8 +1670,9 @@
       }else if(activeLibraryTab==="folders"){
         target.innerHTML=`<form class="folder-create" id="createFolderForm"><input class="field-input" id="newFolderName" type="text" maxlength="45" placeholder="Nom du nouveau dossier" aria-label="Nom du nouveau dossier"><button class="primary-button" type="submit">Créer</button></form><div id="folderList"></div>`;renderFolders();
       }else if(activeLibraryTab==="archive"){
-        const saved=[...archive].sort((a,b)=>articleDate(b)-articleDate(a)).slice(0,250);
-        target.innerHTML=saved.length?`<div class="article-list">${saved.map(articleCard).join("")}</div>`:`<div class="empty-state"><strong>Votre archive est vide</strong>Les publications chargées seront conservées sur cet appareil.</div>`;
+        const archived=dedupeSimilarArticles(archive).items;
+        const saved=[...archived].sort((a,b)=>articleDate(b)-articleDate(a)).slice(0,250);
+        target.innerHTML=saved.length?`<div class="about-note">${saved.length} sujets distincts dans l'archive · les reprises similaires sont regroupées.</div><div class="article-list">${saved.map(articleCard).join("")}</div>`:`<div class="empty-state"><strong>Votre archive est vide</strong>Les publications chargées seront conservées sur cet appareil.</div>`;
       }else{
         const library=new Map(allArticlesForSearch().map(item=>[item.id,item]));
         const viewed=recentlyRead.map(item=>library.get(item.id)).filter(Boolean);
