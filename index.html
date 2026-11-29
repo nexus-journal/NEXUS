@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#09111d">
-  <meta name="description" content="NEXUS — votre espace personnel d'information.">
+  <meta name="description" content="NEXUS — votre journal quotidien d'information, à lire ou à écouter.">
   <link rel="manifest" href="./manifest.json">
-  <title>NEXUS — L'information, clairement</title>
+  <title>NEXUS V3 — Journal & Audio</title>
   <style>
     :root {
       color-scheme: dark;
@@ -447,6 +447,76 @@
     @media(min-width:620px){.search-filters{grid-template-columns:repeat(3,minmax(0,1fr))}.option-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.source-options{grid-template-columns:repeat(3,minmax(0,1fr))}}
     @media(max-width:390px){.briefing-stats{gap:5px}.briefing-stat{padding:8px}.briefing-stat strong{font-size:17px}.setting-control{min-width:105px}.setting-control select{max-width:126px}}
 
+
+    /* NEXUS V3 — Daily Journal & native audio edition */
+    .daily-journal{position:relative;overflow:hidden;margin:22px 0 29px;padding:17px;border:1px solid rgba(var(--accent-rgb),.24);border-radius:20px;background:linear-gradient(145deg,rgba(21,42,62,.94),rgba(12,23,37,.97) 62%,rgba(11,20,32,.98));box-shadow:0 12px 34px rgba(0,0,0,.16)}
+    .daily-journal:before{content:"";position:absolute;inset:0 auto 0 0;width:2px;background:linear-gradient(180deg,var(--accent),transparent 80%);opacity:.85}
+    .daily-journal:after{content:"";position:absolute;top:-95px;right:-100px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(var(--accent-rgb),.11),transparent 68%);pointer-events:none}
+    .journal-topline,.audio-state-line,.audio-progress-labels,.journal-transcript-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+    .journal-kicker{display:flex;align-items:center;gap:7px;color:var(--accent);font-size:9px;font-weight:850;letter-spacing:.15em}
+    .live-dot{width:7px;height:7px;border-radius:50%;background:var(--success);box-shadow:0 0 0 4px rgba(105,214,173,.1)}
+    .journal-date{color:var(--muted);font-size:9px;font-weight:700;letter-spacing:.08em;text-align:right}
+    .journal-heading{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:15px 0 15px}
+    .journal-heading h2{margin:0;color:var(--text);font-size:clamp(19px,5vw,24px);line-height:1.18;letter-spacing:-.035em}
+    .journal-heading p{margin:6px 0 0;color:var(--muted);font-size:11px;line-height:1.5;max-width:330px}
+    .journal-mark{position:relative;flex:0 0 54px;width:54px;height:54px;display:flex;align-items:center;justify-content:center;gap:2px;border:1px solid rgba(var(--accent-rgb),.24);border-radius:16px;background:rgba(var(--accent-rgb),.06);color:var(--accent)}
+    .journal-mark span{font-size:20px;font-weight:900;letter-spacing:-.1em;margin-right:2px}
+    .journal-mark i{display:block;width:2px;border-radius:4px;background:var(--accent);opacity:.8}.journal-mark i:nth-of-type(1){height:10px}.journal-mark i:nth-of-type(2){height:20px}.journal-mark i:nth-of-type(3){height:13px}
+    .journal-mode-row{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:10px}
+    .journal-mode{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;padding:10px 11px;border:1px solid var(--line);border-radius:12px;background:rgba(7,15,25,.42);color:var(--soft);text-align:left}
+    .journal-mode strong{font-size:11px;font-weight:800}.journal-mode small{color:var(--muted);font-size:9px}
+    .journal-mode.active{border-color:rgba(var(--accent-rgb),.52);background:rgba(var(--accent-rgb),.09);box-shadow:inset 0 0 0 1px rgba(var(--accent-rgb),.08)}
+    .journal-mode.active strong{color:var(--accent)}
+    .audio-console{position:relative;z-index:1;padding:13px;border:1px solid rgba(145,164,185,.13);border-radius:15px;background:rgba(5,12,21,.58)}
+    .audio-console-top{display:flex;align-items:center;gap:11px;min-width:0}
+    .audio-art{flex:0 0 42px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;gap:3px;border:1px solid rgba(var(--accent-rgb),.24);border-radius:12px;background:rgba(var(--accent-rgb),.08)}
+    .audio-art span{display:block;width:3px;height:9px;border-radius:4px;background:var(--accent);opacity:.8}
+    .audio-art span:nth-child(2){height:17px}.audio-art span:nth-child(3){height:23px}.audio-art span:nth-child(4){height:14px}.audio-art span:nth-child(5){height:7px}
+    .audio-console-copy{min-width:0;flex:1}.audio-state-line{margin-bottom:4px}
+    .audio-state-line>span:first-child{color:var(--accent);font-size:8px;font-weight:850;letter-spacing:.13em}
+    .audio-duration{color:var(--muted);font-size:9px;font-variant-numeric:tabular-nums}
+    .audio-console-copy>strong{display:block;overflow:hidden;color:var(--text);font-size:12px;text-overflow:ellipsis;white-space:nowrap}
+    .audio-console-copy>small{display:block;overflow:hidden;margin-top:3px;color:var(--muted);font-size:9px;text-overflow:ellipsis;white-space:nowrap}
+    .audio-progress-wrap{margin:15px 1px 9px}
+    .audio-progress{display:block;width:100%;height:4px;margin:0;accent-color:var(--accent);cursor:pointer}
+    .audio-progress:disabled{opacity:.35;cursor:not-allowed}
+    .audio-progress-labels{margin-top:5px;color:var(--muted);font-size:8px;font-variant-numeric:tabular-nums}
+    .audio-controls{display:flex;align-items:center;gap:8px}
+    .audio-main-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:39px;flex:1;padding:8px 13px;border:1px solid rgba(var(--accent-rgb),.5);border-radius:11px;background:rgba(var(--accent-rgb),.14);color:var(--text);font-size:11px;font-weight:800}
+    .audio-main-button:disabled,.audio-secondary-button:disabled{opacity:.38;cursor:not-allowed}
+    .audio-play-glyph{color:var(--accent);font-size:12px}
+    .audio-secondary-button{display:grid;width:39px;height:39px;place-items:center;border:1px solid var(--line);border-radius:11px;background:var(--surface-2);color:var(--soft);font-size:16px}
+    .audio-options{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+    .audio-options label{display:grid;gap:5px;color:var(--muted);font-size:9px;font-weight:700}
+    .audio-options select{width:100%;min-width:0;padding:8px 9px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);color:var(--soft);font-size:10px}
+    .audio-support-note{margin:9px 0 0;color:var(--muted);font-size:9px;line-height:1.45}
+    .journal-transcript-head{margin:15px 0 9px;align-items:flex-end}
+    .journal-transcript-details{min-width:0;flex:1}
+    .journal-transcript-details>summary{display:grid;gap:3px;cursor:pointer;list-style:none}
+    .journal-transcript-details>summary::-webkit-details-marker{display:none}
+    .journal-transcript-details>summary strong{color:var(--text);font-size:12px}
+    .journal-transcript-details>summary strong span{margin-left:5px;color:var(--muted);font-size:9px;font-weight:600}
+    .journal-transcript-details[open]>summary{margin-bottom:9px}
+    .journal-transcript-head>div{display:grid;gap:3px}.journal-transcript-head .eyebrow{font-size:8px}.journal-transcript-head strong{font-size:12px;color:var(--text)}
+    .journal-copy-button{padding:6px 9px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--muted);font-size:9px;font-weight:700}
+    .journal-copy-button:disabled{opacity:.35;cursor:not-allowed}
+    .journal-transcript{display:grid;gap:7px}
+    .journal-story{padding:10px 11px;border:1px solid rgba(145,164,185,.12);border-radius:11px;background:rgba(7,15,25,.34)}
+    .journal-story-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:5px}
+    .journal-story-category{color:var(--accent);font-size:8px;font-weight:850;letter-spacing:.1em;text-transform:uppercase}
+    .journal-story-source{color:var(--muted);font-size:8px;text-align:right}
+    .journal-story h3{margin:0;color:var(--text);font-size:11px;line-height:1.42}
+    .journal-story p{margin:6px 0 0;color:var(--soft);font-size:10px;line-height:1.5}
+    .journal-story-actions{display:flex;align-items:center;gap:11px;margin-top:7px}
+    .journal-story-actions a,.journal-story-actions button{padding:0;border:0;background:transparent;color:var(--accent);font-size:9px;font-weight:750}
+    .journal-empty{padding:13px;border:1px dashed var(--line);border-radius:11px;color:var(--muted);font-size:10px;line-height:1.5}
+    .journal-editorial-note{margin-top:11px;padding-top:10px;border-top:1px solid rgba(145,164,185,.12);color:var(--muted);font-size:8px;line-height:1.55}
+    .daily-journal.is-speaking .audio-art span{animation:audio-wave .7s ease-in-out infinite alternate}
+    .daily-journal.is-speaking .audio-art span:nth-child(2){animation-delay:.12s}.daily-journal.is-speaking .audio-art span:nth-child(3){animation-delay:.24s}.daily-journal.is-speaking .audio-art span:nth-child(4){animation-delay:.36s}.daily-journal.is-speaking .audio-art span:nth-child(5){animation-delay:.48s}
+    @keyframes audio-wave{from{transform:scaleY(.5);opacity:.55}to{transform:scaleY(1.35);opacity:1}}
+    @media(max-width:390px){.daily-journal{padding:13px}.journal-mark{flex-basis:45px;width:45px;height:45px}.journal-heading h2{font-size:19px}.audio-console{padding:11px}}
+    @media(prefers-reduced-motion:reduce){.daily-journal.is-speaking .audio-art span{animation:none}}
+
   </style>
 </head>
 <body>
@@ -485,6 +555,68 @@
         <div class="briefing-stat"><strong id="metricSources">—</strong><span>médias distincts</span></div>
         <div class="briefing-stat"><strong id="metricEvents">—</strong><span>sujets multi-médias</span></div>
       </div>
+
+      <section class="daily-journal" id="dailyJournal" aria-labelledby="dailyJournalTitle">
+        <div class="journal-topline">
+          <span class="journal-kicker"><span class="live-dot"></span> LE JOURNAL NEXUS</span>
+          <span class="journal-date" id="journalEditionDate">ÉDITION DU JOUR</span>
+        </div>
+        <div class="journal-heading">
+          <div>
+            <h2 id="dailyJournalTitle">L'actualité, racontée clairement.</h2>
+            <p id="journalLead">Une sélection de sujets à comprendre, à lire ou à écouter.</p>
+          </div>
+          <div class="journal-mark" aria-hidden="true"><span> N </span><i></i><i></i><i></i></div>
+        </div>
+
+        <div class="journal-mode-row" role="group" aria-label="Format de l'édition">
+          <button class="journal-mode active" type="button" data-audio-mode="flash" aria-pressed="true"><strong>Flash</strong><small>Les 3 essentiels</small></button>
+          <button class="journal-mode" type="button" data-audio-mode="complete" aria-pressed="false"><strong>Édition complète</strong><small>Le tour d'horizon</small></button>
+        </div>
+
+        <div class="audio-console" aria-label="Lecteur audio du journal">
+          <div class="audio-console-top">
+            <div class="audio-art" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="audio-console-copy">
+              <div class="audio-state-line"><span id="audioStateText" aria-live="polite">PRÊT À ÉCOUTER</span><span class="audio-duration" id="audioDuration">—</span></div>
+              <strong id="audioEpisodeName">Votre édition NEXUS</strong>
+              <small id="audioEpisodeMeta">Préparation de votre sélection…</small>
+            </div>
+          </div>
+          <div class="audio-progress-wrap">
+            <input id="audioProgress" class="audio-progress" type="range" min="0" max="0" value="0" step="1" aria-label="Position dans le journal" disabled>
+            <div class="audio-progress-labels"><span id="audioPosition">0 / 0</span><span id="audioStoryPosition">Aucun passage</span></div>
+          </div>
+          <div class="audio-controls">
+            <button class="audio-main-button" id="audioPlayButton" type="button" disabled><span class="audio-play-glyph" aria-hidden="true">▶</span><span>Écouter</span></button>
+            <button class="audio-secondary-button" id="audioNextButton" type="button" aria-label="Passer au passage suivant" title="Passage suivant" disabled>↠</button>
+            <button class="audio-secondary-button" id="audioStopButton" type="button" aria-label="Arrêter la lecture" title="Arrêter" disabled>■</button>
+          </div>
+          <div class="audio-options">
+            <label>Voix
+              <select id="audioVoiceSelect" aria-label="Voix de lecture"><option value="">Voix française par défaut</option></select>
+            </label>
+            <label>Rythme
+              <select id="audioSpeedSelect" aria-label="Vitesse de lecture">
+                <option value="0.85">Lent · 0,85×</option>
+                <option value="1" selected>Naturel · 1×</option>
+                <option value="1.15">Dynamique · 1,15×</option>
+                <option value="1.3">Rapide · 1,3×</option>
+              </select>
+            </label>
+          </div>
+          <p class="audio-support-note" id="audioSupportNote">La lecture utilise la voix installée sur votre appareil. Le comportement en arrière-plan dépend du navigateur et du moteur vocal.</p>
+        </div>
+
+        <div class="journal-transcript-head">
+          <details class="journal-transcript-details">
+            <summary><span class="eyebrow">À L'ÉCOUTE OU À LA LECTURE</span><strong>Le fil de votre édition <span id="audioTranscriptCount"></span></strong></summary>
+            <div class="journal-transcript" id="audioTranscript"><div class="journal-empty">Les sujets apparaîtront ici après le chargement du flux.</div></div>
+          </details>
+          <button class="journal-copy-button" id="audioCopyButton" type="button" disabled>Copier le texte</button>
+        </div>
+        <div class="journal-editorial-note">Sélection et narration générées automatiquement à partir des titres et descriptions reçus par NEXUS. Un rapprochement entre médias ou un classement éditorial ne constitue pas une vérification des faits. Les liens originaux restent la référence.</div>
+      </section>
 
       <div class="section-heading">
         <div><div class="eyebrow">À retenir</div><h2>Le sujet à suivre</h2></div>
@@ -795,6 +927,15 @@
     let folderTargetArticle = null, openedFolderId = null, lastSyncText = "Chargement de news.json…", toastTimer = 0;
     let sourceMatchCache = new Map(), topicGroupCache = null, eventIndex = new Map(), articleTokenCache = new Map(), marketsLoading = false, marketsLoaded = false;
 
+
+    /* V3 audio state: local device speech engine, no remote audio service or API key. */
+    const AUDIO_STORAGE = { mode: "nexusAudioModeV1", rate: "nexusAudioRateV1", voice: "nexusAudioVoiceV1" };
+    let audioMode = getStoredRaw(AUDIO_STORAGE.mode) === "complete" ? "complete" : "flash";
+    let audioRate = Math.min(1.3, Math.max(.85, Number(getStoredRaw(AUDIO_STORAGE.rate)) || 1));
+    let audioVoiceURI = getStoredRaw(AUDIO_STORAGE.voice) || "";
+    let audioStories = [], audioSegments = [], audioSegmentIndex = 0, audioState = "idle", audioGeneration = 0;
+    let audioTranscriptText = "", audioEditionMeta = "", audioVoiceList = [];
+
     (function migrateExistingPreferences() {
       const legacy = readStorage(STORAGE.legacyPreferences, {});
       if (!getStoredRaw(STORAGE.preferences) && legacy && typeof legacy === "object") {
@@ -1039,7 +1180,312 @@
       document.getElementById("homeLatest").innerHTML=latest.length?latest.map(articleCard).join(""):`<div class="empty-state">Les prochaines publications apparaîtront ici.</div>`;
       document.getElementById("quickCategories").innerHTML=allCategories().slice(0,7).map(category=>`<button class="category-chip" type="button" data-quick-category="${escapeHTML(category)}">${escapeHTML(category)}</button>`).join("");
       document.getElementById("lastUpdate").textContent=lastSyncText;
+      renderDailyEpisode();
     }
+
+    function getEpisodePool() {
+      const dated = [...articles].filter(item => articleDate(item) > 0).sort((a,b) => articleDate(b)-articleDate(a));
+      const now = Date.now();
+      const windows = [
+        { days: 1, label: "dernières 24 heures" },
+        { days: 3, label: "dernières 72 heures" },
+        { days: 7, label: "7 derniers jours" },
+        { days: 30, label: "30 derniers jours" }
+      ];
+      for (const window of windows) {
+        const pool = dated.filter(item => articleDate(item) >= now - window.days*86400000);
+        if (pool.length >= 3) return { items: pool, freshnessLabel: window.label, stale: window.days >= 7 };
+      }
+      const fallback = dated.length ? dated : [...articles];
+      return { items: fallback, freshnessLabel: fallback.length ? "publications disponibles dans le flux" : "aucune publication", stale: true };
+    }
+
+    function splitAudioText(value, maxLength = 205) {
+      const text = safeText(value);
+      if (!text) return [];
+      const sentences = text.split(/(?<=[.!?…])\s+/u).filter(Boolean);
+      const chunks = [];
+      let current = "";
+      for (const sentence of sentences) {
+        if (sentence.length > maxLength) {
+          if (current) { chunks.push(current); current = ""; }
+          let part = "";
+          for (const word of sentence.split(/\s+/)) {
+            if (part && (part + " " + word).length > maxLength) { chunks.push(part); part = word; }
+            else part = part ? part + " " + word : word;
+          }
+          if (part) chunks.push(part);
+        } else if (!current) current = sentence;
+        else if ((current + " " + sentence).length <= maxLength) current += " " + sentence;
+        else { chunks.push(current); current = sentence; }
+      }
+      if (current) chunks.push(current);
+      return chunks;
+    }
+
+    function buildAudioNarration(stories, mode, poolInfo) {
+      const dateLabel = new Intl.DateTimeFormat("fr-FR", { weekday:"long", day:"numeric", month:"long", year:"numeric" }).format(new Date());
+      const totalSources = new Set(articles.map(item => item.source).filter(Boolean)).size;
+      const modeLabel = mode === "flash" ? "édition Flash" : "édition complète";
+      const intro = `Bonjour et bienvenue dans NEXUS. Nous sommes le ${dateLabel}. Voici votre ${modeLabel}. ${stories.length} sujets ont été retenus parmi les publications disponibles. La sélection privilégie l'actualité, la diversité des rubriques et vos centres d'intérêt. Les informations présentées proviennent des titres et descriptions fournis par les médias.`;
+      const segments = [];
+      splitAudioText(intro).forEach(text => segments.push({ text, storyIndex: -1, label: "Introduction" }));
+      stories.forEach((article, index) => {
+        const category = safeText(article.category || "Actualité");
+        const title = safeText(article.title);
+        const description = safeText(article.description).slice(0, mode === "flash" ? 420 : 760);
+        const source = safeText(article.source || "source non précisée");
+        const lead = `${index === 0 ? "Premier sujet" : `Sujet ${index+1}`}. Rubrique ${category}. ${title}.`;
+        const body = description ? ` ${description}` : " Le flux ne fournit pas de description détaillée pour cette publication. Consultez le lien original pour obtenir les précisions.";
+        const tail = ` Source : ${source}.`;
+        splitAudioText(lead + body + tail).forEach(text => segments.push({ text, storyIndex: index, label: `Sujet ${index+1}` }));
+      });
+      const close = "C'est la fin de votre édition NEXUS. Pour approfondir un sujet, ouvrez sa publication originale depuis la transcription. Cette synthèse automatique ne remplace pas la lecture des sources et peut ne pas refléter les développements les plus récents. Bonne journée et à bientôt.";
+      splitAudioText(close).forEach(text => segments.push({ text, storyIndex: -1, label: "Conclusion" }));
+      const wordCount = segments.reduce((sum, segment) => sum + segment.text.split(/\s+/).filter(Boolean).length, 0);
+      const minutes = Math.max(1, Math.round(wordCount / 145));
+      return { segments, wordCount, minutes, dateLabel, totalSources, modeLabel, freshnessLabel: poolInfo.freshnessLabel, stale: poolInfo.stale };
+    }
+
+    function getSpeechEngine() {
+      return typeof window !== "undefined" && "speechSynthesis" in window && typeof window.SpeechSynthesisUtterance === "function";
+    }
+
+    function refreshAudioVoices() {
+      const select = document.getElementById("audioVoiceSelect");
+      if (!select) return;
+      if (!getSpeechEngine()) {
+        select.innerHTML = `<option value="">Voix indisponible</option>`;
+        select.disabled = true;
+        updateAudioControls();
+        return;
+      }
+      audioVoiceList = window.speechSynthesis.getVoices() || [];
+      const french = audioVoiceList.filter(voice => /^fr([_-]|$)/i.test(voice.lang || ""));
+      const available = french.length ? french : audioVoiceList;
+      const saved = available.find(voice => voice.voiceURI === audioVoiceURI);
+      if (!saved && available.length) {
+        const preferred = available.find(voice => /fr[-_]FR/i.test(voice.lang || "")) || available[0];
+        audioVoiceURI = preferred.voiceURI;
+        try { localStorage.setItem(AUDIO_STORAGE.voice, audioVoiceURI); } catch (_) {}
+      }
+      select.innerHTML = available.length
+        ? available.map(voice => `<option value="${escapeHTML(voice.voiceURI)}">${escapeHTML(voice.name)} · ${escapeHTML(voice.lang || "")}</option>`).join("")
+        : `<option value="">Voix système par défaut</option>`;
+      select.disabled = !available.length;
+      if (available.some(voice => voice.voiceURI === audioVoiceURI)) select.value = audioVoiceURI;
+      else if (available.length) { audioVoiceURI = available[0].voiceURI; select.value = audioVoiceURI; }
+      updateAudioControls();
+    }
+
+    function renderAudioTranscript() {
+      const target = document.getElementById("audioTranscript");
+      const copyButton = document.getElementById("audioCopyButton");
+      if (!audioStories.length) {
+        target.innerHTML = `<div class="journal-empty">Aucune publication exploitable n'est encore disponible. Actualisez le flux ou réessayez lorsque les prochaines actualités seront reçues.</div>`;
+        copyButton.disabled = true;
+        return;
+      }
+      target.innerHTML = audioStories.map((article, index) => {
+        const date = articleDate(article) ? formatDate(articleDate(article), {day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}) : "Date non indiquée";
+        const description = safeText(article.description);
+        return `<article class="journal-story">
+          <div class="journal-story-top"><span class="journal-story-category">${escapeHTML(article.category || "Actualité")}</span><span class="journal-story-source">${escapeHTML(article.source || "Source inconnue")} · ${escapeHTML(date)}</span></div>
+          <h3>${escapeHTML(article.title)}</h3>
+          ${description ? `<p>${escapeHTML(description)}</p>` : `<p>Le flux ne fournit pas de description détaillée. Consultez la publication originale pour en savoir plus.</p>`}
+          <div class="journal-story-actions"><button type="button" data-read="${escapeHTML(article.id)}">Lire dans NEXUS</button><a href="${escapeHTML(safeURL(article.link))}" target="_blank" rel="noopener noreferrer">Source originale ↗</a></div>
+        </article>`;
+      }).join("");
+      copyButton.disabled = false;
+    }
+
+    function renderDailyEpisode() {
+      if (["playing", "paused"].includes(audioState) && audioSegments.length) { updateAudioControls(); return; }
+      const pool = getEpisodePool();
+      const limit = audioMode === "flash" ? 3 : Math.max(8, Math.min(10, Number(preferences.briefingCount) || 8));
+      const ranked = rankDiverse(pool.items, limit);
+      const selectedIds = new Set(ranked.map(item => item.id));
+      const completion = [...pool.items].sort((a,b) => relevanceScore(b)-relevanceScore(a) || articleDate(b)-articleDate(a));
+      for (const candidate of completion) {
+        if (ranked.length >= limit) break;
+        if (!selectedIds.has(candidate.id)) { ranked.push(candidate); selectedIds.add(candidate.id); }
+      }
+      audioStories = ranked;
+      const narration = buildAudioNarration(audioStories, audioMode, pool);
+      audioSegments = narration.segments;
+      audioSegmentIndex = 0;
+      audioTranscriptText = [`NEXUS — ${narration.modeLabel} — ${narration.dateLabel}`, ...audioSegments.map(segment => segment.text)].join("\n\n");
+      audioEditionMeta = `${audioStories.length} sujets · ${new Set(audioStories.map(item => item.source).filter(Boolean)).size} médias dans la sélection`;
+      const date = document.getElementById("journalEditionDate");
+      date.textContent = narration.stale ? "ÉDITION · FLUX ÉLARGI" : "ÉDITION DU JOUR";
+      date.title = `Sélection établie sur les ${narration.freshnessLabel}`;
+      document.getElementById("journalLead").textContent = audioStories.length
+        ? narration.stale
+          ? `Le flux est peu récent ou limité : NEXUS élargit la sélection aux ${narration.freshnessLabel}. Vérifiez les dates avant de considérer ces sujets comme actuels.`
+          : `${audioStories.length} sujets sélectionnés dans les ${narration.freshnessLabel}, selon leur fraîcheur, la diversité des médias et vos préférences.`
+        : "Le journal se construira dès que le flux d'actualités sera disponible.";
+      document.getElementById("audioEpisodeName").textContent = audioMode === "flash" ? "Le point essentiel" : "Le journal complet";
+      document.getElementById("audioEpisodeMeta").textContent = audioStories.length ? audioEditionMeta : "En attente de publications";
+      document.getElementById("audioDuration").textContent = audioStories.length ? `≈ ${narration.minutes} min` : "—";
+      document.querySelectorAll("[data-audio-mode]").forEach(button => {
+        const active = button.dataset.audioMode === audioMode;
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", String(active));
+      });
+      document.getElementById("audioTranscriptCount").textContent = audioStories.length ? `· ${audioStories.length} sujets` : "· aucun sujet";
+      renderAudioTranscript();
+      updateAudioControls();
+    }
+
+    function updateAudioControls() {
+      const supported = getSpeechEngine();
+      const play = document.getElementById("audioPlayButton");
+      const stop = document.getElementById("audioStopButton");
+      const next = document.getElementById("audioNextButton");
+      const progress = document.getElementById("audioProgress");
+      const stateText = document.getElementById("audioStateText");
+      if (!play) return;
+      const hasAudio = audioSegments.length > 0 && supported;
+      const labels = { idle:"PRÊT À ÉCOUTER", playing:"LECTURE EN COURS", paused:"LECTURE EN PAUSE", ended:"ÉDITION TERMINÉE", error:"LECTURE INDISPONIBLE" };
+      stateText.textContent = labels[audioState] || labels.idle;
+      play.querySelector("span:last-child").textContent = audioState === "playing" ? "Pause" : audioState === "paused" ? "Reprendre" : audioState === "ended" ? "Réécouter" : "Écouter";
+      play.querySelector(".audio-play-glyph").textContent = audioState === "playing" ? "Ⅱ" : "▶";
+      play.disabled = !hasAudio;
+      stop.disabled = !hasAudio || audioState === "idle" || audioState === "ended";
+      next.disabled = !hasAudio || audioSegmentIndex >= audioSegments.length - 1 || !["playing", "paused"].includes(audioState);
+      progress.disabled = !audioSegments.length;
+      progress.max = String(Math.max(0, audioSegments.length - 1));
+      progress.value = String(Math.min(audioSegmentIndex, Math.max(0, audioSegments.length - 1)));
+      const displayedPosition = audioState === "idle" ? 0 : Math.min(audioSegmentIndex+1,audioSegments.length);
+      document.getElementById("audioPosition").textContent = audioSegments.length ? `${displayedPosition} / ${audioSegments.length}` : "0 / 0";
+      const current = audioSegments[audioSegmentIndex];
+      const storyLabel = current ? current.label : "Aucun passage";
+      document.getElementById("audioStoryPosition").textContent = storyLabel;
+      const note = document.getElementById("audioSupportNote");
+      note.textContent = supported
+        ? "Voix fournie par votre appareil, sans service payant ni clé API. En pause, le segment en cours peut être répété à la reprise. La lecture en arrière-plan dépend du navigateur et du moteur vocal."
+        : "La lecture vocale n'est pas prise en charge ici. La transcription et les liens vers les sources restent disponibles. Essayez Chrome ou Samsung Internet sur Android.";
+      document.getElementById("dailyJournal").classList.toggle("is-speaking", audioState === "playing");
+    }
+
+    function stopAudio(reset = true) {
+      audioGeneration++;
+      if (getSpeechEngine()) { try { window.speechSynthesis.cancel(); } catch (_) {} }
+      if (reset) audioSegmentIndex = 0;
+      audioState = "idle";
+      updateAudioControls();
+    }
+
+    function speakCurrentAudioSegment() {
+      if (!getSpeechEngine() || !audioSegments.length || audioSegmentIndex >= audioSegments.length) {
+        audioState = "ended"; updateAudioControls(); return;
+      }
+      const generation = audioGeneration;
+      const segment = audioSegments[audioSegmentIndex];
+      const utterance = new SpeechSynthesisUtterance(segment.text);
+      utterance.lang = "fr-FR";
+      utterance.rate = audioRate;
+      utterance.pitch = 1;
+      const voice = audioVoiceList.find(item => item.voiceURI === audioVoiceURI);
+      if (voice) utterance.voice = voice;
+      utterance.onend = () => {
+        if (generation !== audioGeneration || audioState !== "playing") return;
+        audioSegmentIndex++;
+        if (audioSegmentIndex >= audioSegments.length) {
+          audioState = "ended";
+          updateAudioControls();
+        } else {
+          updateAudioControls();
+          speakCurrentAudioSegment();
+        }
+      };
+      utterance.onerror = event => {
+        if (generation !== audioGeneration || audioState !== "playing" || ["canceled", "interrupted"].includes(event.error)) return;
+        audioState = "error";
+        updateAudioControls();
+        showToast("Le moteur vocal a interrompu la lecture. Appuyez sur Écouter pour réessayer.");
+      };
+      try { window.speechSynthesis.speak(utterance); }
+      catch (_) { audioState = "error"; updateAudioControls(); showToast("Impossible de démarrer la voix sur cet appareil."); }
+    }
+
+    function startAudioAtCurrent() {
+      if (!getSpeechEngine() || !audioSegments.length) { showToast("La lecture vocale n'est pas disponible dans ce navigateur."); return; }
+      audioGeneration++;
+      try { window.speechSynthesis.cancel(); } catch (_) {}
+      if (audioSegmentIndex >= audioSegments.length) audioSegmentIndex = 0;
+      audioState = "playing";
+      updateAudioControls();
+      speakCurrentAudioSegment();
+    }
+
+    function toggleAudioPlayback() {
+      if (!getSpeechEngine()) { showToast("Essayez Chrome ou Samsung Internet pour utiliser la lecture vocale."); return; }
+      if (audioState === "playing") {
+        audioGeneration++;
+        try { window.speechSynthesis.cancel(); } catch (_) {}
+        audioState = "paused";
+        updateAudioControls();
+        return;
+      }
+      if (["paused", "idle", "ended", "error"].includes(audioState)) startAudioAtCurrent();
+    }
+
+    function skipAudioSegment() {
+      if (!audioSegments.length) return;
+      const wasPlaying = audioState === "playing";
+      const wasPaused = audioState === "paused";
+      if (audioSegmentIndex < audioSegments.length - 1) audioSegmentIndex++;
+      if (wasPlaying) startAudioAtCurrent();
+      else { if (wasPaused) audioState = "paused"; updateAudioControls(); }
+    }
+
+    document.querySelectorAll("[data-audio-mode]").forEach(button => button.addEventListener("click", () => {
+      const nextMode = button.dataset.audioMode === "complete" ? "complete" : "flash";
+      if (nextMode === audioMode) return;
+      stopAudio(true);
+      audioMode = nextMode;
+      try { localStorage.setItem(AUDIO_STORAGE.mode, audioMode); } catch (_) {}
+      renderDailyEpisode();
+    }));
+    document.getElementById("audioPlayButton").addEventListener("click", toggleAudioPlayback);
+    document.getElementById("audioStopButton").addEventListener("click", () => stopAudio(true));
+    document.getElementById("audioNextButton").addEventListener("click", skipAudioSegment);
+    document.getElementById("audioProgress").addEventListener("change", event => {
+      const wasPlaying = audioState === "playing";
+      const wasPaused = audioState === "paused";
+      audioSegmentIndex = Math.max(0, Math.min(audioSegments.length - 1, Number(event.target.value) || 0));
+      if (wasPlaying) startAudioAtCurrent();
+      else { if (wasPaused) { audioGeneration++; try { window.speechSynthesis.cancel(); } catch (_) {} audioState = "paused"; } updateAudioControls(); }
+    });
+    document.getElementById("audioVoiceSelect").addEventListener("change", event => {
+      audioVoiceURI = event.target.value;
+      try { localStorage.setItem(AUDIO_STORAGE.voice, audioVoiceURI); } catch (_) {}
+      if (audioState === "playing") startAudioAtCurrent();
+    });
+    document.getElementById("audioSpeedSelect").value = String(audioRate);
+    document.getElementById("audioSpeedSelect").addEventListener("change", event => {
+      audioRate = Math.min(1.3, Math.max(.85, Number(event.target.value) || 1));
+      try { localStorage.setItem(AUDIO_STORAGE.rate, String(audioRate)); } catch (_) {}
+      if (audioState === "playing") startAudioAtCurrent();
+    });
+    document.getElementById("audioCopyButton").addEventListener("click", async () => {
+      if (!audioTranscriptText) return;
+      try {
+        if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(audioTranscriptText);
+        else {
+          const field = document.createElement("textarea"); field.value = audioTranscriptText; field.style.position = "fixed"; field.style.opacity = "0";
+          document.body.appendChild(field); field.select(); const copied = document.execCommand("copy"); field.remove(); if (!copied) throw new Error("copy unavailable");
+        }
+        showToast("Transcription copiée.");
+      } catch (_) { showToast("Copie impossible dans ce navigateur."); }
+    });
+
+    if (getSpeechEngine()) {
+      refreshAudioVoices();
+      window.speechSynthesis.addEventListener?.("voiceschanged", refreshAudioVoices);
+      window.addEventListener("pagehide", () => { try { window.speechSynthesis.cancel(); } catch (_) {} });
+    } else updateAudioControls();
 
     function parseSearchQuery(input) {
       const result={terms:[],source:"",category:"",after:"",before:"",archiveOnly:false};
