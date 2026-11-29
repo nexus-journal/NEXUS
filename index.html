@@ -382,6 +382,71 @@
     @media (prefers-reduced-motion: reduce) {
       *, *:before, *:after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
     }
+
+    /* NEXUS V2 — moteur éditorial et personnalisation, styles complémentaires */
+    .briefing-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 2px}
+    .briefing-stat{min-width:0;padding:10px 11px;border:1px solid var(--line);border-radius:12px;background:rgba(16,27,42,.62)}
+    .briefing-stat strong{display:block;color:var(--accent);font-size:19px;line-height:1.2;font-variant-numeric:tabular-nums}
+    .briefing-stat span{display:block;margin-top:3px;color:var(--muted);font-size:9px;line-height:1.35}
+    .personalized-list{display:grid;gap:8px}
+    .personalized-note{color:var(--muted);font-size:11px;line-height:1.6}
+    .compact-story{width:100%;text-align:left}
+    .story-source-line{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:7px;color:var(--muted);font-size:10px}
+    .story-count{color:var(--accent);font-weight:750}
+    .article-score{display:inline-flex;align-items:center;gap:4px;padding:3px 6px;border:1px solid rgba(var(--accent-rgb),.22);border-radius:999px;color:var(--accent);font-size:9px;white-space:nowrap}
+    .article-reason{margin:7px 0 0;color:var(--muted);font-size:10px;line-height:1.5}
+    .article-card .summary{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:3}
+    .article-card.no-summary .summary{display:none}
+    .search-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+    .search-filters select,.setting-select,.field-input{width:100%;min-width:0;padding:10px 11px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);color:var(--text);font-size:12px}
+    .filter-hint{margin:3px 0 10px;color:var(--muted);font-size:10px;line-height:1.5}
+    .settings-group .setting-row{gap:14px}
+    .setting-control{display:flex;align-items:center;justify-content:flex-end;gap:10px;min-width:130px}
+    .setting-control select{max-width:160px}
+    .range-setting{width:min(190px,42vw);accent-color:var(--accent)}
+    .setting-extra{padding:10px 0;border-top:1px solid rgba(145,164,185,.12)}
+    .setting-extra:first-child{border-top:0}
+    .setting-extra label{display:block;color:var(--soft);font-size:11px;font-weight:650;margin-bottom:6px}
+    .setting-extra small{display:block;color:var(--muted);font-size:10px;line-height:1.5;margin-top:5px}
+    .settings-subtitle{margin:14px 0 7px;color:var(--muted);font-size:9px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+    .token-list{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+    .token-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 9px;border:1px solid rgba(var(--accent-rgb),.25);border-radius:999px;background:rgba(var(--accent-rgb),.08);color:var(--soft);font-size:10px}
+    .token-chip button{padding:0;border:0;background:transparent;color:var(--muted);font-size:14px;line-height:1}
+    .option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+    .option-check{display:flex;align-items:center;gap:8px;min-width:0;padding:8px 9px;border:1px solid var(--line);border-radius:10px;background:rgba(16,27,42,.58);color:var(--soft);font-size:10px}
+    .option-check input{flex:0 0 auto;accent-color:var(--accent)}
+    .source-options{max-height:190px;overflow:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding-right:2px}
+    .settings-advanced{margin-top:12px;border:1px solid var(--line);border-radius:13px;background:rgba(16,27,42,.4)}
+    .settings-advanced>summary{padding:12px 13px;color:var(--soft);font-size:12px;font-weight:700;cursor:pointer;list-style:none}
+    .settings-advanced>summary::-webkit-details-marker{display:none}
+    .settings-advanced>summary:after{content:'＋';float:right;color:var(--accent)}
+    .settings-advanced[open]>summary:after{content:'−'}
+    .settings-advanced-content{padding:0 13px 12px}
+    .settings-reset{margin-top:10px;color:var(--muted);font-size:10px}
+    .story-dialog{max-height:min(84vh,780px);overflow:auto}
+    .story-dialog .dialog-copy{max-height:none}
+    .story-article{padding:11px 0;border-top:1px solid var(--line)}
+    .story-article:first-child{border-top:0}
+    .story-article strong{display:block;font-size:12px;line-height:1.45}
+    .story-article small{display:block;margin:4px 0 7px;color:var(--muted);font-size:10px}
+    .story-article p{margin:0 0 7px;color:var(--soft);font-size:11px;line-height:1.55}
+    .search-context{margin-bottom:5px;color:var(--muted);font-size:9px;text-transform:uppercase;letter-spacing:.1em}
+    .search-result{width:100%;display:block;text-align:left;padding:11px;margin:7px 0;border:1px solid var(--line);border-radius:11px;background:var(--surface);color:var(--text)}
+    .search-result strong{display:block;font-size:12px;line-height:1.45}
+    .search-result small{display:block;margin-top:5px;color:var(--muted);font-size:10px;line-height:1.4}
+    .history-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+    .history-item{padding:6px 9px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:10px}
+    .score-legend{padding:9px 10px;border-radius:10px;background:rgba(var(--accent-rgb),.06);color:var(--muted);font-size:10px;line-height:1.55}
+    .theme-dark{--bg:#060b12;--surface:#0d1724;--surface-2:#132033;--surface-3:#192940;--line:#25364a}
+    .theme-slate{--bg:#101722;--surface:#182332;--surface-2:#202e40;--surface-3:#29394d;--line:#35475d}
+    .cards-flat .article-card,.cards-flat .feature-card,.cards-flat .folder-card{box-shadow:none;border-radius:9px}
+    .cards-raised .article-card,.cards-raised .folder-card{box-shadow:0 7px 24px rgba(0,0,0,.16)}
+    body.spacious .article-list{gap:14px} body.spacious .article-card{padding:18px}
+    body.compact .article-list{gap:6px} body.compact .article-card{padding:10px}
+    body.hide-summaries .article-card .summary{display:none}
+    @media(min-width:620px){.search-filters{grid-template-columns:repeat(3,minmax(0,1fr))}.option-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.source-options{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:390px){.briefing-stats{gap:5px}.briefing-stat{padding:8px}.briefing-stat strong{font-size:17px}.setting-control{min-width:105px}.setting-control select{max-width:126px}}
+
   </style>
 </head>
 <body>
@@ -415,6 +480,11 @@
         <span class="search-shortcut">Entrée ↵</span>
       </label>
       <div class="quick-categories" id="quickCategories" aria-label="Accès rapide aux rubriques"></div>
+      <div class="briefing-stats" id="briefingStats" aria-label="Synthèse du flux">
+        <div class="briefing-stat"><strong id="metricArticles">—</strong><span>articles disponibles</span></div>
+        <div class="briefing-stat"><strong id="metricSources">—</strong><span>médias distincts</span></div>
+        <div class="briefing-stat"><strong id="metricEvents">—</strong><span>sujets multi-médias</span></div>
+      </div>
 
       <div class="section-heading">
         <div><div class="eyebrow">À retenir</div><h2>Le sujet à suivre</h2></div>
@@ -427,6 +497,10 @@
         <button class="text-button" type="button" data-page="explorePage">Explorer</button>
       </div>
       <div class="compact-stories" id="multiSourceStories"></div>
+      <div class="section-heading" id="personalizedHeading">
+        <div><div class="eyebrow">Selon vos préférences</div><h2>Pour vous</h2></div>
+      </div>
+      <div class="personalized-list" id="personalizedArticles"></div>
 
       <div class="section-heading">
         <div><div class="eyebrow">Dernières publications</div><h2>Le fil récent</h2></div>
@@ -460,10 +534,19 @@
       <div class="toolbar">
         <span class="result-count" id="exploreCount">Articles</span>
         <select class="sort-select" id="sortSelect" aria-label="Ordre de tri">
+          <option value="recommended">Recommandés</option>
           <option value="recent">Plus récents</option>
-          <option value="relevance">À suivre</option>
+          <option value="sources">Plusieurs médias</option>
+          <option value="oldest">Plus anciens</option>
         </select>
       </div>
+      <div class="search-filters">
+        <select id="dateFilter" aria-label="Période">
+          <option value="all">Toutes les dates</option><option value="24h">Dernières 24 h</option><option value="7d">7 derniers jours</option><option value="30d">30 derniers jours</option>
+        </select>
+        <select id="sourceFilter" aria-label="Média"><option value="all">Tous les médias</option></select>
+      </div>
+      <p class="filter-hint">Astuce : utilisez <strong>source:nom</strong>, <strong>catégorie:monde</strong>, <strong>après:2026-01-01</strong> ou <strong>avant:2026-12-01</strong> dans la recherche.</p>
       <div class="article-list" id="exploreArticles"></div>
       <div style="display:flex;justify-content:center;margin-top:14px">
         <button class="secondary-button" id="loadMoreButton" type="button">Afficher plus</button>
@@ -480,62 +563,121 @@
         <button class="library-tab active" type="button" role="tab" aria-selected="true" data-library-tab="favorites">Favoris</button>
         <button class="library-tab" type="button" role="tab" aria-selected="false" data-library-tab="folders">Dossiers</button>
         <button class="library-tab" type="button" role="tab" aria-selected="false" data-library-tab="archive">Archives</button>
+        <button class="library-tab" type="button" role="tab" aria-selected="false" data-library-tab="recent">Récents</button>
       </div>
       <div id="libraryContent" style="margin-top:15px"></div>
     </section>
 
     <section class="page" id="settingsPage" aria-labelledby="settingsTitle">
       <div class="page-intro">
-        <div class="eyebrow">Préférences</div>
-        <h1 id="settingsTitle">À votre façon.</h1>
-        <p>Quelques réglages utiles. Le reste reste volontairement simple.</p>
+        <div class="eyebrow">Préférences personnelles</div>
+        <h1 id="settingsTitle">Votre NEXUS.</h1>
+        <p>Adaptez l'apparence et les informations mises en avant. Les choix restent enregistrés sur cet appareil.</p>
       </div>
 
       <section class="settings-group">
+        <h2>Mon briefing</h2>
+        <p>Indiquez les sujets et médias qui méritent davantage votre attention. Les autres actualités restent accessibles.</p>
+        <form id="topicForm" class="folder-create" style="margin-top:12px">
+          <input class="field-input" id="topicInput" type="text" maxlength="42" placeholder="Ajouter un sujet : énergie, IA, Ukraine…" aria-label="Sujet à suivre">
+          <button class="primary-button" type="submit">Ajouter</button>
+        </form>
+        <div class="token-list" id="followedTopicChips"></div>
+        <div class="settings-subtitle">Rubriques à privilégier</div>
+        <div class="option-grid" id="followedCategoryOptions"></div>
+        <div class="settings-subtitle">Médias à privilégier</div>
+        <div class="score-legend">Les médias sélectionnés reçoivent un léger poids supplémentaire. Aucun média n'est exclu du flux.</div>
+        <div class="source-options" id="preferredSourceOptions" style="margin-top:9px"></div>
+      </section>
+
+      <section class="settings-group">
         <h2>Apparence</h2>
-        <p>Une interface sobre, avec juste assez de personnalité.</p>
+        <p>Une personnalisation visible, avec peu de réglages et un aperçu immédiat.</p>
         <div class="setting-row">
-          <div class="setting-copy"><strong>Couleur d'accent</strong><small>La couleur des éléments importants</small></div>
+          <div class="setting-copy"><strong>Couleur d'accent</strong><small>Couleur des éléments importants</small></div>
           <div class="accent-options" aria-label="Couleur d'accent">
-            <button class="accent-choice" type="button" data-accent="blue" aria-label="Bleu" style="--swatch:#55c8ed"></button>
+            <button class="accent-choice" type="button" data-accent="blue" aria-label="Bleu cyan" style="--swatch:#55c8ed"></button>
             <button class="accent-choice" type="button" data-accent="cyan" aria-label="Turquoise" style="--swatch:#62d8c5"></button>
             <button class="accent-choice" type="button" data-accent="violet" aria-label="Violet" style="--swatch:#aa9bf5"></button>
             <button class="accent-choice" type="button" data-accent="green" aria-label="Vert" style="--swatch:#7bcf9d"></button>
+            <button class="accent-choice" type="button" data-accent="amber" aria-label="Ambre" style="--swatch:#e9bd70"></button>
           </div>
+        </div>
+        <div class="setting-row">
+          <div class="setting-copy"><strong>Couleur personnalisée</strong><small>Choisissez votre propre accent</small></div>
+          <input id="customAccent" type="color" value="#55c8ed" aria-label="Couleur personnalisée" style="width:42px;height:34px;padding:2px;border:1px solid var(--line);border-radius:9px;background:var(--surface)">
+        </div>
+        <div class="setting-row">
+          <div class="setting-copy"><strong>Ambiance</strong><small>Fond général de l'application</small></div>
+          <select class="setting-select" id="themeSelect" aria-label="Ambiance"><option value="deep">Bleu nuit</option><option value="dark">Obsidienne</option><option value="slate">Ardoise</option></select>
         </div>
         <div class="setting-row">
           <div class="setting-copy"><strong>Taille du texte</strong><small id="fontSizeLabel">100 %</small></div>
           <input class="range-setting" id="fontSizeRange" type="range" min="90" max="120" step="5" value="100" aria-label="Taille du texte">
         </div>
         <div class="setting-row">
-          <div class="setting-copy"><strong>Affichage compact</strong><small>Réduit l'espace entre les articles</small></div>
-          <label class="switch"><input id="compactToggle" type="checkbox"><span></span></label>
+          <div class="setting-copy"><strong>Densité</strong><small>Espacement des contenus</small></div>
+          <select class="setting-select" id="densitySelect" aria-label="Densité"><option value="normal">Équilibrée</option><option value="compact">Compacte</option><option value="spacious">Aérée</option></select>
+        </div>
+        <div class="setting-row">
+          <div class="setting-copy"><strong>Style des cartes</strong><small>Relief des articles</small></div>
+          <select class="setting-select" id="cardStyleSelect" aria-label="Style des cartes"><option value="standard">Sobre</option><option value="flat">Plat</option><option value="raised">Relief discret</option></select>
+        </div>
+        <div class="setting-row">
+          <div class="setting-copy"><strong>Arrondi des cartes</strong><small id="radiusLabel">16 px</small></div>
+          <input class="range-setting" id="radiusRange" type="range" min="8" max="24" step="2" value="16" aria-label="Arrondi des cartes">
+        </div>
+        <div class="setting-row">
+          <div class="setting-copy"><strong>Afficher les résumés</strong><small>Voir davantage de texte dans les listes</small></div>
+          <label class="switch"><input id="summaryToggle" type="checkbox" checked><span></span></label>
         </div>
       </section>
 
-      <section class="settings-group">
-        <h2>Confort</h2>
-        <p>Les effets restent discrets et peuvent être désactivés.</p>
-        <div class="setting-row">
-          <div class="setting-copy"><strong>Réduire les animations</strong><small>Privilégie les transitions minimales</small></div>
-          <label class="switch"><input id="motionToggle" type="checkbox"><span></span></label>
+      <details class="settings-advanced">
+        <summary>Réglages avancés du briefing et du confort</summary>
+        <div class="settings-advanced-content">
+          <div class="setting-extra">
+            <label for="freshnessRange">Priorité à la fraîcheur <span id="freshnessLabel">45 %</span></label>
+            <input class="range-setting" id="freshnessRange" type="range" min="0" max="100" step="5" value="45">
+            <small>Détermine l'importance accordée aux publications récentes dans le classement.</small>
+          </div>
+          <div class="setting-extra">
+            <label for="interestRange">Priorité à vos intérêts <span id="interestLabel">30 %</span></label>
+            <input class="range-setting" id="interestRange" type="range" min="0" max="100" step="5" value="30">
+            <small>Renforce les sujets, rubriques et médias que vous avez sélectionnés.</small>
+          </div>
+          <div class="setting-extra">
+            <label for="sourceWeightRange">Priorité aux sujets multi-médias <span id="sourceWeightLabel">25 %</span></label>
+            <input class="range-setting" id="sourceWeightRange" type="range" min="0" max="100" step="5" value="25">
+            <small>Favorise les événements couverts par plusieurs médias, sans présenter cela comme une preuve de fiabilité.</small>
+          </div>
+          <div class="setting-extra">
+            <label for="briefingCount">Articles du briefing</label>
+            <select class="setting-select" id="briefingCount"><option value="3">3 articles</option><option value="5">5 articles</option><option value="8">8 articles</option><option value="10">10 articles</option></select>
+          </div>
+          <div class="setting-extra">
+            <label>Confort d'utilisation</label>
+            <div class="setting-row"><div class="setting-copy"><strong>Réduire les animations</strong><small>Transitions minimales</small></div><label class="switch"><input id="motionToggle" type="checkbox"><span></span></label></div>
+            <div class="setting-row"><div class="setting-copy"><strong>Retour haptique</strong><small>Vibration légère si l'appareil le permet</small></div><label class="switch"><input id="hapticsToggle" type="checkbox"><span></span></label></div>
+          </div>
+          <div class="settings-extra-actions"><button class="secondary-button" id="resetPreferences" type="button">Réinitialiser la personnalisation</button></div>
         </div>
-        <div class="setting-row">
-          <div class="setting-copy"><strong>Retour haptique</strong><small>Petite vibration sur les appareils compatibles</small></div>
-          <label class="switch"><input id="hapticsToggle" type="checkbox"><span></span></label>
-        </div>
-      </section>
+      </details>
 
       <section class="settings-group">
-        <h2>Données</h2>
-        <p id="dataStatus">Les favoris, dossiers et préférences sont enregistrés sur cet appareil.</p>
+        <h2>Données et confidentialité</h2>
+        <p id="dataStatus">Les favoris, dossiers, préférences et articles en cache sont enregistrés sur cet appareil.</p>
         <div class="settings-actions">
           <button class="secondary-button" id="exportDataButton" type="button">Exporter mes données</button>
           <button class="secondary-button" id="importDataButton" type="button">Importer une sauvegarde</button>
           <input id="importDataFile" type="file" accept="application/json,.json" hidden>
         </div>
+        <div class="settings-actions" style="margin-top:7px">
+          <button class="quiet-button settings-reset" id="clearSearchHistory" type="button">Effacer l'historique de recherche</button>
+          <button class="quiet-button settings-reset" id="clearReadingHistory" type="button">Effacer les lectures récentes</button>
+        </div>
       </section>
-      <div class="about-note">NEXUS est un journal d'information personnel. Les rapprochements entre médias repèrent des titres similaires : ils ne constituent pas une vérification automatique des faits. Les articles restent la propriété de leurs médias d'origine.</div>
+      <div class="about-note">NEXUS classe les publications selon des critères éditoriaux réglables : fraîcheur, préférences et rapprochements entre médias. Un score ou un rapprochement ne vérifie pas la véracité d'un article. Consultez les sources originales pour vérifier les informations.</div>
     </section>
   </main>
 
@@ -583,825 +725,641 @@
     </div>
   </section>
 
+  <section class="overlay" id="storyOverlay" hidden aria-hidden="true">
+    <div class="dialog story-dialog" role="dialog" aria-modal="true" aria-labelledby="storyTitle">
+      <div class="dialog-head"><div class="dialog-title">SUIVI D'ÉVÉNEMENT</div><button class="icon-button" type="button" data-close-overlay="storyOverlay" aria-label="Fermer">×</button></div>
+      <h2 id="storyTitle">Événement</h2>
+      <p class="dialog-note" id="storySummary"></p>
+      <div id="storyTimeline"></div>
+      <div class="dialog-actions"><button class="secondary-button" type="button" data-close-overlay="storyOverlay">Fermer</button></div>
+    </div>
+  </section>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
     "use strict";
 
-    /* Configuration et stockage : les clés historiques sont conservées. */
     const NEWS_URL = "./news.json";
     const STORAGE = {
-      articles: "nexusArticlesV3",
-      favorites: "nexusFavoritesV3",
-      archive: "nexusArchiveV3",
-      folders: "nexusDossiersV1",
-      preferences: "nexusMinimalPrefsV1",
-      legacyPreferences: "nexusInterfacePrefsV1"
+      articles: "nexusArticlesV3", favorites: "nexusFavoritesV3", archive: "nexusArchiveV3",
+      folders: "nexusDossiersV1", preferences: "nexusMinimalPrefsV1", legacyPreferences: "nexusInterfacePrefsV1",
+      followedTopics: "nexusFollowedTopicsV2", followedCategories: "nexusFollowedCategoriesV2",
+      preferredSources: "nexusPreferredSourcesV2", searchHistory: "nexusSearchHistoryV2", recentlyRead: "nexusRecentlyReadV2"
     };
     const CATEGORY_ORDER = ["France", "Monde", "Technologie", "Sciences", "Économie", "Environnement", "Défense", "Exploration", "Autres"];
     const ACCENTS = {
-      blue: { color: "#55c8ed", rgb: "85, 200, 237" },
-      cyan: { color: "#62d8c5", rgb: "98, 216, 197" },
-      violet: { color: "#aa9bf5", rgb: "170, 155, 245" },
-      green: { color: "#7bcf9d", rgb: "123, 207, 157" }
+      blue: { color: "#55c8ed", rgb: "85, 200, 237" }, cyan: { color: "#62d8c5", rgb: "98, 216, 197" },
+      violet: { color: "#aa9bf5", rgb: "170, 155, 245" }, green: { color: "#7bcf9d", rgb: "123, 207, 157" },
+      amber: { color: "#e9bd70", rgb: "233, 189, 112" }
     };
-    const DEFAULT_PREFERENCES = { accent: "blue", fontSize: 100, compact: false, reducedMotion: false, haptics: true };
+    const THEMES = { deep: "", dark: "theme-dark", slate: "theme-slate" };
+    const DEFAULT_PREFERENCES = {
+      accent: "blue", customAccent: "#55c8ed", theme: "deep", fontSize: 100, density: "normal",
+      cardStyle: "standard", radius: 16, showSummaries: true, reducedMotion: false, haptics: true,
+      freshnessPriority: 45, interestPriority: 30, sourcePriority: 25, briefingCount: 5
+    };
+    const STOP_WORDS = new Set(("avec dans pour par sur sous après avant entre alors cette celui celle leurs votre notre sont être avoir comme plus moins tout tous une des les aux que qui quoi dont sans vers chez depuis aussi très faire peut doit selon leur nous vous elles ils est son ses ces cet article média medias monde france europe aujourd hui hier demain alors encore mais donc ainsi alors lors après avant être avoir été fait faire cette ces ceux celles leurs ses son leur quand comme dont où quoi quel quelle quels quelles est sont était seront peut peuvent doit doivent selon contre entre parmi depuis durant pendant vers sans avec aux du des les une un et ou la le de en a au si ne pas que d n t l hui" ).split(" "));
+    "nouveau nouvelle nouveaux nouvelles annonce annonces annoncee annoncees devoile devoilent presente presentent publie publient lance lancent declare declares indique indiquent".split(" ").forEach(word => STOP_WORDS.add(word));
 
-    function getStoredRaw(key) {
-      try { return window.localStorage.getItem(key); }
-      catch (_) { return null; }
+    function getStoredRaw(key) { try { return localStorage.getItem(key); } catch (_) { return null; } }
+    function setStoredRaw(key, value) { try { localStorage.setItem(key, value); return true; } catch (_) { return false; } }
+    function removeStoredRaw(key) { try { localStorage.removeItem(key); return true; } catch (_) { return false; } }
+    function readStorage(key, fallback) { try { const raw = getStoredRaw(key); return raw ? JSON.parse(raw) : fallback; } catch (_) { return fallback; } }
+    function writeStorage(key, value) { const ok = setStoredRaw(key, JSON.stringify(value)); if (!ok) showToast("Stockage local indisponible sur cet appareil."); return ok; }
+    function safeText(value) { return String(value ?? "").replace(/<[^>]*>/g, " ").replace(/&nbsp;/gi, " ").replace(/&amp;/gi, "&").replace(/&quot;/gi, '"').replace(/&#39;/gi, "'").replace(/\s+/g, " ").trim(); }
+    function escapeHTML(value) { return String(value ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c])); }
+    function safeURL(value) { try { const url = new URL(String(value || "")); return ["http:", "https:"].includes(url.protocol) ? url.href : "#"; } catch (_) { return "#"; } }
+    function normalize(value) { return safeText(value).toLocaleLowerCase("fr-FR").normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+    function articleDate(article) { const time = Date.parse(article && article.date || ""); return Number.isFinite(time) ? time : 0; }
+    function formatDate(value, options = { day:"numeric", month:"short" }) { const date = value instanceof Date ? value : new Date(value || ""); return Number.isNaN(date.getTime()) ? "Date non indiquée" : date.toLocaleString("fr-FR", options); }
+    function normalizeArticle(item) {
+      if (!item || typeof item !== "object") return null;
+      const title = safeText(item.title);
+      const link = safeURL(item.link || item.url || (String(item.id || "").startsWith("http") ? item.id : ""));
+      if (!title || link === "#") return null;
+      return { id: link, title, description: safeText(item.description || item.summary || "").slice(0, 1200), link, date: item.date || "", source: safeText(item.source || item.publisher || "Source inconnue"), category: safeText(item.category || "Autres") };
     }
-    function setStoredRaw(key, value) {
-      try { window.localStorage.setItem(key, value); return true; }
-      catch (_) { return false; }
-    }
-    function removeStoredRaw(key) {
-      try { window.localStorage.removeItem(key); return true; }
-      catch (_) { return false; }
-    }
-    function readStorage(key, fallback) {
-      try {
-        const raw = getStoredRaw(key);
-        return raw ? JSON.parse(raw) : fallback;
-      } catch (_) { return fallback; }
-    }
-    function writeStorage(key, value) {
-      const saved = setStoredRaw(key, JSON.stringify(value));
-      if (!saved) showToast("Stockage local indisponible sur cet appareil.");
-      return saved;
-    }
-    function safeText(value) {
-      return String(value ?? "").replace(/<[^>]*>/g, " ").replace(/&nbsp;/gi, " ")
-        .replace(/&amp;/gi, "&").replace(/&quot;/gi, '"').replace(/&#39;/g, "'")
-        .replace(/\s+/g, " ").trim();
-    }
-    function escapeHTML(value) {
-      return String(value ?? "").replace(/[&<>"']/g, char => ({
-        "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;"
-      }[char]));
-    }
-    function safeURL(value) {
-      try {
-        const url = new URL(String(value || ""));
-        return ["http:", "https:"].includes(url.protocol) ? url.href : "#";
-      } catch (_) { return "#"; }
-    }
-    function normalize(value) {
-      return safeText(value).toLocaleLowerCase("fr-FR").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-    }
-    function articleDate(article) {
-      const stamp = Date.parse(article.date || "");
-      return Number.isFinite(stamp) ? stamp : 0;
-    }
-    function formatDate(value, options = { day: "numeric", month: "short" }) {
-      const stamp = value instanceof Date ? value : new Date(value || "");
-      return Number.isNaN(stamp.getTime()) ? "Date non indiquée" : stamp.toLocaleString("fr-FR", options);
-    }
+    function normalizeArticleList(items) { return uniqueArticles((Array.isArray(items) ? items : []).map(normalizeArticle).filter(Boolean)); }
 
-    let articles = readStorage(STORAGE.articles, []);
-    let archive = readStorage(STORAGE.archive, []);
-    let favorites = readStorage(STORAGE.favorites, []);
-    let folders = readStorage(STORAGE.folders, []);
+    let articles = normalizeArticleList(readStorage(STORAGE.articles, []));
+    let archive = normalizeArticleList(readStorage(STORAGE.archive, []));
+    let favorites = Array.isArray(readStorage(STORAGE.favorites, [])) ? readStorage(STORAGE.favorites, []) : [];
+    let folders = Array.isArray(readStorage(STORAGE.folders, [])) ? readStorage(STORAGE.folders, []) : [];
     let preferences = { ...DEFAULT_PREFERENCES, ...readStorage(STORAGE.preferences, {}) };
-    let activePage = "homePage";
-    let activeCategory = "Tous";
-    let activeLibraryTab = "favorites";
-    let visibleCount = 12;
-    let folderTargetArticle = null;
-    let openedFolderId = null;
-    let lastSyncText = "Chargement de news.json…";
-    let toastTimer = 0;
-    let sourceMatchCache = new Map();
+    let followedTopics = Array.isArray(readStorage(STORAGE.followedTopics, [])) ? readStorage(STORAGE.followedTopics, []) : [];
+    let followedCategories = Array.isArray(readStorage(STORAGE.followedCategories, [])) ? readStorage(STORAGE.followedCategories, []) : [];
+    let preferredSources = Array.isArray(readStorage(STORAGE.preferredSources, [])) ? readStorage(STORAGE.preferredSources, []) : [];
+    let searchHistory = Array.isArray(readStorage(STORAGE.searchHistory, [])) ? readStorage(STORAGE.searchHistory, []) : [];
+    let recentlyRead = Array.isArray(readStorage(STORAGE.recentlyRead, [])) ? readStorage(STORAGE.recentlyRead, []) : [];
+    let activePage = "homePage", activeCategory = "Tous", activeLibraryTab = "favorites", visibleCount = 12;
+    let folderTargetArticle = null, openedFolderId = null, lastSyncText = "Chargement de news.json…", toastTimer = 0;
+    let sourceMatchCache = new Map(), topicGroupCache = null, eventIndex = new Map(), articleTokenCache = new Map(), marketsLoading = false, marketsLoaded = false;
 
-    /* Migration légère des anciennes préférences visuelles. */
-    (function migratePreferences() {
+    (function migrateExistingPreferences() {
       const legacy = readStorage(STORAGE.legacyPreferences, {});
       if (!getStoredRaw(STORAGE.preferences) && legacy && typeof legacy === "object") {
-        const oldAccent = legacy.accent === "custom" ? "blue" : legacy.accent;
-        preferences = {
-          ...preferences,
-          accent: ACCENTS[oldAccent] ? oldAccent : "blue",
-          fontSize: Number(legacy.fontScale) || 100,
-          compact: legacy.density === "compact" || !!legacy.compact,
-          reducedMotion: !!legacy.reducedMotion,
-          haptics: legacy.haptics !== false
-        };
-        writeStorage(STORAGE.preferences, preferences);
+        preferences = { ...preferences, accent: ACCENTS[legacy.accent] ? legacy.accent : "blue", fontSize: Number(legacy.fontScale) || 100,
+          density: legacy.density === "compact" || legacy.compact ? "compact" : "normal", reducedMotion: !!legacy.reducedMotion, haptics: legacy.haptics !== false };
       }
+      preferences = { ...DEFAULT_PREFERENCES, ...preferences };
+      if (preferences.density === "normal" && preferences.compact === true) preferences.density = "compact";
+      if (typeof preferences.showSummaries !== "boolean") preferences.showSummaries = true;
+      writeStorage(STORAGE.preferences, preferences);
+      folders = folders.map(folder => ({ ...folder, articleIds: Array.isArray(folder.articleIds) ? folder.articleIds : [] }));
     })();
 
     function showToast(message) {
-      const toast = document.getElementById("toast");
-      if (!toast) return;
-      toast.textContent = message;
-      toast.classList.add("visible");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove("visible"), 2300);
+      const toast = document.getElementById("toast"); if (!toast) return;
+      toast.textContent = message; toast.classList.add("visible"); clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("visible"), 2400);
     }
-
     function applyPreferences() {
       const accent = ACCENTS[preferences.accent] || ACCENTS.blue;
-      document.documentElement.style.setProperty("--accent", accent.color);
-      document.documentElement.style.setProperty("--accent-rgb", accent.rgb);
+      const custom = /^#[0-9a-f]{6}$/i.test(preferences.customAccent || "") ? preferences.customAccent : "#55c8ed";
+      const color = preferences.accent === "custom" ? custom : accent.color;
+      const rgb = preferences.accent === "custom" ? [1,3,5].map(i => parseInt(color.slice(i,i+2),16)).join(", ") : accent.rgb;
+      document.documentElement.style.setProperty("--accent", color);
+      document.documentElement.style.setProperty("--accent-rgb", rgb);
       document.documentElement.style.setProperty("--font-scale", String(Math.min(120, Math.max(90, Number(preferences.fontSize) || 100)) / 100));
-      document.body.classList.toggle("compact", !!preferences.compact);
-      document.body.classList.toggle("reduce-motion", !!preferences.reducedMotion);
-      document.getElementById("fontSizeRange").value = String(preferences.fontSize);
-      document.getElementById("fontSizeLabel").textContent = `${preferences.fontSize} %`;
-      document.getElementById("compactToggle").checked = !!preferences.compact;
-      document.getElementById("motionToggle").checked = !!preferences.reducedMotion;
-      document.getElementById("hapticsToggle").checked = !!preferences.haptics;
-      document.querySelectorAll("[data-accent]").forEach(button => {
-        const active = button.dataset.accent === preferences.accent;
-        button.classList.toggle("active", active);
-        button.setAttribute("aria-pressed", String(active));
-      });
+      document.documentElement.style.setProperty("--radius", `${Math.min(24, Math.max(8, Number(preferences.radius) || 16))}px`);
+      document.body.classList.remove("theme-dark", "theme-slate", "cards-flat", "cards-raised", "spacious", "compact", "hide-summaries", "reduce-motion");
+      if (THEMES[preferences.theme]) document.body.classList.add(THEMES[preferences.theme]);
+      if (preferences.cardStyle === "flat") document.body.classList.add("cards-flat");
+      if (preferences.cardStyle === "raised") document.body.classList.add("cards-raised");
+      if (preferences.density === "compact") document.body.classList.add("compact");
+      if (preferences.density === "spacious") document.body.classList.add("spacious");
+      if (!preferences.showSummaries) document.body.classList.add("hide-summaries");
+      if (preferences.reducedMotion) document.body.classList.add("reduce-motion");
+      const set = (id, value) => { const el = document.getElementById(id); if (el) el.value = String(value); };
+      const check = (id, value) => { const el = document.getElementById(id); if (el) el.checked = !!value; };
+      set("fontSizeRange", preferences.fontSize); set("themeSelect", preferences.theme); set("densitySelect", preferences.density);
+      set("cardStyleSelect", preferences.cardStyle); set("radiusRange", preferences.radius); set("freshnessRange", preferences.freshnessPriority);
+      set("interestRange", preferences.interestPriority); set("sourceWeightRange", preferences.sourcePriority); set("briefingCount", preferences.briefingCount);
+      set("customAccent", custom);
+      check("summaryToggle", preferences.showSummaries); check("motionToggle", preferences.reducedMotion); check("hapticsToggle", preferences.haptics);
+      const labels = { fontSizeLabel:`${preferences.fontSize} %`, radiusLabel:`${preferences.radius} px`, freshnessLabel:`${preferences.freshnessPriority} %`, interestLabel:`${preferences.interestPriority} %`, sourceWeightLabel:`${preferences.sourcePriority} %` };
+      Object.entries(labels).forEach(([id,value]) => { const el = document.getElementById(id); if (el) el.textContent = value; });
+      document.querySelectorAll("[data-accent]").forEach(button => { const active = button.dataset.accent === preferences.accent; button.classList.toggle("active", active); button.setAttribute("aria-pressed", String(active)); });
     }
-
-    function savePreferences() {
+    function savePreferences(refresh = true) {
       writeStorage(STORAGE.preferences, preferences);
-      /* Seules les préférences encore utiles sont réécrites dans l'ancienne clé. */
       const legacy = readStorage(STORAGE.legacyPreferences, {});
-      writeStorage(STORAGE.legacyPreferences, {
-        ...legacy,
-        accent: preferences.accent,
-        fontScale: preferences.fontSize,
-        density: preferences.compact ? "compact" : "normal",
-        compact: preferences.compact,
-        reducedMotion: preferences.reducedMotion,
-        haptics: preferences.haptics
-      });
+      writeStorage(STORAGE.legacyPreferences, { ...legacy, accent:preferences.accent, fontScale:preferences.fontSize,
+        density:preferences.density, compact:preferences.density === "compact", reducedMotion:preferences.reducedMotion, haptics:preferences.haptics });
       applyPreferences();
+      if (refresh) { renderHome(); if (activePage === "explorePage") renderExplore(); }
     }
+    function uniqueArticles(items) {
+      const byId = new Map();
+      (Array.isArray(items) ? items : []).forEach(item => { if (item && item.id) byId.set(item.id, item); });
+      return [...byId.values()];
+    }
+    function allArticlesForSearch() { return uniqueArticles([...articles, ...archive]); }
+    function findArticle(id) { return articles.find(item => item.id === id) || archive.find(item => item.id === id) || null; }
+    function articleIsFavorite(id) { return favorites.includes(id); }
+    function allCategories() {
+      const found = [...new Set(articles.map(item => safeText(item.category)).filter(Boolean))];
+      return found.sort((a,b) => { const x=CATEGORY_ORDER.indexOf(a), y=CATEGORY_ORDER.indexOf(b); if(x<0&&y<0)return a.localeCompare(b,"fr"); if(x<0)return 1;if(y<0)return -1;return x-y; });
+    }
+    function allSources() { return [...new Set(allArticlesForSearch().map(item => safeText(item.source)).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"fr")); }
 
-    /* Rapprochement prudent des titres : ce n'est pas une vérification des faits. */
-    const STOP_WORDS = new Set(("avec dans pour par sur sous après avant entre alors cette celui celle leurs votre notre sont être avoir comme plus moins tout tous une des les aux que qui quoi dont sans vers chez depuis aussi très faire peut doit selon leur leurs nous vous elles ils est son ses ces cet cette article média medias monde france europe aujourd hui hier demain" ).split(" "));
-    function titleTokens(title) {
-      return normalize(title).replace(/[^a-z0-9 ]/g, " ").split(/\s+/)
-        .filter(word => word.length > 3 && !STOP_WORDS.has(word));
+    /* Approximate event similarity: token overlap + shared context + publication proximity. */
+    function stemToken(word) {
+      if (/^energet|^energie/.test(word)) return "energ";
+      if (/^europe/.test(word)) return "europ";
+      if (/^technolog/.test(word)) return "technolog";
+      if (/^scientifi/.test(word)) return "scientif";
+      if (/^gouvern/.test(word)) return "gouvern";
+      return word.replace(/(issements|issement|ations|ation|ements|ement|iques|ique|istes|iste|euses|euse|ables|able|ées|ée|es|s)$/,"$1" === "s" ? "" : "").replace(/(.)\1+$/,"$1");
     }
-    function titleSimilarity(first, second) {
-      const a = new Set(titleTokens(first));
-      const b = new Set(titleTokens(second));
-      if (!a.size || !b.size) return 0;
-      let common = 0;
-      a.forEach(word => { if (b.has(word)) common += 1; });
-      return common / Math.min(a.size, b.size);
+    function tokens(text) {
+      return normalize(text).replace(/[^a-z0-9 ]/g," ").split(/\s+/)
+        .filter(word => word.length > 3 && !STOP_WORDS.has(word)).map(stemToken).filter(word => word.length > 3);
+    }
+    function overlapScore(a,b) {
+      if (!a.length || !b.length) return 0;
+      const A = new Set(a), B = new Set(b); let common = 0;
+      A.forEach(token => { if (B.has(token)) common++; });
+      const containment = common / Math.min(A.size, B.size);
+      const union = new Set([...A,...B]).size;
+      const jaccard = union ? common / union : 0;
+      return containment * .68 + jaccard * .32;
+    }
+    function cachedArticleTokens(article, context = false) {
+      const key = article.id + (context ? "::context" : "::title");
+      if (articleTokenCache.has(key)) return articleTokenCache.get(key);
+      const value = context ? tokens((article.title || "") + " " + (article.description || "").slice(0,700)) : tokens(article.title || "");
+      articleTokenCache.set(key, value);
+      return value;
+    }
+    function eventSimilarity(first, second) {
+      const dateA = articleDate(first), dateB = articleDate(second);
+      if (dateA && dateB && Math.abs(dateA - dateB) > 6 * 86400000) return 0;
+      const titleA = cachedArticleTokens(first), titleB = cachedArticleTokens(second);
+      const titleScore = overlapScore(titleA, titleB);
+      const descA = cachedArticleTokens(first, true);
+      const descB = cachedArticleTokens(second, true);
+      const contextScore = overlapScore(descA, descB);
+      const shared = titleA.filter(token => titleB.includes(token)).length;
+      const sharedContext = descA.filter(token => descB.includes(token)).length;
+      if (shared < 2 && !(sharedContext >= 3 && titleScore >= .12 && contextScore >= .32) && titleScore < .82) return 0;
+      const timeScore = dateA && dateB ? Math.max(.55, 1 - Math.abs(dateA-dateB)/(6*86400000)*.45) : .85;
+      return (titleScore * .66 + contextScore * .34) * timeScore;
+    }
+    function buildTopicGroups(force = false) {
+      if (topicGroupCache && !force) return topicGroupCache;
+      const sorted = [...articles].filter(item => item.title).sort((a,b)=>articleDate(b)-articleDate(a));
+      const groups = [];
+      sorted.forEach(article => {
+        let best = null, bestScore = 0;
+        for (const group of groups) {
+          for (const candidate of group.items) {
+            const score = eventSimilarity(article, candidate);
+            if (score > bestScore) { bestScore = score; best = group; }
+          }
+        }
+        if (best && bestScore >= .39) best.items.push(article);
+        else groups.push({ items:[article] });
+      });
+      topicGroupCache = groups.map(group => {
+        const items = [...group.items].sort((a,b)=>articleDate(b)-articleDate(a));
+        const sources = [...new Set(items.map(item=>item.source).filter(Boolean))];
+        const dates = items.map(articleDate).filter(Boolean);
+        const categories = items.map(item=>item.category).filter(Boolean);
+        const category = categories.sort((a,b)=>categories.filter(x=>x===b).length-categories.filter(x=>x===a).length)[0] || "Autres";
+        return { items, sources, first:dates.length?Math.min(...dates):0, latest:dates.length?Math.max(...dates):0, category };
+      }).filter(group=>group.sources.length>=2)
+        .sort((a,b)=>b.sources.length-a.sources.length||b.items.length-a.items.length||b.latest-a.latest);
+      eventIndex = new Map();
+      topicGroupCache.forEach((group,index)=>group.items.forEach(item=>eventIndex.set(item.id,index)));
+      sourceMatchCache = new Map();
+      return topicGroupCache;
     }
     function relatedSources(article) {
       if (sourceMatchCache.has(article.id)) return sourceMatchCache.get(article.id);
-      const sources = new Set([article.source]);
-      articles.forEach(other => {
-        if (other.id !== article.id && other.source !== article.source && titleSimilarity(article.title, other.title) >= 0.55) {
-          sources.add(other.source);
-        }
-      });
-      const result = [...sources].filter(Boolean);
+      if (!topicGroupCache) buildTopicGroups();
+      const index = eventIndex.get(article.id);
+      const group = index === undefined ? null : buildTopicGroups()[index];
+      const result = group ? group.sources : (article.source ? [article.source] : []);
       sourceMatchCache.set(article.id, result);
       return result;
     }
-    function relevanceScore(article) {
-      const ageHours = articleDate(article) ? Math.max(0, (Date.now() - articleDate(article)) / 3600000) : 9999;
-      const freshness = Math.max(0, 48 - ageHours) / 48;
-      const sourceBonus = Math.min(3, Math.max(0, relatedSources(article).length - 1)) * 0.12;
-      return freshness + sourceBonus;
+    function interestMatches(article) {
+      const corpus = normalize([article.title,article.description,article.category,article.source].join(" "));
+      const topicHits = followedTopics.filter(topic => topic && corpus.includes(normalize(topic)));
+      const categoryHit = followedCategories.includes(article.category);
+      const sourceHit = preferredSources.includes(article.source);
+      return { topicHits, categoryHit, sourceHit };
     }
-    function clearAnalysisCache() { sourceMatchCache = new Map(); }
-
-    function findArticle(id) {
-      return articles.find(article => article.id === id) || archive.find(article => article.id === id) || null;
+    function scoreParts(article) {
+      const ageHours = articleDate(article) ? Math.max(0,(Date.now()-articleDate(article))/3600000) : 99999;
+      const halfLife = Math.max(12,Math.min(168,Number(preferences.freshnessHours)||48));
+      const freshness = ageHours > 24*30 ? 0 : 100 * Math.pow(.5, ageHours / halfLife);
+      const sourceCount = Math.max(1,relatedSources(article).length);
+      const crossMedia = Math.min(100,(sourceCount-1)/3*100);
+      const interest = interestMatches(article);
+      let personal = 22;
+      personal += Math.min(50,interest.topicHits.length*28);
+      if (interest.categoryHit) personal += 20;
+      if (interest.sourceHit) personal += 12;
+      personal = Math.min(100,personal);
+      const specificity = Math.min(100, tokens(article.title).length*9 + Math.min(45,(tokens(article.description||"").length)*1.4));
+      const weights = [Math.max(0,Number(preferences.freshnessPriority)||0),Math.max(0,Number(preferences.interestPriority)||0),Math.max(0,Number(preferences.sourcePriority)||0)];
+      const total = weights.reduce((sum,value)=>sum+value,0) || 1;
+      const weighted = (freshness*weights[0] + personal*weights[1] + crossMedia*weights[2]) / total;
+      const score = Math.round(weighted*.9 + specificity*.1);
+      const reasons = [];
+      if (ageHours <= 18) reasons.push("publication récente");
+      if (sourceCount > 1) reasons.push(`${sourceCount} médias rapprochés`);
+      if (interest.topicHits.length) reasons.push("sujet suivi");
+      else if (interest.categoryHit) reasons.push("rubrique privilégiée");
+      if (interest.sourceHit) reasons.push("média privilégié");
+      return { score:Math.max(0,Math.min(100,score)), freshness, crossMedia, personal, specificity, sourceCount, reasons };
     }
-    function allCategories() {
-      const found = [...new Set(articles.map(article => safeText(article.category)).filter(Boolean))];
-      return found.sort((a, b) => {
-        const ai = CATEGORY_ORDER.indexOf(a), bi = CATEGORY_ORDER.indexOf(b);
-        if (ai < 0 && bi < 0) return a.localeCompare(b, "fr");
-        if (ai < 0) return 1;
-        if (bi < 0) return -1;
-        return ai - bi;
-      });
-    }
-    function uniqueArticles(items) {
-      const map = new Map();
-      items.forEach(item => { if (item && item.id) map.set(item.id, item); });
-      return [...map.values()];
-    }
-
-    /* Cartes courtes : le résumé complet reste dans la lecture concentrée. */
-    function articleCard(article) {
-      const isSaved = favorites.includes(article.id);
-      const date = articleDate(article) ? formatDate(articleDate(article), { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "Date non indiquée";
-      const sources = relatedSources(article);
-      const sourceNote = sources.length > 1
-        ? `<div class="source-hint">Titres proches repérés dans ${sources.length} médias</div>`
-        : "";
-      return `
-        <article class="article-card">
-          <div class="article-meta"><span class="category-label">${escapeHTML(article.category || "Autres")}</span><span class="dot">·</span><span>${escapeHTML(article.source || "Source inconnue")}</span><span class="dot">·</span><time>${escapeHTML(date)}</time></div>
-          <h3>${escapeHTML(article.title)}</h3>
-          <p class="summary">${escapeHTML(article.description || "Aucun résumé transmis par le flux. Consultez l'article original.")}</p>
-          ${sourceNote}
-          <div class="article-footer">
-            <span class="article-source">${escapeHTML(article.source || "NEXUS")}</span>
-            <div class="article-actions">
-              <button class="quiet-button" type="button" data-read="${escapeHTML(article.id)}">Lire</button>
-              <button class="quiet-button ${isSaved ? "saved-button" : ""}" type="button" data-favorite="${escapeHTML(article.id)}" aria-label="${isSaved ? "Retirer des favoris" : "Ajouter aux favoris"}">${isSaved ? "★" : "☆"}</button>
-              <button class="quiet-button" type="button" data-folder="${escapeHTML(article.id)}" aria-label="Enregistrer dans un dossier">＋</button>
-            </div>
-          </div>
-        </article>`;
-    }
-
-    function buildTopicGroups() {
-      const sorted = [...articles].filter(article => article.title).sort((a, b) => articleDate(b) - articleDate(a));
-      const groups = [];
-      sorted.forEach(article => {
-        let best = null;
-        let bestScore = 0;
-        for (const group of groups) {
-          let score = 0;
-          for (const item of group.items) score = Math.max(score, titleSimilarity(article.title, item.title));
-          if (score >= 0.55 && score > bestScore) { best = group; bestScore = score; }
+    function relevanceScore(article) { return scoreParts(article).score; }
+    function scoreReason(article) { const parts=scoreParts(article); return parts.reasons.length ? parts.reasons.join(" · ") : "sélection selon vos critères et la fraîcheur"; }
+    function rankDiverse(items, limit) {
+      const sorted=[...items].sort((a,b)=>relevanceScore(b)-relevanceScore(a)||articleDate(b)-articleDate(a));
+      const chosen=[],categoryCounts=new Map(),sourceCounts=new Map();
+      for (const item of sorted) {
+        const category=item.category||"Autres", source=item.source||"";
+        const penalty=(categoryCounts.get(category)||0)>=2 ? 18 : 0;
+        const sourcePenalty=(sourceCounts.get(source)||0)>=2 ? 12 : 0;
+        const adjusted=relevanceScore(item)-penalty-sourcePenalty;
+        const position=chosen.length;
+        if (position < limit && (position < 3 || adjusted >= 15)) {
+          chosen.push(item); categoryCounts.set(category,(categoryCounts.get(category)||0)+1); sourceCounts.set(source,(sourceCounts.get(source)||0)+1);
         }
-        if (best) best.items.push(article);
-        else groups.push({ items: [article] });
-      });
-      return groups.map(group => ({
-        ...group,
-        sources: [...new Set(group.items.map(item => item.source).filter(Boolean))],
-        latest: Math.max(...group.items.map(articleDate))
-      })).filter(group => group.sources.length > 1)
-        .sort((a, b) => b.sources.length - a.sources.length || b.items.length - a.items.length || b.latest - a.latest)
-        .slice(0, 5);
+        if(chosen.length>=limit)break;
+      }
+      return chosen;
+    }
+
+    function articleCard(article, options = {}) {
+      const saved=articleIsFavorite(article.id), score=scoreParts(article);
+      const date=articleDate(article)?formatDate(articleDate(article),{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):"Date non indiquée";
+      const sourceNote=score.sourceCount>1?`<div class="source-hint">Titres rapprochés dans ${score.sourceCount} médias · rapprochement automatique, pas vérification des faits</div>`:"";
+      const summary=preferences.showSummaries?`<p class="summary">${escapeHTML(article.description||"Aucun résumé transmis par le flux. Consultez la source originale.")}</p>`:"";
+      const removeButton=options.folderId?`<button class="quiet-button" type="button" data-remove-folder-article="${escapeHTML(options.folderId)}|${escapeHTML(article.id)}" aria-label="Retirer du dossier">Retirer</button>`:"";
+      return `<article class="article-card ${preferences.showSummaries?"":"no-summary"}">
+        <div class="article-meta"><span class="category-label">${escapeHTML(article.category||"Autres")}</span><span class="dot">·</span><span>${escapeHTML(article.source||"Source inconnue")}</span><span class="dot">·</span><time>${escapeHTML(date)}</time><span class="article-score" title="Indice de classement éditorial, pas indice de fiabilité">${score.score}/100</span></div>
+        <h3>${escapeHTML(article.title)}</h3>${summary}${sourceNote}<div class="article-reason">${escapeHTML(scoreReason(article))}</div>
+        <div class="article-footer"><span class="article-source">${escapeHTML(article.source||"NEXUS")}</span><div class="article-actions">
+          <button class="quiet-button" type="button" data-read="${escapeHTML(article.id)}">Lire</button>
+          <button class="quiet-button ${saved?"saved-button":""}" type="button" data-favorite="${escapeHTML(article.id)}" aria-label="${saved?"Retirer des favoris":"Ajouter aux favoris"}">${saved?"★":"☆"}</button>
+          <button class="quiet-button" type="button" data-folder="${escapeHTML(article.id)}" aria-label="Enregistrer dans un dossier">＋</button>${removeButton}
+        </div></div></article>`;
     }
 
     function renderHome() {
-      const dated = [...articles].sort((a, b) => articleDate(b) - articleDate(a));
-      const ranked = [...articles].sort((a, b) => relevanceScore(b) - relevanceScore(a) || articleDate(b) - articleDate(a));
-      const featured = ranked[0];
-      const sourceCount = new Set(articles.map(article => article.source).filter(Boolean)).size;
-      document.getElementById("articleCount").textContent = `${articles.length} articles · ${sourceCount} médias`;
-      document.getElementById("homeDescription").textContent = articles.length
-        ? `${articles.length} publications issues de ${sourceCount} médias. Les informations récentes restent au premier plan.`
-        : "Le flux n'a pas encore fourni d'articles. Vous pourrez consulter le dernier contenu enregistré sur cet appareil.";
-      const featuredTarget = document.getElementById("featuredArticle");
-      if (!featured) {
-        featuredTarget.innerHTML = `<div class="empty-state"><strong>Aucune actualité disponible</strong>Vérifiez votre connexion ou réessayez l'actualisation.</div>`;
-      } else {
-        const date = articleDate(featured) ? formatDate(articleDate(featured), { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) : "Date non indiquée";
-        featuredTarget.innerHTML = `
-          <article class="feature-card">
-            <div class="feature-top"><span class="category-label">${escapeHTML(featured.category || "À la une")}</span><span class="feature-date">${escapeHTML(date)}</span></div>
-            <h2>${escapeHTML(featured.title)}</h2>
-            <p>${escapeHTML(featured.description || "Le flux ne propose pas de résumé pour cette publication.")}</p>
-            <div class="feature-bottom"><span class="feature-source">${escapeHTML(featured.source || "Source inconnue")}</span><button class="primary-button" type="button" data-read="${escapeHTML(featured.id)}">Lire le résumé →</button></div>
-          </article>`;
+      buildTopicGroups();
+      const dateNow=Date.now(), sourceCount=allSources().length, recent=articles.filter(item=>articleDate(item)>=dateNow-86400000).length;
+      const ranked=rankDiverse(articles.filter(item=>!articleDate(item)||articleDate(item)>=dateNow-30*86400000),Math.max(3,Number(preferences.briefingCount)||5));
+      const featured=ranked[0] || [...articles].sort((a,b)=>articleDate(b)-articleDate(a))[0];
+      const metrics={metricArticles:articles.length,metricSources:sourceCount,metricEvents:buildTopicGroups().length};
+      Object.entries(metrics).forEach(([id,value])=>{const el=document.getElementById(id);if(el)el.textContent=String(value)});
+      document.getElementById("articleCount").textContent=`${articles.length} articles · ${sourceCount} médias · ${recent} en 24 h`;
+      document.getElementById("homeDescription").textContent=articles.length?`${recent} nouvelles publications sur 24 h. Le classement combine fraîcheur, diversité des médias et vos préférences.`:"Le flux n'a pas encore fourni d'articles. Le dernier contenu enregistré reste consultable hors ligne.";
+      const featuredTarget=document.getElementById("featuredArticle");
+      if(!featured) featuredTarget.innerHTML=`<div class="empty-state"><strong>Aucune actualité disponible</strong>Vérifiez votre connexion ou réessayez l'actualisation.</div>`;
+      else {
+        const score=scoreParts(featured), date=articleDate(featured)?formatDate(articleDate(featured),{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}):"Date non indiquée";
+        featuredTarget.innerHTML=`<article class="feature-card"><div class="feature-top"><span class="category-label">${escapeHTML(featured.category||"À la une")}</span><span class="feature-date">${escapeHTML(date)} · indice ${score.score}/100</span></div>
+          <h2>${escapeHTML(featured.title)}</h2>${preferences.showSummaries?`<p>${escapeHTML(featured.description||"Le flux ne propose pas de résumé pour cette publication.")}</p>`:""}
+          <div class="feature-bottom"><span class="feature-source">${escapeHTML(featured.source||"Source inconnue")} · ${escapeHTML(scoreReason(featured))}</span><button class="primary-button" type="button" data-read="${escapeHTML(featured.id)}">Lire le résumé →</button></div></article>`;
       }
-      const topics = buildTopicGroups();
-      document.getElementById("multiSourceStories").innerHTML = topics.length ? topics.slice(0, 3).map(group => `
-        <button class="compact-story" type="button" data-topic-search="${escapeHTML(group.items[0].title)}">
-          <strong>${escapeHTML(group.items[0].title)}</strong>
-          <span>${group.items.length} articles · ${group.sources.length} médias · dernière publication ${escapeHTML(formatDate(group.latest))}</span>
-        </button>`).join("") : `<div class="about-note">Les sujets rapprochés apparaîtront lorsque plusieurs médias publieront des titres suffisamment similaires.</div>`;
-      const latest = dated.filter(article => !featured || article.id !== featured.id).slice(0, 5);
-      document.getElementById("homeLatest").innerHTML = latest.length
-        ? latest.map(articleCard).join("")
-        : `<div class="empty-state">Les prochaines publications apparaîtront ici.</div>`;
-      document.getElementById("quickCategories").innerHTML = allCategories().slice(0, 6).map(category =>
-        `<button class="category-chip" type="button" data-quick-category="${escapeHTML(category)}">${escapeHTML(category)}</button>`).join("");
-      document.getElementById("lastUpdate").textContent = lastSyncText;
+      const groups=buildTopicGroups().slice(0,5);
+      document.getElementById("multiSourceStories").innerHTML=groups.length?groups.map((group,index)=>`<button class="compact-story" type="button" data-story-group="${index}">
+        <strong>${escapeHTML(group.items[0].title)}</strong><span class="story-source-line"><span class="story-count">${group.sources.length} médias</span><span>· ${group.items.length} articles</span><span>· actualisé ${escapeHTML(formatDate(group.latest))}</span></span></button>`).join(""):
+        `<div class="about-note">Les rapprochements apparaîtront lorsque plusieurs médias publieront des articles suffisamment proches sur un même sujet.</div>`;
+      const personalized=articles.filter(item=>{const hit=interestMatches(item);return hit.topicHits.length||hit.categoryHit||hit.sourceHit;});
+      document.getElementById("personalizedHeading").hidden=!followedTopics.length&&!followedCategories.length&&!preferredSources.length;
+      document.getElementById("personalizedArticles").innerHTML=(followedTopics.length||followedCategories.length||preferredSources.length)?(personalized.length?rankDiverse(personalized,3).map(articleCard).join(""):`<div class="personalized-note">Aucun article ne correspond encore aux préférences sélectionnées. Les autres publications restent disponibles dans Explorer.</div>`):"";
+      const latest=[...articles].sort((a,b)=>articleDate(b)-articleDate(a)).filter(item=>!featured||item.id!==featured.id).slice(0,4);
+      document.getElementById("homeLatest").innerHTML=latest.length?latest.map(articleCard).join(""):`<div class="empty-state">Les prochaines publications apparaîtront ici.</div>`;
+      document.getElementById("quickCategories").innerHTML=allCategories().slice(0,7).map(category=>`<button class="category-chip" type="button" data-quick-category="${escapeHTML(category)}">${escapeHTML(category)}</button>`).join("");
+      document.getElementById("lastUpdate").textContent=lastSyncText;
     }
 
+    function parseSearchQuery(input) {
+      const result={terms:[],source:"",category:"",after:"",before:"",archiveOnly:false};
+      const parts=String(input||"").match(/(?:"[^"]+"|\S+)/g)||[];
+      parts.forEach(raw=>{
+        const token=raw.replace(/^"|"$/g,"");
+        const index=token.indexOf(":");
+        if(index>0){const key=normalize(token.slice(0,index)),value=token.slice(index+1);
+          if(key==="source"||key==="media")result.source=normalize(value);
+          else if(key==="categorie"||key==="category"||key==="cat")result.category=normalize(value);
+          else if(key==="apres"||key==="after")result.after=value;
+          else if(key==="avant"||key==="before")result.before=value;
+          else if(key==="in"&&normalize(value)==="archive")result.archiveOnly=true;
+          else result.terms.push(normalize(token));
+        }else result.terms.push(normalize(token));
+      });
+      return result;
+    }
+    function matchesSearch(article, parsed) {
+      if(parsed.archiveOnly&&!archive.some(item=>item.id===article.id))return false;
+      if(parsed.source&&!normalize(article.source).includes(parsed.source))return false;
+      if(parsed.category&&!normalize(article.category).includes(parsed.category))return false;
+      const stamp=articleDate(article);
+      if(parsed.after){const after=Date.parse(parsed.after);if(Number.isFinite(after)&&(!stamp||stamp<after))return false;}
+      if(parsed.before){const before=Date.parse(parsed.before);if(Number.isFinite(before)&&(!stamp||stamp>=before+86400000))return false;}
+      const corpus=normalize([article.title,article.description,article.source,article.category].join(" "));
+      return parsed.terms.every(term=>corpus.includes(term));
+    }
+    function searchMatchScore(article, query) {
+      const text=normalize([article.title,article.description,article.source,article.category].join(" "));
+      const title=normalize(article.title), parts=parseSearchQuery(query);
+      let score=0;
+      if(title===normalize(query))score+=100;
+      parts.terms.forEach(term=>{if(title.includes(term))score+=35;else if(text.includes(term))score+=12;});
+      if(articleIsFavorite(article.id))score+=8;
+      if(articleDate(article))score+=Math.max(0,12-(Date.now()-articleDate(article))/86400000);
+      return score;
+    }
+    function addSearchHistory(query) {
+      const clean=safeText(query).slice(0,100);if(!clean)return;
+      searchHistory=[clean,...searchHistory.filter(item=>normalize(item)!==normalize(clean))].slice(0,8);
+      writeStorage(STORAGE.searchHistory,searchHistory);
+    }
+    function renderGlobalSearch() {
+      const input=document.getElementById("globalSearchInput"),target=document.getElementById("globalSearchResults"),query=input.value.trim();
+      if(!query){
+        target.innerHTML=`<div class="empty-state">Recherche dans les articles actuels, les archives, les favoris et les dossiers.</div>${searchHistory.length?`<div class="settings-subtitle">Recherches récentes</div><div class="history-list">${searchHistory.map(item=>`<button class="history-item" type="button" data-history-search="${escapeHTML(item)}">${escapeHTML(item)}</button>`).join("")}</div>`:""}`;
+        return;
+      }
+      const parsed=parseSearchQuery(query),combined=allArticlesForSearch().filter(article=>matchesSearch(article,parsed)).sort((a,b)=>searchMatchScore(b,query)-searchMatchScore(a,query)).slice(0,14);
+      const folderMatches=folders.filter(folder=>normalize(folder.name).includes(normalize(query)));
+      const html=combined.map(article=>`<button class="search-result" type="button" data-read="${escapeHTML(article.id)}"><div class="search-context">${articles.some(item=>item.id===article.id)?"Actualité":"Archive"}${articleIsFavorite(article.id)?" · Favori":""}</div><strong>${escapeHTML(article.title)}</strong><small>${escapeHTML(article.source)} · ${escapeHTML(article.category)} · ${escapeHTML(articleDate(article)?formatDate(articleDate(article)):"Date inconnue")}</small></button>`).join("");
+      const foldersHtml=folderMatches.map(folder=>`<button class="search-result" type="button" data-search-folder="${escapeHTML(folder.id)}"><div class="search-context">Dossier</div><strong>${escapeHTML(folder.name)}</strong><small>${(folder.articleIds||[]).length} articles</small></button>`).join("");
+      target.innerHTML=html||foldersHtml?html+foldersHtml:`<div class="empty-state">Aucun résultat. Essayez un autre terme ou vérifiez les filtres.</div>`;
+    }
     function renderCategoryFilters() {
-      const categories = ["Tous", ...allCategories()];
-      document.getElementById("categoryFilters").innerHTML = categories.map(category => `
-        <button class="category-chip ${category === activeCategory ? "active" : ""}" type="button" data-category="${escapeHTML(category)}" aria-pressed="${category === activeCategory}">${escapeHTML(category)}</button>`).join("");
+      const categories=["Tous",...allCategories()];
+      document.getElementById("categoryFilters").innerHTML=categories.map(category=>`<button class="category-chip ${category===activeCategory?"active":""}" type="button" data-category="${escapeHTML(category)}" aria-pressed="${category===activeCategory}">${escapeHTML(category)}</button>`).join("");
+    }
+    function updateSourceFilter() {
+      const select=document.getElementById("sourceFilter"),previous=select.value;
+      select.innerHTML=`<option value="all">Tous les médias</option>`+allSources().map(source=>`<option value="${escapeHTML(source)}">${escapeHTML(source)}</option>`).join("");
+      if([...select.options].some(option=>option.value===previous))select.value=previous;
     }
     function getFilteredArticles() {
-      const query = normalize(document.getElementById("exploreSearch").value);
-      const matches = articles.filter(article => {
-        const categoryMatch = activeCategory === "Tous" || article.category === activeCategory;
-        const textMatch = !query || normalize([article.title, article.description, article.source, article.category].join(" ")).includes(query);
-        return categoryMatch && textMatch;
+      const parsed=parseSearchQuery(document.getElementById("exploreSearch").value),source=document.getElementById("sourceFilter").value,dateRange=document.getElementById("dateFilter").value;
+      const cutoff=dateRange==="24h"?Date.now()-86400000:dateRange==="7d"?Date.now()-7*86400000:dateRange==="30d"?Date.now()-30*86400000:0;
+      const matches=articles.filter(article=>{
+        if(activeCategory!=="Tous"&&article.category!==activeCategory)return false;
+        if(source!=="all"&&article.source!==source)return false;
+        if(cutoff&&(!articleDate(article)||articleDate(article)<cutoff))return false;
+        return matchesSearch(article,parsed);
       });
-      if (document.getElementById("sortSelect").value === "relevance") {
-        matches.sort((a, b) => relevanceScore(b) - relevanceScore(a) || articleDate(b) - articleDate(a));
-      } else matches.sort((a, b) => articleDate(b) - articleDate(a));
+      const sort=document.getElementById("sortSelect").value;
+      if(sort==="recent")matches.sort((a,b)=>articleDate(b)-articleDate(a));
+      else if(sort==="oldest")matches.sort((a,b)=>articleDate(a)-articleDate(b));
+      else if(sort==="sources")matches.sort((a,b)=>relatedSources(b).length-relatedSources(a).length||articleDate(b)-articleDate(a));
+      else matches.sort((a,b)=>relevanceScore(b)-relevanceScore(a)||articleDate(b)-articleDate(a));
       return matches;
     }
     function renderExplore() {
-      renderCategoryFilters();
-      const filtered = getFilteredArticles();
-      document.getElementById("exploreCount").textContent = `${filtered.length} résultat${filtered.length > 1 ? "s" : ""}`;
-      document.getElementById("exploreArticles").innerHTML = filtered.length
-        ? filtered.slice(0, visibleCount).map(articleCard).join("")
-        : `<div class="empty-state"><strong>Aucun résultat</strong>Essayez un autre mot-clé ou une autre rubrique.</div>`;
-      document.getElementById("loadMoreButton").hidden = filtered.length <= visibleCount;
+      renderCategoryFilters();updateSourceFilter();
+      const filtered=getFilteredArticles();
+      document.getElementById("exploreCount").textContent=`${filtered.length} résultat${filtered.length>1?"s":""}`;
+      document.getElementById("exploreArticles").innerHTML=filtered.length?filtered.slice(0,visibleCount).map(articleCard).join(""):`<div class="empty-state"><strong>Aucun résultat</strong>Essayez un autre mot-clé, média, date ou rubrique.</div>`;
+      document.getElementById("loadMoreButton").hidden=filtered.length<=visibleCount;
     }
 
     function renderLibrary() {
-      document.querySelectorAll("[data-library-tab]").forEach(button => {
-        const active = button.dataset.libraryTab === activeLibraryTab;
-        button.classList.toggle("active", active);
-        button.setAttribute("aria-selected", String(active));
-      });
-      const target = document.getElementById("libraryContent");
-      if (activeLibraryTab === "favorites") {
-        const library = new Map(uniqueArticles([...articles, ...archive]).map(article => [article.id, article]));
-        const saved = favorites.map(id => library.get(id)).filter(Boolean);
-        target.innerHTML = saved.length ? `<div class="article-list">${saved.map(articleCard).join("")}</div>`
-          : `<div class="empty-state"><strong>Aucun favori pour le moment</strong>Utilisez l'étoile sur un article pour le retrouver ici.</div>`;
-      } else if (activeLibraryTab === "folders") {
-        target.innerHTML = `
-          <form class="folder-create" id="createFolderForm">
-            <input class="field-input" id="newFolderName" type="text" maxlength="45" placeholder="Nom du nouveau dossier" aria-label="Nom du nouveau dossier">
-            <button class="primary-button" type="submit">Créer</button>
-          </form>
-          <div id="folderList"></div>`;
-        renderFolders();
-      } else {
-        const archived = [...archive].sort((a, b) => articleDate(b) - articleDate(a)).slice(0, 150);
-        target.innerHTML = archived.length ? `<div class="article-list">${archived.map(articleCard).join("")}</div>`
-          : `<div class="empty-state"><strong>Votre archive est vide</strong>Les publications chargées seront conservées ici sur cet appareil.</div>`;
+      document.querySelectorAll("[data-library-tab]").forEach(button=>{const active=button.dataset.libraryTab===activeLibraryTab;button.classList.toggle("active",active);button.setAttribute("aria-selected",String(active));});
+      const target=document.getElementById("libraryContent");
+      if(activeLibraryTab==="favorites"){
+        const library=new Map(allArticlesForSearch().map(item=>[item.id,item]));const saved=favorites.map(id=>library.get(id)).filter(Boolean);
+        target.innerHTML=saved.length?`<div class="article-list">${saved.map(articleCard).join("")}</div>`:`<div class="empty-state"><strong>Aucun favori</strong>Enregistrez une publication avec l'étoile pour la retrouver ici.</div>`;
+      }else if(activeLibraryTab==="folders"){
+        target.innerHTML=`<form class="folder-create" id="createFolderForm"><input class="field-input" id="newFolderName" type="text" maxlength="45" placeholder="Nom du nouveau dossier" aria-label="Nom du nouveau dossier"><button class="primary-button" type="submit">Créer</button></form><div id="folderList"></div>`;renderFolders();
+      }else if(activeLibraryTab==="archive"){
+        const saved=[...archive].sort((a,b)=>articleDate(b)-articleDate(a)).slice(0,250);
+        target.innerHTML=saved.length?`<div class="article-list">${saved.map(articleCard).join("")}</div>`:`<div class="empty-state"><strong>Votre archive est vide</strong>Les publications chargées seront conservées sur cet appareil.</div>`;
+      }else{
+        const library=new Map(allArticlesForSearch().map(item=>[item.id,item]));
+        const viewed=recentlyRead.map(item=>library.get(item.id)).filter(Boolean);
+        target.innerHTML=viewed.length?`<div class="article-list">${viewed.map(articleCard).join("")}</div>`:`<div class="empty-state"><strong>Aucune lecture récente</strong>Les articles ouverts apparaîtront ici pour les retrouver facilement.</div>`;
       }
     }
-
     function renderFolders() {
-      const target = document.getElementById("folderList");
-      if (!target) return;
-      if (!folders.length) {
-        target.innerHTML = `<div class="empty-state"><strong>Aucun dossier créé</strong>Créez un dossier pour organiser vos articles par sujet.</div>`;
-        return;
-      }
-      const library = new Map(uniqueArticles([...articles, ...archive]).map(article => [article.id, article]));
-      target.innerHTML = folders.map(folder => {
-        const items = (folder.articleIds || []).map(id => library.get(id)).filter(Boolean);
-        const opened = openedFolderId === folder.id;
-        return `
-          <section class="folder-card">
-            <div class="folder-head">
-              <div><strong>${escapeHTML(folder.name)}</strong><small>${items.length} article${items.length > 1 ? "s" : ""}</small></div>
-              <div style="display:flex;gap:4px;align-items:center">
-                <button class="quiet-button" type="button" data-open-folder="${escapeHTML(folder.id)}">${opened ? "Masquer" : "Ouvrir"}</button>
-                <button class="quiet-button" type="button" data-delete-folder="${escapeHTML(folder.id)}" aria-label="Supprimer le dossier">×</button>
-              </div>
-            </div>
-            ${opened ? `<div class="folder-content">${items.length ? items.map(articleCard).join("") : `<div class="about-note">Ce dossier ne contient pas encore d'article.</div>`}</div>` : ""}
-          </section>`;
+      const target=document.getElementById("folderList");if(!target)return;
+      if(!folders.length){target.innerHTML=`<div class="empty-state"><strong>Aucun dossier créé</strong>Organisez vos articles par thème ou par projet.</div>`;return;}
+      const library=new Map(allArticlesForSearch().map(item=>[item.id,item]));
+      target.innerHTML=folders.map(folder=>{
+        const items=(folder.articleIds||[]).map(id=>library.get(id)).filter(Boolean),opened=openedFolderId===folder.id;
+        return `<section class="folder-card"><div class="folder-head"><div><strong>${escapeHTML(folder.name)}</strong><small>${items.length} article${items.length>1?"s":""}</small></div><div style="display:flex;gap:4px;align-items:center"><button class="quiet-button" type="button" data-open-folder="${escapeHTML(folder.id)}">${opened?"Masquer":"Ouvrir"}</button><button class="quiet-button" type="button" data-delete-folder="${escapeHTML(folder.id)}" aria-label="Supprimer le dossier">×</button></div></div>${opened?`<div class="folder-content">${items.length?`<div class="article-list">${items.map(item=>articleCard(item,{folderId:folder.id})).join("")}</div>`:`<div class="about-note">Ce dossier ne contient pas encore d'article.</div>`}</div>`:""}</section>`;
       }).join("");
     }
-
-    function setLibraryTab(tab) {
-      activeLibraryTab = tab;
-      renderLibrary();
-    }
-
+    function setLibraryTab(tab) { activeLibraryTab=tab;renderLibrary(); }
     function openReader(id) {
-      const article = findArticle(id);
-      if (!article) return;
-      const date = articleDate(article) ? formatDate(articleDate(article), { weekday: "long", day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit" }) : "Date non indiquée";
-      document.getElementById("readerMeta").textContent = [article.source, article.category, date].filter(Boolean).join(" · ");
-      document.getElementById("readerTitle").textContent = article.title;
-      document.getElementById("readerCopy").textContent = article.description || "Aucun résumé n'a été transmis par le flux RSS. Consultez l'article original pour lire le contenu complet.";
-      document.getElementById("readerOriginalLink").href = safeURL(article.link);
-      const sources = relatedSources(article);
-      document.getElementById("readerSources").textContent = sources.length > 1
-        ? `NEXUS a repéré des titres proches dans : ${sources.join(", ")}. Cela indique un rapprochement de titres, pas une confirmation indépendante des informations.`
-        : "Aucun autre titre suffisamment proche n'a été repéré dans les publications actuellement chargées.";
-      const favoriteButton = document.getElementById("readerFavoriteButton");
-      favoriteButton.dataset.favorite = article.id;
-      favoriteButton.textContent = favorites.includes(article.id) ? "★ Enregistré" : "☆ Enregistrer";
-      favoriteButton.classList.toggle("saved-button", favorites.includes(article.id));
+      const article=findArticle(id);if(!article)return;
+      recentlyRead=[{id,openedAt:new Date().toISOString()},...recentlyRead.filter(item=>item.id!==id)].slice(0,40);
+      writeStorage(STORAGE.recentlyRead,recentlyRead);
+      const date=articleDate(article)?formatDate(articleDate(article),{weekday:"long",day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"}):"Date non indiquée";
+      document.getElementById("readerMeta").textContent=[article.source,article.category,date].filter(Boolean).join(" · ");
+      document.getElementById("readerTitle").textContent=article.title;
+      document.getElementById("readerCopy").textContent=article.description||"Aucun résumé n'a été transmis par le flux RSS. Consultez la source originale pour lire l'article complet.";
+      document.getElementById("readerOriginalLink").href=safeURL(article.link);
+      const sources=relatedSources(article),score=scoreParts(article);
+      document.getElementById("readerSources").textContent=(sources.length>1?`Titres rapprochés dans ${sources.length} médias : ${sources.join(", ")}. `:"Un seul média correspondant a été repéré. ")+`Indice éditorial NEXUS : ${score.score}/100 (${scoreReason(article)}). Ce classement ne constitue pas une vérification des faits.`;
+      const button=document.getElementById("readerFavoriteButton");button.dataset.favorite=article.id;button.textContent=articleIsFavorite(article.id)?"★ Enregistré":"☆ Enregistrer";button.classList.toggle("saved-button",articleIsFavorite(article.id));
       openOverlay("readerOverlay");
     }
-
+    function openStoryGroup(index) {
+      const group=buildTopicGroups()[Number(index)];if(!group)return;
+      document.getElementById("storyTitle").textContent=group.items[0].title;
+      document.getElementById("storySummary").textContent=`${group.items.length} publications provenant de ${group.sources.length} médias distincts. Publications classées chronologiquement. Le rapprochement repose sur la similarité des titres et résumés : il ne confirme pas que les affirmations sont exactes.`;
+      document.getElementById("storyTimeline").innerHTML=[...group.items].sort((a,b)=>articleDate(b)-articleDate(a)).map(article=>`<article class="story-article"><strong>${escapeHTML(article.title)}</strong><small>${escapeHTML(article.source)} · ${escapeHTML(article.category)} · ${escapeHTML(articleDate(article)?formatDate(articleDate(article),{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):"Date non indiquée")}</small><p>${escapeHTML(article.description||"Résumé indisponible.")}</p><button class="quiet-button" type="button" data-read="${escapeHTML(article.id)}">Lire cette publication →</button></article>`).join("");
+      openOverlay("storyOverlay");
+    }
     function openOverlay(id) {
-      const overlay = document.getElementById(id);
-      if (!overlay) return;
-      overlay.hidden = false;
-      overlay.setAttribute("aria-hidden", "false");
-      document.body.style.overflow = "hidden";
-      const input = overlay.querySelector("input[type='search']");
-      if (input) setTimeout(() => input.focus(), 30);
+      const overlay=document.getElementById(id);if(!overlay)return;overlay.hidden=false;overlay.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
+      const input=overlay.querySelector("input[type='search']");if(input)setTimeout(()=>input.focus(),30);
     }
     function closeOverlay(id) {
-      const overlay = document.getElementById(id);
-      if (!overlay) return;
-      overlay.hidden = true;
-      overlay.setAttribute("aria-hidden", "true");
-      if (![...document.querySelectorAll(".overlay")].some(item => !item.hidden)) document.body.style.overflow = "";
+      const overlay=document.getElementById(id);if(!overlay)return;overlay.hidden=true;overlay.setAttribute("aria-hidden","true");
+      if(![...document.querySelectorAll(".overlay")].some(item=>!item.hidden))document.body.style.overflow="";
     }
-
-    function renderGlobalSearch() {
-      const query = normalize(document.getElementById("globalSearchInput").value);
-      const target = document.getElementById("globalSearchResults");
-      if (!query) {
-        target.innerHTML = `<div class="empty-state">Recherchez dans les ${articles.length} articles, les médias et les rubriques.</div>`;
-        return;
-      }
-      const matches = articles.filter(article => normalize([article.title, article.description, article.source, article.category].join(" ")).includes(query)).slice(0, 10);
-      target.innerHTML = matches.length ? matches.map(article => `
-        <button class="search-result" type="button" data-read="${escapeHTML(article.id)}">
-          <strong>${escapeHTML(article.title)}</strong>
-          <small>${escapeHTML(article.source)} · ${escapeHTML(article.category || "Autres")} · ${escapeHTML(articleDate(article) ? formatDate(articleDate(article)) : "Date non indiquée")}</small>
-        </button>`).join("") : `<div class="empty-state">Aucun résultat pour cette recherche.</div>`;
-    }
-
     function toggleFavorite(id) {
-      favorites = favorites.includes(id) ? favorites.filter(item => item !== id) : [...favorites, id];
-      writeStorage(STORAGE.favorites, favorites);
-      renderHome();
-      if (activePage === "explorePage") renderExplore();
-      if (activePage === "libraryPage") renderLibrary();
-      const readerButton = document.getElementById("readerFavoriteButton");
-      if (readerButton && !document.getElementById("readerOverlay").hidden && readerButton.dataset.favorite === id) {
-        const saved = favorites.includes(id);
-        readerButton.textContent = saved ? "★ Enregistré" : "☆ Enregistrer";
-        readerButton.classList.toggle("saved-button", saved);
-      }
-      showToast(favorites.includes(id) ? "Ajouté aux favoris." : "Retiré des favoris.");
+      favorites=favorites.includes(id)?favorites.filter(item=>item!==id):[...favorites,id];writeStorage(STORAGE.favorites,favorites);
+      renderHome();if(activePage==="explorePage")renderExplore();if(activePage==="libraryPage")renderLibrary();
+      const button=document.getElementById("readerFavoriteButton");if(button&&!document.getElementById("readerOverlay").hidden&&button.dataset.favorite===id){button.textContent=articleIsFavorite(id)?"★ Enregistré":"☆ Enregistrer";button.classList.toggle("saved-button",articleIsFavorite(id));}
+      showToast(articleIsFavorite(id)?"Ajouté aux favoris.":"Retiré des favoris.");
     }
-
     function openFolderPicker(articleId) {
-      folderTargetArticle = articleId;
-      const target = document.getElementById("folderChoices");
-      target.innerHTML = folders.length ? folders.map(folder => `
-        <button class="folder-choice" type="button" data-choose-folder="${escapeHTML(folder.id)}">${escapeHTML(folder.name)} <span style="color:var(--muted)">· ${(folder.articleIds || []).length} article(s)</span></button>`).join("")
-        : `<div class="empty-state">Aucun dossier. Créez-en un juste en dessous.</div>`;
-      document.getElementById("quickFolderName").value = "";
-      openOverlay("folderOverlay");
+      folderTargetArticle=articleId;
+      document.getElementById("folderChoices").innerHTML=folders.length?folders.map(folder=>`<button class="folder-choice" type="button" data-choose-folder="${escapeHTML(folder.id)}">${escapeHTML(folder.name)} <span style="color:var(--muted)">· ${(folder.articleIds||[]).length} article(s)</span></button>`).join(""):`<div class="empty-state">Aucun dossier. Créez-en un juste en dessous.</div>`;
+      document.getElementById("quickFolderName").value="";openOverlay("folderOverlay");
     }
-
     function createFolder(name) {
-      const cleanName = safeText(name).slice(0, 45);
-      if (!cleanName) { showToast("Donnez un nom au dossier."); return false; }
-      if (folders.some(folder => normalize(folder.name) === normalize(cleanName))) {
-        showToast("Ce dossier existe déjà."); return false;
-      }
-      folders.unshift({ id: `folder-${Date.now()}`, name: cleanName, articleIds: [] });
-      writeStorage(STORAGE.folders, folders);
-      renderLibrary();
-      return true;
+      const clean=safeText(name).slice(0,45);if(!clean){showToast("Donnez un nom au dossier.");return false;}
+      if(folders.some(folder=>normalize(folder.name)===normalize(clean))){showToast("Ce dossier existe déjà.");return false;}
+      folders.unshift({id:`folder-${Date.now()}-${Math.random().toString(36).slice(2,6)}`,name:clean,articleIds:[]});writeStorage(STORAGE.folders,folders);renderLibrary();return true;
     }
-
-    function addToFolder(folderId, articleId) {
-      const folder = folders.find(item => item.id === folderId);
-      if (!folder || !articleId) return;
-      if (!folder.articleIds.includes(articleId)) folder.articleIds.push(articleId);
-      writeStorage(STORAGE.folders, folders);
-      closeOverlay("folderOverlay");
-      if (activePage === "libraryPage" && activeLibraryTab === "folders") renderLibrary();
-      showToast("Article ajouté au dossier.");
+    function addToFolder(folderId,articleId) {
+      const folder=folders.find(item=>item.id===folderId);if(!folder||!articleId)return;
+      if(!folder.articleIds.includes(articleId))folder.articleIds.push(articleId);writeStorage(STORAGE.folders,folders);closeOverlay("folderOverlay");
+      if(activePage==="libraryPage"&&activeLibraryTab==="folders")renderLibrary();showToast("Article ajouté au dossier.");
     }
-
     function showPage(pageId) {
-      if (!document.getElementById(pageId)) return;
-      activePage = pageId;
-      document.querySelectorAll(".page").forEach(page => {
-        const active = page.id === pageId;
-        page.classList.toggle("active", active);
-        page.setAttribute("aria-hidden", String(!active));
-      });
-      document.querySelectorAll(".nav-button").forEach(button => {
-        const active = button.dataset.page === pageId;
-        button.classList.toggle("active", active);
-        if (active) button.setAttribute("aria-current", "page");
-        else button.removeAttribute("aria-current");
-      });
-      if (pageId === "homePage") renderHome();
-      if (pageId === "explorePage") renderExplore();
-      if (pageId === "libraryPage") renderLibrary();
-      window.scrollTo({ top: 0, behavior: preferences.reducedMotion ? "auto" : "smooth" });
+      if(!document.getElementById(pageId))return;activePage=pageId;
+      document.querySelectorAll(".page").forEach(page=>{const active=page.id===pageId;page.classList.toggle("active",active);page.setAttribute("aria-hidden",String(!active));});
+      document.querySelectorAll(".nav-button").forEach(button=>{const active=button.dataset.page===pageId;button.classList.toggle("active",active);if(active)button.setAttribute("aria-current","page");else button.removeAttribute("aria-current");});
+      if(pageId==="homePage")renderHome();if(pageId==="explorePage")renderExplore();if(pageId==="libraryPage")renderLibrary();if(pageId==="settingsPage")renderPersonalizationControls();
+      window.scrollTo({top:0,behavior:preferences.reducedMotion?"auto":"smooth"});
     }
+    function updateConnectionState() { const online=navigator.onLine;document.getElementById("connectionState").classList.toggle("offline",!online);document.getElementById("connectionLabel").textContent=online?"En ligne":"Hors ligne"; }
+
+    /* Search result ranking and filters work across live items + archive + personal collections. */
+    function renderPersonalizationControls() {
+      document.getElementById("followedTopicChips").innerHTML=followedTopics.length?followedTopics.map(topic=>`<span class="token-chip">${escapeHTML(topic)}<button type="button" data-remove-topic="${escapeHTML(topic)}" aria-label="Retirer ${escapeHTML(topic)}">×</button></span>`).join(""):`<span class="personalized-note">Aucun sujet suivi pour le moment.</span>`;
+      document.getElementById("followedCategoryOptions").innerHTML=CATEGORY_ORDER.filter(category=>category!=="Autres").map(category=>`<label class="option-check"><input type="checkbox" data-follow-category="${escapeHTML(category)}" ${followedCategories.includes(category)?"checked":""}>${escapeHTML(category)}</label>`).join("");
+      const sources=allSources();
+      document.getElementById("preferredSourceOptions").innerHTML=sources.length?sources.map(source=>`<label class="option-check"><input type="checkbox" data-preferred-source="${escapeHTML(source)}" ${preferredSources.includes(source)?"checked":""}>${escapeHTML(source)}</label>`).join(""):`<div class="personalized-note">Les médias apparaîtront après le chargement du flux.</div>`;
+      applyPreferences();
+    }
+    function addFollowedTopic(value) {
+      const clean=safeText(value).slice(0,42);if(!clean)return;
+      if(followedTopics.some(topic=>normalize(topic)===normalize(clean))){showToast("Ce sujet est déjà suivi.");return;}
+      followedTopics.push(clean);followedTopics=followedTopics.slice(0,20);writeStorage(STORAGE.followedTopics,followedTopics);renderPersonalizationControls();renderHome();showToast("Sujet ajouté au briefing.");
+    }
+    function removeFollowedTopic(value) { followedTopics=followedTopics.filter(topic=>normalize(topic)!==normalize(value));writeStorage(STORAGE.followedTopics,followedTopics);renderPersonalizationControls();renderHome(); }
 
     async function refreshNews() {
-      const button = document.getElementById("refreshButton");
-      const loading = document.getElementById("loadingLine");
-      button.disabled = true;
-      loading.hidden = false;
-      lastSyncText = "Synchronisation de news.json…";
-      document.getElementById("lastUpdate").textContent = lastSyncText;
+      const button=document.getElementById("refreshButton"),loading=document.getElementById("loadingLine");button.disabled=true;loading.hidden=false;
+      lastSyncText="Synchronisation de news.json…";document.getElementById("lastUpdate").textContent=lastSyncText;
       try {
-        const response = await fetch(`${NEWS_URL}?t=${Date.now()}`, { cache: "no-store" });
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        const data = await response.json();
-        if (!Array.isArray(data.articles)) throw new Error("Le fichier ne contient pas de liste d'articles.");
-        const unique = new Map();
-        data.articles.forEach(item => {
-          const link = safeURL(item.link);
-          const title = safeText(item.title);
-          if (!title || link === "#") return;
-          const article = {
-            id: link,
-            title,
-            description: safeText(item.description || "").slice(0, 900),
-            link,
-            date: item.date || "",
-            source: safeText(item.source || "Source RSS"),
-            category: safeText(item.category || "Autres")
-          };
-          if (!unique.has(article.id)) unique.set(article.id, article);
-        });
-        articles = [...unique.values()].sort((a, b) => articleDate(b) - articleDate(a)).slice(0, 300);
-        clearAnalysisCache();
-        writeStorage(STORAGE.articles, articles);
-        archive = uniqueArticles([...articles, ...archive]).sort((a, b) => articleDate(b) - articleDate(a)).slice(0, 300);
-        writeStorage(STORAGE.archive, archive);
-        setStoredRaw("nexusLastUpdate", new Date().toISOString());
-        lastSyncText = `Mis à jour ${formatDate(new Date(), { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })} · ${articles.length} articles chargés.`;
+        const response=await fetch(`${NEWS_URL}?t=${Date.now()}`,{cache:"no-store"});if(!response.ok)throw new Error(`HTTP ${response.status}`);
+        const data=await response.json();if(!Array.isArray(data.articles))throw new Error("Le fichier ne contient pas de liste d'articles.");
+        articles=normalizeArticleList(data.articles).sort((a,b)=>articleDate(b)-articleDate(a)).slice(0,500);
+        writeStorage(STORAGE.articles,articles);archive=uniqueArticles([...articles,...archive]).sort((a,b)=>articleDate(b)-articleDate(a)).slice(0,1500);writeStorage(STORAGE.archive,archive);
+        setStoredRaw("nexusLastUpdate",new Date().toISOString());lastSyncText=`Mis à jour ${formatDate(new Date(),{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})} · ${articles.length} articles chargés.`;
         showToast("Actualités mises à jour.");
-      } catch (error) {
-        const cached = readStorage(STORAGE.articles, []);
-        if (cached.length) articles = cached;
-        clearAnalysisCache();
-        const stamp = getStoredRaw("nexusLastUpdate");
-        lastSyncText = articles.length
-          ? `Connexion indisponible · affichage du cache local${stamp ? ` (dernière mise à jour ${formatDate(stamp, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })})` : ""}.`
-          : `Flux indisponible (${error.message}). Réessayez lorsque la connexion sera rétablie.`;
+      } catch(error) {
+        const cached=normalizeArticleList(readStorage(STORAGE.articles,[]));if(cached.length)articles=cached;
+        const stamp=getStoredRaw("nexusLastUpdate");lastSyncText=articles.length?`Connexion indisponible · affichage du cache local${stamp?` (dernière mise à jour ${formatDate(stamp,{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})})`:""}.`:`Flux indisponible (${error.message}). Réessayez lorsque la connexion sera rétablie.`;
       } finally {
-        loading.hidden = true;
-        button.disabled = false;
-        renderHome();
-        if (activePage === "explorePage") renderExplore();
-        if (activePage === "libraryPage") renderLibrary();
-        updateConnectionState();
+        sourceMatchCache=new Map();topicGroupCache=null;eventIndex=new Map();articleTokenCache=new Map();loading.hidden=true;button.disabled=false;
+        renderHome();updateConnectionState();if(activePage==="explorePage")renderExplore();if(activePage==="libraryPage")renderLibrary();if(activePage==="settingsPage")renderPersonalizationControls();
       }
-    }
-
-    function updateConnectionState() {
-      const element = document.getElementById("connectionState");
-      const online = navigator.onLine;
-      element.classList.toggle("offline", !online);
-      document.getElementById("connectionLabel").textContent = online ? "En ligne" : "Hors ligne";
     }
 
     function exportData() {
-      const keys = [STORAGE.articles, STORAGE.favorites, STORAGE.archive, STORAGE.folders, STORAGE.preferences,
-        STORAGE.legacyPreferences, "nexusLastUpdate", "nexusThemeBriefingV1", "nexusAlertsV1"];
-      const backup = {
-        app: "NEXUS",
-        format: 1,
-        exportedAt: new Date().toISOString(),
-        data: Object.fromEntries(keys.map(key => [key, getStoredRaw(key)]))
-      };
-      const blob = new Blob([JSON.stringify(backup, null, 2)], { type: "application/json" });
-      const url = URL.createObjectURL(blob);
-      const anchor = document.createElement("a");
-      anchor.href = url;
-      anchor.download = `nexus-sauvegarde-${new Date().toISOString().slice(0, 10)}.json`;
-      anchor.click();
-      URL.revokeObjectURL(url);
-      showToast("Sauvegarde préparée.");
+      const keys=[...Object.values(STORAGE),"nexusLastUpdate","nexusThemeBriefingV1","nexusAlertsV1"];
+      const backup={app:"NEXUS",format:2,exportedAt:new Date().toISOString(),data:Object.fromEntries(keys.map(key=>[key,getStoredRaw(key)]))};
+      const blob=new Blob([JSON.stringify(backup,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),anchor=document.createElement("a");
+      anchor.href=url;anchor.download=`nexus-sauvegarde-${new Date().toISOString().slice(0,10)}.json`;anchor.click();setTimeout(()=>URL.revokeObjectURL(url),1000);showToast("Sauvegarde préparée.");
     }
-
     async function importData(file) {
-      if (!file) return;
+      if(!file)return;
       try {
-        const backup = JSON.parse(await file.text());
-        if (!backup || !backup.data || (backup.app !== "NEXUS" && backup.app !== "NEXUS Intelligence")) throw new Error("Format inconnu");
-        const allowed = new Set(Object.values(STORAGE).concat(["nexusLastUpdate", "nexusThemeBriefingV1", "nexusAlertsV1"]));
-        Object.entries(backup.data).forEach(([key, value]) => {
-          if (allowed.has(key) && (typeof value === "string" || value === null)) {
-            if (value === null) removeStoredRaw(key);
-            else setStoredRaw(key, value);
-          }
-        });
-        showToast("Sauvegarde importée. Rechargement…");
-        setTimeout(() => location.reload(), 500);
-      } catch (_) {
-        showToast("Fichier de sauvegarde invalide ou incompatible.");
-      }
+        const backup=JSON.parse(await file.text());if(!backup||!backup.data||!(["NEXUS","NEXUS Intelligence"].includes(backup.app)))throw new Error("Format inconnu");
+        const allowed=new Set(Object.values(STORAGE).concat(["nexusLastUpdate","nexusThemeBriefingV1","nexusAlertsV1"]));
+        Object.entries(backup.data).forEach(([key,value])=>{if(allowed.has(key)&&(typeof value==="string"||value===null)){if(value===null)removeStoredRaw(key);else setStoredRaw(key,value);}});
+        showToast("Sauvegarde importée. Rechargement…");setTimeout(()=>location.reload(),500);
+      } catch(_) { showToast("Fichier de sauvegarde invalide ou incompatible."); }
+    }
+    function resetPreferences() {
+      if(!confirm("Réinitialiser l'apparence et les réglages du briefing ? Vos favoris et dossiers seront conservés."))return;
+      preferences={...DEFAULT_PREFERENCES};followedTopics=[];followedCategories=[];preferredSources=[];
+      writeStorage(STORAGE.followedTopics,followedTopics);writeStorage(STORAGE.followedCategories,followedCategories);writeStorage(STORAGE.preferredSources,preferredSources);savePreferences();renderPersonalizationControls();renderHome();showToast("Personnalisation réinitialisée.");
     }
 
-
-    /* Marchés facultatifs : le widget externe ne se charge que si l'utilisateur l'ouvre. */
-    let marketsLoading = false;
-    let marketsLoaded = false;
-    function loadTradingViewComponent(file, tag) {
-      if (customElements.get(tag)) return Promise.resolve();
-      return new Promise((resolve, reject) => {
-        const existing = document.querySelector(`script[data-nexus-market="${file}"]`);
-        if (existing) {
-          existing.addEventListener("load", resolve, { once: true });
-          existing.addEventListener("error", () => reject(new Error("Widget indisponible")), { once: true });
-          return;
-        }
-        const script = document.createElement("script");
-        script.type = "module";
-        script.async = true;
-        script.src = `https://widgets.tradingview-widget.com/w/en/${file}`;
-        script.dataset.nexusMarket = file;
-        script.onload = resolve;
-        script.onerror = () => { script.remove(); reject(new Error("Chargement TradingView impossible")); };
-        document.head.appendChild(script);
+    /* Optional external market widget: loaded only after opening the collapsed section. */
+    function loadTradingViewComponent(file,tag) {
+      if(customElements.get(tag))return Promise.resolve();
+      return new Promise((resolve,reject)=>{
+        const existing=document.querySelector(`script[data-nexus-market="${file}"]`);
+        if(existing){if(customElements.get(tag)){resolve();return;}existing.addEventListener("load",resolve,{once:true});existing.addEventListener("error",()=>reject(new Error("Widget indisponible")),{once:true});return;}
+        const script=document.createElement("script");script.type="module";script.async=true;script.src=`https://widgets.tradingview-widget.com/w/en/${file}`;script.dataset.nexusMarket=file;script.onload=resolve;script.onerror=()=>{script.remove();reject(new Error("Chargement TradingView impossible"));};document.head.appendChild(script);
       });
     }
     async function initMarkets() {
-      if (marketsLoaded || marketsLoading) return;
-      const target = document.getElementById("marketOverview");
-      const status = document.getElementById("marketStatus");
-      const retry = document.getElementById("marketRetry");
-      marketsLoading = true;
-      retry.hidden = true;
-      status.textContent = "Connexion au fournisseur de cotations…";
+      if(marketsLoaded||marketsLoading)return;const target=document.getElementById("marketOverview"),status=document.getElementById("marketStatus"),retry=document.getElementById("marketRetry");
+      marketsLoading=true;retry.hidden=true;status.textContent="Connexion au fournisseur de cotations…";
       try {
-        await loadTradingViewComponent("tv-market-overview.js", "tv-market-overview");
-        const widget = document.createElement("tv-market-overview");
-        widget.setAttribute("locale", "fr");
-        widget.setAttribute("color-theme", "dark");
-        widget.setAttribute("symbol-sectors", JSON.stringify([
-          { sectionName: "INDICES", symbols: ["FOREXCOM:SPXUSD", "FOREXCOM:NSXUSD", "FOREXCOM:DJI", "INDEX:CAC40", "INDEX:DEU40", "INDEX:NKY"] },
-          { sectionName: "DEVISES", symbols: ["FX:EURUSD", "FX:GBPUSD", "FX:USDJPY"] },
-          { sectionName: "MÉTAUX", symbols: ["TVC:GOLD", "TVC:SILVER"] },
-          { sectionName: "ÉNERGIE", symbols: ["TVC:USOIL", "TVC:UKOIL"] }
-        ]));
-        widget.style.cssText = "display:block;width:100%;min-height:390px";
-        target.replaceChildren(widget);
-        marketsLoaded = true;
-        status.textContent = "Cotations chargées. Certaines données peuvent être différées selon le marché et le fournisseur.";
-      } catch (_) {
-        status.textContent = "Le fournisseur de cotations n'est pas accessible pour le moment.";
-        retry.hidden = false;
-      } finally {
-        marketsLoading = false;
-      }
+        await loadTradingViewComponent("tv-market-overview.js","tv-market-overview");const widget=document.createElement("tv-market-overview");widget.setAttribute("locale","fr");widget.setAttribute("color-theme","dark");
+        widget.setAttribute("symbol-sectors",JSON.stringify([{sectionName:"INDICES",symbols:["FOREXCOM:SPXUSD","FOREXCOM:NSXUSD","FOREXCOM:DJI","INDEX:CAC40","INDEX:DEU40","INDEX:NKY"]},{sectionName:"DEVISES",symbols:["FX:EURUSD","FX:GBPUSD","FX:USDJPY"]},{sectionName:"MÉTAUX",symbols:["TVC:GOLD","TVC:SILVER"]},{sectionName:"ÉNERGIE",symbols:["TVC:USOIL","TVC:UKOIL"]}]));
+        widget.style.cssText="display:block;width:100%;min-height:390px";target.replaceChildren(widget);marketsLoaded=true;status.textContent="Cotations chargées. Certaines données peuvent être différées selon les marchés et le fournisseur.";
+      }catch(_){status.textContent="Le fournisseur de cotations n'est pas accessible pour le moment.";retry.hidden=false;}finally{marketsLoading=false;}
     }
 
-    /* Événements : un seul gestionnaire global pour les cartes et raccourcis. */
-    document.addEventListener("click", event => {
-      const pageButton = event.target.closest("[data-page]");
-      if (pageButton) { showPage(pageButton.dataset.page); return; }
-
-      const readButton = event.target.closest("[data-read]");
-      if (readButton) { openReader(readButton.dataset.read); return; }
-
-      const favoriteButton = event.target.closest("[data-favorite]");
-      if (favoriteButton) { toggleFavorite(favoriteButton.dataset.favorite); return; }
-
-      const folderButton = event.target.closest("[data-folder]");
-      if (folderButton) { openFolderPicker(folderButton.dataset.folder); return; }
-
-      const closeButton = event.target.closest("[data-close-overlay]");
-      if (closeButton) { closeOverlay(closeButton.dataset.closeOverlay); return; }
-
-      const quickCategory = event.target.closest("[data-quick-category]");
-      if (quickCategory) {
-        activeCategory = quickCategory.dataset.quickCategory;
-        visibleCount = 12;
-        document.getElementById("exploreSearch").value = "";
-        showPage("explorePage");
-        return;
-      }
-
-      const categoryButton = event.target.closest("[data-category]");
-      if (categoryButton) { activeCategory = categoryButton.dataset.category; visibleCount = 12; renderExplore(); return; }
-
-      const topicButton = event.target.closest("[data-topic-search]");
-      if (topicButton) {
-        showPage("explorePage");
-        document.getElementById("exploreSearch").value = topicButton.dataset.topicSearch;
-        renderExplore();
-        return;
-      }
-
-      const libraryButton = event.target.closest("[data-library-tab]");
-      if (libraryButton) { setLibraryTab(libraryButton.dataset.libraryTab); return; }
-
-      const openFolderButton = event.target.closest("[data-open-folder]");
-      if (openFolderButton) {
-        openedFolderId = openedFolderId === openFolderButton.dataset.openFolder ? null : openFolderButton.dataset.openFolder;
-        renderFolders();
-        return;
-      }
-
-      const deleteFolderButton = event.target.closest("[data-delete-folder]");
-      if (deleteFolderButton) {
-        const id = deleteFolderButton.dataset.deleteFolder;
-        if (confirm("Supprimer ce dossier ? Les articles resteront dans vos favoris ou archives.")) {
-          folders = folders.filter(folder => folder.id !== id);
-          if (openedFolderId === id) openedFolderId = null;
-          writeStorage(STORAGE.folders, folders);
-          renderLibrary();
-          showToast("Dossier supprimé.");
-        }
-        return;
-      }
-
-      const chooseFolderButton = event.target.closest("[data-choose-folder]");
-      if (chooseFolderButton) { addToFolder(chooseFolderButton.dataset.chooseFolder, folderTargetArticle); return; }
-
-      const accentButton = event.target.closest("[data-accent]");
-      if (accentButton) {
-        preferences.accent = accentButton.dataset.accent;
-        savePreferences();
-        return;
-      }
-
+    /* UI events. Delegation keeps dynamically rendered content lightweight. */
+    document.addEventListener("click",event=>{
+      const target=event.target;
+      const page=target.closest("[data-page]");if(page){showPage(page.dataset.page);return;}
+      const read=target.closest("[data-read]");if(read){if(!document.getElementById("storyOverlay").hidden)closeOverlay("storyOverlay");openReader(read.dataset.read);return;}
+      const fav=target.closest("[data-favorite]");if(fav){toggleFavorite(fav.dataset.favorite);return;}
+      const folder=target.closest("[data-folder]");if(folder){openFolderPicker(folder.dataset.folder);return;}
+      const close=target.closest("[data-close-overlay]");if(close){closeOverlay(close.dataset.closeOverlay);return;}
+      const quick=target.closest("[data-quick-category]");if(quick){activeCategory=quick.dataset.quickCategory;visibleCount=12;document.getElementById("exploreSearch").value="";showPage("explorePage");renderExplore();return;}
+      const category=target.closest("[data-category]");if(category){activeCategory=category.dataset.category;visibleCount=12;renderExplore();return;}
+      const topic=target.closest("[data-topic-search]");if(topic){showPage("explorePage");document.getElementById("exploreSearch").value=topic.dataset.topicSearch;renderExplore();return;}
+      const story=target.closest("[data-story-group]");if(story){openStoryGroup(story.dataset.storyGroup);return;}
+      const tab=target.closest("[data-library-tab]");if(tab){setLibraryTab(tab.dataset.libraryTab);return;}
+      const openFolder=target.closest("[data-open-folder]");if(openFolder){openedFolderId=openedFolderId===openFolder.dataset.openFolder?null:openFolder.dataset.openFolder;renderFolders();return;}
+      const deleteFolder=target.closest("[data-delete-folder]");if(deleteFolder){const id=deleteFolder.dataset.deleteFolder;if(confirm("Supprimer ce dossier ? Les articles restent dans les archives et favoris.")){folders=folders.filter(item=>item.id!==id);writeStorage(STORAGE.folders,folders);renderLibrary();showToast("Dossier supprimé.");}return;}
+      const removeFromFolder=target.closest("[data-remove-folder-article]");if(removeFromFolder){const [folderId,articleId]=removeFromFolder.dataset.removeFolderArticle.split("|");const found=folders.find(item=>item.id===folderId);if(found){found.articleIds=found.articleIds.filter(id=>id!==articleId);writeStorage(STORAGE.folders,folders);renderFolders();showToast("Article retiré du dossier.");}return;}
+      const choose=target.closest("[data-choose-folder]");if(choose){addToFolder(choose.dataset.chooseFolder,folderTargetArticle);return;}
+      const accent=target.closest("[data-accent]");if(accent){preferences.accent=accent.dataset.accent;savePreferences();return;}
+      const removeTopic=target.closest("[data-remove-topic]");if(removeTopic){removeFollowedTopic(removeTopic.dataset.removeTopic);return;}
+      const history=target.closest("[data-history-search]");if(history){document.getElementById("globalSearchInput").value=history.dataset.historySearch;renderGlobalSearch();return;}
+      const searchFolder=target.closest("[data-search-folder]");if(searchFolder){closeOverlay("searchOverlay");showPage("libraryPage");setLibraryTab("folders");openedFolderId=searchFolder.dataset.searchFolder;renderFolders();return;}
     });
 
-    document.getElementById("openSearch").addEventListener("click", () => {
-      document.getElementById("globalSearchInput").value = "";
-      renderGlobalSearch();
-      openOverlay("searchOverlay");
+    document.getElementById("openSearch").addEventListener("click",()=>{document.getElementById("globalSearchInput").value="";renderGlobalSearch();openOverlay("searchOverlay");});
+    document.getElementById("refreshButton").addEventListener("click",refreshNews);
+    document.getElementById("marketsSection").addEventListener("toggle",event=>{if(event.target.open)initMarkets();});
+    document.getElementById("marketRetry").addEventListener("click",()=>{marketsLoaded=false;initMarkets();});
+    document.getElementById("globalSearchInput").addEventListener("input",renderGlobalSearch);
+    document.getElementById("globalSearchInput").addEventListener("keydown",event=>{if(event.key==="Enter"){addSearchHistory(event.target.value);const first=document.querySelector("#globalSearchResults [data-read]");if(first)first.click();}});
+    document.getElementById("homeSearch").addEventListener("keydown",event=>{if(event.key==="Enter"){addSearchHistory(event.target.value);showPage("explorePage");document.getElementById("exploreSearch").value=event.target.value;renderExplore();}});
+    document.getElementById("exploreSearch").addEventListener("input",()=>{visibleCount=12;renderExplore();});
+    document.getElementById("exploreSearch").addEventListener("keydown",event=>{if(event.key==="Enter")addSearchHistory(event.target.value);});
+    document.getElementById("clearExploreSearch").addEventListener("click",()=>{document.getElementById("exploreSearch").value="";visibleCount=12;renderExplore();});
+    ["sortSelect","dateFilter","sourceFilter"].forEach(id=>document.getElementById(id).addEventListener("change",()=>{visibleCount=12;renderExplore();}));
+    document.getElementById("loadMoreButton").addEventListener("click",()=>{visibleCount+=12;renderExplore();});
+    document.addEventListener("submit",event=>{
+      if(event.target.id==="createFolderForm"){event.preventDefault();const input=document.getElementById("newFolderName");if(createFolder(input.value)){openedFolderId=folders[0].id;renderFolders();showToast("Dossier créé.");}}
+      if(event.target.id==="topicForm"){event.preventDefault();const input=document.getElementById("topicInput");addFollowedTopic(input.value);input.value="";}
     });
-    document.getElementById("refreshButton").addEventListener("click", refreshNews);
-    document.getElementById("marketsSection").addEventListener("toggle", event => {
-      if (event.target.open) initMarkets();
-    });
-    document.getElementById("marketRetry").addEventListener("click", () => {
-      marketsLoaded = false;
-      initMarkets();
-    });
-    document.getElementById("globalSearchInput").addEventListener("input", renderGlobalSearch);
-    document.getElementById("globalSearchInput").addEventListener("keydown", event => {
-      if (event.key === "Enter") {
-        const first = document.querySelector("#globalSearchResults [data-read]");
-        if (first) first.click();
-      }
-    });
-    document.getElementById("homeSearch").addEventListener("keydown", event => {
-      if (event.key === "Enter") {
-        showPage("explorePage");
-        document.getElementById("exploreSearch").value = event.target.value;
-        renderExplore();
-      }
-    });
-    document.getElementById("exploreSearch").addEventListener("input", () => { visibleCount = 12; renderExplore(); });
-    document.getElementById("clearExploreSearch").addEventListener("click", () => {
-      document.getElementById("exploreSearch").value = "";
-      renderExplore();
-    });
-    document.getElementById("sortSelect").addEventListener("change", renderExplore);
-    document.getElementById("loadMoreButton").addEventListener("click", () => { visibleCount += 12; renderExplore(); });
-    document.addEventListener("submit", event => {
-      if (event.target.id !== "createFolderForm") return;
-      event.preventDefault();
-      const input = document.getElementById("newFolderName");
-      if (createFolder(input.value)) { openedFolderId = folders[0].id; renderFolders(); showToast("Dossier créé."); }
-    });
-    document.getElementById("quickCreateFolder").addEventListener("click", () => {
-      const input = document.getElementById("quickFolderName");
-      if (!createFolder(input.value)) return;
-      const newFolder = folders[0];
-      if (folderTargetArticle) addToFolder(newFolder.id, folderTargetArticle);
-      else closeOverlay("folderOverlay");
-      showToast("Dossier créé.");
-    });
-    document.getElementById("fontSizeRange").addEventListener("input", event => {
-      preferences.fontSize = Number(event.target.value);
-      savePreferences();
-    });
-    document.getElementById("compactToggle").addEventListener("change", event => { preferences.compact = event.target.checked; savePreferences(); });
-    document.getElementById("motionToggle").addEventListener("change", event => { preferences.reducedMotion = event.target.checked; savePreferences(); });
-    document.getElementById("hapticsToggle").addEventListener("change", event => { preferences.haptics = event.target.checked; savePreferences(); });
-    document.getElementById("exportDataButton").addEventListener("click", exportData);
-    document.getElementById("importDataButton").addEventListener("click", () => document.getElementById("importDataFile").click());
-    document.getElementById("importDataFile").addEventListener("change", event => {
-      importData(event.target.files && event.target.files[0]);
-      event.target.value = "";
-    });
+    document.getElementById("quickCreateFolder").addEventListener("click",()=>{const input=document.getElementById("quickFolderName");if(!createFolder(input.value))return;const created=folders[0];if(folderTargetArticle)addToFolder(created.id,folderTargetArticle);else closeOverlay("folderOverlay");showToast("Dossier créé.");});
 
-    document.addEventListener("keydown", event => {
-      if (event.key === "Escape") {
-        document.querySelectorAll(".overlay:not([hidden])").forEach(overlay => closeOverlay(overlay.id));
-      }
-      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
-        event.preventDefault();
-        document.getElementById("openSearch").click();
-      }
-      if (event.key === "/" && !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) {
-        event.preventDefault();
-        document.getElementById("openSearch").click();
-      }
+    const preferenceBindings={
+      fontSizeRange:["fontSize","input",Number],themeSelect:["theme","change",String],densitySelect:["density","change",String],
+      cardStyleSelect:["cardStyle","change",String],radiusRange:["radius","input",Number],freshnessRange:["freshnessPriority","input",Number],
+      interestRange:["interestPriority","input",Number],sourceWeightRange:["sourcePriority","input",Number],briefingCount:["briefingCount","change",Number],
+      customAccent:["customAccent","input",String]
+    };
+    Object.entries(preferenceBindings).forEach(([id,[key,eventName,cast]])=>document.getElementById(id).addEventListener(eventName,event=>{preferences[key]=cast(event.target.value);if(key==="customAccent")preferences.accent="custom";savePreferences();}));
+    document.getElementById("summaryToggle").addEventListener("change",event=>{preferences.showSummaries=event.target.checked;savePreferences();});
+    document.getElementById("motionToggle").addEventListener("change",event=>{preferences.reducedMotion=event.target.checked;savePreferences();});
+    document.getElementById("hapticsToggle").addEventListener("change",event=>{preferences.haptics=event.target.checked;savePreferences(false);});
+    document.getElementById("followedCategoryOptions").addEventListener("change",event=>{const input=event.target.closest("[data-follow-category]");if(!input)return;const category=input.dataset.followCategory;followedCategories=input.checked?[...new Set([...followedCategories,category])]:followedCategories.filter(item=>item!==category);writeStorage(STORAGE.followedCategories,followedCategories);renderHome();});
+    document.getElementById("preferredSourceOptions").addEventListener("change",event=>{const input=event.target.closest("[data-preferred-source]");if(!input)return;const source=input.dataset.preferredSource;preferredSources=input.checked?[...new Set([...preferredSources,source])]:preferredSources.filter(item=>item!==source);writeStorage(STORAGE.preferredSources,preferredSources);renderHome();});
+    document.getElementById("exportDataButton").addEventListener("click",exportData);
+    document.getElementById("importDataButton").addEventListener("click",()=>document.getElementById("importDataFile").click());
+    document.getElementById("importDataFile").addEventListener("change",event=>{importData(event.target.files&&event.target.files[0]);event.target.value="";});
+    document.getElementById("resetPreferences").addEventListener("click",resetPreferences);
+    document.getElementById("clearSearchHistory").addEventListener("click",()=>{searchHistory=[];writeStorage(STORAGE.searchHistory,searchHistory);renderGlobalSearch();showToast("Historique de recherche effacé.");});
+    document.getElementById("clearReadingHistory").addEventListener("click",()=>{recentlyRead=[];writeStorage(STORAGE.recentlyRead,recentlyRead);if(activePage==="libraryPage"&&activeLibraryTab==="recent")renderLibrary();showToast("Lectures récentes effacées.");});
+
+    document.addEventListener("keydown",event=>{
+      if(event.key==="Escape")document.querySelectorAll(".overlay:not([hidden])").forEach(overlay=>closeOverlay(overlay.id));
+      if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==="k"){event.preventDefault();document.getElementById("openSearch").click();}
+      if(event.key==="/"&&!(["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName))){event.preventDefault();document.getElementById("openSearch").click();}
     });
+    document.addEventListener("click",event=>{if(!preferences.haptics||preferences.reducedMotion||!navigator.vibrate)return;const button=event.target.closest("button");if(button&&!button.disabled){try{navigator.vibrate(7);}catch(_){}}},{passive:true});
+    window.addEventListener("online",updateConnectionState);window.addEventListener("offline",updateConnectionState);
 
-    document.addEventListener("click", event => {
-      if (!preferences.haptics || preferences.reducedMotion || !navigator.vibrate) return;
-      const button = event.target.closest("button");
-      if (button && !button.disabled) {
-        try { navigator.vibrate(7); } catch (_) { /* Retour haptique non pris en charge. */ }
-      }
-    }, { passive: true });
-    window.addEventListener("online", updateConnectionState);
-    window.addEventListener("offline", updateConnectionState);
-
-    /* Initialisation */
-    document.getElementById("todayDate").textContent = new Intl.DateTimeFormat("fr-FR", {
-      weekday: "long", day: "numeric", month: "long", year: "numeric"
-    }).format(new Date());
-    applyPreferences();
-    updateConnectionState();
-    renderHome();
-    renderExplore();
-    renderLibrary();
-    refreshNews();
-
-    /* Conserve l'installation PWA et le cache hors ligne déjà présents dans le dépôt. */
-    if ("serviceWorker" in navigator && location.protocol === "https:") {
-      window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./sw.js").catch(() => {});
-      });
-    }
+    /* Initialization */
+    document.getElementById("todayDate").textContent=new Intl.DateTimeFormat("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(new Date());
+    applyPreferences();updateConnectionState();renderPersonalizationControls();buildTopicGroups();renderHome();renderExplore();renderLibrary();refreshNews();
+    if("serviceWorker" in navigator&&location.protocol==="https:")window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
   </script>
 </body>
 </html>
