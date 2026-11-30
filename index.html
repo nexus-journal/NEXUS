@@ -255,34 +255,6 @@
     .settings-actions { display: flex; flex-wrap: wrap; gap: 8px; }
     .about-note { color: var(--muted); font-size: 10px; line-height: 1.6; }
 
-    .market-details {
-      margin-top: 20px;
-      padding: 0 14px;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      background: rgba(16, 27, 42, .78);
-    }
-    .market-details summary {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      min-height: 53px;
-      color: var(--text);
-      cursor: pointer;
-      list-style: none;
-      font-size: 12px;
-      font-weight: 700;
-    }
-    .market-details summary::-webkit-details-marker { display: none; }
-    .market-details summary:after { color: var(--accent); content: "+"; font-size: 18px; font-weight: 400; }
-    .market-details[open] summary:after { content: "−"; }
-    .market-details summary small { display: block; margin-top: 2px; color: var(--muted); font-size: 9px; font-weight: 400; }
-    .market-details .market-copy { margin: 0 0 10px; color: var(--muted); font-size: 10px; }
-    .market-widget-shell { min-height: 120px; overflow: hidden; border-radius: 10px; background: #0c1724; }
-    .market-status { padding: 9px 0; color: var(--muted); font-size: 10px; }
-    .market-retry { margin: 0 0 12px; }
-
     .bottom-nav {
       position: fixed;
       right: 0;
@@ -518,6 +490,37 @@
     @media(max-width:390px){.daily-journal{padding:13px}.journal-mark{flex-basis:45px;width:45px;height:45px}.journal-heading h2{font-size:19px}.audio-console{padding:11px}}
     @media(prefers-reduced-motion:reduce){.daily-journal.is-speaking .audio-art span{animation:none}}
 
+
+    /* NEXUS HYBRID — polish layer */
+    :root{--surface-glass:rgba(13,23,36,.72)}
+    body{background:radial-gradient(ellipse at 82% 0%,rgba(var(--accent-rgb),.095),transparent 36%),radial-gradient(ellipse at 10% 22%,rgba(65,105,155,.055),transparent 30%),var(--bg)}
+    .app-header{box-shadow:0 6px 24px rgba(0,0,0,.13)}
+    .brand-mark{box-shadow:0 0 24px rgba(var(--accent-rgb),.11);position:relative}
+    .brand-mark:after{content:"";position:absolute;inset:-4px;border:1px solid rgba(var(--accent-rgb),.08);border-radius:14px}
+    main{padding-top:clamp(20px,4vw,34px)}
+    .page-intro{position:relative;padding-bottom:4px}
+    .page-intro .eyebrow{display:flex;align-items:center;gap:8px}
+    .page-intro .eyebrow:before{content:"";width:18px;height:1px;background:var(--accent);opacity:.7}
+    .feature-card,.daily-journal{box-shadow:0 16px 42px rgba(0,0,0,.18)}
+    .feature-card{background:linear-gradient(145deg,rgba(var(--accent-rgb),.13),rgba(16,27,42,.96) 58%);border-color:rgba(var(--accent-rgb),.34)}
+    .article-card{transition:transform .16s ease,border-color .16s ease,background .16s ease}
+    .article-card:hover{border-color:rgba(var(--accent-rgb),.28);background:rgba(18,31,47,.95)}
+    .search-box{box-shadow:0 8px 26px rgba(0,0,0,.13)}
+    .category-chip{transition:all .16s ease}
+    .category-chip.active{box-shadow:0 0 14px rgba(var(--accent-rgb),.09)}
+    .nav-button{position:relative;transition:color .16s}
+    .nav-button.active:before{content:"";position:absolute;top:1px;width:22px;height:2px;border-radius:4px;background:var(--accent);box-shadow:0 0 10px rgba(var(--accent-rgb),.35)}
+    .bottom-nav{box-shadow:0 -10px 32px rgba(0,0,0,.17)}
+    .section-heading{margin-top:27px}
+    .settings-group,.article-card,.folder-card{backdrop-filter:blur(8px)}
+    .article-meta{letter-spacing:.015em}
+    .primary-button{box-shadow:0 5px 16px rgba(var(--accent-rgb),.13)}
+    .audio-main-button{box-shadow:0 6px 20px rgba(var(--accent-rgb),.09)}
+    .daily-journal{border-color:rgba(var(--accent-rgb),.32)}
+    .journal-mode.active{box-shadow:0 0 18px rgba(var(--accent-rgb),.08)}
+    @media(hover:none){.article-card:hover{transform:none}}
+    @media(min-width:700px){main{width:min(100% - 40px,820px)}.app-header{padding-right:max(24px,calc((100vw - 820px)/2));padding-left:max(24px,calc((100vw - 820px)/2))}}
+
   </style>
 </head>
 <body>
@@ -641,13 +644,7 @@
       </div>
       <div class="article-list" id="homeLatest"></div>
       <div class="about-note" id="lastUpdate" style="margin-top:16px">Chargement du flux d'actualités…</div>
-      <details class="market-details" id="marketsSection">
-        <summary><span>Marchés & métaux<small>Indices · devises · or · argent · énergie</small></span></summary>
-        <p class="market-copy">Module facultatif, chargé uniquement à l'ouverture. Les cotations et leurs délais dépendent du fournisseur.</p>
-        <div class="market-widget-shell" id="marketOverview"></div>
-        <div class="market-status" id="marketStatus">Ouvrir cette section pour charger les cotations.</div>
-        <button class="secondary-button market-retry" id="marketRetry" type="button" hidden>Réessayer</button>
-      </details>
+
 
     </section>
 
@@ -926,7 +923,7 @@
     let recentlyRead = Array.isArray(readStorage(STORAGE.recentlyRead, [])) ? readStorage(STORAGE.recentlyRead, []) : [];
     let activePage = "homePage", activeCategory = "Tous", activeLibraryTab = "favorites", visibleCount = 12;
     let folderTargetArticle = null, openedFolderId = null, lastSyncText = "Chargement de news.json…", toastTimer = 0;
-    let sourceMatchCache = new Map(), topicGroupCache = null, eventIndex = new Map(), articleTokenCache = new Map(), marketsLoading = false, marketsLoaded = false;
+    let sourceMatchCache = new Map(), topicGroupCache = null, eventIndex = new Map(), articleTokenCache = new Map();
 
 
     /* V3 audio state: local device speech engine, no remote audio service or API key. */
@@ -992,8 +989,22 @@
       if (refresh) { renderHome(); if (activePage === "explorePage") renderExplore(); }
     }
     function uniqueArticles(items) {
-      const byId = new Map();
-      (Array.isArray(items) ? items : []).forEach(item => { if (item && item.id) byId.set(item.id, item); });
+      const byId = new Map(), byCanonical = new Map();
+      (Array.isArray(items) ? items : []).forEach(item => {
+        if (!item || !item.id) return;
+        const id = String(item.id); let canonical = id;
+        try {
+          const u = new URL(item.link || id); u.hash = "";
+          [...u.searchParams.keys()].forEach(k => { if (/^(utm_.+|fbclid|gclid|mc_cid|mc_eid)$/i.test(k)) u.searchParams.delete(k); });
+          canonical = u.hostname.replace(/^www\./i,"").toLowerCase()+u.pathname.replace(/\/+$/ ,"")+u.search;
+        } catch (_) {}
+        if (byCanonical.has(canonical)) {
+          const previous = byId.get(byCanonical.get(canonical));
+          if ((item.description||"").length > (previous.description||"").length) byId.set(previous.id,{...item,id:previous.id,link:previous.link});
+          return;
+        }
+        byCanonical.set(canonical,id); byId.set(id,item);
+      });
       return [...byId.values()];
     }
     function allArticlesForSearch() { return uniqueArticles([...articles, ...archive]); }
@@ -1053,10 +1064,13 @@
       const sorted = [...articles].filter(item => item.title).sort((a,b)=>articleDate(b)-articleDate(a));
       const groups = [];
       sorted.forEach(article => {
-        let best = null, bestScore = 0;
-        for (const group of groups) {
-          for (const candidate of group.items) {
-            const score = eventSimilarity(article, candidate);
+        let best = null, bestScore = 0, comparisons = 0;
+        // Bounded comparison budget keeps grouping responsive on large feeds.
+        for (let gi = 0; gi < groups.length && comparisons < 72; gi++) {
+          const group = groups[gi];
+          for (let ci = group.items.length - 1; ci >= 0 && comparisons < 72; ci--) {
+            comparisons++;
+            const score = eventSimilarity(article, group.items[ci]);
             if (score > bestScore) { bestScore = score; best = group; }
           }
         }
@@ -1155,6 +1169,7 @@
         url.searchParams.sort();
         result = `${url.hostname}${url.pathname}${url.search}`;
       } catch (_) {}
+      if(canonicalURLCache.size>1200)canonicalURLCache.clear();
       canonicalURLCache.set(raw, result);
       return result;
     }
@@ -1746,7 +1761,7 @@
       if(pageId==="homePage")renderHome();if(pageId==="explorePage")renderExplore();if(pageId==="libraryPage")renderLibrary();if(pageId==="settingsPage")renderPersonalizationControls();
       window.scrollTo({top:0,behavior:preferences.reducedMotion?"auto":"smooth"});
     }
-    function updateConnectionState() { const online=navigator.onLine;document.getElementById("connectionState").classList.toggle("offline",!online);document.getElementById("connectionLabel").textContent=online?"En ligne":"Hors ligne"; }
+    function updateConnectionState() { const online=navigator.onLine;document.getElementById("connectionState").classList.toggle("offline",!online);document.getElementById("connectionLabel").textContent=online?"En ligne":"Hors ligne";document.getElementById("connectionState").title=online?"Connexion active":"Mode hors ligne : les données en cache restent disponibles"; }
 
     /* Search result ranking and filters work across live items + archive + personal collections. */
     function renderPersonalizationControls() {
@@ -1803,26 +1818,6 @@
       writeStorage(STORAGE.followedTopics,followedTopics);writeStorage(STORAGE.followedCategories,followedCategories);writeStorage(STORAGE.preferredSources,preferredSources);savePreferences();renderPersonalizationControls();renderHome();showToast("Personnalisation réinitialisée.");
     }
 
-    /* Optional external market widget: loaded only after opening the collapsed section. */
-    function loadTradingViewComponent(file,tag) {
-      if(customElements.get(tag))return Promise.resolve();
-      return new Promise((resolve,reject)=>{
-        const existing=document.querySelector(`script[data-nexus-market="${file}"]`);
-        if(existing){if(customElements.get(tag)){resolve();return;}existing.addEventListener("load",resolve,{once:true});existing.addEventListener("error",()=>reject(new Error("Widget indisponible")),{once:true});return;}
-        const script=document.createElement("script");script.type="module";script.async=true;script.src=`https://widgets.tradingview-widget.com/w/en/${file}`;script.dataset.nexusMarket=file;script.onload=resolve;script.onerror=()=>{script.remove();reject(new Error("Chargement TradingView impossible"));};document.head.appendChild(script);
-      });
-    }
-    async function initMarkets() {
-      if(marketsLoaded||marketsLoading)return;const target=document.getElementById("marketOverview"),status=document.getElementById("marketStatus"),retry=document.getElementById("marketRetry");
-      marketsLoading=true;retry.hidden=true;status.textContent="Connexion au fournisseur de cotations…";
-      try {
-        await loadTradingViewComponent("tv-market-overview.js","tv-market-overview");const widget=document.createElement("tv-market-overview");widget.setAttribute("locale","fr");widget.setAttribute("color-theme","dark");
-        widget.setAttribute("symbol-sectors",JSON.stringify([{sectionName:"INDICES",symbols:["FOREXCOM:SPXUSD","FOREXCOM:NSXUSD","FOREXCOM:DJI","INDEX:CAC40","INDEX:DEU40","INDEX:NKY"]},{sectionName:"DEVISES",symbols:["FX:EURUSD","FX:GBPUSD","FX:USDJPY"]},{sectionName:"MÉTAUX",symbols:["TVC:GOLD","TVC:SILVER"]},{sectionName:"ÉNERGIE",symbols:["TVC:USOIL","TVC:UKOIL"]}]));
-        widget.style.cssText="display:block;width:100%;min-height:390px";target.replaceChildren(widget);marketsLoaded=true;status.textContent="Cotations chargées. Certaines données peuvent être différées selon les marchés et le fournisseur.";
-      }catch(_){status.textContent="Le fournisseur de cotations n'est pas accessible pour le moment.";retry.hidden=false;}finally{marketsLoading=false;}
-    }
-
-    /* UI events. Delegation keeps dynamically rendered content lightweight. */
     document.addEventListener("click",event=>{
       const target=event.target;
       const page=target.closest("[data-page]");if(page){showPage(page.dataset.page);return;}
@@ -1847,8 +1842,6 @@
 
     document.getElementById("openSearch").addEventListener("click",()=>{document.getElementById("globalSearchInput").value="";renderGlobalSearch();openOverlay("searchOverlay");});
     document.getElementById("refreshButton").addEventListener("click",refreshNews);
-    document.getElementById("marketsSection").addEventListener("toggle",event=>{if(event.target.open)initMarkets();});
-    document.getElementById("marketRetry").addEventListener("click",()=>{marketsLoaded=false;initMarkets();});
     document.getElementById("globalSearchInput").addEventListener("input",renderGlobalSearch);
     document.getElementById("globalSearchInput").addEventListener("keydown",event=>{if(event.key==="Enter"){addSearchHistory(event.target.value);const first=document.querySelector("#globalSearchResults [data-read]");if(first)first.click();}});
     document.getElementById("homeSearch").addEventListener("keydown",event=>{if(event.key==="Enter"){addSearchHistory(event.target.value);showPage("explorePage");document.getElementById("exploreSearch").value=event.target.value;renderExplore();}});
