@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#09111d">
   <meta name="description" content="NEXUS — votre journal quotidien d'information, à lire ou à écouter.">
   <link rel="manifest" href="./manifest.json">
-  <title>NEXUS V3 — Journal & Audio</title>
+  <title>NEXUS HYBRID — Journal intelligent</title>
   <style>
     :root {
       color-scheme: dark;
@@ -254,8 +254,7 @@
     .switch input:checked + span:after { transform: translateX(18px); background: #07131d; }
     .settings-actions { display: flex; flex-wrap: wrap; gap: 8px; }
     .about-note { color: var(--muted); font-size: 10px; line-height: 1.6; }
-
-    .bottom-nav {
+.bottom-nav {
       position: fixed;
       right: 0;
       bottom: 0;
@@ -491,196 +490,545 @@
     @media(prefers-reduced-motion:reduce){.daily-journal.is-speaking .audio-art span{animation:none}}
 
 
-    /* NEXUS HYBRID — polish layer */
-    :root{--surface-glass:rgba(13,23,36,.72)}
-    body{background:radial-gradient(ellipse at 82% 0%,rgba(var(--accent-rgb),.095),transparent 36%),radial-gradient(ellipse at 10% 22%,rgba(65,105,155,.055),transparent 30%),var(--bg)}
-    .app-header{box-shadow:0 6px 24px rgba(0,0,0,.13)}
-    .brand-mark{box-shadow:0 0 24px rgba(var(--accent-rgb),.11);position:relative}
-    .brand-mark:after{content:"";position:absolute;inset:-4px;border:1px solid rgba(var(--accent-rgb),.08);border-radius:14px}
-    main{padding-top:clamp(20px,4vw,34px)}
-    .page-intro{position:relative;padding-bottom:4px}
-    .page-intro .eyebrow{display:flex;align-items:center;gap:8px}
-    .page-intro .eyebrow:before{content:"";width:18px;height:1px;background:var(--accent);opacity:.7}
-    .feature-card,.daily-journal{box-shadow:0 16px 42px rgba(0,0,0,.18)}
-    .feature-card{background:linear-gradient(145deg,rgba(var(--accent-rgb),.13),rgba(16,27,42,.96) 58%);border-color:rgba(var(--accent-rgb),.34)}
-    .article-card{transition:transform .16s ease,border-color .16s ease,background .16s ease}
-    .article-card:hover{border-color:rgba(var(--accent-rgb),.28);background:rgba(18,31,47,.95)}
-    .search-box{box-shadow:0 8px 26px rgba(0,0,0,.13)}
-    .category-chip{transition:all .16s ease}
-    .category-chip.active{box-shadow:0 0 14px rgba(var(--accent-rgb),.09)}
-    .nav-button{position:relative;transition:color .16s}
-    .nav-button.active:before{content:"";position:absolute;top:1px;width:22px;height:2px;border-radius:4px;background:var(--accent);box-shadow:0 0 10px rgba(var(--accent-rgb),.35)}
-    .bottom-nav{box-shadow:0 -10px 32px rgba(0,0,0,.17)}
-    .section-heading{margin-top:27px}
-    .settings-group,.article-card,.folder-card{backdrop-filter:blur(8px)}
-    .article-meta{letter-spacing:.015em}
-    .primary-button{box-shadow:0 5px 16px rgba(var(--accent-rgb),.13)}
-    .audio-main-button{box-shadow:0 6px 20px rgba(var(--accent-rgb),.09)}
-    .daily-journal{border-color:rgba(var(--accent-rgb),.32)}
-    .journal-mode.active{box-shadow:0 0 18px rgba(var(--accent-rgb),.08)}
-    @media(hover:none){.article-card:hover{transform:none}}
-    @media(min-width:700px){main{width:min(100% - 40px,820px)}.app-header{padding-right:max(24px,calc((100vw - 820px)/2));padding-left:max(24px,calc((100vw - 820px)/2))}}
+
+    /* NEXUS HYBRID — visual system 2026: editorial command desk */
+    :root {
+      --bg: #070d17;
+      --surface: #0e1928;
+      --surface-2: #132337;
+      --surface-3: #1a2e45;
+      --line: rgba(139, 173, 202, .17);
+      --text: #edf5fc;
+      --muted: #8ea4ba;
+      --soft: #c1d0dd;
+      --radius: 18px;
+      --nav-height: 76px;
+      --accent: #61d5f4;
+      --accent-rgb: 97, 213, 244;
+    }
+    html { background: var(--bg); }
+    body {
+      position: relative;
+      overflow-x: hidden;
+      padding-bottom: calc(92px + env(safe-area-inset-bottom));
+      background:
+        radial-gradient(ellipse at 82% -8%, rgba(35, 105, 145, .22), transparent 38%),
+        radial-gradient(ellipse at -12% 32%, rgba(24, 66, 104, .16), transparent 34%),
+        linear-gradient(180deg, #08111e 0%, #070d17 46%, #080f1b 100%);
+      color: var(--text);
+    }
+    body:before {
+      position: fixed; inset: 0; z-index: 0; pointer-events: none; content: "";
+      opacity: .20;
+      background-image: linear-gradient(rgba(139,173,202,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(139,173,202,.06) 1px, transparent 1px);
+      background-size: 46px 46px;
+      mask-image: linear-gradient(180deg, #000 0%, transparent 76%);
+    }
+    body:after {
+      position: fixed; right: -210px; top: 24vh; z-index: 0; width: 420px; height: 420px;
+      border: 1px solid rgba(var(--accent-rgb), .045); border-radius: 50%; content: ""; pointer-events: none;
+      box-shadow: 0 0 0 44px rgba(var(--accent-rgb), .018), 0 0 0 88px rgba(var(--accent-rgb), .012);
+    }
+    .app-header {
+      min-height: 72px; padding: 0 22px; border-bottom: 1px solid rgba(145, 177, 205, .14);
+      background: rgba(6, 13, 23, .86); backdrop-filter: blur(22px) saturate(145%);
+      -webkit-backdrop-filter: blur(22px) saturate(145%);
+      box-shadow: 0 10px 35px rgba(0,0,0,.13);
+    }
+    .app-header:after { position:absolute; bottom:-1px; left:0; width:100%; height:1px; content:""; background:linear-gradient(90deg, transparent, rgba(var(--accent-rgb),.35), transparent); }
+    .header-inner { width: min(100%, 1160px); min-height:72px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { gap:12px; }
+    .brand-mark {
+      position:relative; width:39px; height:39px; overflow:hidden; border:1px solid rgba(var(--accent-rgb),.48); border-radius:13px;
+      background:linear-gradient(145deg, rgba(var(--accent-rgb),.18), rgba(15,35,52,.7));
+      box-shadow:inset 0 0 18px rgba(var(--accent-rgb),.08), 0 0 25px rgba(var(--accent-rgb),.10);
+    }
+    .brand-mark span { position:relative; z-index:1; font-size:17px; font-weight:900; letter-spacing:-.08em; }
+    .brand-mark i { position:absolute; right:-8px; bottom:-10px; width:25px; height:25px; border:1px solid rgba(var(--accent-rgb),.5); border-radius:50%; }
+    .brand-name { font-size:16px; font-weight:850; letter-spacing:.24em; }
+    .brand-sub { margin-top:4px; color:#8097ad; font-size:8px; font-weight:700; letter-spacing:.15em; }
+    .header-actions { gap:9px; }
+    .connection { gap:8px; padding:7px 10px; border:1px solid rgba(125,161,190,.15); border-radius:999px; background:rgba(15,29,44,.68); color:#a0b4c6; font-size:9px; letter-spacing:.04em; }
+    .connection-dot { width:6px; height:6px; box-shadow:0 0 12px rgba(105,214,173,.7); }
+    .connection.offline .connection-dot { box-shadow:0 0 10px rgba(233,189,112,.55); }
+    .icon-button { width:40px; height:40px; border-color:rgba(139,173,202,.18); border-radius:13px; background:rgba(15,29,44,.78); color:#b9cad8; font-size:20px; }
+    .icon-button:hover { border-color:rgba(var(--accent-rgb),.55); background:rgba(var(--accent-rgb),.08); }
+    .refresh-control span { display:inline-block; transition:transform .35s ease; }
+    .refresh-control:active span { transform:rotate(150deg); }
+    .refresh-control:disabled span { animation:nexus-spin .75s linear infinite; }
+    @keyframes nexus-spin { to { transform:rotate(360deg); } }
+    main { position:relative; z-index:1; width:min(100% - 42px, 1120px); padding-top:34px; }
+    .page { animation: nexus-enter .28s cubic-bezier(.2,.7,.2,1) both; }
+    @keyframes nexus-enter { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:none; } }
+    .eyebrow { display:flex; align-items:center; gap:8px; color:var(--accent); font-size:9px; font-weight:850; letter-spacing:.18em; }
+    .eyebrow-pulse { width:6px; height:6px; border-radius:50%; background:var(--accent); box-shadow:0 0 13px rgba(var(--accent-rgb),.85); }
+    h1 { margin:9px 0 11px; font-size:clamp(34px,5.1vw,54px); font-weight:760; letter-spacing:-.065em; line-height:1.04; }
+    h1 span { color:var(--accent); text-shadow:0 0 35px rgba(var(--accent-rgb),.18); }
+    h2 { font-size:17px; font-weight:740; letter-spacing:-.035em; }
+    h3 { font-weight:720; letter-spacing:-.025em; }
+    .page-intro { margin-bottom:22px; }
+    .page-intro p { max-width:540px; color:#91a7bb; font-size:13px; line-height:1.7; }
+    .home-command-head { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(230px,.7fr); align-items:center; gap:28px; margin-bottom:22px; }
+    .home-page-intro { margin:0; padding:5px 0 2px; }
+    .home-page-intro h1 { max-width:720px; }
+    .home-page-intro p { max-width:590px; margin:0; }
+    .home-signal-panel {
+      position:relative; display:flex; min-height:174px; flex-direction:column; align-items:flex-start; justify-content:flex-end; overflow:hidden;
+      padding:18px 20px; border:1px solid rgba(var(--accent-rgb),.22); border-radius:19px;
+      background:linear-gradient(140deg, rgba(17,43,62,.94), rgba(10,21,34,.91) 68%), #0d1b2b;
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.035), 0 16px 42px rgba(0,0,0,.16);
+    }
+    .home-signal-panel:before { position:absolute; inset:0; content:""; background:linear-gradient(115deg, transparent 25%, rgba(var(--accent-rgb),.045), transparent 70%); pointer-events:none; }
+    .signal-orbit { position:absolute; right:24px; top:-40px; width:172px; height:172px; border:1px solid rgba(var(--accent-rgb),.20); border-radius:50%; }
+    .signal-orbit:before,.signal-orbit:after { position:absolute; inset:15px; border:1px dashed rgba(var(--accent-rgb),.18); border-radius:50%; content:""; }
+    .signal-orbit:after { inset:39px; border-style:solid; opacity:.65; }
+    .signal-orbit-two { right:66px; top:2px; width:90px; height:90px; border-color:rgba(var(--accent-rgb),.16); }
+    .signal-core { position:absolute; top:29px; right:82px; display:flex; width:58px; height:58px; align-items:center; justify-content:center; gap:2px; border:1px solid rgba(var(--accent-rgb),.35); border-radius:18px; background:rgba(5,16,27,.68); color:var(--accent); box-shadow:0 0 28px rgba(var(--accent-rgb),.12); }
+    .signal-core span { font-size:21px; font-weight:900; letter-spacing:-.1em; margin-right:2px; }
+    .signal-core i { width:2px; height:8px; border-radius:2px; background:var(--accent); opacity:.8; }
+    .signal-core i:nth-of-type(2) { height:16px; }.signal-core i:nth-of-type(3) { height:11px; }
+    .signal-caption { position:relative; z-index:1; display:flex; align-items:center; gap:7px; margin-bottom:7px; color:var(--accent); font-size:8px; font-weight:850; letter-spacing:.14em; }
+    .signal-live-dot { width:6px; height:6px; border-radius:50%; background:#6ddbb2; box-shadow:0 0 11px rgba(109,219,178,.65); }
+    .home-signal-panel strong { position:relative; z-index:1; font-size:14px; letter-spacing:-.02em; }
+    .home-signal-panel small { position:relative; z-index:1; margin-top:3px; color:var(--muted); font-size:9px; letter-spacing:.05em; }
+    .home-search-zone { margin-bottom:16px; }
+    .search-box { min-height:55px; padding:0 17px; border:1px solid rgba(139,173,202,.2); border-radius:15px; background:linear-gradient(110deg,rgba(16,31,48,.96),rgba(12,24,38,.96)); box-shadow:0 8px 26px rgba(0,0,0,.12), inset 0 1px 0 rgba(255,255,255,.025); }
+    .search-box:focus-within { border-color:rgba(var(--accent-rgb),.7); box-shadow:0 0 0 3px rgba(var(--accent-rgb),.075),0 10px 28px rgba(0,0,0,.15); }
+    .search-box .search-symbol { font-size:22px; }
+    .search-box input { font-size:13px; }
+    .quick-categories,.category-list { gap:7px; padding:11px 1px 4px; }
+    .category-chip { padding:7px 12px; border-color:rgba(139,173,202,.16); border-radius:8px; background:rgba(14,26,41,.65); color:#9bb0c2; font-size:10px; font-weight:650; transition:all .16s ease; }
+    .category-chip.active,.category-chip:hover { border-color:rgba(var(--accent-rgb),.5); background:rgba(var(--accent-rgb),.095); color:var(--accent); }
+    .briefing-stats { grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:17px 0 23px; }
+    .briefing-stat { position:relative; display:flex; align-items:center; gap:12px; overflow:hidden; min-height:76px; padding:13px 15px; border:1px solid rgba(139,173,202,.15); border-radius:14px; background:linear-gradient(135deg,rgba(16,31,47,.88),rgba(11,21,34,.88)); }
+    .briefing-stat:before { position:absolute; right:-28px; top:-30px; width:76px; height:76px; border:1px solid rgba(var(--accent-rgb),.09); border-radius:50%; content:""; }
+    .stat-icon { display:grid; flex:0 0 34px; width:34px; height:34px; place-items:center; border:1px solid rgba(var(--accent-rgb),.22); border-radius:11px; background:rgba(var(--accent-rgb),.07); color:var(--accent); font-size:18px; }
+    .briefing-stat div { min-width:0; }
+    .briefing-stat strong { color:#eff8ff; font-size:21px; font-weight:800; letter-spacing:-.04em; }
+    .briefing-stat span:not(.stat-icon) { margin-top:2px; color:#899fb4; font-size:9px; letter-spacing:.04em; }
+    .stat-accent { position:absolute; bottom:0; left:14px; width:28px; height:2px; border-radius:2px; background:var(--accent); opacity:.7; }
+    .home-workspace-grid { display:grid; grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr); align-items:start; gap:19px; }
+    .home-primary-column,.home-secondary-column { min-width:0; }
+    .home-primary-column { display:grid; gap:19px; }
+    .home-secondary-column { display:grid; gap:17px; }
+    .daily-journal {
+      position:relative; overflow:hidden; margin:0; padding:21px; border:1px solid rgba(var(--accent-rgb),.26); border-radius:21px;
+      background:linear-gradient(145deg,rgba(17,40,59,.98),rgba(10,22,36,.985) 52%,rgba(9,19,31,.99));
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.04),0 18px 48px rgba(0,0,0,.20);
+    }
+    .daily-journal:before { position:absolute; inset:0; content:""; pointer-events:none; opacity:.75; background:linear-gradient(115deg,rgba(var(--accent-rgb),.07),transparent 30%,transparent 75%,rgba(var(--accent-rgb),.035)); }
+    .daily-journal:after { top:-125px; right:-94px; width:270px; height:270px; background:radial-gradient(circle,rgba(var(--accent-rgb),.13),transparent 67%); }
+    .journal-topline,.journal-heading,.journal-mode-row,.audio-console,.journal-transcript-head,.journal-editorial-note { position:relative; z-index:1; }
+    .journal-kicker { font-size:9px; letter-spacing:.18em; }
+    .journal-date { padding:5px 8px; border:1px solid rgba(139,173,202,.14); border-radius:7px; background:rgba(5,14,24,.34); font-size:8px; letter-spacing:.12em; }
+    .journal-heading { margin:20px 0 17px; }
+    .journal-heading h2 { max-width:440px; font-size:clamp(22px,3vw,30px); letter-spacing:-.055em; line-height:1.12; }
+    .journal-heading p { max-width:390px; margin-top:8px; color:#9db1c4; font-size:11px; line-height:1.65; }
+    .journal-mark { flex-basis:60px; width:60px; height:60px; border-radius:18px; background:rgba(var(--accent-rgb),.075); box-shadow:0 0 28px rgba(var(--accent-rgb),.08); }
+    .journal-mark span { font-size:22px; }
+    .journal-mode-row { gap:8px; margin-bottom:11px; }
+    .journal-mode { min-height:56px; padding:10px 13px; border-color:rgba(139,173,202,.15); border-radius:12px; background:rgba(5,14,24,.38); }
+    .journal-mode strong { font-size:11px; }
+    .journal-mode small { font-size:9px; }
+    .journal-mode.active { border-color:rgba(var(--accent-rgb),.52); background:linear-gradient(120deg,rgba(var(--accent-rgb),.13),rgba(var(--accent-rgb),.035)); box-shadow:inset 0 0 0 1px rgba(var(--accent-rgb),.06); }
+    .audio-console { padding:15px; border-color:rgba(139,173,202,.14); border-radius:16px; background:linear-gradient(145deg,rgba(5,14,24,.78),rgba(7,17,29,.9)); box-shadow:inset 0 1px 0 rgba(255,255,255,.03); }
+    .audio-art { flex-basis:48px; width:48px; height:48px; border-radius:14px; background:rgba(var(--accent-rgb),.09); }
+    .audio-art span { width:3px; }
+    .audio-console-copy>strong { font-size:13px; }
+    .audio-state-line>span:first-child { font-size:8px; letter-spacing:.16em; }
+    .audio-duration { font-size:10px; }
+    .audio-progress-wrap { margin:16px 1px 11px; }
+    .audio-progress { height:5px; }
+    .audio-progress-labels { font-size:9px; }
+    .audio-controls { gap:9px; }
+    .audio-main-button { min-height:43px; border-radius:12px; background:linear-gradient(100deg,rgba(var(--accent-rgb),.18),rgba(var(--accent-rgb),.10)); color:#effaff; font-size:11px; box-shadow:inset 0 0 0 1px rgba(var(--accent-rgb),.05); }
+    .audio-main-button:hover { background:rgba(var(--accent-rgb),.22); }
+    .audio-play-glyph { display:grid; width:22px; height:22px; place-items:center; border-radius:50%; background:var(--accent); color:#07131d; font-size:9px; }
+    .audio-secondary-button { width:43px; height:43px; border-radius:12px; font-size:15px; }
+    .audio-options { margin-top:13px; }
+    .audio-options select { min-height:35px; border-color:rgba(139,173,202,.15); background:#102136; }
+    .audio-support-note { font-size:9px; }
+    .journal-transcript-head { align-items:center; margin-top:15px; }
+    .journal-copy-button { border-color:rgba(139,173,202,.17); background:rgba(7,16,27,.35); }
+    .journal-story { border-color:rgba(139,173,202,.13); background:rgba(5,14,24,.36); }
+    .journal-editorial-note { margin-top:13px; color:#8299ae; font-size:8px; }
+    .home-side-module { min-width:0; padding:16px; border:1px solid rgba(139,173,202,.14); border-radius:17px; background:linear-gradient(145deg,rgba(15,29,45,.88),rgba(10,19,31,.9)); box-shadow:0 10px 28px rgba(0,0,0,.12); }
+    .section-heading { align-items:center; margin:0 0 13px; }
+    .home-section-heading h2 { margin-top:3px; font-size:16px; }
+    .home-section-heading .eyebrow { font-size:8px; }
+    .home-section-heading .result-count { max-width:135px; text-align:right; font-size:9px; line-height:1.45; }
+    .feature-card { min-height:235px; padding:18px; border-color:rgba(var(--accent-rgb),.28); border-radius:16px; background:linear-gradient(145deg,rgba(var(--accent-rgb),.11),rgba(10,23,37,.96) 58%,rgba(10,20,32,.98)); box-shadow:inset 0 1px 0 rgba(255,255,255,.04); }
+    .feature-card:after { top:-52px; right:-52px; width:150px; height:150px; border-color:rgba(var(--accent-rgb),.16); box-shadow:0 0 0 22px rgba(var(--accent-rgb),.025),0 0 0 44px rgba(var(--accent-rgb),.018); }
+    .feature-top { margin-bottom:16px; }
+    .feature-date { font-size:9px; text-align:right; }
+    .feature-card h2 { position:relative; z-index:1; margin-bottom:11px; font-size:clamp(19px,2.4vw,25px); letter-spacing:-.045em; }
+    .feature-card p { color:#b7c8d6; font-size:11px; line-height:1.68; }
+    .feature-bottom { align-items:flex-end; flex-wrap:wrap; }
+    .feature-source { max-width:100%; color:#91a8bc; font-size:9px; }
+    .primary-button { min-height:38px; border-color:var(--accent); border-radius:10px; background:var(--accent); box-shadow:0 5px 18px rgba(var(--accent-rgb),.15); font-size:10px; }
+    .secondary-button { min-height:38px; border-color:rgba(139,173,202,.18); border-radius:10px; background:rgba(20,37,56,.85); font-size:10px; }
+    .quiet-button { font-size:10px; }
+    .compact-stories { border-top-color:rgba(139,173,202,.13); }
+    .compact-story { padding:13px 3px; border-bottom-color:rgba(139,173,202,.13); }
+    .compact-story strong { font-size:12px; line-height:1.5; }
+    .story-source-line { gap:7px; font-size:9px; }
+    .story-count { padding:3px 6px; border:1px solid rgba(var(--accent-rgb),.2); border-radius:5px; background:rgba(var(--accent-rgb),.07); }
+    .home-latest-panel { padding:16px; border:1px solid rgba(139,173,202,.13); border-radius:17px; background:rgba(12,23,37,.6); }
+    .home-latest-panel .article-list { gap:8px; }
+    .home-latest-panel .article-card { padding:13px; }
+    .home-sync-note { padding:0 4px; color:#8399ad; font-size:9px; line-height:1.6; }
+    .article-list { gap:10px; }
+    .article-card { position:relative; min-width:0; padding:16px; border:1px solid rgba(139,173,202,.15); border-radius:15px; background:linear-gradient(145deg,rgba(16,31,48,.93),rgba(11,21,34,.96)); box-shadow:0 8px 22px rgba(0,0,0,.11); transition:transform .18s ease,border-color .18s ease,background .18s ease; }
+    .article-card:hover { transform:translateY(-2px); border-color:rgba(var(--accent-rgb),.34); background:linear-gradient(145deg,rgba(19,39,58,.97),rgba(11,21,34,.98)); }
+    .article-meta { gap:7px; margin-bottom:9px; color:#8299ae; font-size:9px; }
+    .article-meta .category-label { padding:4px 7px; border:1px solid rgba(var(--accent-rgb),.2); border-radius:5px; background:rgba(var(--accent-rgb),.065); font-size:8px; letter-spacing:.1em; }
+    .article-score { margin-left:auto; padding:4px 7px; border-color:rgba(var(--accent-rgb),.16); background:rgba(var(--accent-rgb),.045); font-size:8px; }
+    .article-card h3 { margin-bottom:8px; font-size:14px; line-height:1.48; letter-spacing:-.028em; }
+    .article-card .summary { color:#9fb1c1; font-size:10px; line-height:1.65; -webkit-line-clamp:3; }
+    .article-reason { margin-top:9px; color:#8298ac; font-size:9px; line-height:1.5; }
+    .source-hint { padding:7px 8px; border-left:2px solid rgba(var(--accent-rgb),.42); border-radius:0 7px 7px 0; background:rgba(var(--accent-rgb),.045); color:#9aafc1; font-size:9px; }
+    .article-footer { margin-top:12px; padding-top:10px; border-top-color:rgba(139,173,202,.12); }
+    .article-source { color:#879eb2; font-size:9px; }
+    .article-actions { gap:3px; }
+    .article-actions .quiet-button { min-height:30px; padding:5px 8px; border:1px solid rgba(139,173,202,.12); border-radius:8px; background:rgba(9,19,31,.35); }
+    .article-actions .quiet-button:hover { border-color:rgba(var(--accent-rgb),.35); background:rgba(var(--accent-rgb),.07); }
+    .saved-button { border-color:rgba(233,189,112,.26)!important; background:rgba(233,189,112,.08)!important; }
+    .empty-state { padding:24px 16px; border-color:rgba(139,173,202,.2); border-radius:13px; background:rgba(10,21,34,.45); }
+    .personalized-list { gap:8px; }
+    .personalized-list .article-card { padding:13px; }
+    .personalized-note { font-size:10px; }
+    .explore-intro { margin-bottom:20px; }
+    .explore-intro h1 { font-size:clamp(33px,4.7vw,48px); }
+    .explore-control-panel { padding:17px; border:1px solid rgba(139,173,202,.15); border-radius:18px; background:linear-gradient(145deg,rgba(14,28,44,.88),rgba(9,19,32,.9)); box-shadow:0 12px 32px rgba(0,0,0,.12); }
+    .explore-control-panel .search-box { min-height:50px; }
+    .explore-filter-heading { display:flex; align-items:center; justify-content:space-between; margin:18px 0 2px; }
+    .explore-filter-heading h2,.explore-results-head h2 { margin:3px 0 0; font-size:16px; }
+    .explore-filter-heading .eyebrow,.explore-results-head .eyebrow { font-size:8px; }
+    .filter-mark { color:#58748e; font-size:9px; font-weight:800; letter-spacing:.16em; }
+    .category-list { padding:11px 0 7px; }
+    .toolbar { margin:10px 0; }
+    .result-count { color:#91a7bb; font-size:10px; }
+    .sort-select,.field-input,.field-select,.search-filters select,.setting-select { min-height:38px; border-color:rgba(139,173,202,.16); border-radius:9px; background:#102136; color:#c8d7e3; font-size:10px; }
+    .search-filters { gap:8px; margin:10px 0 7px; }
+    .filter-hint { margin:7px 0 0; color:#8399ae; font-size:9px; }
+    .explore-results-head { display:flex; align-items:center; justify-content:space-between; margin:24px 2px 12px; }
+    .results-orbit { color:rgba(var(--accent-rgb),.62); font-size:22px; }
+    #exploreArticles { grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; }
+    .load-more-wrap { display:flex; justify-content:center; margin-top:17px; }
+    #loadMoreButton { min-width:220px; }
+    .library-tabs { gap:5px; padding:5px; border-color:rgba(139,173,202,.15); border-radius:13px; background:rgba(10,21,34,.86); }
+    .library-tab { min-height:36px; border-radius:9px; font-size:10px; }
+    .library-tab.active { background:rgba(var(--accent-rgb),.12); color:var(--accent); box-shadow:inset 0 0 0 1px rgba(var(--accent-rgb),.11); }
+    .folder-card { padding:15px; border-color:rgba(139,173,202,.15); border-radius:15px; background:linear-gradient(145deg,rgba(16,31,48,.9),rgba(11,21,34,.94)); }
+    .settings-group { padding:17px; border-color:rgba(139,173,202,.15); border-radius:16px; background:linear-gradient(145deg,rgba(15,29,45,.88),rgba(10,20,32,.9)); }
+    .settings-group h2 { font-size:15px; }
+    .settings-group>p { color:#8fa5b9; font-size:10px; line-height:1.6; }
+    .setting-row { border-top-color:rgba(139,173,202,.12); }
+    .setting-copy strong { font-size:11px; }
+    .setting-copy small { color:#8399ad; font-size:9px; }
+    .option-check { border-color:rgba(139,173,202,.14); border-radius:9px; background:rgba(7,17,29,.35); }
+    .settings-advanced { border-color:rgba(139,173,202,.15); border-radius:14px; background:rgba(12,24,38,.58); }
+    .settings-advanced>summary { color:#bfceda; }
+    .overlay { background:rgba(2,7,13,.83); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); }
+    .dialog { border-color:rgba(var(--accent-rgb),.22); border-radius:20px; background:linear-gradient(145deg,#132439,#0b1726 76%); box-shadow:0 30px 90px rgba(0,0,0,.55); }
+    .dialog-title { font-size:9px; letter-spacing:.17em; }
+    .dialog h2 { letter-spacing:-.04em; }
+    .dialog-copy { color:#c0cfdd; font-size:13px; line-height:1.82; }
+    .dialog-note { border-left-color:var(--accent); border-radius:0 8px 8px 0; background:rgba(var(--accent-rgb),.065); }
+    .search-result { border-color:rgba(139,173,202,.15); border-radius:12px; background:rgba(7,17,29,.56); }
+    .toast { bottom:calc(88px + env(safe-area-inset-bottom)); border-color:rgba(var(--accent-rgb),.35); border-radius:12px; background:#12283b; box-shadow:0 12px 35px rgba(0,0,0,.3); }
+    .bottom-nav {
+      position:fixed; right:0; bottom:calc(10px + env(safe-area-inset-bottom)); left:0; z-index:50;
+      display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); width:min(560px,calc(100% - 28px)); min-height:65px;
+      margin:0 auto; padding:6px; border:1px solid rgba(145,177,205,.2); border-radius:19px;
+      background:rgba(8,18,30,.88); box-shadow:0 15px 48px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.045);
+      backdrop-filter:blur(24px) saturate(150%); -webkit-backdrop-filter:blur(24px) saturate(150%);
+    }
+    .bottom-nav:before { position:absolute; top:-1px; left:16%; width:68%; height:1px; content:""; background:linear-gradient(90deg,transparent,rgba(var(--accent-rgb),.42),transparent); }
+    .nav-button { position:relative; gap:3px; min-height:51px; border-radius:13px; color:#8297aa; font-size:9px; font-weight:650; transition:background .16s,color .16s; }
+    .nav-icon { display:grid; width:27px; height:24px; place-items:center; border-radius:8px; font-size:19px; line-height:1; }
+    .nav-button.active { background:rgba(var(--accent-rgb),.095); color:var(--accent); }
+    .nav-button.active:before { position:absolute; top:0; left:calc(50% - 9px); width:18px; height:2px; border-radius:0 0 3px 3px; content:""; background:var(--accent); box-shadow:0 0 12px rgba(var(--accent-rgb),.6); }
+    .nav-button.active .nav-icon { background:rgba(var(--accent-rgb),.10); text-shadow:0 0 14px rgba(var(--accent-rgb),.35); }
+    .loading-line { position:relative; z-index:45; }
+    body.compact .article-card { padding:12px; }
+    body.spacious .article-card { padding:19px; }
+    body.hide-summaries .article-card .summary { display:none; }
+    @media (min-width: 760px) {
+      #settingsPage.active { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 16px; }
+      #settingsPage>.page-intro,#settingsPage>.settings-advanced,#settingsPage>.settings-group:last-of-type,#settingsPage>.about-note { grid-column:1/-1; }
+      #settingsPage>.settings-group { align-self:start; }
+    }
+    @media (max-width: 820px) {
+      main { width:min(100% - 32px, 720px); }
+      .home-command-head { grid-template-columns:minmax(0,1fr) minmax(190px,.62fr); gap:16px; }
+      .home-workspace-grid { grid-template-columns:minmax(0,1fr); }
+      .home-secondary-column { grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; }
+      .home-feature-module { grid-row:span 2; }
+      .home-personal-module,.home-sync-note { grid-column:1/-1; }
+    }
+    @media (max-width: 620px) {
+      body { padding-bottom:calc(91px + env(safe-area-inset-bottom)); }
+      .app-header { padding:0 14px; }
+      .header-inner { min-height:65px; }
+      .brand-mark { width:35px; height:35px; border-radius:11px; }
+      .brand-name { font-size:15px; }
+      .brand-sub { font-size:7px; letter-spacing:.11em; }
+      .connection { padding:6px 8px; font-size:8px; }
+      .icon-button { width:36px; height:36px; border-radius:11px; }
+      main { width:calc(100% - 26px); padding-top:25px; }
+      .home-command-head { grid-template-columns:1fr; gap:15px; margin-bottom:17px; }
+      .home-page-intro h1 { font-size:clamp(34px,9vw,45px); }
+      .home-page-intro p { max-width:450px; font-size:11px; }
+      .home-signal-panel { min-height:104px; padding:14px 16px; }
+      .signal-orbit { right:10px; top:-85px; width:180px; height:180px; }
+      .signal-orbit-two { right:54px; top:-48px; }
+      .signal-core { top:15px; right:70px; width:48px; height:48px; border-radius:14px; }
+      .signal-core span { font-size:17px; }
+      .home-signal-panel strong { font-size:12px; }
+      .home-signal-panel small { font-size:8px; }
+      .search-box { min-height:50px; padding:0 13px; }
+      .quick-categories { margin:0 -1px; }
+      .briefing-stats { gap:6px; margin:14px 0 17px; }
+      .briefing-stat { min-height:68px; gap:7px; padding:9px 8px; border-radius:11px; }
+      .stat-icon { flex-basis:27px; width:27px; height:27px; border-radius:9px; font-size:14px; }
+      .briefing-stat strong { font-size:17px; }
+      .briefing-stat span:not(.stat-icon) { font-size:8px; line-height:1.3; }
+      .home-workspace-grid { gap:14px; }
+      .home-primary-column { display:contents; }
+      .home-primary-column,.home-secondary-column { gap:14px; }
+      .daily-journal { order:0; }
+      .home-secondary-column { order:1; }
+      .home-latest-panel { order:2; }
+      .daily-journal { padding:15px; border-radius:18px; }
+      .journal-heading { margin:16px 0 14px; }
+      .journal-heading h2 { font-size:22px; }
+      .journal-heading p { max-width:260px; font-size:10px; }
+      .journal-mark { flex-basis:47px; width:47px; height:47px; border-radius:14px; }
+      .journal-mark span { font-size:18px; }
+      .audio-console { padding:11px; }
+      .audio-controls { gap:6px; }
+      .audio-main-button { padding:7px 10px; }
+      .audio-secondary-button { width:39px; height:39px; }
+      .home-secondary-column { grid-template-columns:1fr; }
+      .home-feature-module { grid-row:auto; }
+      .home-personal-module,.home-sync-note { grid-column:auto; }
+      .home-side-module,.home-latest-panel { padding:13px; border-radius:15px; }
+      .feature-card { min-height:0; padding:15px; }
+      .feature-card h2 { font-size:20px; }
+      .article-card { padding:13px; }
+      .article-card h3 { font-size:13px; }
+      #exploreArticles { grid-template-columns:1fr; }
+      .explore-control-panel { padding:13px; }
+      .explore-filter-heading { margin-top:15px; }
+      .bottom-nav { width:calc(100% - 20px); min-height:62px; bottom:calc(7px + env(safe-area-inset-bottom)); border-radius:17px; }
+      .nav-button { min-height:49px; }
+      .nav-icon { font-size:18px; }
+      .toast { bottom:calc(78px + env(safe-area-inset-bottom)); }
+      #settingsPage.active { display:block; }
+    }
+    @media (max-width: 370px) {
+      .brand-sub { max-width:145px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+      .connection { display:none; }
+      .briefing-stat { flex-direction:column; align-items:flex-start; gap:4px; }
+      .briefing-stat strong { font-size:16px; }
+      .briefing-stat span:not(.stat-icon) { font-size:7px; }
+      .journal-date { font-size:7px; }
+      .audio-state-line>span:first-child { font-size:7px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      body:before,body:after { display:none; }
+      .article-card:hover { transform:none; }
+      .page { animation:none; }
+      .refresh-control:disabled span { animation:none; }
+    }
 
   </style>
 </head>
 <body>
   <header class="app-header">
-    <div class="brand" aria-label="NEXUS, accueil">
-      <div class="brand-mark">N</div>
-      <div>
-        <div class="brand-name">NEXUS</div>
-        <div class="brand-sub">L'information, clairement</div>
+    <div class="header-inner">
+      <div class="brand" aria-label="NEXUS, accueil">
+        <div class="brand-mark" aria-hidden="true"><span>N</span><i></i></div>
+        <div class="brand-lockup">
+          <div class="brand-name">NEXUS</div>
+          <div class="brand-sub">Intelligence · Journal quotidien</div>
+        </div>
       </div>
-    </div>
-    <div class="header-actions">
-      <div class="connection" id="connectionState"><span class="connection-dot"></span><span id="connectionLabel">En ligne</span></div>
-      <button class="icon-button" id="openSearch" type="button" aria-label="Rechercher">⌕</button>
-      <button class="icon-button" id="refreshButton" type="button" aria-label="Actualiser les actualités">↻</button>
+      <div class="header-actions">
+        <div class="connection" id="connectionState"><span class="connection-dot"></span><span id="connectionLabel">En ligne</span></div>
+        <button class="icon-button" id="openSearch" type="button" aria-label="Recherche universelle" title="Recherche universelle"><span aria-hidden="true">⌕</span></button>
+        <button class="icon-button refresh-control" id="refreshButton" type="button" aria-label="Actualiser les actualités" title="Actualiser le flux"><span aria-hidden="true">↻</span></button>
+      </div>
     </div>
   </header>
   <div class="loading-line" id="loadingLine" hidden></div>
 
   <main>
     <section class="page active" id="homePage" aria-labelledby="homeTitle">
-      <div class="page-intro">
-        <div class="eyebrow" id="todayDate">Votre briefing</div>
-        <h1 id="homeTitle">L'essentiel, sans le bruit.</h1>
-        <p id="homeDescription">Les informations importantes, réunies au même endroit.</p>
+      <div class="home-command-head">
+        <div class="page-intro home-page-intro">
+          <div class="eyebrow"><span class="eyebrow-pulse" aria-hidden="true"></span><span id="todayDate">Votre briefing</span></div>
+          <h1 id="homeTitle">Comprendre le monde.<br><span>Garder le fil.</span></h1>
+          <p id="homeDescription">Les informations importantes, hiérarchisées pour aller à l'essentiel.</p>
+        </div>
+        <div class="home-signal-panel" aria-label="Système NEXUS opérationnel">
+          <div class="signal-orbit signal-orbit-one"></div>
+          <div class="signal-orbit signal-orbit-two"></div>
+          <div class="signal-core"><span>N</span><i></i><i></i><i></i></div>
+          <div class="signal-caption"><span class="signal-live-dot"></span> NEXUS / VEILLE ACTIVE</div>
+          <strong>Votre centre d'information</strong>
+          <small>Lecture · Analyse · Suivi</small>
+        </div>
       </div>
 
-      <label class="search-box" for="homeSearch">
-        <span class="search-symbol" aria-hidden="true">⌕</span>
-        <input id="homeSearch" type="search" placeholder="Rechercher un sujet, un média, un événement…" autocomplete="off">
-        <span class="search-shortcut">Entrée ↵</span>
-      </label>
-      <div class="quick-categories" id="quickCategories" aria-label="Accès rapide aux rubriques"></div>
+      <div class="home-search-zone">
+        <label class="search-box" for="homeSearch">
+          <span class="search-symbol" aria-hidden="true">⌕</span>
+          <input id="homeSearch" type="search" placeholder="Rechercher un sujet, un média, un événement…" autocomplete="off">
+          <span class="search-shortcut">Entrée ↵</span>
+        </label>
+        <div class="quick-categories" id="quickCategories" aria-label="Accès rapide aux rubriques"></div>
+      </div>
+
       <div class="briefing-stats" id="briefingStats" aria-label="Synthèse du flux">
-        <div class="briefing-stat"><strong id="metricArticles">—</strong><span>articles disponibles</span></div>
-        <div class="briefing-stat"><strong id="metricSources">—</strong><span>médias distincts</span></div>
-        <div class="briefing-stat"><strong id="metricEvents">—</strong><span>sujets multi-médias</span></div>
+        <div class="briefing-stat"><span class="stat-icon" aria-hidden="true">◫</span><div><strong id="metricArticles">—</strong><span>articles disponibles</span></div><i class="stat-accent"></i></div>
+        <div class="briefing-stat"><span class="stat-icon" aria-hidden="true">◎</span><div><strong id="metricSources">—</strong><span>médias distincts</span></div><i class="stat-accent"></i></div>
+        <div class="briefing-stat"><span class="stat-icon" aria-hidden="true">⌁</span><div><strong id="metricEvents">—</strong><span>sujets multi-médias</span></div><i class="stat-accent"></i></div>
       </div>
 
-      <section class="daily-journal" id="dailyJournal" aria-labelledby="dailyJournalTitle">
-        <div class="journal-topline">
-          <span class="journal-kicker"><span class="live-dot"></span> LE JOURNAL NEXUS</span>
-          <span class="journal-date" id="journalEditionDate">ÉDITION DU JOUR</span>
-        </div>
-        <div class="journal-heading">
-          <div>
-            <h2 id="dailyJournalTitle">L'actualité, racontée clairement.</h2>
-            <p id="journalLead">Une sélection de sujets à comprendre, à lire ou à écouter.</p>
-          </div>
-          <div class="journal-mark" aria-hidden="true"><span> N </span><i></i><i></i><i></i></div>
-        </div>
-
-        <div class="journal-mode-row" role="group" aria-label="Format de l'édition">
-          <button class="journal-mode active" type="button" data-audio-mode="flash" aria-pressed="true"><strong>Flash</strong><small>Les 3 essentiels</small></button>
-          <button class="journal-mode" type="button" data-audio-mode="complete" aria-pressed="false"><strong>Édition complète</strong><small>Le tour d'horizon</small></button>
-        </div>
-
-        <div class="audio-console" aria-label="Lecteur audio du journal">
-          <div class="audio-console-top">
-            <div class="audio-art" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-            <div class="audio-console-copy">
-              <div class="audio-state-line"><span id="audioStateText" aria-live="polite">PRÊT À ÉCOUTER</span><span class="audio-duration" id="audioDuration">—</span></div>
-              <strong id="audioEpisodeName">Votre édition NEXUS</strong>
-              <small id="audioEpisodeMeta">Préparation de votre sélection…</small>
+      <div class="home-workspace-grid">
+        <div class="home-primary-column">
+          <section class="daily-journal" id="dailyJournal" aria-labelledby="dailyJournalTitle">
+            <div class="journal-topline">
+              <span class="journal-kicker"><span class="live-dot"></span> LE JOURNAL NEXUS</span>
+              <span class="journal-date" id="journalEditionDate">ÉDITION DU JOUR</span>
             </div>
-          </div>
-          <div class="audio-progress-wrap">
-            <input id="audioProgress" class="audio-progress" type="range" min="0" max="0" value="0" step="1" aria-label="Position dans le journal" disabled>
-            <div class="audio-progress-labels"><span id="audioPosition">0 / 0</span><span id="audioStoryPosition">Aucun passage</span></div>
-          </div>
-          <div class="audio-controls">
-            <button class="audio-main-button" id="audioPlayButton" type="button" disabled><span class="audio-play-glyph" aria-hidden="true">▶</span><span>Écouter</span></button>
-            <button class="audio-secondary-button" id="audioNextButton" type="button" aria-label="Passer au passage suivant" title="Passage suivant" disabled>↠</button>
-            <button class="audio-secondary-button" id="audioStopButton" type="button" aria-label="Arrêter la lecture" title="Arrêter" disabled>■</button>
-          </div>
-          <div class="audio-options">
-            <label>Voix
-              <select id="audioVoiceSelect" aria-label="Voix de lecture"><option value="">Voix française par défaut</option></select>
-            </label>
-            <label>Rythme
-              <select id="audioSpeedSelect" aria-label="Vitesse de lecture">
-                <option value="0.85">Lent · 0,85×</option>
-                <option value="1" selected>Naturel · 1×</option>
-                <option value="1.15">Dynamique · 1,15×</option>
-                <option value="1.3">Rapide · 1,3×</option>
-              </select>
-            </label>
-          </div>
-          <p class="audio-support-note" id="audioSupportNote">La lecture utilise la voix installée sur votre appareil. Le comportement en arrière-plan dépend du navigateur et du moteur vocal.</p>
+            <div class="journal-heading">
+              <div>
+                <h2 id="dailyJournalTitle">L'actualité, racontée clairement.</h2>
+                <p id="journalLead">Une sélection de sujets à comprendre, à lire ou à écouter.</p>
+              </div>
+              <div class="journal-mark" aria-hidden="true"><span>N</span><i></i><i></i><i></i></div>
+            </div>
+            <div class="journal-mode-row" role="group" aria-label="Format de l'édition">
+              <button class="journal-mode active" type="button" data-audio-mode="flash" aria-pressed="true"><strong>Flash</strong><small>Les 3 essentiels</small></button>
+              <button class="journal-mode" type="button" data-audio-mode="complete" aria-pressed="false"><strong>Édition complète</strong><small>Le tour d'horizon</small></button>
+            </div>
+            <div class="audio-console" aria-label="Lecteur audio du journal">
+              <div class="audio-console-top">
+                <div class="audio-art" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+                <div class="audio-console-copy">
+                  <div class="audio-state-line"><span id="audioStateText" aria-live="polite">PRÊT À ÉCOUTER</span><span class="audio-duration" id="audioDuration">—</span></div>
+                  <strong id="audioEpisodeName">Votre édition NEXUS</strong>
+                  <small id="audioEpisodeMeta">Préparation de votre sélection…</small>
+                </div>
+              </div>
+              <div class="audio-progress-wrap">
+                <input id="audioProgress" class="audio-progress" type="range" min="0" max="0" value="0" step="1" aria-label="Position dans le journal" disabled>
+                <div class="audio-progress-labels"><span id="audioPosition">0 / 0</span><span id="audioStoryPosition">Aucun passage</span></div>
+              </div>
+              <div class="audio-controls">
+                <button class="audio-main-button" id="audioPlayButton" type="button" disabled><span class="audio-play-glyph" aria-hidden="true">▶</span><span>Écouter le journal</span></button>
+                <button class="audio-secondary-button" id="audioNextButton" type="button" aria-label="Passer au passage suivant" title="Passage suivant" disabled>↠</button>
+                <button class="audio-secondary-button" id="audioStopButton" type="button" aria-label="Arrêter la lecture" title="Arrêter" disabled>■</button>
+              </div>
+              <div class="audio-options">
+                <label>Voix
+                  <select id="audioVoiceSelect" aria-label="Voix de lecture"><option value="">Voix française par défaut</option></select>
+                </label>
+                <label>Rythme
+                  <select id="audioSpeedSelect" aria-label="Vitesse de lecture">
+                    <option value="0.85">Lent · 0,85×</option>
+                    <option value="1" selected>Naturel · 1×</option>
+                    <option value="1.15">Dynamique · 1,15×</option>
+                    <option value="1.3">Rapide · 1,3×</option>
+                  </select>
+                </label>
+              </div>
+              <p class="audio-support-note" id="audioSupportNote">Lecture par la voix installée sur votre appareil. Le comportement en arrière-plan dépend du navigateur et du moteur vocal.</p>
+            </div>
+            <div class="journal-transcript-head">
+              <details class="journal-transcript-details">
+                <summary><span class="eyebrow">À L'ÉCOUTE OU À LA LECTURE</span><strong>Le fil de votre édition <span id="audioTranscriptCount"></span></strong></summary>
+                <div class="journal-transcript" id="audioTranscript"><div class="journal-empty">Les sujets apparaîtront ici après le chargement du flux.</div></div>
+              </details>
+              <button class="journal-copy-button" id="audioCopyButton" type="button" disabled>Copier le texte</button>
+            </div>
+            <div class="journal-editorial-note">Sélection et narration générées automatiquement à partir des titres et descriptions reçus par NEXUS. Un rapprochement entre médias ou un classement éditorial ne constitue pas une vérification des faits. Les liens originaux restent la référence.</div>
+          </section>
+
+          <section class="home-latest-panel">
+            <div class="section-heading home-section-heading">
+              <div><div class="eyebrow">Le fil récent</div><h2>Dernières publications</h2></div>
+              <button class="text-button" type="button" data-page="explorePage">Tout voir <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="article-list" id="homeLatest"></div>
+          </section>
         </div>
 
-        <div class="journal-transcript-head">
-          <details class="journal-transcript-details">
-            <summary><span class="eyebrow">À L'ÉCOUTE OU À LA LECTURE</span><strong>Le fil de votre édition <span id="audioTranscriptCount"></span></strong></summary>
-            <div class="journal-transcript" id="audioTranscript"><div class="journal-empty">Les sujets apparaîtront ici après le chargement du flux.</div></div>
-          </details>
-          <button class="journal-copy-button" id="audioCopyButton" type="button" disabled>Copier le texte</button>
-        </div>
-        <div class="journal-editorial-note">Sélection et narration générées automatiquement à partir des titres et descriptions reçus par NEXUS. Un rapprochement entre médias ou un classement éditorial ne constitue pas une vérification des faits. Les liens originaux restent la référence.</div>
-      </section>
+        <aside class="home-secondary-column">
+          <section class="home-side-module home-feature-module">
+            <div class="section-heading home-section-heading">
+              <div><div class="eyebrow">À retenir</div><h2>Le sujet à suivre</h2></div>
+              <span class="result-count" id="articleCount">—</span>
+            </div>
+            <div id="featuredArticle"></div>
+          </section>
 
-      <div class="section-heading">
-        <div><div class="eyebrow">À retenir</div><h2>Le sujet à suivre</h2></div>
-        <span class="result-count" id="articleCount">—</span>
+          <section class="home-side-module home-stories-module">
+            <div class="section-heading home-section-heading">
+              <div><div class="eyebrow">En ce moment</div><h2>Plusieurs regards</h2></div>
+              <button class="text-button" type="button" data-page="explorePage">Explorer <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="compact-stories" id="multiSourceStories"></div>
+          </section>
+
+          <section class="home-side-module home-personal-module">
+            <div class="section-heading home-section-heading" id="personalizedHeading">
+              <div><div class="eyebrow">Votre sélection</div><h2>Pour vous</h2></div>
+            </div>
+            <div class="personalized-list" id="personalizedArticles"></div>
+          </section>
+          <div class="about-note home-sync-note" id="lastUpdate" style="margin-top:8px">Chargement du flux d'actualités…</div>
+        </aside>
       </div>
-      <div id="featuredArticle"></div>
-
-      <div class="section-heading">
-        <div><div class="eyebrow">En ce moment</div><h2>Sujets suivis par plusieurs médias</h2></div>
-        <button class="text-button" type="button" data-page="explorePage">Explorer</button>
-      </div>
-      <div class="compact-stories" id="multiSourceStories"></div>
-      <div class="section-heading" id="personalizedHeading">
-        <div><div class="eyebrow">Selon vos préférences</div><h2>Pour vous</h2></div>
-      </div>
-      <div class="personalized-list" id="personalizedArticles"></div>
-
-      <div class="section-heading">
-        <div><div class="eyebrow">Dernières publications</div><h2>Le fil récent</h2></div>
-        <button class="text-button" type="button" data-page="explorePage">Tout voir →</button>
-      </div>
-      <div class="article-list" id="homeLatest"></div>
-      <div class="about-note" id="lastUpdate" style="margin-top:16px">Chargement du flux d'actualités…</div>
-
-
     </section>
 
     <section class="page" id="explorePage" aria-labelledby="exploreTitle">
-      <div class="page-intro">
-        <div class="eyebrow">Explorer</div>
-        <h1 id="exploreTitle">Toute l'actualité.</h1>
-        <p>Un seul flux, des filtres simples et une recherche immédiate.</p>
+      <div class="page-intro explore-intro">
+        <div class="eyebrow">Le flux NEXUS</div>
+        <h1 id="exploreTitle">Explorer l'actualité.</h1>
+        <p>Parcourez les publications, filtrez par sujet ou média et retrouvez les événements qui comptent.</p>
       </div>
-      <label class="search-box" for="exploreSearch">
-        <span class="search-symbol" aria-hidden="true">⌕</span>
-        <input id="exploreSearch" type="search" placeholder="Mot-clé, sujet ou source…" autocomplete="off">
-        <button class="quiet-button" id="clearExploreSearch" type="button" aria-label="Effacer la recherche">×</button>
-      </label>
-      <div class="section-heading" style="margin-top:17px"><h2>Rubriques</h2></div>
-      <div class="category-list" id="categoryFilters" aria-label="Filtrer par rubrique"></div>
-      <div class="toolbar">
-        <span class="result-count" id="exploreCount">Articles</span>
-        <select class="sort-select" id="sortSelect" aria-label="Ordre de tri">
-          <option value="recommended">Recommandés</option>
-          <option value="recent">Plus récents</option>
-          <option value="sources">Plusieurs médias</option>
-          <option value="oldest">Plus anciens</option>
-        </select>
+      <div class="explore-control-panel">
+        <label class="search-box" for="exploreSearch">
+          <span class="search-symbol" aria-hidden="true">⌕</span>
+          <input id="exploreSearch" type="search" placeholder="Mot-clé, sujet ou source…" autocomplete="off">
+          <button class="quiet-button" id="clearExploreSearch" type="button" aria-label="Effacer la recherche">×</button>
+        </label>
+        <div class="explore-filter-heading"><div><span class="eyebrow">Affiner le flux</span><h2>Rubriques & filtres</h2></div><span class="filter-mark">N / 02</span></div>
+        <div class="category-list" id="categoryFilters" aria-label="Filtrer par rubrique"></div>
+        <div class="toolbar">
+          <span class="result-count" id="exploreCount">Articles</span>
+          <select class="sort-select" id="sortSelect" aria-label="Ordre de tri">
+            <option value="recommended">Recommandés</option>
+            <option value="recent">Plus récents</option>
+            <option value="sources">Plusieurs médias</option>
+            <option value="oldest">Plus anciens</option>
+          </select>
+        </div>
+        <div class="search-filters">
+          <select id="dateFilter" aria-label="Période">
+            <option value="all">Toutes les dates</option><option value="24h">Dernières 24 h</option><option value="7d">7 derniers jours</option><option value="30d">30 derniers jours</option>
+          </select>
+          <select id="sourceFilter" aria-label="Média"><option value="all">Tous les médias</option></select>
+        </div>
+        <p class="filter-hint">Recherche avancée : <strong>source:nom</strong>, <strong>catégorie:monde</strong>, <strong>après:2026-01-01</strong> ou <strong>avant:2026-12-01</strong>.</p>
       </div>
-      <div class="search-filters">
-        <select id="dateFilter" aria-label="Période">
-          <option value="all">Toutes les dates</option><option value="24h">Dernières 24 h</option><option value="7d">7 derniers jours</option><option value="30d">30 derniers jours</option>
-        </select>
-        <select id="sourceFilter" aria-label="Média"><option value="all">Tous les médias</option></select>
-      </div>
-      <p class="filter-hint">Astuce : utilisez <strong>source:nom</strong>, <strong>catégorie:monde</strong>, <strong>après:2026-01-01</strong> ou <strong>avant:2026-12-01</strong> dans la recherche.</p>
+      <div class="explore-results-head"><div><span class="eyebrow">Publications sélectionnées</span><h2>Votre fil</h2></div><span class="results-orbit" aria-hidden="true">◈</span></div>
       <div class="article-list" id="exploreArticles"></div>
-      <div style="display:flex;justify-content:center;margin-top:14px">
-        <button class="secondary-button" id="loadMoreButton" type="button">Afficher plus</button>
-      </div>
+      <div class="load-more-wrap"><button class="secondary-button" id="loadMoreButton" type="button">Afficher plus d'articles <span aria-hidden="true">↓</span></button></div>
     </section>
 
     <section class="page" id="libraryPage" aria-labelledby="libraryTitle">
@@ -812,10 +1160,10 @@
   </main>
 
   <nav class="bottom-nav" aria-label="Navigation principale">
-    <button class="nav-button active" type="button" data-page="homePage" aria-current="page"><span class="nav-icon">⌂</span><span>Accueil</span></button>
-    <button class="nav-button" type="button" data-page="explorePage"><span class="nav-icon">⌕</span><span>Explorer</span></button>
-    <button class="nav-button" type="button" data-page="libraryPage"><span class="nav-icon">☆</span><span>Bibliothèque</span></button>
-    <button class="nav-button" type="button" data-page="settingsPage"><span class="nav-icon">⚙</span><span>Réglages</span></button>
+    <button class="nav-button active" type="button" data-page="homePage" aria-current="page"><span class="nav-icon" aria-hidden="true">⌂</span><span>Accueil</span></button>
+    <button class="nav-button" type="button" data-page="explorePage"><span class="nav-icon" aria-hidden="true">⌕</span><span>Explorer</span></button>
+    <button class="nav-button" type="button" data-page="libraryPage"><span class="nav-icon" aria-hidden="true">▤</span><span>Bibliothèque</span></button>
+    <button class="nav-button" type="button" data-page="settingsPage"><span class="nav-icon" aria-hidden="true">⚙</span><span>Réglages</span></button>
   </nav>
 
   <section class="overlay" id="searchOverlay" hidden aria-hidden="true">
@@ -989,22 +1337,8 @@
       if (refresh) { renderHome(); if (activePage === "explorePage") renderExplore(); }
     }
     function uniqueArticles(items) {
-      const byId = new Map(), byCanonical = new Map();
-      (Array.isArray(items) ? items : []).forEach(item => {
-        if (!item || !item.id) return;
-        const id = String(item.id); let canonical = id;
-        try {
-          const u = new URL(item.link || id); u.hash = "";
-          [...u.searchParams.keys()].forEach(k => { if (/^(utm_.+|fbclid|gclid|mc_cid|mc_eid)$/i.test(k)) u.searchParams.delete(k); });
-          canonical = u.hostname.replace(/^www\./i,"").toLowerCase()+u.pathname.replace(/\/+$/ ,"")+u.search;
-        } catch (_) {}
-        if (byCanonical.has(canonical)) {
-          const previous = byId.get(byCanonical.get(canonical));
-          if ((item.description||"").length > (previous.description||"").length) byId.set(previous.id,{...item,id:previous.id,link:previous.link});
-          return;
-        }
-        byCanonical.set(canonical,id); byId.set(id,item);
-      });
+      const byId = new Map();
+      (Array.isArray(items) ? items : []).forEach(item => { if (item && item.id) byId.set(item.id, item); });
       return [...byId.values()];
     }
     function allArticlesForSearch() { return uniqueArticles([...articles, ...archive]); }
@@ -1064,13 +1398,10 @@
       const sorted = [...articles].filter(item => item.title).sort((a,b)=>articleDate(b)-articleDate(a));
       const groups = [];
       sorted.forEach(article => {
-        let best = null, bestScore = 0, comparisons = 0;
-        // Bounded comparison budget keeps grouping responsive on large feeds.
-        for (let gi = 0; gi < groups.length && comparisons < 72; gi++) {
-          const group = groups[gi];
-          for (let ci = group.items.length - 1; ci >= 0 && comparisons < 72; ci--) {
-            comparisons++;
-            const score = eventSimilarity(article, group.items[ci]);
+        let best = null, bestScore = 0;
+        for (const group of groups) {
+          for (const candidate of group.items) {
+            const score = eventSimilarity(article, candidate);
             if (score > bestScore) { bestScore = score; best = group; }
           }
         }
@@ -1133,7 +1464,8 @@
       return { score:Math.max(0,Math.min(100,score)), freshness, crossMedia, personal, specificity, sourceCount, reasons };
     }
     function relevanceScore(article) { return scoreParts(article).score; }
-    function scoreReason(article) { const parts=scoreParts(article); return parts.reasons.length ? parts.reasons.join(" · ") : "sélection selon vos critères et la fraîcheur"; }
+    function scoreReasonFromParts(parts) { return parts.reasons.length ? parts.reasons.join(" · ") : "sélection selon vos critères et la fraîcheur"; }
+    function scoreReason(article) { return scoreReasonFromParts(scoreParts(article)); }
     function rankDiverse(items, limit) {
       const sorted=[...items].sort((a,b)=>relevanceScore(b)-relevanceScore(a)||articleDate(b)-articleDate(a));
       const chosen=[],categoryCounts=new Map(),sourceCounts=new Map();
@@ -1169,7 +1501,6 @@
         url.searchParams.sort();
         result = `${url.hostname}${url.pathname}${url.search}`;
       } catch (_) {}
-      if(canonicalURLCache.size>1200)canonicalURLCache.clear();
       canonicalURLCache.set(raw, result);
       return result;
     }
@@ -1232,6 +1563,7 @@
     function articleCard(article, options = {}) {
       const saved=articleIsFavorite(article.id), score=scoreParts(article);
       const date=articleDate(article)?formatDate(articleDate(article),{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):"Date non indiquée";
+      const reason=scoreReasonFromParts(score);
       const sourceNote=article.coverageSources&&article.coverageSources.length
         ? `<div class="source-hint">Même sujet également publié par ${article.coverageSources.map(escapeHTML).join(", ")} · reprises regroupées automatiquement</div>`
         : score.sourceCount>1?`<div class="source-hint">Titres rapprochés dans ${score.sourceCount} médias · rapprochement automatique, pas vérification des faits</div>`:"";
@@ -1239,7 +1571,7 @@
       const removeButton=options.folderId?`<button class="quiet-button" type="button" data-remove-folder-article="${escapeHTML(options.folderId)}|${escapeHTML(article.id)}" aria-label="Retirer du dossier">Retirer</button>`:"";
       return `<article class="article-card ${preferences.showSummaries?"":"no-summary"}">
         <div class="article-meta"><span class="category-label">${escapeHTML(article.category||"Autres")}</span><span class="dot">·</span><span>${escapeHTML(article.source||"Source inconnue")}</span><span class="dot">·</span><time>${escapeHTML(date)}</time><span class="article-score" title="Indice de classement éditorial, pas indice de fiabilité">${score.score}/100</span></div>
-        <h3>${escapeHTML(article.title)}</h3>${summary}${sourceNote}<div class="article-reason">${escapeHTML(scoreReason(article))}</div>
+        <h3>${escapeHTML(article.title)}</h3>${summary}${sourceNote}<div class="article-reason">${escapeHTML(reason)}</div>
         <div class="article-footer"><span class="article-source">${escapeHTML(article.source||"NEXUS")}</span><div class="article-actions">
           <button class="quiet-button" type="button" data-read="${escapeHTML(article.id)}">Lire</button>
           <button class="quiet-button ${saved?"saved-button":""}" type="button" data-favorite="${escapeHTML(article.id)}" aria-label="${saved?"Retirer des favoris":"Ajouter aux favoris"}">${saved?"★":"☆"}</button>
@@ -1248,12 +1580,12 @@
     }
 
     function renderHome() {
-      buildTopicGroups();
+      const topicGroups = buildTopicGroups();
       const editorial = dedupeSimilarArticles(articles).items;
       const dateNow=Date.now(), sourceCount=allSources().length, recent=editorial.filter(item=>articleDate(item)>=dateNow-86400000).length;
       const ranked=rankDiverse(editorial.filter(item=>!articleDate(item)||articleDate(item)>=dateNow-30*86400000),Math.max(3,Number(preferences.briefingCount)||5));
       const featured=ranked[0] || [...editorial].sort((a,b)=>articleDate(b)-articleDate(a))[0];
-      const metrics={metricArticles:articles.length,metricSources:sourceCount,metricEvents:buildTopicGroups().length};
+      const metrics={metricArticles:articles.length,metricSources:sourceCount,metricEvents:topicGroups.length};
       Object.entries(metrics).forEach(([id,value])=>{const el=document.getElementById(id);if(el)el.textContent=String(value)});
       document.getElementById("articleCount").textContent=`${editorial.length} sujets distincts · ${articles.length} publications · ${sourceCount} médias · ${recent} en 24 h`;
       document.getElementById("homeDescription").textContent=articles.length?`${recent} nouvelles publications sur 24 h. Le classement combine fraîcheur, diversité des médias et vos préférences.`:"Le flux n'a pas encore fourni d'articles. Le dernier contenu enregistré reste consultable hors ligne.";
@@ -1263,15 +1595,17 @@
         const score=scoreParts(featured), date=articleDate(featured)?formatDate(articleDate(featured),{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}):"Date non indiquée";
         featuredTarget.innerHTML=`<article class="feature-card"><div class="feature-top"><span class="category-label">${escapeHTML(featured.category||"À la une")}</span><span class="feature-date">${escapeHTML(date)} · indice ${score.score}/100</span></div>
           <h2>${escapeHTML(featured.title)}</h2>${preferences.showSummaries?`<p>${escapeHTML(featured.description||"Le flux ne propose pas de résumé pour cette publication.")}</p>`:""}
-          <div class="feature-bottom"><span class="feature-source">${escapeHTML(featured.source||"Source inconnue")} · ${escapeHTML(scoreReason(featured))}</span><button class="primary-button" type="button" data-read="${escapeHTML(featured.id)}">Lire le résumé →</button></div></article>`;
+          <div class="feature-bottom"><span class="feature-source">${escapeHTML(featured.source||"Source inconnue")} · ${escapeHTML(scoreReasonFromParts(score))}</span><button class="primary-button" type="button" data-read="${escapeHTML(featured.id)}">Lire le résumé →</button></div></article>`;
       }
-      const groups=buildTopicGroups().slice(0,5);
+      const groups=topicGroups.slice(0,5);
       document.getElementById("multiSourceStories").innerHTML=groups.length?groups.map((group,index)=>`<button class="compact-story" type="button" data-story-group="${index}">
         <strong>${escapeHTML(group.items[0].title)}</strong><span class="story-source-line"><span class="story-count">${group.sources.length} médias</span><span>· ${group.items.length} articles</span><span>· actualisé ${escapeHTML(formatDate(group.latest))}</span></span></button>`).join(""):
         `<div class="about-note">Les rapprochements apparaîtront lorsque plusieurs médias publieront des articles suffisamment proches sur un même sujet.</div>`;
       const personalized=editorial.filter(item=>{const hit=interestMatches(item);return hit.topicHits.length||hit.categoryHit||hit.sourceHit;});
-      document.getElementById("personalizedHeading").hidden=!followedTopics.length&&!followedCategories.length&&!preferredSources.length;
-      document.getElementById("personalizedArticles").innerHTML=(followedTopics.length||followedCategories.length||preferredSources.length)?(personalized.length?rankDiverse(personalized,3).map(articleCard).join(""):`<div class="personalized-note">Aucun article ne correspond encore aux préférences sélectionnées. Les autres publications restent disponibles dans Explorer.</div>`):"";
+      const hasPersonalization=!!(followedTopics.length||followedCategories.length||preferredSources.length);
+      document.getElementById("personalizedHeading").hidden=!hasPersonalization;
+      const personalizedModule=document.querySelector(".home-personal-module");if(personalizedModule)personalizedModule.hidden=!hasPersonalization;
+      document.getElementById("personalizedArticles").innerHTML=hasPersonalization?(personalized.length?rankDiverse(personalized,3).map(articleCard).join(""):`<div class="personalized-note">Aucun article ne correspond encore aux préférences sélectionnées. Les autres publications restent disponibles dans Explorer.</div>`):"";
       const latest=[...editorial].sort((a,b)=>articleDate(b)-articleDate(a)).filter(item=>!featured||item.id!==featured.id).slice(0,4);
       document.getElementById("homeLatest").innerHTML=latest.length?latest.map(articleCard).join(""):`<div class="empty-state">Les prochaines publications apparaîtront ici.</div>`;
       document.getElementById("quickCategories").innerHTML=allCategories().slice(0,7).map(category=>`<button class="category-chip" type="button" data-quick-category="${escapeHTML(category)}">${escapeHTML(category)}</button>`).join("");
@@ -1761,7 +2095,7 @@
       if(pageId==="homePage")renderHome();if(pageId==="explorePage")renderExplore();if(pageId==="libraryPage")renderLibrary();if(pageId==="settingsPage")renderPersonalizationControls();
       window.scrollTo({top:0,behavior:preferences.reducedMotion?"auto":"smooth"});
     }
-    function updateConnectionState() { const online=navigator.onLine;document.getElementById("connectionState").classList.toggle("offline",!online);document.getElementById("connectionLabel").textContent=online?"En ligne":"Hors ligne";document.getElementById("connectionState").title=online?"Connexion active":"Mode hors ligne : les données en cache restent disponibles"; }
+    function updateConnectionState() { const online=navigator.onLine;document.getElementById("connectionState").classList.toggle("offline",!online);document.getElementById("connectionLabel").textContent=online?"En ligne":"Hors ligne"; }
 
     /* Search result ranking and filters work across live items + archive + personal collections. */
     function renderPersonalizationControls() {
@@ -1818,6 +2152,7 @@
       writeStorage(STORAGE.followedTopics,followedTopics);writeStorage(STORAGE.followedCategories,followedCategories);writeStorage(STORAGE.preferredSources,preferredSources);savePreferences();renderPersonalizationControls();renderHome();showToast("Personnalisation réinitialisée.");
     }
 
+    /* UI events. Delegation keeps dynamically rendered content lightweight. */
     document.addEventListener("click",event=>{
       const target=event.target;
       const page=target.closest("[data-page]");if(page){showPage(page.dataset.page);return;}
