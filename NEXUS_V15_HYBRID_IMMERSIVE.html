@@ -1,0 +1,1400 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090c0e">
+  <meta name="nexus-build" content="NEXUS-V15-HYBRID-IMMERSIVE">
+  <meta name="description" content="NEXUS — journal intelligent, veille et lecture quotidienne de l'actualité.">
+  <link rel="manifest" href="./manifest.json">
+  <title>NEXUS V15 — HYBRID IMMERSIVE</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090c0e;
+      --surface: #111719;
+      --surface-2: #171f21;
+      --surface-3: #202a2d;
+      --line: rgba(179, 199, 201, .14);
+      --text: #e8eff0;
+      --soft: #bdc9ca;
+      --muted: #829194;
+      --accent: #b5f36d;
+      --accent-rgb: 181, 243, 109;
+      --accent-2: #76dfff;
+      --accent-2-rgb: 118, 223, 255;
+      --danger: #ff7585;
+      --warning: #f0c16d;
+      --success: #75d9a8;
+      --radius: 16px;
+      --font-scale: 1;
+      --nav-height: 76px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { min-height: 100%; background: var(--bg); scroll-behavior: smooth; }
+    body {
+      min-width: 320px; min-height: 100vh; margin: 0;
+      padding: 0 0 calc(var(--nav-height) + env(safe-area-inset-bottom) + 22px);
+      overflow-x: hidden; color: var(--text); font-size: calc(15px * var(--font-scale)); line-height: 1.55;
+      background: radial-gradient(ellipse at 82% -12%, rgba(var(--accent-2-rgb), .075), transparent 34%),
+                  radial-gradient(ellipse at -10% 27%, rgba(var(--accent-rgb), .055), transparent 32%), var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    body::before { position: fixed; inset: 0; z-index: -1; content: ""; pointer-events: none; opacity: .16;
+      background-image: linear-gradient(rgba(180,205,205,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(180,205,205,.055) 1px, transparent 1px);
+      background-size: 44px 44px; mask-image: linear-gradient(#000, transparent 76%); }
+    button, input, select { font: inherit; }
+    button { color: inherit; cursor: pointer; }
+    button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    a { color: var(--accent-2); text-decoration: none; }
+    [hidden] { display: none !important; }
+
+    .app-header { position: sticky; top: 0; z-index: 20; min-height: 68px; border-bottom: 1px solid var(--line);
+      background: rgba(9, 12, 14, .88); backdrop-filter: blur(20px) saturate(135%); -webkit-backdrop-filter: blur(20px) saturate(135%); }
+    .header-inner { width: min(100% - 36px, 1180px); min-height: 68px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
+    .brand-mark { width: 38px; height: 38px; display: grid; place-items: center; position: relative; overflow: hidden; border: 1px solid rgba(var(--accent-rgb), .44); border-radius: 12px;
+      color: var(--accent); font-size: 17px; font-weight: 900; letter-spacing: -.08em; background: linear-gradient(145deg, rgba(var(--accent-rgb), .12), rgba(var(--accent-2-rgb), .045)); }
+    .brand-mark::after { position: absolute; width: 24px; height: 24px; right: -9px; bottom: -11px; content: ""; border: 1px solid rgba(var(--accent-2-rgb), .4); border-radius: 50%; }
+    .brand-name { font-size: 15px; font-weight: 850; letter-spacing: .24em; line-height: 1.1; }
+    .brand-sub { margin-top: 4px; color: var(--muted); font-size: 8px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    .header-actions { display: flex; align-items: center; gap: 8px; }
+    .connection { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 10px; white-space: nowrap; }
+    .connection-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--success); }
+    .connection.offline .connection-dot { background: var(--warning); }
+    .icon-button { width: 38px; height: 38px; display: grid; place-items: center; padding: 0; border: 1px solid var(--line); border-radius: 11px; background: var(--surface); color: var(--soft); font-size: 18px; }
+    .icon-button:hover { border-color: rgba(var(--accent-rgb), .5); color: var(--accent); }
+    .refresh-control span { display: inline-block; font-size: 21px; }
+    .refresh-control:disabled span { animation: spin .8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .loading-line { height: 2px; overflow: hidden; background: transparent; }
+    .loading-line::after { display: block; width: 35%; height: 100%; content: ""; background: var(--accent); animation: loading 1s ease-in-out infinite; }
+    @keyframes loading { to { transform: translateX(310%); } }
+
+    main { width: min(100% - 36px, 1180px); margin: 0 auto; padding-top: 30px; }
+    .page { display: none; animation: appear .22s ease both; }
+    .page.active { display: block; }
+    @keyframes appear { from { opacity: .45; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+    .eyebrow { color: var(--accent); font-size: 9px; font-weight: 850; letter-spacing: .16em; text-transform: uppercase; }
+    .eyebrow-row { display: flex; align-items: center; gap: 8px; }
+    .pulse-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px rgba(var(--accent-rgb), .55); }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin: 8px 0 10px; font-size: clamp(32px, 5vw, 52px); font-weight: 760; letter-spacing: -.06em; line-height: 1.05; }
+    h1 span { color: var(--accent); }
+    h2 { margin: 0; font-size: 17px; font-weight: 750; letter-spacing: -.03em; }
+    h3 { margin: 0; font-size: 14px; font-weight: 720; line-height: 1.45; letter-spacing: -.02em; }
+    .page-intro { margin-bottom: 22px; }
+    .page-intro p { max-width: 620px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 12px; margin: 22px 0 12px; }
+    .section-heading h2 { margin-top: 4px; }
+    .section-heading p { margin: 3px 0 0; color: var(--muted); font-size: 10px; }
+    .text-button { padding: 4px 0; border: 0; background: transparent; color: var(--accent-2); font-size: 11px; }
+    .muted { color: var(--muted); }
+
+    .home-head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(230px, .8fr); gap: 22px; align-items: center; margin-bottom: 18px; }
+    .home-intro { margin: 0; }
+    .home-intro p { max-width: 570px; color: var(--muted); font-size: 12px; }
+    .signal-panel { position: relative; min-height: 150px; display: flex; flex-direction: column; justify-content: end; overflow: hidden; padding: 18px; border: 1px solid rgba(var(--accent-rgb), .22); border-radius: 17px;
+      background: linear-gradient(140deg, rgba(var(--accent-rgb), .075), rgba(17, 25, 27, .96) 62%); }
+    .signal-orbit { position: absolute; top: -62px; right: 24px; width: 172px; height: 172px; border: 1px solid rgba(var(--accent-2-rgb), .18); border-radius: 50%; box-shadow: 0 0 0 24px rgba(var(--accent-rgb), .018), 0 0 0 48px rgba(var(--accent-rgb), .012); }
+    .signal-core { position: absolute; top: 22px; right: 82px; width: 52px; height: 52px; display: grid; place-items: center; border: 1px solid rgba(var(--accent-rgb), .36); border-radius: 15px; color: var(--accent); background: rgba(7, 12, 14, .86); font-weight: 900; font-size: 19px; }
+    .signal-kicker { position: relative; z-index: 1; margin-bottom: 6px; color: var(--accent); font-size: 8px; font-weight: 850; letter-spacing: .15em; }
+    .signal-panel strong { position: relative; z-index: 1; font-size: 13px; }
+    .signal-panel small { position: relative; z-index: 1; margin-top: 3px; color: var(--muted); font-size: 9px; }
+
+    .search-box { display: flex; align-items: center; gap: 10px; min-height: 50px; padding: 0 14px; border: 1px solid var(--line); border-radius: 13px; background: rgba(17, 25, 27, .9); color: var(--muted); }
+    .search-box:focus-within { border-color: rgba(var(--accent-rgb), .7); box-shadow: 0 0 0 3px rgba(var(--accent-rgb), .07); }
+    .search-symbol { color: var(--accent); font-size: 19px; }
+    .search-box input { flex: 1; width: 100%; min-width: 0; padding: 12px 0; border: 0; outline: 0; background: transparent; color: var(--text); font-size: 12px; }
+    .search-box input::placeholder { color: #647276; }
+    .search-shortcut { color: var(--muted); font-size: 9px; white-space: nowrap; }
+    .quick-categories, .category-list { display: flex; gap: 7px; overflow-x: auto; padding: 10px 0 3px; scrollbar-width: none; }
+    .quick-categories::-webkit-scrollbar, .category-list::-webkit-scrollbar { display: none; }
+    .category-chip { flex: 0 0 auto; padding: 7px 11px; border: 1px solid var(--line); border-radius: 8px; background: rgba(17, 25, 27, .65); color: var(--muted); font-size: 10px; white-space: nowrap; }
+    .category-chip.active, .category-chip:hover { border-color: rgba(var(--accent-rgb), .45); background: rgba(var(--accent-rgb), .075); color: var(--accent); }
+    .stats-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; margin: 16px 0 20px; }
+    .stat-card { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: rgba(17, 25, 27, .72); }
+    .stat-symbol { width: 31px; height: 31px; flex: 0 0 31px; display: grid; place-items: center; border: 1px solid rgba(var(--accent-rgb), .2); border-radius: 9px; color: var(--accent); background: rgba(var(--accent-rgb), .055); }
+    .stat-card strong { display: block; font-size: 18px; line-height: 1.15; font-variant-numeric: tabular-nums; }
+    .stat-card small { display: block; margin-top: 3px; color: var(--muted); font-size: 8px; }
+    .workspace { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(300px, .88fr); gap: 18px; align-items: start; }
+    .workspace-main, .workspace-side { min-width: 0; }
+    .workspace-main, .workspace-side { display: grid; gap: 16px; }
+    .panel { min-width: 0; padding: 16px; border: 1px solid var(--line); border-radius: 15px; background: linear-gradient(145deg, rgba(20, 29, 31, .88), rgba(14, 20, 22, .94)); }
+    .panel-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .panel-head small { max-width: 160px; color: var(--muted); font-size: 9px; text-align: right; }
+
+    .daily-journal { position: relative; overflow: hidden; padding: 18px; border: 1px solid rgba(var(--accent-rgb), .22); border-radius: 18px; background: linear-gradient(145deg, rgba(var(--accent-rgb), .075), rgba(16, 24, 26, .97) 50%, rgba(12, 18, 20, .98)); }
+    .daily-journal::before { position: absolute; top: -100px; right: -90px; width: 230px; height: 230px; content: ""; border: 1px solid rgba(var(--accent-2-rgb), .1); border-radius: 50%; box-shadow: 0 0 0 24px rgba(var(--accent-rgb), .018), 0 0 0 48px rgba(var(--accent-rgb), .012); pointer-events: none; }
+    .journal-topline, .journal-heading, .audio-console, .transcript-head { position: relative; z-index: 1; }
+    .journal-topline { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .journal-kicker { color: var(--accent); font-size: 8px; font-weight: 850; letter-spacing: .16em; }
+    .journal-date { color: var(--muted); font-size: 8px; text-align: right; }
+    .journal-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 18px 0 15px; }
+    .journal-heading h2 { font-size: clamp(19px, 3vw, 25px); letter-spacing: -.045em; }
+    .journal-heading p { max-width: 400px; margin: 6px 0 0; color: var(--muted); font-size: 10px; line-height: 1.6; }
+    .journal-mark { width: 52px; height: 52px; flex: 0 0 52px; display: grid; place-items: center; border: 1px solid rgba(var(--accent-rgb), .27); border-radius: 15px; color: var(--accent); background: rgba(var(--accent-rgb), .055); font-size: 19px; font-weight: 900; }
+    .journal-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-bottom: 9px; }
+    .journal-mode { display: grid; gap: 3px; min-height: 49px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 10px; background: rgba(6, 12, 14, .42); color: var(--soft); text-align: left; }
+    .journal-mode strong { font-size: 10px; }
+    .journal-mode small { color: var(--muted); font-size: 8px; }
+    .journal-mode.active { border-color: rgba(var(--accent-rgb), .48); background: rgba(var(--accent-rgb), .075); }
+    .journal-mode.active strong { color: var(--accent); }
+    .audio-console { padding: 13px; border: 1px solid rgba(180, 200, 201, .12); border-radius: 13px; background: rgba(5, 10, 12, .48); }
+    .audio-top { display: flex; align-items: center; gap: 10px; }
+    .audio-art { width: 40px; height: 40px; flex: 0 0 40px; display: flex; align-items: center; justify-content: center; gap: 3px; border: 1px solid rgba(var(--accent-rgb), .2); border-radius: 11px; background: rgba(var(--accent-rgb), .06); }
+    .audio-art i { width: 3px; height: 9px; border-radius: 4px; background: var(--accent); opacity: .85; }
+    .audio-art i:nth-child(2) { height: 17px; }.audio-art i:nth-child(3) { height: 23px; }.audio-art i:nth-child(4) { height: 14px; }.audio-art i:nth-child(5) { height: 7px; }
+    .audio-copy { flex: 1; min-width: 0; }
+    .audio-state { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 3px; color: var(--accent); font-size: 8px; font-weight: 850; letter-spacing: .11em; }
+    .audio-state span:last-child { color: var(--muted); font-weight: 600; letter-spacing: 0; }
+    .audio-copy strong { display: block; overflow: hidden; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
+    .audio-copy small { display: block; overflow: hidden; margin-top: 3px; color: var(--muted); font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+    .audio-progress-wrap { margin: 13px 1px 9px; }
+    .audio-progress { display: block; width: 100%; height: 4px; margin: 0; accent-color: var(--accent); }
+    .audio-progress:disabled { opacity: .35; }
+    .audio-progress-meta { display: flex; justify-content: space-between; gap: 8px; margin-top: 5px; color: var(--muted); font-size: 8px; font-variant-numeric: tabular-nums; }
+    .audio-controls { display: flex; align-items: center; gap: 7px; }
+    .primary-button, .secondary-button, .quiet-button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px; padding: 8px 11px; border-radius: 9px; font-size: 10px; font-weight: 700; }
+    .primary-button { border: 1px solid var(--accent); background: var(--accent); color: #0c1408; }
+    .primary-button:hover { filter: brightness(1.05); }
+    .secondary-button { border: 1px solid var(--line); background: var(--surface-2); color: var(--soft); }
+    .secondary-button:hover { border-color: rgba(var(--accent-2-rgb), .36); color: var(--accent-2); }
+    .quiet-button { min-height: 30px; padding: 5px 8px; border: 1px solid transparent; background: transparent; color: var(--muted); }
+    .quiet-button:hover { border-color: var(--line); color: var(--accent); }
+    .audio-main { flex: 1; min-height: 39px; border: 1px solid rgba(var(--accent-rgb), .35); border-radius: 10px; background: rgba(var(--accent-rgb), .11); color: var(--text); }
+    .audio-main:disabled, .audio-small:disabled { opacity: .38; cursor: not-allowed; }
+    .audio-main .glyph { color: var(--accent); }
+    .audio-small { width: 39px; height: 39px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2); color: var(--soft); }
+    .audio-options { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 11px; }
+    .audio-options label { display: grid; gap: 4px; color: var(--muted); font-size: 8px; font-weight: 700; }
+    .audio-options select { min-width: 0; min-height: 33px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-2); color: var(--soft); font-size: 9px; }
+    .audio-note { margin: 8px 0 0; color: var(--muted); font-size: 8px; line-height: 1.5; }
+    .transcript-head { display: flex; align-items: center; justify-content: space-between; gap: 9px; margin-top: 13px; }
+    .transcript-head summary { color: var(--soft); font-size: 10px; font-weight: 700; cursor: pointer; }
+    .transcript { display: grid; gap: 7px; margin-top: 9px; }
+    .transcript-story { padding: 9px 10px; border: 1px solid var(--line); border-radius: 10px; background: rgba(6, 12, 14, .3); }
+    .transcript-story small { display: block; margin-bottom: 4px; color: var(--accent-2); font-size: 8px; }
+    .transcript-story strong { display: block; font-size: 10px; }
+    .transcript-story p { margin: 5px 0 0; color: var(--muted); font-size: 9px; line-height: 1.55; }
+    .transcript-story a { display: inline-block; margin-top: 6px; font-size: 8px; }
+    .is-speaking .audio-art i { animation: wave .65s ease-in-out infinite alternate; }
+    .is-speaking .audio-art i:nth-child(2) { animation-delay: .12s; }.is-speaking .audio-art i:nth-child(3) { animation-delay: .24s; }.is-speaking .audio-art i:nth-child(4) { animation-delay: .36s; }
+    @keyframes wave { from { transform: scaleY(.5); opacity: .6; } to { transform: scaleY(1.35); opacity: 1; } }
+
+    .feature-card { position: relative; overflow: hidden; padding: 17px; border: 1px solid rgba(var(--accent-rgb), .24); border-radius: 14px; background: linear-gradient(145deg, rgba(var(--accent-rgb), .075), rgba(12, 19, 21, .94) 66%); }
+    .feature-meta, .article-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; margin-bottom: 8px; color: var(--muted); font-size: 9px; }
+    .tag { padding: 3px 6px; border: 1px solid rgba(var(--accent-rgb), .18); border-radius: 5px; color: var(--accent); background: rgba(var(--accent-rgb), .05); font-size: 8px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .feature-card h2 { margin-bottom: 8px; font-size: 19px; line-height: 1.3; }
+    .feature-card p { margin-bottom: 12px; color: var(--soft); font-size: 10px; line-height: 1.65; }
+    .feature-bottom { display: flex; align-items: center; justify-content: space-between; gap: 9px; flex-wrap: wrap; }
+    .feature-source { color: var(--muted); font-size: 8px; }
+    .article-list { display: grid; gap: 8px; }
+    .article-card { min-width: 0; padding: 14px; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(17, 25, 27, .84); transition: border-color .15s, transform .15s; }
+    .article-card:hover { border-color: rgba(var(--accent-rgb), .35); }
+    .article-meta { margin-bottom: 7px; font-size: 8px; }
+    .article-meta .score { margin-left: auto; color: var(--accent); font-variant-numeric: tabular-nums; }
+    .article-card h3 { margin-bottom: 6px; font-size: 13px; }
+    .summary { display: -webkit-box; overflow: hidden; margin: 0; color: var(--muted); font-size: 10px; line-height: 1.6; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+    .source-note { margin-top: 8px; padding: 7px 8px; border-left: 2px solid rgba(var(--accent-2-rgb), .45); background: rgba(var(--accent-2-rgb), .035); color: var(--muted); font-size: 8px; line-height: 1.5; }
+    .article-footer { display: flex; align-items: center; justify-content: space-between; gap: 7px; margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(180, 200, 201, .1); }
+    .article-source { overflow: hidden; color: var(--muted); font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+    .article-actions { display: flex; align-items: center; gap: 2px; flex: 0 0 auto; }
+    .saved-button { color: var(--warning) !important; }
+    .compact-stories { display: grid; }
+    .compact-story { width: 100%; display: block; padding: 11px 1px; border: 0; border-bottom: 1px solid var(--line); background: transparent; text-align: left; }
+    .compact-story:last-child { border-bottom: 0; }
+    .compact-story strong { display: block; font-size: 10px; line-height: 1.5; }
+    .compact-story span { display: block; margin-top: 4px; color: var(--muted); font-size: 8px; }
+    .empty-state { padding: 22px 14px; border: 1px dashed var(--line); border-radius: 12px; color: var(--muted); text-align: center; font-size: 10px; line-height: 1.6; }
+    .empty-state strong { display: block; margin-bottom: 4px; color: var(--soft); font-size: 12px; }
+    .personal-note { color: var(--muted); font-size: 9px; line-height: 1.6; }
+
+    .explore-controls { padding: 15px; border: 1px solid var(--line); border-radius: 15px; background: rgba(17, 25, 27, .72); }
+    .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 10px 0; }
+    .result-count { color: var(--muted); font-size: 9px; }
+    .filter-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 9px; }
+    .field-input, .field-select { width: 100%; min-height: 38px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-2); color: var(--text); font-size: 10px; }
+    .sort-select { width: auto; max-width: 175px; min-height: 34px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-2); color: var(--soft); font-size: 9px; }
+    .filter-hint { margin: 8px 0 0; color: var(--muted); font-size: 8px; }
+    .load-more-wrap { display: flex; justify-content: center; margin-top: 14px; }
+
+    .library-tabs { display: flex; gap: 5px; padding: 4px; border: 1px solid var(--line); border-radius: 11px; background: rgba(17, 25, 27, .72); }
+    .library-tab { flex: 1; min-width: 0; padding: 8px 4px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); font-size: 9px; }
+    .library-tab.active { background: rgba(var(--accent-rgb), .09); color: var(--accent); }
+    .folder-create { display: flex; gap: 7px; margin: 12px 0; }
+    .folder-create input { flex: 1; min-width: 0; }
+    .folder-card { margin-bottom: 8px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+    .folder-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .folder-head strong { font-size: 11px; }
+    .folder-head small { display: block; color: var(--muted); font-size: 8px; }
+    .folder-content { margin-top: 10px; }
+
+    .settings-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; }
+    .settings-group { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(17, 25, 27, .78); }
+    .settings-group.full { grid-column: 1 / -1; }
+    .settings-group h2 { margin-bottom: 4px; font-size: 13px; }
+    .settings-group > p { margin-bottom: 12px; color: var(--muted); font-size: 9px; line-height: 1.6; }
+    .setting-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 0; border-top: 1px solid rgba(180, 200, 201, .09); }
+    .setting-row:first-of-type { border-top: 0; }
+    .setting-copy { min-width: 0; }
+    .setting-copy strong { display: block; font-size: 10px; }
+    .setting-copy small { display: block; margin-top: 2px; color: var(--muted); font-size: 8px; }
+    .setting-control { display: flex; align-items: center; justify-content: flex-end; gap: 7px; min-width: 105px; }
+    .setting-control select { max-width: 145px; }
+    .range-setting { width: min(145px, 40vw); accent-color: var(--accent); }
+    .switch { position: relative; display: inline-flex; width: 39px; height: 23px; flex: 0 0 39px; }
+    .switch input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    .switch span { width: 39px; height: 23px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface-3); }
+    .switch span::after { display: block; width: 15px; height: 15px; margin: 3px; content: ""; border-radius: 50%; background: var(--muted); transition: transform .16s; }
+    .switch input:checked + span { border-color: var(--accent); background: rgba(var(--accent-rgb), .65); }
+    .switch input:checked + span::after { transform: translateX(16px); background: #10170c; }
+    .palette-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+    .palette-choice { min-width: 0; display: flex; align-items: center; gap: 7px; padding: 8px; border: 1px solid var(--line); border-radius: 9px; background: rgba(7, 12, 14, .34); color: var(--soft); text-align: left; font-size: 8px; }
+    .palette-choice.active { border-color: rgba(var(--accent-rgb), .62); background: rgba(var(--accent-rgb), .06); }
+    .swatches { display: flex; flex: 0 0 29px; gap: 3px; }
+    .swatches i { width: 13px; height: 13px; border-radius: 50%; border: 1px solid rgba(255,255,255,.25); }
+    .color-pair { display: flex; gap: 10px; flex-wrap: wrap; }
+    .color-pair label { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 9px; }
+    .color-pair input { width: 35px; height: 30px; padding: 2px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+    .section-label { margin: 13px 0 7px; color: var(--muted); font-size: 8px; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
+    .token-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+    .token-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 8px; border: 1px solid rgba(var(--accent-rgb), .2); border-radius: 99px; color: var(--soft); background: rgba(var(--accent-rgb), .05); font-size: 9px; }
+    .token-chip button { padding: 0; border: 0; background: transparent; color: var(--muted); font-size: 13px; }
+    .option-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+    .option-check { display: flex; align-items: center; gap: 6px; min-width: 0; padding: 7px; border: 1px solid var(--line); border-radius: 8px; color: var(--soft); background: rgba(6, 12, 14, .25); font-size: 8px; }
+    .option-check input { flex: 0 0 auto; accent-color: var(--accent); }
+    .source-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; max-height: 170px; overflow: auto; }
+    .settings-actions { display: flex; flex-wrap: wrap; gap: 7px; }
+    .settings-note { margin-top: 12px; color: var(--muted); font-size: 8px; line-height: 1.6; }
+
+    .bottom-nav { position: fixed; left: 50%; bottom: calc(7px + env(safe-area-inset-bottom)); z-index: 40; transform: translateX(-50%); width: min(560px, calc(100% - 22px)); min-height: 62px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; padding: 5px; border: 1px solid rgba(180, 200, 201, .2); border-radius: 16px; background: rgba(10, 15, 17, .92); box-shadow: 0 12px 35px rgba(0,0,0,.4); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+    .nav-button { min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 3px; border: 0; border-radius: 11px; background: transparent; color: var(--muted); font-size: 8px; font-weight: 650; }
+    .nav-button .nav-icon { font-size: 18px; line-height: 1.1; }
+    .nav-button.active { color: var(--accent); background: rgba(var(--accent-rgb), .075); }
+    .overlay { position: fixed; inset: 0; z-index: 70; display: flex; justify-content: center; align-items: flex-start; overflow-y: auto; padding: calc(18px + env(safe-area-inset-top)) 13px calc(18px + env(safe-area-inset-bottom)); background: rgba(2, 6, 7, .82); backdrop-filter: blur(12px); }
+    .dialog { width: min(100%, 650px); margin: auto 0; padding: 17px; border: 1px solid rgba(var(--accent-rgb), .25); border-radius: 17px; background: linear-gradient(145deg, #1a2325, #101719 75%); box-shadow: 0 24px 70px rgba(0,0,0,.5); }
+    .dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 13px; }
+    .dialog-kicker { color: var(--accent); font-size: 8px; font-weight: 850; letter-spacing: .16em; }
+    .dialog h2 { margin: 7px 0 10px; font-size: 22px; line-height: 1.28; }
+    .dialog-meta { margin-bottom: 14px; color: var(--muted); font-size: 9px; }
+    .dialog-copy { color: var(--soft); font-size: 12px; line-height: 1.8; white-space: pre-line; }
+    .dialog-note { margin: 13px 0; padding: 9px 10px; border-left: 2px solid var(--accent-2); background: rgba(var(--accent-2-rgb), .04); color: var(--muted); font-size: 9px; line-height: 1.6; }
+    .dialog-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 15px; }
+    .folder-choice-list { display: grid; gap: 6px; margin: 12px 0; }
+    .folder-choice { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-2); text-align: left; font-size: 10px; }
+    .toast { position: fixed; left: 50%; bottom: calc(82px + env(safe-area-inset-bottom)); z-index: 90; width: max-content; max-width: calc(100% - 28px); padding: 9px 13px; transform: translate(-50%, 8px); border: 1px solid rgba(var(--accent-rgb), .35); border-radius: 10px; background: #1a2627; color: var(--text); font-size: 10px; text-align: center; opacity: 0; pointer-events: none; transition: opacity .16s, transform .16s; }
+    .toast.visible { transform: translate(-50%, 0); opacity: 1; }
+    body.compact .article-card { padding: 10px; }
+    body.spacious .article-card { padding: 18px; }
+    body.hide-summaries .summary { display: none; }
+    body.flat-cards .article-card, body.flat-cards .panel, body.flat-cards .settings-group { box-shadow: none; border-radius: 8px; }
+    body.motion-essential .page { animation: none; }
+    body.motion-immersive .signal-orbit { animation: orbit 28s linear infinite; }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    body.reduce-motion *, body.reduce-motion *::before, body.reduce-motion *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+
+    @media (max-width: 820px) {
+      main { width: min(100% - 28px, 700px); }
+      .workspace { grid-template-columns: 1fr; }
+      .workspace-side { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+      .workspace-side .personal-panel { grid-column: 1 / -1; }
+    }
+    @media (max-width: 620px) {
+      .header-inner { width: calc(100% - 26px); min-height: 62px; }
+      .app-header { min-height: 62px; }
+      .brand-mark { width: 34px; height: 34px; }
+      .brand-name { font-size: 14px; }
+      .brand-sub { font-size: 7px; }
+      .connection { font-size: 8px; }
+      .icon-button { width: 35px; height: 35px; }
+      main { width: calc(100% - 24px); padding-top: 22px; }
+      .home-head { grid-template-columns: 1fr; gap: 13px; }
+      .home-intro h1 { font-size: clamp(33px, 9vw, 43px); }
+      .signal-panel { min-height: 103px; padding: 13px 15px; }
+      .signal-orbit { top: -86px; right: 6px; }
+      .signal-core { top: 12px; right: 58px; width: 43px; height: 43px; }
+      .stats-grid { gap: 5px; margin: 13px 0 16px; }
+      .stat-card { align-items: flex-start; flex-direction: column; gap: 5px; padding: 8px; }
+      .stat-symbol { width: 25px; height: 25px; flex-basis: 25px; font-size: 11px; }
+      .stat-card strong { font-size: 16px; }
+      .stat-card small { font-size: 7px; }
+      .workspace-side { grid-template-columns: 1fr; }
+      .workspace-side .personal-panel { grid-column: auto; }
+      .panel { padding: 13px; }
+      .daily-journal { padding: 14px; }
+      .journal-heading h2 { font-size: 20px; }
+      .journal-mark { width: 43px; height: 43px; flex-basis: 43px; }
+      .article-card { padding: 12px; }
+      .article-card h3 { font-size: 12px; }
+      .article-actions .quiet-button { padding: 5px 6px; }
+      .filter-grid { grid-template-columns: 1fr 1fr; }
+      .settings-grid { grid-template-columns: 1fr; }
+      .settings-group.full { grid-column: auto; }
+      .palette-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .option-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .bottom-nav { width: calc(100% - 16px); bottom: calc(5px + env(safe-area-inset-bottom)); min-height: 60px; }
+      .nav-button { min-height: 49px; }
+      .toast { bottom: calc(73px + env(safe-area-inset-bottom)); }
+    }
+    @media (max-width: 370px) {
+      .connection { display: none; }
+      .search-shortcut { display: none; }
+      .journal-date { font-size: 7px; }
+      .audio-options { grid-template-columns: 1fr; }
+      .filter-grid { grid-template-columns: 1fr; }
+      .library-tab { font-size: 8px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    }
+  
+/* NEXUS V15 — HYBRID × IMMERSIVE DESIGN SYSTEM */
+:root { --accent-3:#b69cff; --accent-3-rgb:182,156,255; --nx-glass:rgba(255,255,255,.035); }
+:root[data-nexus-mode="dark"] { color-scheme:dark; --bg:#090c0e; --surface:#111719; --surface-2:#182126; --surface-3:#222e34; --line:rgba(179,199,201,.14); --text:#eaf0f0; --soft:#bdc9ca; --muted:#9aa9ad; }
+:root[data-nexus-mode="light"] { color-scheme:light; --bg:#f1f4f2; --surface:#ffffff; --surface-2:#e8eeeb; --surface-3:#dde6e1; --line:rgba(36,58,47,.15); --text:#17211e; --soft:#43564b; --muted:#5f7069; --success:#218a5a; --warning:#99630d; --danger:#c74959; }
+html { background:var(--bg); transition:background .25s ease; }
+body { background:radial-gradient(ellipse at 86% -10%,rgba(var(--accent-2-rgb),.095),transparent 36rem),radial-gradient(ellipse at 5% 30%,rgba(var(--accent-rgb),.065),transparent 34rem),var(--bg); color:var(--text); transition:background .28s ease,color .2s ease; }
+body:after { position:fixed; inset:-12%; z-index:-1; content:""; pointer-events:none; opacity:.34; background:radial-gradient(circle at 20% 27%,rgba(var(--accent-rgb),.12),transparent 28%),radial-gradient(circle at 78% 72%,rgba(var(--accent-2-rgb),.09),transparent 30%); filter:blur(16px); animation:nexusV15Ambient 26s ease-in-out infinite alternate; }
+@keyframes nexusV15Ambient { from{transform:translate3d(-1.3%,0,0) scale(1)} to{transform:translate3d(1.3%,1%,0) scale(1.035)} }
+.app-header { background:color-mix(in srgb,var(--bg) 88%,transparent); border-bottom-color:var(--line); box-shadow:0 8px 28px #0000000c; }
+.brand-mark { border-radius:13px; box-shadow:0 0 22px rgba(var(--accent-rgb),.09); animation:nexusV15Mark 8s ease-in-out infinite; }
+@keyframes nexusV15Mark { 0%,100%{box-shadow:0 0 8px rgba(var(--accent-rgb),.08)} 50%{box-shadow:0 0 24px rgba(var(--accent-rgb),.22)} }
+.brand-name { letter-spacing:.28em; }
+.brand-sub { letter-spacing:.12em; }
+.icon-button { border-radius:12px; background:var(--surface); color:var(--accent); transition:transform .18s,border-color .18s; }
+.icon-button:active { transform:scale(.96); }
+.home-head { grid-template-columns:minmax(0,1.3fr) minmax(210px,.7fr); gap:28px; margin-bottom:20px; }
+.home-intro h1 { font-size:clamp(38px,6.7vw,64px); letter-spacing:-.07em; line-height:.98; }
+.home-intro h1 span { background:linear-gradient(100deg,var(--accent),var(--accent-2)); background-clip:text; -webkit-background-clip:text; color:transparent; }
+.home-intro p { max-width:590px; font-size:12px; line-height:1.75; }
+.signal-panel { min-height:174px; padding:17px; border:1px solid rgba(var(--accent-rgb),.25); border-radius:19px; background:radial-gradient(circle at 62% 35%,rgba(var(--accent-rgb),.13),transparent 52%),linear-gradient(145deg,var(--surface-2),var(--surface)); box-shadow:0 16px 42px #00000012; }
+.signal-orbit { width:184px; height:184px; top:-76px; right:4px; border-color:rgba(var(--accent-2-rgb),.34); box-shadow:0 0 0 20px rgba(var(--accent-rgb),.035),0 0 0 42px rgba(var(--accent-rgb),.018); animation:nexusV15Orbit 34s linear infinite; }
+@keyframes nexusV15Orbit { to { transform:rotate(360deg); } }
+.signal-core { top:26px; right:68px; width:54px; height:54px; border-radius:50%; background:var(--surface-2); box-shadow:0 0 30px rgba(var(--accent-rgb),.2); animation:nexusV15Core 5s ease-in-out infinite; }
+@keyframes nexusV15Core { 0%,100%{box-shadow:0 0 12px rgba(var(--accent-rgb),.13)} 50%{box-shadow:0 0 34px rgba(var(--accent-rgb),.32)} }
+.search-box { background:var(--surface); border-color:var(--line); border-radius:14px; box-shadow:0 6px 20px #00000008; }
+.category-chip { background:var(--surface); border-radius:99px; padding:8px 13px; }
+.category-chip.active { background:rgba(var(--accent-rgb),.12); }
+.stats-grid { display:flex; gap:0; margin:16px 0 22px; padding:12px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.stat-card { flex:1; display:flex; align-items:center; gap:9px; padding:4px 13px; border:0; border-right:1px solid var(--line); border-radius:0; background:transparent; }
+.stat-card:first-child { padding-left:3px; } .stat-card:last-child { border-right:0; }
+.stat-symbol { width:28px; height:28px; flex-basis:28px; border-radius:9px; background:rgba(var(--accent-rgb),.09); }
+.stat-card strong { font-size:21px; letter-spacing:-.05em; }
+.workspace { grid-template-columns:minmax(0,1.16fr) minmax(285px,.84fr); gap:15px; }
+.workspace-main,.workspace-side { gap:14px; }
+.panel { padding:17px; border-radius:17px; background:linear-gradient(145deg,var(--surface-2),var(--surface)); box-shadow:0 10px 26px #0000000a; }
+.daily-journal { padding:20px; border-radius:20px; background:radial-gradient(ellipse at 95% 0%,rgba(var(--accent-2-rgb),.12),transparent 34%),linear-gradient(145deg,rgba(var(--accent-rgb),.09),var(--surface-2) 48%,var(--surface)); border-color:rgba(var(--accent-rgb),.28); box-shadow:0 18px 48px #00000010; }
+.audio-console { background:color-mix(in srgb,var(--surface) 88%,transparent); border-color:var(--line); border-radius:15px; }
+.audio-main { background:rgba(var(--accent-rgb),.12); border-color:rgba(var(--accent-rgb),.3); color:var(--text); }
+.audio-small { background:var(--surface-2); border-color:var(--line); }
+.audio-options select { background:var(--surface-2); color:var(--text); border-color:var(--line); }
+.transcript-story { background:var(--surface); border-color:var(--line); border-radius:11px; }
+.article-card { background:var(--surface); border-radius:14px; border-color:var(--line); padding:15px; transition:transform .18s,border-color .18s,box-shadow .18s; }
+.article-card:hover { border-color:rgba(var(--accent-rgb),.42); box-shadow:0 10px 25px #0000000c; transform:translateY(-1px); }
+.feature-card { background:linear-gradient(145deg,rgba(var(--accent-rgb),.09),var(--surface) 70%); border-color:rgba(var(--accent-rgb),.22); border-radius:16px; }
+.bottom-nav { width:min(620px,calc(100% - 24px)); min-height:66px; gap:4px; padding:6px; border-radius:19px; background:color-mix(in srgb,var(--surface) 91%,transparent); border-color:var(--line); box-shadow:0 14px 42px #00000026; }
+.nav-button { min-height:52px; border-radius:13px; font-size:9px; }
+.nav-button.active { background:rgba(var(--accent-rgb),.1); color:var(--accent); }
+.nav-button.active .nav-icon { filter:drop-shadow(0 0 6px rgba(var(--accent-rgb),.45)); }
+.settings-group { background:linear-gradient(145deg,var(--surface-2),var(--surface)); border-color:var(--line); border-radius:17px; padding:17px; }
+.palette-choice { min-height:46px; border-radius:11px; background:var(--surface); font-size:9px; }
+.palette-choice.active { background:rgba(var(--accent-rgb),.1); border-color:var(--accent); }
+.nx-mode-switch { display:grid; grid-template-columns:1fr 1fr; gap:7px; padding:5px; margin:14px 0 15px; border:1px solid var(--line); border-radius:13px; background:var(--surface); }
+.nx-mode-switch button { min-height:42px; border:1px solid transparent; border-radius:9px; background:transparent; color:var(--muted); font-size:10px; font-weight:750; }
+.nx-mode-switch button.active { background:var(--surface-3); border-color:rgba(var(--accent-rgb),.3); color:var(--accent); box-shadow:0 5px 15px #00000008; }
+.nx-mode-switch button span { margin-right:5px; font-size:15px; }
+.nx-color-pair { display:grid; grid-template-columns:1fr 1fr; gap:9px; padding:12px; border:1px solid var(--line); border-radius:13px; background:var(--surface); }
+.nx-color-pair label { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:8px 9px; border:1px solid var(--line); border-radius:10px; background:var(--surface-2); color:var(--muted); font-size:9px; }
+.nx-color-pair input[type=color] { width:37px; height:31px; padding:2px; margin:0; border:1px solid var(--line); border-radius:8px; background:var(--surface); }
+.nx-color-pair .nx-third-color,.nx-color-pair .nx-tertiary-toggle { grid-column:1/-1; }
+.nx-color-pair .nx-tertiary-toggle { justify-content:flex-start; }
+.nx-color-pair .nx-tertiary-toggle input { width:17px; height:17px; accent-color:var(--accent); }
+.nx-color-pair button { grid-column:1/-1; }
+.nx-theme-preview { --preview-a:var(--accent); --preview-b:var(--accent-2); --preview-c:transparent; display:flex; align-items:center; gap:10px; margin-top:11px; padding:11px; border:1px solid var(--line); border-radius:12px; background:var(--surface); }
+.nx-theme-preview:before { content:""; width:28px; height:28px; flex:0 0 28px; border-radius:9px; background:linear-gradient(135deg,var(--preview-a) 0 48%,var(--preview-b) 49% 84%,var(--preview-c) 85%); box-shadow:0 0 18px color-mix(in srgb,var(--preview-a) 24%,transparent); }
+.nx-theme-preview strong,.nx-theme-preview small { display:block; }
+.nx-theme-preview strong { font-size:10px; }
+.nx-theme-preview small { margin-top:2px; color:var(--muted); font-size:8px; }
+.nx-intel-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; margin:5px 0 18px; padding:13px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.nx-intel-metric { padding:3px 14px; border-right:1px solid var(--line); }
+.nx-intel-metric:first-child { padding-left:3px; } .nx-intel-metric:last-child { border-right:0; }
+.nx-intel-metric strong,.nx-intel-metric span { display:block; }
+.nx-intel-metric strong { font-size:25px; line-height:1.15; letter-spacing:-.06em; }
+.nx-intel-metric span { margin-top:4px; color:var(--muted); font-size:8px; letter-spacing:1px; }
+.nx-intel-grid { display:grid; grid-template-columns:1fr 1fr; gap:13px; margin-bottom:14px; }
+.nx-intel-panel { min-width:0; }
+.nx-micro { color:var(--muted); font-size:8px; letter-spacing:1px; }
+.nx-topic-row { width:100%; display:grid; grid-template-columns:minmax(75px,.8fr) minmax(60px,1.4fr) 24px; align-items:center; gap:9px; padding:10px 0; border:0; border-bottom:1px solid var(--line); background:transparent; color:var(--text); text-align:left; font-size:10px; }
+.nx-topic-row:last-child { border-bottom:0; }
+.nx-topic-row>span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.nx-topic-row>i { height:5px; overflow:hidden; border-radius:9px; background:var(--surface-3); }
+.nx-topic-row>i>b { display:block; height:100%; border-radius:9px; background:linear-gradient(90deg,var(--accent),var(--accent-2)); }
+.nx-topic-row>strong { color:var(--muted); font-size:9px; text-align:right; font-variant-numeric:tabular-nums; }
+.nx-coverage-row { width:100%; display:flex; align-items:center; gap:9px; padding:11px 0; border:0; border-bottom:1px solid var(--line); background:transparent; color:var(--text); text-align:left; }
+.nx-coverage-row:last-child { border-bottom:0; }
+.nx-coverage-mark { width:29px; height:29px; display:grid; place-items:center; flex:none; border:1px solid rgba(var(--accent-rgb),.28); border-radius:9px; color:var(--accent); font-size:9px; }
+.nx-coverage-copy { flex:1; min-width:0; }
+.nx-coverage-copy strong,.nx-coverage-copy small { display:block; }
+.nx-coverage-copy strong { overflow:hidden; font-size:10px; line-height:1.45; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+.nx-coverage-copy small { margin-top:4px; color:var(--muted); font-size:8px; }
+.nx-coverage-arrow { color:var(--accent); font-size:15px; }
+.nx-intel-disclaimer { margin:12px 0; color:var(--muted); font-size:9px; line-height:1.6; }
+:root[data-nexus-mode="light"] body:before { opacity:.08; background-image:linear-gradient(rgba(40,65,52,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(40,65,52,.09) 1px,transparent 1px); }
+:root[data-nexus-mode="light"] .app-header { background:rgba(241,244,242,.92); border-color:var(--line); }
+:root[data-nexus-mode="light"] .signal-panel,:root[data-nexus-mode="light"] .daily-journal { background:linear-gradient(145deg,rgba(var(--accent-rgb),.08),#fff 72%); box-shadow:0 14px 36px rgba(30,55,42,.08); }
+:root[data-nexus-mode="light"] .signal-core { background:#fff; }
+:root[data-nexus-mode="light"] .search-box,:root[data-nexus-mode="light"] .stat-card,:root[data-nexus-mode="light"] .panel,:root[data-nexus-mode="light"] .article-card,:root[data-nexus-mode="light"] .feature-card,:root[data-nexus-mode="light"] .settings-group,:root[data-nexus-mode="light"] .audio-console,:root[data-nexus-mode="light"] .audio-small,:root[data-nexus-mode="light"] .journal-mode,:root[data-nexus-mode="light"] .transcript-story,:root[data-nexus-mode="light"] .palette-choice,:root[data-nexus-mode="light"] .option-check,:root[data-nexus-mode="light"] .folder-card { background:var(--surface); color:var(--text); border-color:var(--line); }
+:root[data-nexus-mode="light"] .panel,:root[data-nexus-mode="light"] .settings-group { background:linear-gradient(145deg,#fff,var(--surface-2)); }
+:root[data-nexus-mode="light"] .article-card:hover { box-shadow:0 10px 24px rgba(35,58,47,.1); }
+:root[data-nexus-mode="light"] .audio-main { background:rgba(var(--accent-rgb),.09); color:var(--text); border-color:rgba(var(--accent-rgb),.3); }
+:root[data-nexus-mode="light"] .audio-options select,:root[data-nexus-mode="light"] input,:root[data-nexus-mode="light"] select,:root[data-nexus-mode="light"] textarea { background:#fff; color:var(--text); border-color:var(--line); }
+:root[data-nexus-mode="light"] .bottom-nav { background:rgba(255,255,255,.93); border-color:var(--line); box-shadow:0 14px 38px rgba(33,50,40,.16); }
+:root[data-nexus-mode="light"] .nav-button { color:var(--muted); }
+:root[data-nexus-mode="light"] .nav-button.active { background:rgba(var(--accent-rgb),.09); color:var(--accent); }
+:root[data-nexus-mode="light"] .dialog { background:linear-gradient(145deg,#fff,var(--surface-2)); color:var(--text); border-color:var(--line); box-shadow:0 24px 70px rgba(30,45,36,.2); }
+:root[data-nexus-mode="light"] .overlay { background:rgba(30,45,36,.34); }
+:root[data-nexus-mode="light"] .toast { background:#fff; color:var(--text); border-color:rgba(var(--accent-rgb),.4); box-shadow:0 10px 28px rgba(30,45,36,.14); }
+:root[data-nexus-mode="light"] .journal-mode.active,:root[data-nexus-mode="light"] .palette-choice.active { background:rgba(var(--accent-rgb),.09); border-color:var(--accent); color:var(--text); }
+:root[data-nexus-mode="light"] .search-box input::placeholder { color:#7a8980; }
+:root[data-nexus-mode="light"] .tag { background:rgba(var(--accent-rgb),.08); }
+body.motion-essential:after,body.motion-essential .brand-mark,body.motion-essential .signal-orbit,body.motion-essential .signal-core { animation:none; }
+body.motion-dynamic:after { animation-duration:38s; }
+body.motion-immersive:after { animation-duration:24s; }
+body.reduce-motion:after,body.reduce-motion .brand-mark,body.reduce-motion .signal-orbit,body.reduce-motion .signal-core { animation:none!important; }
+@media (max-width:820px) { .home-head { grid-template-columns:1fr; } .signal-panel { min-height:138px; } .workspace { grid-template-columns:1fr; } .workspace-side { grid-template-columns:1fr 1fr; } .workspace-side .personal-panel { grid-column:1/-1; } }
+@media (max-width:620px) { .home-head { gap:13px; } .home-intro h1 { font-size:clamp(37px,10vw,50px); } .signal-panel { min-height:125px; } .stats-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4px; padding:9px 0; } .stat-card { align-items:flex-start; flex-direction:column; gap:4px; padding:5px 7px; } .stat-card strong { font-size:18px; } .stat-card small { font-size:7px; } .workspace-side { grid-template-columns:1fr; } .workspace-side .personal-panel { grid-column:auto; } .nx-intel-grid { grid-template-columns:1fr; } .nx-intel-metric { padding:3px 8px; } .nx-intel-metric strong { font-size:21px; } .nx-intel-metric span { font-size:7px; } .nx-color-pair { grid-template-columns:1fr; } .nx-color-pair label,.nx-color-pair .nx-third-color,.nx-color-pair .nx-tertiary-toggle,.nx-color-pair button { grid-column:1; } .connection { display:none; } .bottom-nav { width:calc(100% - 16px); bottom:calc(5px + env(safe-area-inset-bottom)); } }
+@media (max-width:370px) { .nx-intel-metric span { letter-spacing:.3px; } .nav-button { font-size:8px; } .home-intro h1 { font-size:36px; } }
+@media (prefers-reduced-motion:reduce) { body:after,.brand-mark,.signal-orbit,.signal-core { animation:none!important; transition:none!important; } }
+
+  </style>
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand" aria-label="NEXUS, accueil">
+        <div class="brand-mark" aria-hidden="true">N</div>
+        <div><div class="brand-name">NEXUS</div><div class="brand-sub">HYBRID × IMMERSIVE · Intelligence beyond information</div></div>
+      </div>
+      <div class="header-actions">
+        <div class="connection" id="connectionState"><span class="connection-dot"></span><span id="connectionLabel">En ligne</span></div>
+        <button class="icon-button" id="openSearch" type="button" aria-label="Recherche universelle" title="Recherche">⌕</button>
+        <button class="icon-button refresh-control" id="refreshButton" type="button" aria-label="Actualiser les actualités" title="Actualiser"><span>↻</span></button>
+        <button class="icon-button" id="openSettingsV15" type="button" aria-label="Ouvrir les réglages" title="Personnaliser NEXUS">⚙</button>
+      </div>
+    </div>
+  </header>
+  <div class="loading-line" id="loadingLine" hidden></div>
+
+  <main>
+    <section class="page active" id="homePage" aria-labelledby="homeTitle">
+      <div class="home-head">
+        <div class="page-intro home-intro">
+          <div class="eyebrow-row"><span class="pulse-dot"></span><span id="todayDate">Votre briefing</span></div>
+          <h1 id="homeTitle">Le monde,<br><span>en perspective.</span></h1>
+          <p id="homeDescription">Les informations importantes, hiérarchisées pour aller à l'essentiel.</p>
+        </div>
+        <div class="signal-panel" aria-label="NEXUS, veille active">
+          <div class="signal-orbit"></div><div class="signal-core">N</div>
+          <span class="signal-kicker">NEXUS / INTELLIGENCE ACTIVE</span>
+          <strong>Observer · Relier · Comprendre</strong>
+          <small>Lecture · Analyse · Suivi</small>
+        </div>
+      </div>
+
+      <label class="search-box" for="homeSearch"><span class="search-symbol">⌕</span><input id="homeSearch" type="search" placeholder="Rechercher un sujet, un média, un événement…" autocomplete="off"><span class="search-shortcut">Entrée ↵</span></label>
+      <div class="quick-categories" id="quickCategories" aria-label="Accès rapide aux rubriques"></div>
+      <div class="stats-grid" aria-label="Synthèse du flux">
+        <div class="stat-card"><span class="stat-symbol">▤</span><div><strong id="metricArticles">—</strong><small>publications</small></div></div>
+        <div class="stat-card"><span class="stat-symbol">◎</span><div><strong id="metricSources">—</strong><small>médias distincts</small></div></div>
+        <div class="stat-card"><span class="stat-symbol">⌁</span><div><strong id="metricEvents">—</strong><small>sujets multi-médias</small></div></div>
+      </div>
+
+      <div class="workspace">
+        <div class="workspace-main">
+          <section class="daily-journal" id="dailyJournal" aria-labelledby="dailyJournalTitle">
+            <div class="journal-topline"><span class="journal-kicker">● LE JOURNAL NEXUS</span><span class="journal-date" id="journalEditionDate">ÉDITION DU JOUR</span></div>
+            <div class="journal-heading"><div><h2 id="dailyJournalTitle">L'actualité, racontée clairement.</h2><p id="journalLead">Une sélection de sujets à comprendre, à lire ou à écouter.</p></div><div class="journal-mark" aria-hidden="true">N</div></div>
+            <div class="journal-modes" role="group" aria-label="Format de l'édition">
+              <button class="journal-mode active" type="button" data-audio-mode="flash" aria-pressed="true"><strong>Flash</strong><small>Les 3 essentiels</small></button>
+              <button class="journal-mode" type="button" data-audio-mode="complete" aria-pressed="false"><strong>Édition complète</strong><small>Le tour d'horizon</small></button>
+            </div>
+            <div class="audio-console" aria-label="Lecteur audio du journal">
+              <div class="audio-top"><div class="audio-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="audio-copy"><div class="audio-state"><span id="audioStateText">PRÊT À ÉCOUTER</span><span id="audioDuration">—</span></div><strong id="audioEpisodeName">Votre édition NEXUS</strong><small id="audioEpisodeMeta">Préparation de votre sélection…</small></div></div>
+              <div class="audio-progress-wrap"><input id="audioProgress" class="audio-progress" type="range" min="0" max="0" value="0" step="1" aria-label="Position dans le journal" disabled><div class="audio-progress-meta"><span id="audioPosition">0 / 0</span><span id="audioStoryPosition">Aucun passage</span></div></div>
+              <div class="audio-controls"><button class="audio-main" id="audioPlayButton" type="button" disabled><span class="glyph">▶</span><span>Écouter le journal</span></button><button class="audio-small" id="audioNextButton" type="button" aria-label="Passage suivant" title="Passage suivant" disabled>↠</button><button class="audio-small" id="audioStopButton" type="button" aria-label="Arrêter" title="Arrêter" disabled>■</button></div>
+              <div class="audio-options"><label>Voix<select id="audioVoiceSelect" aria-label="Voix de lecture"><option value="">Voix française par défaut</option></select></label><label>Rythme<select id="audioSpeedSelect" aria-label="Vitesse de lecture"><option value="0.85">Lent · 0,85×</option><option value="1" selected>Naturel · 1×</option><option value="1.15">Dynamique · 1,15×</option><option value="1.3">Rapide · 1,3×</option></select></label></div>
+              <p class="audio-note" id="audioSupportNote">Lecture par la voix installée sur votre appareil. La lecture en arrière-plan dépend du navigateur.</p>
+            </div>
+            <div class="transcript-head"><details><summary>Lire la transcription <span id="audioTranscriptCount"></span></summary><div class="transcript" id="audioTranscript"><div class="empty-state">Les sujets apparaîtront ici après le chargement du flux.</div></div></details><button class="quiet-button" id="audioCopyButton" type="button" disabled>Copier le texte</button></div>
+          </section>
+          <section class="panel">
+            <div class="panel-head"><div><div class="eyebrow">Le fil récent</div><h2>Dernières publications</h2></div><button class="text-button" type="button" data-page="explorePage">Tout voir ↗</button></div>
+            <div class="article-list" id="homeLatest"></div>
+          </section>
+        </div>
+        <aside class="workspace-side">
+          <section class="panel"><div class="panel-head"><div><div class="eyebrow">À retenir</div><h2>Le sujet à suivre</h2></div><small id="articleCount">—</small></div><div id="featuredArticle"></div></section>
+          <section class="panel"><div class="panel-head"><div><div class="eyebrow">En ce moment</div><h2>Plusieurs regards</h2></div><span class="muted" style="font-size:9px">Multi-médias</span></div><div class="compact-stories" id="multiSourceStories"></div></section>
+          <section class="panel personal-panel" id="personalPanel" hidden><div class="panel-head"><div><div class="eyebrow">Votre sélection</div><h2>Pour vous</h2></div></div><div class="article-list" id="personalizedArticles"></div></section>
+          <p class="settings-note" id="lastUpdate">Chargement du flux d'actualités…</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="page" id="explorePage" aria-labelledby="exploreTitle">
+      <div class="page-intro"><div class="eyebrow">Le flux NEXUS</div><h1 id="exploreTitle">Explorer <span>l'actualité.</span></h1><p>Parcourez les publications, filtrez par sujet ou média et retrouvez les événements qui comptent.</p></div>
+      <div class="explore-controls">
+        <label class="search-box" for="exploreSearch"><span class="search-symbol">⌕</span><input id="exploreSearch" type="search" placeholder="Mot-clé, sujet ou source…" autocomplete="off"><button class="quiet-button" id="clearExploreSearch" type="button" aria-label="Effacer la recherche">×</button></label>
+        <div class="section-heading"><div><div class="eyebrow">Affiner le flux</div><h2>Rubriques & filtres</h2></div><span class="muted" style="font-size:9px">N / 02</span></div>
+        <div class="category-list" id="categoryFilters" aria-label="Filtrer par rubrique"></div>
+        <div class="toolbar"><span class="result-count" id="exploreCount">Articles</span><select class="sort-select" id="sortSelect" aria-label="Ordre de tri"><option value="recommended">Recommandés</option><option value="recent">Plus récents</option><option value="sources">Plusieurs médias</option><option value="oldest">Plus anciens</option></select></div>
+        <div class="filter-grid"><select class="field-select" id="dateFilter" aria-label="Période"><option value="all">Toutes les dates</option><option value="24h">Dernières 24 h</option><option value="7d">7 derniers jours</option><option value="30d">30 derniers jours</option></select><select class="field-select" id="sourceFilter" aria-label="Média"><option value="all">Tous les médias</option></select></div>
+        <p class="filter-hint">Filtres avancés : <strong>source:nom</strong>, <strong>categorie:monde</strong>, <strong>apres:2026-01-01</strong>, <strong>avant:2026-12-01</strong>.</p>
+      </div>
+      <div class="section-heading"><div><div class="eyebrow">Publications sélectionnées</div><h2>Votre fil</h2></div></div>
+      <div class="article-list" id="exploreArticles"></div><div class="load-more-wrap"><button class="secondary-button" id="loadMoreButton" type="button">Afficher plus d'articles ↓</button></div>
+    </section>
+
+    <section class="page" id="libraryPage" aria-labelledby="libraryTitle">
+      <div class="page-intro"><div class="eyebrow">Bibliothèque personnelle</div><h1 id="libraryTitle">Vos contenus.</h1><p>Favoris, dossiers, archives et lectures récentes au même endroit.</p></div>
+      <div class="library-tabs" role="tablist" aria-label="Bibliothèque"><button class="library-tab active" type="button" role="tab" aria-selected="true" data-library-tab="favorites">Favoris</button><button class="library-tab" type="button" role="tab" aria-selected="false" data-library-tab="folders">Dossiers</button><button class="library-tab" type="button" role="tab" aria-selected="false" data-library-tab="archive">Archives</button><button class="library-tab" type="button" role="tab" aria-selected="false" data-library-tab="recent">Récents</button></div>
+      <div id="libraryContent" style="margin-top:14px"></div>
+    </section>
+
+    <section class="page" id="intelligencePage" aria-labelledby="intelligenceTitle">
+      <div class="page-intro">
+        <div class="eyebrow">N / 03 · INTELLIGENCE DESK</div>
+        <h1 id="intelligenceTitle">Voir les signaux.<br><span>Comprendre les liens.</span></h1>
+        <p>Une lecture transversale des publications disponibles : thèmes suivis, couverture multi-médias et articles à examiner.</p>
+      </div>
+      <div class="nx-intel-metrics" id="v15IntelMetrics" aria-label="Indicateurs des publications"></div>
+      <div class="nx-intel-grid">
+        <section class="panel nx-intel-panel">
+          <div class="panel-head"><div><div class="eyebrow">01 / TOPIC RADAR</div><h2>Thèmes observés</h2></div><span class="muted nx-micro">FLUX RSS</span></div>
+          <div id="v15IntelTopics"><div class="empty-state">Chargement des thèmes…</div></div>
+        </section>
+        <section class="panel nx-intel-panel">
+          <div class="panel-head"><div><div class="eyebrow">02 / CROSS-MEDIA</div><h2>Plusieurs regards</h2></div><span class="muted nx-micro">RAPPROCHEMENTS</span></div>
+          <div id="v15IntelCoverage"><div class="empty-state">Chargement des rapprochements…</div></div>
+        </section>
+      </div>
+      <section class="panel nx-intel-panel">
+        <div class="panel-head"><div><div class="eyebrow">03 / EDITORIAL SIGNAL</div><h2>À examiner</h2></div><span class="muted nx-micro">CLASSEMENT INDICATIF</span></div>
+        <div class="article-list" id="v15IntelTop"></div>
+      </section>
+      <p class="nx-intel-disclaimer">Les rapprochements et classements sont calculés localement à partir des flux présents. Ils indiquent une proximité éditoriale, pas une vérification des faits ni une mesure de gravité.</p>
+    </section>
+
+    <section class="page" id="settingsPage" aria-labelledby="settingsTitle">
+      <div class="page-intro"><div class="eyebrow">Préférences personnelles</div><h1 id="settingsTitle">Votre <span>NEXUS.</span></h1><p>Une interface ajustable, sans surcharge. Vos réglages restent enregistrés sur cet appareil.</p></div>
+      <div class="settings-grid">
+        <section class="settings-group full"><h2>Identité visuelle</h2><p>Compose ton univers NEXUS : choisis une identité, mélange deux familles ou définis librement tes couleurs. Les deux modes possèdent leurs propres surfaces et contrastes.</p><div class="nx-mode-switch" role="group" aria-label="Mode d'affichage">
+          <button type="button" data-theme-mode="dark" aria-pressed="true"><span>◐</span> Mode sombre</button>
+          <button type="button" data-theme-mode="light" aria-pressed="false"><span>☼</span> Mode clair</button>
+        </div>
+        <div class="section-label">Compositions HYBRID · 7 identités</div>
+        <div class="palette-grid" id="paletteOptions">
+          <button class="palette-choice active" type="button" data-palette="hybrid" aria-pressed="true"><span class="swatches"><i style="background:#38e0c1"></i><i style="background:#c4f05a"></i></span>Hybrid Signal</button>
+          <button class="palette-choice" type="button" data-palette="titanium" aria-pressed="false"><span class="swatches"><i style="background:#c4f05a"></i><i style="background:#70ddeb"></i></span>Titanium Volt</button>
+          <button class="palette-choice" type="button" data-palette="atlantic" aria-pressed="false"><span class="swatches"><i style="background:#38e0c1"></i><i style="background:#83c9ff"></i></span>Deep Atlantic</button>
+          <button class="palette-choice" type="button" data-palette="amber" aria-pressed="false"><span class="swatches"><i style="background:#ffb454"></i><i style="background:#e87955"></i></span>Obsidian Amber</button>
+          <button class="palette-choice" type="button" data-palette="violet" aria-pressed="false"><span class="swatches"><i style="background:#b69cff"></i><i style="background:#64d9f2"></i></span>Nocturne Violet</button>
+          <button class="palette-choice" type="button" data-palette="jade" aria-pressed="false"><span class="swatches"><i style="background:#6de3a5"></i><i style="background:#d5e6a2"></i></span>Forest Jade</button>
+          <button class="palette-choice" type="button" data-palette="cobalt" aria-pressed="false"><span class="swatches"><i style="background:#154ad1"></i><i style="background:#00a99a"></i></span>Ceramic Cobalt</button>
+        </div>
+        <div class="section-label">Composition libre · mélange deux familles</div><div class="color-pair nx-color-pair">
+          <label><span>Accent principal</span><input id="customAccent" type="color" value="#38e0c1" aria-label="Accent principal"></label>
+          <label><span>Accent secondaire</span><input id="customAccent2" type="color" value="#c4f05a" aria-label="Accent secondaire"></label>
+          <label class="nx-third-color"><span>Accent tertiaire · facultatif</span><input id="customAccent3" type="color" value="#b69cff" aria-label="Accent tertiaire"></label>
+          <label class="nx-tertiary-toggle"><span>Utiliser l'accent tertiaire</span><input id="customAccent3Enabled" type="checkbox"></label>
+          <button class="secondary-button" id="applyCustomPalette" type="button">Appliquer ma composition</button>
+        </div>
+        <div class="nx-theme-preview" aria-live="polite"><span class="nx-theme-preview-light"></span><span class="nx-theme-preview-dark"></span><div><strong>Identité en direct</strong><small>Les couleurs et le mode sont enregistrés sur cet appareil.</small></div></div></section>
+
+        <section class="settings-group"><h2>Confort visuel</h2><p>Réglez la lecture sans changer l'identité de base.</p>
+          <div class="setting-row"><div class="setting-copy"><strong>Taille du texte</strong><small id="fontSizeLabel">100 %</small></div><input class="range-setting" id="fontSizeRange" type="range" min="90" max="120" step="5" value="100"></div>
+          <div class="setting-row"><div class="setting-copy"><strong>Densité</strong><small>Espacement des contenus</small></div><select class="field-select" id="densitySelect" style="max-width:125px"><option value="normal">Équilibrée</option><option value="compact">Compacte</option><option value="spacious">Aérée</option></select></div>
+          <div class="setting-row"><div class="setting-copy"><strong>Style des cartes</strong><small>Présentation des articles</small></div><select class="field-select" id="cardStyleSelect" style="max-width:125px"><option value="standard">Sobre</option><option value="flat">Épuré</option></select></div>
+          <div class="setting-row"><div class="setting-copy"><strong>Afficher les résumés</strong><small>Afficher le contexte dans les listes</small></div><label class="switch"><input id="summaryToggle" type="checkbox" checked><span></span></label></div>
+          <div class="setting-row"><div class="setting-copy"><strong>Arrondi des cartes</strong><small id="radiusLabel">16 px</small></div><input class="range-setting" id="radiusRange" type="range" min="8" max="22" step="2" value="16"></div>
+        </section>
+
+        <section class="settings-group"><h2>Mouvement & retour</h2><p>Des animations légères, configurables et adaptées au mobile.</p>
+          <div class="setting-row"><div class="setting-copy"><strong>Profil de mouvement</strong><small>Intensité des transitions</small></div><select class="field-select" id="motionProfile" style="max-width:135px"><option value="essential">Essentiel</option><option value="dynamic" selected>Dynamique</option><option value="immersive">Immersif</option></select></div>
+          <div class="setting-row"><div class="setting-copy"><strong>Réduire les animations</strong><small>Respecte aussi le réglage système</small></div><label class="switch"><input id="motionToggle" type="checkbox"><span></span></label></div>
+          <div class="setting-row"><div class="setting-copy"><strong>Retour haptique</strong><small>Vibration légère si disponible</small></div><label class="switch"><input id="hapticsToggle" type="checkbox"><span></span></label></div>
+        </section>
+
+        <section class="settings-group"><h2>Votre briefing</h2><p>Les préférences influencent l'ordre de présentation. Elles ne masquent jamais les autres actualités.</p>
+          <form id="topicForm" class="folder-create"><input class="field-input" id="topicInput" type="text" maxlength="42" placeholder="Ajouter un sujet à suivre" aria-label="Sujet à suivre"><button class="primary-button" type="submit">Ajouter</button></form>
+          <div class="token-list" id="followedTopicChips"></div><div class="section-label">Rubriques à privilégier</div><div class="option-grid" id="followedCategoryOptions"></div>
+          <div class="section-label">Médias à privilégier</div><div class="score-legend personal-note">Les médias choisis reçoivent un léger poids supplémentaire. Aucun média n'est exclu.</div><div class="source-options" id="preferredSourceOptions" style="margin-top:8px"></div>
+          <div class="setting-row"><div class="setting-copy"><strong>Articles du journal complet</strong><small>Nombre de sujets dans l'édition longue</small></div><select class="field-select" id="briefingCount" style="max-width:110px"><option value="5">5 articles</option><option value="8">8 articles</option><option value="10">10 articles</option></select></div>
+        </section>
+
+        <section class="settings-group full"><h2>Données & confidentialité</h2><p id="dataStatus">Les favoris, dossiers, préférences et articles en cache sont enregistrés localement sur cet appareil.</p><div class="settings-actions"><button class="secondary-button" id="exportDataButton" type="button">Exporter mes données</button><button class="secondary-button" id="importDataButton" type="button">Importer une sauvegarde</button><input id="importDataFile" type="file" accept="application/json,.json" hidden><button class="quiet-button" id="clearSearchHistory" type="button">Effacer l'historique de recherche</button><button class="quiet-button" id="clearReadingHistory" type="button">Effacer les lectures récentes</button><button class="quiet-button" id="resetPreferences" type="button">Réinitialiser les préférences</button></div><p class="settings-note">NEXUS effectue des rapprochements automatiques entre titres et descriptions. Ces regroupements et les scores de classement ne vérifient pas les faits. Les liens originaux restent la référence.</p></section>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Navigation principale">
+    <button class="nav-button active" type="button" data-page="homePage" aria-current="page"><span class="nav-icon">⌂</span><span>Accueil</span></button>
+    <button class="nav-button" type="button" data-page="explorePage"><span class="nav-icon">⌕</span><span>Explorer</span></button>
+    <button class="nav-button" type="button" data-page="intelligencePage"><span class="nav-icon">✳</span><span>Intelligence</span></button>
+    <button class="nav-button" type="button" data-page="libraryPage"><span class="nav-icon">▤</span><span>Bibliothèque</span></button>
+  </nav>
+
+  <section class="overlay" id="readerOverlay" hidden aria-hidden="true"><article class="dialog" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="dialog-head"><span class="dialog-kicker">LECTURE CONCENTRÉE</span><button class="icon-button" type="button" data-close-overlay="readerOverlay" aria-label="Fermer">×</button></div><div class="dialog-meta" id="readerMeta"></div><h2 id="readerTitle">Article</h2><div class="dialog-copy" id="readerCopy"></div><div class="dialog-note" id="readerSources"></div><div class="dialog-actions"><a class="primary-button" id="readerOriginalLink" href="#" target="_blank" rel="noopener noreferrer">Lire chez le média ↗</a><button class="secondary-button" id="readerFavoriteButton" type="button">☆ Enregistrer</button><button class="quiet-button" type="button" data-close-overlay="readerOverlay">Fermer</button></div></article></section>
+  <section class="overlay" id="folderOverlay" hidden aria-hidden="true"><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="folderDialogTitle"><div class="dialog-head"><span class="dialog-kicker" id="folderDialogTitle">ENREGISTRER DANS UN DOSSIER</span><button class="icon-button" type="button" data-close-overlay="folderOverlay" aria-label="Fermer">×</button></div><div id="folderChoices" class="folder-choice-list"></div><div class="folder-create"><input class="field-input" id="quickFolderName" type="text" maxlength="45" placeholder="Créer un nouveau dossier"><button class="primary-button" id="quickCreateFolder" type="button">Créer</button></div></div></section>
+  <section class="overlay" id="storyOverlay" hidden aria-hidden="true"><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="storyTitle"><div class="dialog-head"><span class="dialog-kicker">SUIVI D'ÉVÉNEMENT</span><button class="icon-button" type="button" data-close-overlay="storyOverlay" aria-label="Fermer">×</button></div><h2 id="storyTitle">Événement</h2><p class="dialog-note" id="storySummary"></p><div id="storyTimeline"></div><div class="dialog-actions"><button class="secondary-button" type="button" data-close-overlay="storyOverlay">Fermer</button></div></div></section>
+  <section class="overlay" id="searchOverlay" hidden aria-hidden="true"><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="globalSearchTitle"><div class="dialog-head"><span class="dialog-kicker" id="globalSearchTitle">RECHERCHE UNIVERSELLE</span><button class="icon-button" type="button" data-close-overlay="searchOverlay" aria-label="Fermer">×</button></div><label class="search-box" for="globalSearchInput"><span class="search-symbol">⌕</span><input id="globalSearchInput" type="search" placeholder="Articles, médias, rubriques…" autocomplete="off"></label><div id="globalSearchResults" style="margin-top:11px"></div></div></section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    "use strict";
+
+    const NEWS_URL = "./news.json";
+    const STORAGE = {
+      articles: "nexusArticlesV3", favorites: "nexusFavoritesV3", archive: "nexusArchiveV3",
+      folders: "nexusDossiersV1", preferences: "nexusMinimalPrefsV1", legacyPreferences: "nexusInterfacePrefsV1",
+      followedTopics: "nexusFollowedTopicsV2", followedCategories: "nexusFollowedCategoriesV2",
+      preferredSources: "nexusPreferredSourcesV2", searchHistory: "nexusSearchHistoryV2", recentlyRead: "nexusRecentlyReadV2"
+    };
+    const AUDIO_STORAGE = { mode: "nexusAudioModeV1", rate: "nexusAudioRateV1", voice: "nexusAudioVoiceV1" };
+    const CATEGORY_ORDER = ["France", "Monde", "Technologie", "Sciences", "Économie", "Environnement", "Défense", "Exploration", "Autres"];
+    const PALETTES = {
+      hybrid: ["#38e0c1", "#c4f05a"],
+      titanium: ["#c4f05a", "#70ddeb"],
+      atlantic: ["#38e0c1", "#83c9ff"],
+      amber: ["#ffb454", "#e87955"],
+      violet: ["#b69cff", "#64d9f2"],
+      jade: ["#6de3a5", "#d5e6a2"],
+      cobalt: ["#154ad1", "#00a99a"]
+    };
+    const DEFAULT_PREFERENCES = {
+      palette: "hybrid", customAccent: "#38e0c1", customAccent2: "#c4f05a", customAccent3: "#b69cff",
+      customAccent3Enabled: false, theme: "deep", themeMode: "dark", nxV15Migrated: false,
+      fontSize: 100, density: "normal", cardStyle: "standard", radius: 16, showSummaries: true,
+      reducedMotion: false, motionProfile: "immersive", haptics: true,
+      freshnessPriority: 45, interestPriority: 30, sourcePriority: 25, briefingCount: 5
+    };
+    const STOP_WORDS = new Set(("avec dans pour par sur sous après avant entre alors cette celui celle leurs votre notre sont être avoir comme plus moins tout tous une des les aux que qui quoi dont sans vers chez depuis aussi très faire peut doit selon leur nous vous elles ils est son ses ces cet article média medias monde france europe aujourd hui hier demain encore mais donc ainsi lors été fait quand comme où quel quelle quels quelles contre parmi durant pendant du un et ou la le de en a au si ne pas d l" ).split(" "));
+
+    const $ = id => document.getElementById(id);
+    const getRaw = key => { try { return localStorage.getItem(key); } catch (_) { return null; } };
+    const setRaw = (key, value) => { try { localStorage.setItem(key, value); return true; } catch (_) { return false; } };
+    const removeRaw = key => { try { localStorage.removeItem(key); return true; } catch (_) { return false; } };
+    const readStore = (key, fallback) => { try { const raw = getRaw(key); return raw ? JSON.parse(raw) : fallback; } catch (_) { return fallback; } };
+    const writeStore = (key, value) => { if (!setRaw(key, JSON.stringify(value))) showToast("Stockage local indisponible sur cet appareil."); };
+    const cleanText = value => String(value ?? "").replace(/<[^>]*>/g, " ").replace(/&nbsp;/gi, " ").replace(/&amp;/gi, "&").replace(/&quot;/gi, '"').replace(/&#39;/gi, "'").replace(/\s+/g, " ").trim();
+    const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, char => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[char]));
+    const safeURL = value => { try { const url = new URL(String(value || "")); return ["http:", "https:"].includes(url.protocol) ? url.href : "#"; } catch (_) { return "#"; } };
+    const normalize = value => cleanText(value).toLocaleLowerCase("fr-FR").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const articleDate = article => { const time = Date.parse(article?.date || ""); return Number.isFinite(time) ? time : 0; };
+    const formatDate = (value, options = { day: "numeric", month: "short" }) => { const date = value instanceof Date ? value : new Date(value || ""); return Number.isNaN(date.getTime()) ? "Date non indiquée" : date.toLocaleString("fr-FR", options); };
+    const rgb = hex => { const value = /^#[0-9a-f]{6}$/i.test(hex || "") ? hex.slice(1) : "000000"; return [0,2,4].map(index => parseInt(value.slice(index,index+2),16)).join(", "); };
+
+    function normalizeArticle(item) {
+      if (!item || typeof item !== "object") return null;
+      const title = cleanText(item.title);
+      const link = safeURL(item.link || item.url || (String(item.id || "").startsWith("http") ? item.id : ""));
+      if (!title || link === "#") return null;
+      return { id: link, title, description: cleanText(item.description || item.summary || "").slice(0, 1200), link, date: item.date || "", source: cleanText(item.source || item.publisher || "Source inconnue"), category: cleanText(item.category || "Autres") };
+    }
+    function uniqueArticles(items) {
+      const byId = new Map();
+      (Array.isArray(items) ? items : []).forEach(item => { if (item?.id) byId.set(item.id, item); });
+      return [...byId.values()];
+    }
+    function normalizeArticleList(items) { return uniqueArticles((Array.isArray(items) ? items : []).map(normalizeArticle).filter(Boolean)); }
+
+    let articles = normalizeArticleList(readStore(STORAGE.articles, []));
+    let archive = normalizeArticleList(readStore(STORAGE.archive, []));
+    let favorites = Array.isArray(readStore(STORAGE.favorites, [])) ? readStore(STORAGE.favorites, []) : [];
+    let folders = Array.isArray(readStore(STORAGE.folders, [])) ? readStore(STORAGE.folders, []) : [];
+    let preferences = { ...DEFAULT_PREFERENCES, ...readStore(STORAGE.preferences, {}) };
+    let followedTopics = Array.isArray(readStore(STORAGE.followedTopics, [])) ? readStore(STORAGE.followedTopics, []) : [];
+    let followedCategories = Array.isArray(readStore(STORAGE.followedCategories, [])) ? readStore(STORAGE.followedCategories, []) : [];
+    let preferredSources = Array.isArray(readStore(STORAGE.preferredSources, [])) ? readStore(STORAGE.preferredSources, []) : [];
+    let searchHistory = Array.isArray(readStore(STORAGE.searchHistory, [])) ? readStore(STORAGE.searchHistory, []) : [];
+    let recentlyRead = Array.isArray(readStore(STORAGE.recentlyRead, [])) ? readStore(STORAGE.recentlyRead, []) : [];
+    let activePage = "homePage", activeCategory = "Tous", activeLibraryTab = "favorites", visibleCount = 12;
+    let folderTargetArticle = null, openedFolderId = null, lastSyncText = "Chargement de news.json…", toastTimer = 0;
+    let editorialCache = null, groupCache = null, scoreCache = new Map();
+    const articleTokenCache = new Map(), canonicalURLCache = new Map();
+    let audioMode = getRaw(AUDIO_STORAGE.mode) === "complete" ? "complete" : "flash";
+    let audioRate = Math.min(1.3, Math.max(.85, Number(getRaw(AUDIO_STORAGE.rate)) || 1));
+    let audioVoiceURI = getRaw(AUDIO_STORAGE.voice) || "";
+    let audioStories = [], audioSegments = [], audioSegmentIndex = 0, audioState = "idle", audioGeneration = 0, audioTranscriptText = "", audioVoiceList = [];
+
+    (function migratePreferences() {
+      const legacy = readStore(STORAGE.legacyPreferences, {});
+      if (!getRaw(STORAGE.preferences) && legacy && typeof legacy === "object") {
+        preferences = { ...preferences, fontSize: Number(legacy.fontScale) || 100, density: legacy.density === "compact" || legacy.compact ? "compact" : "normal", reducedMotion: !!legacy.reducedMotion, haptics: legacy.haptics !== false };
+        const oldPalette = { blue: "titanium", cyan: "arctic", violet: "violet", green: "emerald", amber: "solar" };
+        preferences.palette = oldPalette[legacy.accent] || "titanium";
+      }
+      preferences = { ...DEFAULT_PREFERENCES, ...preferences };
+      if (!preferences.nxV15Migrated) {
+        preferences.palette = "hybrid";
+        preferences.customAccent = "#38e0c1";
+        preferences.customAccent2 = "#c4f05a";
+        preferences.themeMode = "dark";
+        preferences.motionProfile = "immersive";
+        preferences.nxV15Migrated = true;
+      }
+      if (!PALETTES[preferences.palette] && preferences.palette !== "custom") preferences.palette = "hybrid";
+      if (preferences.themeMode !== "light" && preferences.themeMode !== "dark") preferences.themeMode = "dark";
+      folders = folders.map(folder => ({ ...folder, articleIds: Array.isArray(folder.articleIds) ? folder.articleIds : [] }));
+      writeStore(STORAGE.preferences, preferences);
+    })();
+
+    function showToast(message) {
+      const toast = $("toast"); if (!toast) return;
+      toast.textContent = message; toast.classList.add("visible"); clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("visible"), 2300);
+    }
+    function haptic() { if (preferences.haptics && navigator.vibrate) { try { navigator.vibrate(8); } catch (_) {} } }
+
+    function shadeAccentV15(hex, factor = .68) {
+      const safe = /^#[0-9a-f]{6}$/i.test(hex || "") ? hex.slice(1) : "38e0c1";
+      const value = parseInt(safe, 16);
+      const channels = [(value >> 16) & 255, (value >> 8) & 255, value & 255].map(channel => Math.max(0, Math.min(255, Math.round(channel * factor))));
+      return "#" + channels.map(channel => channel.toString(16).padStart(2, "0")).join("");
+    }
+    function applyNexusThemeV15() {
+      const mode = preferences.themeMode === "light" ? "light" : "dark";
+      const pair = preferences.palette === "custom" ? [preferences.customAccent, preferences.customAccent2] : (PALETTES[preferences.palette] || PALETTES.hybrid);
+      const firstRaw = /^#[0-9a-f]{6}$/i.test(pair[0] || "") ? pair[0] : PALETTES.hybrid[0];
+      const secondRaw = /^#[0-9a-f]{6}$/i.test(pair[1] || "") ? pair[1] : PALETTES.hybrid[1];
+      const thirdRaw = /^#[0-9a-f]{6}$/i.test(preferences.customAccent3 || "") ? preferences.customAccent3 : "#b69cff";
+      const first = mode === "light" ? shadeAccentV15(firstRaw) : firstRaw;
+      const second = mode === "light" ? shadeAccentV15(secondRaw) : secondRaw;
+      const third = mode === "light" ? shadeAccentV15(thirdRaw) : thirdRaw;
+      const root = document.documentElement;
+      root.dataset.nexusMode = mode;
+      root.style.colorScheme = mode;
+      root.style.setProperty("--accent", first);
+      root.style.setProperty("--accent-rgb", rgb(first));
+      root.style.setProperty("--accent-2", second);
+      root.style.setProperty("--accent-2-rgb", rgb(second));
+      root.style.setProperty("--accent-3", third);
+      root.style.setProperty("--accent-3-rgb", rgb(third));
+      root.style.setProperty("--accent-tertiary-enabled", preferences.customAccent3Enabled ? "1" : "0");
+      const themeMeta = document.querySelector('meta[name="theme-color"]');
+      if (themeMeta) themeMeta.content = mode === "light" ? "#f1f4f2" : "#090c0e";
+      document.querySelectorAll("[data-theme-mode]").forEach(button => {
+        const active = button.dataset.themeMode === mode;
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", String(active));
+      });
+      const preview = document.querySelector(".nx-theme-preview");
+      if (preview) {
+        preview.style.setProperty("--preview-a", first);
+        preview.style.setProperty("--preview-b", second);
+        preview.style.setProperty("--preview-c", preferences.customAccent3Enabled ? third : "transparent");
+      }
+    }
+
+    function applyPreferences() {
+      let pair = PALETTES[preferences.palette] || [preferences.customAccent, preferences.customAccent2];
+      if (preferences.palette === "custom") pair = [preferences.customAccent, preferences.customAccent2];
+      const first = /^#[0-9a-f]{6}$/i.test(pair[0] || "") ? pair[0] : PALETTES.titanium[0];
+      const second = /^#[0-9a-f]{6}$/i.test(pair[1] || "") ? pair[1] : PALETTES.titanium[1];
+      document.documentElement.style.setProperty("--accent", first);
+      document.documentElement.style.setProperty("--accent-rgb", rgb(first));
+      document.documentElement.style.setProperty("--accent-2", second);
+      document.documentElement.style.setProperty("--accent-2-rgb", rgb(second));
+      document.documentElement.style.setProperty("--font-scale", String(Math.min(120, Math.max(90, Number(preferences.fontSize) || 100)) / 100));
+      document.documentElement.style.setProperty("--radius", `${Math.min(22, Math.max(8, Number(preferences.radius) || 16))}px`);
+      document.body.classList.remove("compact", "spacious", "hide-summaries", "flat-cards", "reduce-motion", "motion-essential", "motion-dynamic", "motion-immersive");
+      if (preferences.density === "compact") document.body.classList.add("compact");
+      if (preferences.density === "spacious") document.body.classList.add("spacious");
+      if (!preferences.showSummaries) document.body.classList.add("hide-summaries");
+      if (preferences.cardStyle === "flat") document.body.classList.add("flat-cards");
+      document.body.classList.add(`motion-${preferences.motionProfile || "dynamic"}`);
+      if (preferences.reducedMotion || window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) document.body.classList.add("reduce-motion");
+      const set = (id, value) => { const el = $(id); if (el) el.value = String(value); };
+      const check = (id, value) => { const el = $(id); if (el) el.checked = !!value; };
+      set("fontSizeRange", preferences.fontSize); set("densitySelect", preferences.density); set("cardStyleSelect", preferences.cardStyle); set("radiusRange", preferences.radius);
+      set("customAccent", preferences.customAccent); set("customAccent2", preferences.customAccent2); set("motionProfile", preferences.motionProfile); set("briefingCount", preferences.briefingCount);
+      check("summaryToggle", preferences.showSummaries); check("motionToggle", preferences.reducedMotion); check("hapticsToggle", preferences.haptics);
+      if ($("fontSizeLabel")) $("fontSizeLabel").textContent = `${preferences.fontSize} %`;
+      if ($("radiusLabel")) $("radiusLabel").textContent = `${preferences.radius} px`;
+      document.querySelectorAll("[data-palette]").forEach(button => { const active = button.dataset.palette === preferences.palette; button.classList.toggle("active", active); button.setAttribute("aria-pressed", String(active)); });
+      document.querySelectorAll("[data-accent]").forEach(button => { const active = button.dataset.accent === preferences.accent; button.classList.toggle("active", active); button.setAttribute("aria-pressed", String(active)); });
+      set("customAccent3", preferences.customAccent3); check("customAccent3Enabled", preferences.customAccent3Enabled);
+      applyNexusThemeV15();
+    }
+    function savePreferences(refresh = true) {
+      writeStore(STORAGE.preferences, preferences);
+      const legacy = readStore(STORAGE.legacyPreferences, {});
+      writeStore(STORAGE.legacyPreferences, { ...legacy, fontScale: preferences.fontSize, density: preferences.density, compact: preferences.density === "compact", reducedMotion: preferences.reducedMotion, haptics: preferences.haptics });
+      applyPreferences();
+      if (refresh) { renderHome(); if (activePage === "explorePage") renderExplore(); if (activePage === "intelligencePage") renderIntelligenceV15(); }
+    }
+
+    function allArticlesForSearch() { return uniqueArticles([...articles, ...archive]); }
+    function findArticle(id) { return articles.find(item => item.id === id) || archive.find(item => item.id === id) || null; }
+    function articleIsFavorite(id) { return favorites.includes(id); }
+    function allCategories() {
+      return [...new Set(articles.map(item => cleanText(item.category)).filter(Boolean))].sort((a,b) => {
+        const x = CATEGORY_ORDER.indexOf(a), y = CATEGORY_ORDER.indexOf(b);
+        if (x < 0 && y < 0) return a.localeCompare(b, "fr"); if (x < 0) return 1; if (y < 0) return -1; return x-y;
+      });
+    }
+    function allSources() { return [...new Set(allArticlesForSearch().map(item => cleanText(item.source)).filter(Boolean))].sort((a,b) => a.localeCompare(b, "fr")); }
+    function tokenize(value) { return normalize(value).replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(word => word.length > 3 && !STOP_WORDS.has(word)); }
+    function overlapScore(first, second) {
+      const a = new Set(first), b = new Set(second); if (!a.size || !b.size) return 0;
+      let shared = 0; a.forEach(word => { if (b.has(word)) shared++; });
+      return shared / new Set([...a, ...b]).size;
+    }
+    function canonicalURL(value) {
+      const raw = String(value || "");
+      if (canonicalURLCache.has(raw)) return canonicalURLCache.get(raw);
+      try {
+        const url = new URL(safeURL(value)); url.hash = "";
+        [...url.searchParams.keys()].forEach(key => { if (/^(utm_.+|fbclid|gclid|mc_cid|mc_eid|ref|source)$/i.test(key)) url.searchParams.delete(key); });
+        url.hostname = url.hostname.replace(/^www\./i, "").toLowerCase(); url.pathname = url.pathname.replace(/\/+$/, "") || "/"; url.searchParams.sort();
+        const result = `${url.hostname}${url.pathname}${url.search}`; canonicalURLCache.set(raw, result); return result;
+      } catch (_) { canonicalURLCache.set(raw, ""); return ""; }
+    }
+    function cachedTokens(article) {
+      if (!articleTokenCache.has(article.id)) articleTokenCache.set(article.id, tokenize(article.title));
+      return articleTokenCache.get(article.id);
+    }
+    function isSimilar(first, second) {
+      if (!first || !second || first.id === second.id) return false;
+      if (canonicalURL(first.link) === canonicalURL(second.link)) return true;
+      const dateA = articleDate(first), dateB = articleDate(second);
+      if (dateA && dateB && Math.abs(dateA - dateB) > 4 * 86400000) return false;
+      const tokensA = cachedTokens(first), tokensB = cachedTokens(second);
+      if (normalize(first.title) === normalize(second.title) && normalize(first.title).length > 15) return true;
+      if (tokensA.length < 3 || tokensB.length < 3) return false;
+      return overlapScore(tokensA, tokensB) >= .64;
+    }
+    function editorialArticles() {
+      if (editorialCache) return editorialCache;
+      const sorted = [...articles].sort((a,b) => articleDate(b) - articleDate(a));
+      const groups = [];
+      for (const article of sorted) {
+        let match = null; const date = articleDate(article);
+        for (const group of groups) {
+          const groupDate = articleDate(group.primary);
+          if (date && groupDate && groupDate - date > 4 * 86400000) break;
+          if (isSimilar(article, group.primary)) { match = group; break; }
+        }
+        if (match) match.members.push(article); else groups.push({ primary: article, members: [article] });
+      }
+      editorialCache = groups.map(group => {
+        const primary = [...group.members].sort((a,b) => (cleanText(b.description).length - cleanText(a.description).length) || articleDate(b) - articleDate(a))[0];
+        const sources = [...new Set(group.members.map(item => item.source).filter(Boolean))];
+        return { ...primary, related: group.members.filter(item => item.id !== primary.id), coverageSources: sources.filter(source => source !== primary.source), coverageCount: group.members.length };
+      }).sort((a,b) => articleDate(b) - articleDate(a));
+      return editorialCache;
+    }
+    function eventGroups() {
+      if (groupCache) return groupCache;
+      groupCache = editorialArticles().filter(article => article.coverageSources?.length).map(article => {
+        const items = [article, ...(article.related || [])];
+        return { items, sources: [...new Set(items.map(item => item.source).filter(Boolean))], latest: Math.max(...items.map(articleDate)) };
+      }).sort((a,b) => b.sources.length-a.sources.length || b.latest-a.latest);
+      return groupCache;
+    }
+    function interestMatches(article) {
+      const corpus = normalize([article.title, article.description, article.category, article.source].join(" "));
+      return { topics: followedTopics.filter(topic => topic && corpus.includes(normalize(topic))), category: followedCategories.includes(article.category), source: preferredSources.includes(article.source) };
+    }
+    function scoreParts(article) {
+      if (scoreCache.has(article.id)) return scoreCache.get(article.id);
+      const age = articleDate(article) ? Math.max(0, (Date.now() - articleDate(article)) / 3600000) : 99999;
+      const freshness = age > 24 * 30 ? 0 : 100 * Math.pow(.5, age / 48);
+      const sources = Math.max(1, (article.coverageSources?.length || 0) + 1);
+      const crossMedia = Math.min(100, (sources - 1) / 3 * 100);
+      const interest = interestMatches(article);
+      let personal = 22 + Math.min(48, interest.topics.length * 25) + (interest.category ? 18 : 0) + (interest.source ? 12 : 0);
+      personal = Math.min(100, personal);
+      const weights = [preferences.freshnessPriority, preferences.interestPriority, preferences.sourcePriority].map(Number);
+      const total = weights.reduce((sum,value) => sum + Math.max(0, value || 0), 0) || 1;
+      const score = Math.round((freshness * Math.max(0, weights[0] || 0) + personal * Math.max(0, weights[1] || 0) + crossMedia * Math.max(0, weights[2] || 0)) / total);
+      const reasons = [];
+      if (age <= 18) reasons.push("publication récente"); if (sources > 1) reasons.push(`${sources} médias rapprochés`);
+      if (interest.topics.length) reasons.push("sujet suivi"); else if (interest.category) reasons.push("rubrique privilégiée"); if (interest.source) reasons.push("média privilégié");
+      const result = { score, sources, reasons }; scoreCache.set(article.id, result); return result;
+    }
+    function rankArticles(items, limit) {
+      return [...items].sort((a,b) => scoreParts(b).score - scoreParts(a).score || articleDate(b) - articleDate(a)).slice(0, limit);
+    }
+
+    function articleCard(article, options = {}) {
+      const score = scoreParts(article), saved = articleIsFavorite(article.id);
+      const date = articleDate(article) ? formatDate(articleDate(article), { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "Date non indiquée";
+      const summary = preferences.showSummaries ? `<p class="summary">${escapeHTML(article.description || "Aucun résumé transmis par le flux. Consultez la source originale.")}</p>` : "";
+      const sourceNote = article.coverageSources?.length ? `<div class="source-note">Sujet également couvert par ${article.coverageSources.map(escapeHTML).join(", ")}. Rapprochement automatique, pas vérification des faits.</div>` : "";
+      const remove = options.folderId ? `<button class="quiet-button" type="button" data-remove-folder-article="${escapeHTML(options.folderId)}|${escapeHTML(article.id)}">Retirer</button>` : "";
+      return `<article class="article-card"><div class="article-meta"><span class="tag">${escapeHTML(article.category || "Autres")}</span><span>${escapeHTML(article.source || "Source inconnue")}</span><span>· ${escapeHTML(date)}</span><span class="score" title="Indice éditorial, pas indice de fiabilité">${score.score}/100</span></div><h3>${escapeHTML(article.title)}</h3>${summary}${sourceNote}<div class="article-footer"><span class="article-source">${escapeHTML(article.source || "NEXUS")}</span><div class="article-actions"><button class="quiet-button" type="button" data-read="${escapeHTML(article.id)}">Lire</button><button class="quiet-button ${saved ? "saved-button" : ""}" type="button" data-favorite="${escapeHTML(article.id)}" aria-label="${saved ? "Retirer des favoris" : "Ajouter aux favoris"}">${saved ? "★" : "☆"}</button><button class="quiet-button" type="button" data-folder="${escapeHTML(article.id)}" aria-label="Ajouter à un dossier">＋</button>${remove}</div></div></article>`;
+    }
+    function renderHome() {
+      const editorial = editorialArticles(), groups = eventGroups(), sourceCount = allSources().length;
+      const recentCount = articles.filter(item => articleDate(item) >= Date.now() - 86400000).length;
+      const pool = editorial.filter(item => !articleDate(item) || articleDate(item) >= Date.now() - 30 * 86400000);
+      const ranked = rankArticles(pool, Math.max(3, Number(preferences.briefingCount) || 5));
+      const featured = ranked[0] || editorial[0];
+      $("metricArticles").textContent = articles.length; $("metricSources").textContent = sourceCount; $("metricEvents").textContent = groups.length;
+      $("articleCount").textContent = `${editorial.length} sujets · ${articles.length} publications · ${sourceCount} médias`;
+      $("homeDescription").textContent = articles.length ? `${recentCount} nouvelles publications sur 24 h. Classement selon la fraîcheur, la diversité et vos préférences.` : "Le flux n'a pas encore fourni d'articles. Le dernier contenu enregistré reste consultable hors ligne.";
+      $("featuredArticle").innerHTML = featured ? `<article class="feature-card"><div class="feature-meta"><span class="tag">${escapeHTML(featured.category)}</span><span>${escapeHTML(featured.source)} · ${escapeHTML(formatDate(articleDate(featured)))}</span></div><h2>${escapeHTML(featured.title)}</h2>${preferences.showSummaries ? `<p>${escapeHTML(featured.description || "Aucun résumé disponible.")}</p>` : ""}<div class="feature-bottom"><span class="feature-source">Indice éditorial ${scoreParts(featured).score}/100</span><button class="primary-button" type="button" data-read="${escapeHTML(featured.id)}">Lire le résumé →</button></div></article>` : `<div class="empty-state"><strong>Aucune actualité disponible</strong>Actualisez le flux ou réessayez plus tard.</div>`;
+      const storyGroups = groups.slice(0, 5);
+      $("multiSourceStories").innerHTML = storyGroups.length ? storyGroups.map((group,index) => `<button class="compact-story" type="button" data-story-group="${index}"><strong>${escapeHTML(group.items[0].title)}</strong><span>${group.sources.length} médias · ${group.items.length} publications · ${escapeHTML(formatDate(group.latest))}</span></button>`).join("") : `<div class="personal-note">Les sujets multi-médias apparaîtront lorsque plusieurs sources publieront des articles suffisamment proches.</div>`;
+      const hasPersonalization = !!(followedTopics.length || followedCategories.length || preferredSources.length);
+      const personalized = editorial.filter(item => { const hit = interestMatches(item); return hit.topics.length || hit.category || hit.source; });
+      $("personalPanel").hidden = !hasPersonalization;
+      $("personalizedArticles").innerHTML = hasPersonalization ? (personalized.length ? rankArticles(personalized, 3).map(articleCard).join("") : `<div class="personal-note">Aucun article ne correspond encore aux préférences choisies. Le reste du flux reste accessible.</div>`) : "";
+      const latest = editorial.filter(item => !featured || item.id !== featured.id).slice(0, 4);
+      $("homeLatest").innerHTML = latest.length ? latest.map(articleCard).join("") : `<div class="empty-state">Les prochaines publications apparaîtront ici.</div>`;
+      $("quickCategories").innerHTML = allCategories().slice(0, 8).map(category => `<button class="category-chip" type="button" data-quick-category="${escapeHTML(category)}">${escapeHTML(category)}</button>`).join("");
+      $("lastUpdate").textContent = lastSyncText;
+      if (!audioSegments.length || !["playing", "paused"].includes(audioState)) buildAudioEpisode();
+    }
+
+    function getEpisodePool() {
+      const pool = editorialArticles().filter(item => articleDate(item) > 0).sort((a,b) => articleDate(b) - articleDate(a));
+      const now = Date.now();
+      for (const range of [{ days: 1, label: "les dernières 24 heures" }, { days: 3, label: "les dernières 72 heures" }, { days: 7, label: "les 7 derniers jours" }, { days: 30, label: "les 30 derniers jours" }]) {
+        const items = pool.filter(item => articleDate(item) >= now - range.days * 86400000);
+        if (items.length >= 3) return { items, label: range.label, stale: range.days >= 7 };
+      }
+      return { items: pool.length ? pool : editorialArticles(), label: "les publications disponibles", stale: true };
+    }
+    function splitSpeechText(value, maxLength = 210) {
+      const text = cleanText(value); if (!text) return [];
+      const sentences = text.split(/(?<=[.!?…])\s+/u).filter(Boolean), result = []; let current = "";
+      for (const sentence of sentences) {
+        if (sentence.length > maxLength) {
+          if (current) { result.push(current); current = ""; }
+          let part = "";
+          sentence.split(/\s+/).forEach(word => { if (part && (part + " " + word).length > maxLength) { result.push(part); part = word; } else part = part ? `${part} ${word}` : word; });
+          if (part) result.push(part);
+        } else if (!current) current = sentence;
+        else if ((current + " " + sentence).length <= maxLength) current += ` ${sentence}`;
+        else { result.push(current); current = sentence; }
+      }
+      if (current) result.push(current); return result;
+    }
+    function buildAudioEpisode() {
+      if (!["playing", "paused"].includes(audioState)) audioState = "idle";
+      const pool = getEpisodePool(), limit = audioMode === "flash" ? 3 : Math.max(5, Math.min(10, Number(preferences.briefingCount) || 5));
+      audioStories = rankArticles(pool.items, limit);
+      const dateLabel = new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(new Date());
+      const intro = `Bonjour et bienvenue dans NEXUS. Nous sommes le ${dateLabel}. Voici votre ${audioMode === "flash" ? "édition Flash" : "édition complète"}. ${audioStories.length} sujets ont été retenus parmi les publications disponibles. Cette synthèse reprend les titres et descriptions des médias et ne remplace pas la consultation des sources originales.`;
+      audioSegments = [];
+      splitSpeechText(intro).forEach(text => audioSegments.push({ text, storyIndex: -1, label: "Introduction" }));
+      audioStories.forEach((article,index) => {
+        const text = `${index === 0 ? "Premier sujet" : `Sujet ${index+1}`}. Rubrique ${article.category || "Actualité"}. ${article.title}. ${article.description || "Le flux ne propose pas de description pour cet article."} Source : ${article.source || "source non précisée"}.`;
+        splitSpeechText(text, audioMode === "flash" ? 220 : 260).forEach(part => audioSegments.push({ text: part, storyIndex: index, label: `Sujet ${index+1}` }));
+      });
+      splitSpeechText("C'est la fin de votre édition NEXUS. Pour approfondir un sujet, consultez sa publication originale. Bonne journée.").forEach(text => audioSegments.push({ text, storyIndex: -1, label: "Conclusion" }));
+      audioSegmentIndex = 0;
+      const words = audioSegments.reduce((sum, segment) => sum + segment.text.split(/\s+/).length, 0), minutes = Math.max(1, Math.round(words / 145));
+      audioTranscriptText = [`NEXUS · ${audioMode === "flash" ? "Édition Flash" : "Édition complète"} · ${dateLabel}`, ...audioSegments.map(segment => segment.text)].join("\n\n");
+      $("journalEditionDate").textContent = pool.stale ? "ÉDITION · FLUX ÉLARGI" : "ÉDITION DU JOUR";
+      $("journalLead").textContent = audioStories.length ? `${audioStories.length} sujets retenus dans ${pool.label}. Les regroupements automatiques ne constituent pas une confirmation des faits.` : "Le journal se construira dès que le flux d'actualités sera disponible.";
+      $("audioEpisodeName").textContent = audioMode === "flash" ? "Le point essentiel" : "Le journal complet";
+      $("audioEpisodeMeta").textContent = `${audioStories.length} sujets · ${new Set(audioStories.map(item => item.source).filter(Boolean)).size} médias`;
+      $("audioDuration").textContent = audioStories.length ? `≈ ${minutes} min` : "—";
+      $("audioTranscriptCount").textContent = audioStories.length ? `· ${audioStories.length} sujets` : "· aucun sujet";
+      document.querySelectorAll("[data-audio-mode]").forEach(button => { const active = button.dataset.audioMode === audioMode; button.classList.toggle("active", active); button.setAttribute("aria-pressed", String(active)); });
+      renderAudioTranscript(); updateAudioControls();
+    }
+    function renderAudioTranscript() {
+      $("audioTranscript").innerHTML = audioStories.length ? audioStories.map((article,index) => `<article class="transcript-story"><small>${escapeHTML(article.category || "Actualité")} · ${escapeHTML(article.source || "Source inconnue")}</small><strong>${escapeHTML(article.title)}</strong><p>${escapeHTML(article.description || "Aucun résumé transmis par le flux.")}</p><a href="${escapeHTML(safeURL(article.link))}" target="_blank" rel="noopener noreferrer">Source originale ↗</a></article>`).join("") : `<div class="empty-state">Aucune publication exploitable n'est encore disponible.</div>`;
+      $("audioCopyButton").disabled = !audioStories.length;
+    }
+    function speechSupported() { return "speechSynthesis" in window && typeof window.SpeechSynthesisUtterance === "function"; }
+    function refreshAudioVoices() {
+      const select = $("audioVoiceSelect"); if (!select) return;
+      if (!speechSupported()) { select.innerHTML = `<option value="">Voix indisponible</option>`; select.disabled = true; updateAudioControls(); return; }
+      audioVoiceList = window.speechSynthesis.getVoices() || [];
+      const french = audioVoiceList.filter(voice => /^fr([_-]|$)/i.test(voice.lang || "")), available = french.length ? french : audioVoiceList;
+      if (!available.some(voice => voice.voiceURI === audioVoiceURI) && available.length) audioVoiceURI = (available.find(voice => /fr[-_]FR/i.test(voice.lang || "")) || available[0]).voiceURI;
+      select.innerHTML = available.length ? available.map(voice => `<option value="${escapeHTML(voice.voiceURI)}">${escapeHTML(voice.name)} · ${escapeHTML(voice.lang || "")}</option>`).join("") : `<option value="">Voix système par défaut</option>`;
+      select.disabled = !available.length; if (available.some(voice => voice.voiceURI === audioVoiceURI)) select.value = audioVoiceURI;
+      updateAudioControls();
+    }
+    function updateAudioControls() {
+      const supported = speechSupported(), play = $("audioPlayButton"), hasAudio = audioSegments.length > 0 && supported;
+      if (!play) return;
+      const labels = { idle: "PRÊT À ÉCOUTER", playing: "LECTURE EN COURS", paused: "LECTURE EN PAUSE", ended: "ÉDITION TERMINÉE", error: "LECTURE INDISPONIBLE" };
+      $("audioStateText").textContent = labels[audioState] || labels.idle;
+      play.querySelector("span:last-child").textContent = audioState === "playing" ? "Pause" : audioState === "paused" ? "Reprendre" : audioState === "ended" ? "Réécouter" : "Écouter le journal";
+      play.querySelector(".glyph").textContent = audioState === "playing" ? "Ⅱ" : "▶";
+      play.disabled = !hasAudio; $("audioStopButton").disabled = !hasAudio || ["idle", "ended"].includes(audioState);
+      $("audioNextButton").disabled = !hasAudio || audioSegmentIndex >= audioSegments.length - 1 || !["playing", "paused"].includes(audioState);
+      $("audioProgress").disabled = !audioSegments.length; $("audioProgress").max = String(Math.max(0, audioSegments.length - 1));
+      $("audioProgress").value = String(Math.min(audioSegmentIndex, Math.max(0, audioSegments.length - 1)));
+      $("audioPosition").textContent = audioSegments.length ? `${audioState === "idle" ? 0 : Math.min(audioSegmentIndex + 1, audioSegments.length)} / ${audioSegments.length}` : "0 / 0";
+      $("audioStoryPosition").textContent = audioSegments[audioSegmentIndex]?.label || "Aucun passage";
+      $("audioSupportNote").textContent = supported ? "Voix fournie par votre appareil, sans service payant ni clé API. La lecture en arrière-plan dépend du navigateur." : "La lecture vocale n'est pas prise en charge ici. La transcription et les liens restent disponibles. Essayez un navigateur compatible sur Android.";
+      $("dailyJournal").classList.toggle("is-speaking", audioState === "playing");
+    }
+    function stopAudio(reset = true) {
+      audioGeneration++; if (speechSupported()) { try { window.speechSynthesis.cancel(); } catch (_) {} }
+      if (reset) audioSegmentIndex = 0; audioState = "idle"; updateAudioControls();
+    }
+    function speakCurrentSegment() {
+      if (!speechSupported() || !audioSegments.length || audioSegmentIndex >= audioSegments.length) { audioState = "ended"; updateAudioControls(); return; }
+      const generation = audioGeneration, segment = audioSegments[audioSegmentIndex], utterance = new SpeechSynthesisUtterance(segment.text);
+      utterance.lang = "fr-FR"; utterance.rate = audioRate; utterance.pitch = 1;
+      const voice = audioVoiceList.find(item => item.voiceURI === audioVoiceURI); if (voice) utterance.voice = voice;
+      utterance.onend = () => {
+        if (generation !== audioGeneration || audioState !== "playing") return;
+        audioSegmentIndex++;
+        if (audioSegmentIndex >= audioSegments.length) { audioState = "ended"; updateAudioControls(); }
+        else { updateAudioControls(); speakCurrentSegment(); }
+      };
+      utterance.onerror = event => {
+        if (generation !== audioGeneration || audioState !== "playing" || ["canceled", "interrupted"].includes(event.error)) return;
+        audioState = "error"; updateAudioControls(); showToast("La voix a interrompu la lecture. Réessayez.");
+      };
+      try { window.speechSynthesis.speak(utterance); } catch (_) { audioState = "error"; updateAudioControls(); showToast("Impossible de démarrer la lecture vocale."); }
+    }
+    function startAudio() {
+      if (!speechSupported() || !audioSegments.length) { showToast("Lecture vocale indisponible dans ce navigateur."); return; }
+      audioGeneration++; try { window.speechSynthesis.cancel(); } catch (_) {}
+      if (audioSegmentIndex >= audioSegments.length) audioSegmentIndex = 0;
+      audioState = "playing"; updateAudioControls(); speakCurrentSegment();
+    }
+    function toggleAudio() {
+      if (!speechSupported()) { showToast("Essayez Chrome ou Samsung Internet pour la lecture vocale."); return; }
+      if (audioState === "playing") { audioGeneration++; try { window.speechSynthesis.cancel(); } catch (_) {} audioState = "paused"; updateAudioControls(); }
+      else startAudio();
+    }
+    function seekAudio(index) {
+      const wasPlaying = audioState === "playing", wasPaused = audioState === "paused";
+      audioSegmentIndex = Math.max(0, Math.min(audioSegments.length - 1, Number(index) || 0));
+      if (wasPlaying) startAudio(); else { if (wasPaused) { audioGeneration++; try { window.speechSynthesis.cancel(); } catch (_) {} audioState = "paused"; } updateAudioControls(); }
+    }
+
+    function parseSearchQuery(input) {
+      const result = { terms: [], source: "", category: "", after: "", before: "" };
+      (String(input || "").match(/(?:"[^"]+"|\S+)/g) || []).forEach(raw => {
+        const token = raw.replace(/^"|"$/g, ""), index = token.indexOf(":");
+        if (index > 0) {
+          const key = normalize(token.slice(0,index)), value = token.slice(index+1);
+          if (["source","media"].includes(key)) result.source = normalize(value);
+          else if (["categorie","category","cat"].includes(key)) result.category = normalize(value);
+          else if (["apres","after"].includes(key)) result.after = value;
+          else if (["avant","before"].includes(key)) result.before = value;
+          else result.terms.push(normalize(token));
+        } else result.terms.push(normalize(token));
+      });
+      return result;
+    }
+    function matchesSearch(article, parsed) {
+      if (parsed.source && !normalize(article.source).includes(parsed.source)) return false;
+      if (parsed.category && !normalize(article.category).includes(parsed.category)) return false;
+      const stamp = articleDate(article);
+      if (parsed.after) { const date = Date.parse(parsed.after); if (Number.isFinite(date) && (!stamp || stamp < date)) return false; }
+      if (parsed.before) { const date = Date.parse(parsed.before); if (Number.isFinite(date) && (!stamp || stamp >= date + 86400000)) return false; }
+      const corpus = normalize([article.title, article.description, article.source, article.category].join(" "));
+      return parsed.terms.every(term => corpus.includes(term));
+    }
+    function addSearchHistory(query) {
+      const clean = cleanText(query).slice(0,100); if (!clean) return;
+      searchHistory = [clean, ...searchHistory.filter(item => normalize(item) !== normalize(clean))].slice(0,8); writeStore(STORAGE.searchHistory, searchHistory);
+    }
+    function renderGlobalSearch() {
+      const query = $("globalSearchInput").value.trim(), target = $("globalSearchResults");
+      if (!query) { target.innerHTML = searchHistory.length ? `<div class="section-label">Recherches récentes</div><div class="token-list">${searchHistory.map(item => `<button class="token-chip" type="button" data-history-search="${escapeHTML(item)}">${escapeHTML(item)}</button>`).join("")}</div>` : `<div class="empty-state">Recherchez dans les articles actuels et les archives.</div>`; return; }
+      const parsed = parseSearchQuery(query), matched = allArticlesForSearch().filter(article => matchesSearch(article, parsed)).sort((a,b) => articleDate(b)-articleDate(a));
+      const results = matched.slice(0,12);
+      target.innerHTML = results.length ? results.map(article => `<button class="folder-choice" type="button" data-read="${escapeHTML(article.id)}"><strong>${escapeHTML(article.title)}</strong><br><span class="muted">${escapeHTML(article.source)} · ${escapeHTML(article.category)}</span></button>`).join("") : `<div class="empty-state">Aucun résultat. Essayez un autre terme.</div>`;
+    }
+    function renderCategoryFilters() {
+      const categories = ["Tous", ...allCategories()];
+      $("categoryFilters").innerHTML = categories.map(category => `<button class="category-chip ${category === activeCategory ? "active" : ""}" type="button" data-category="${escapeHTML(category)}" aria-pressed="${category === activeCategory}">${escapeHTML(category)}</button>`).join("");
+    }
+    function updateSourceFilter() {
+      const select = $("sourceFilter"), previous = select.value;
+      select.innerHTML = `<option value="all">Tous les médias</option>` + allSources().map(source => `<option value="${escapeHTML(source)}">${escapeHTML(source)}</option>`).join("");
+      if ([...select.options].some(option => option.value === previous)) select.value = previous;
+    }
+    function getFilteredArticles() {
+      const parsed = parseSearchQuery($("exploreSearch").value), source = $("sourceFilter").value, dateRange = $("dateFilter").value;
+      const cutoff = dateRange === "24h" ? Date.now()-86400000 : dateRange === "7d" ? Date.now()-7*86400000 : dateRange === "30d" ? Date.now()-30*86400000 : 0;
+      let matches = articles.filter(article => (activeCategory === "Tous" || article.category === activeCategory) && (source === "all" || article.source === source) && (!cutoff || (articleDate(article) && articleDate(article) >= cutoff)) && matchesSearch(article, parsed));
+      const sort = $("sortSelect").value;
+      if (sort === "recent") matches.sort((a,b) => articleDate(b)-articleDate(a));
+      else if (sort === "oldest") matches.sort((a,b) => articleDate(a)-articleDate(b));
+      else if (sort === "sources") matches.sort((a,b) => (b.coverageSources?.length||0)-(a.coverageSources?.length||0) || articleDate(b)-articleDate(a));
+      else matches.sort((a,b) => scoreParts(b).score-scoreParts(a).score || articleDate(b)-articleDate(a));
+      return editorialArticles().filter(item => matches.some(article => article.id === item.id || item.related?.some(related => related.id === article.id)));
+    }
+    function renderExplore() {
+      renderCategoryFilters(); updateSourceFilter();
+      const filtered = getFilteredArticles();
+      $("exploreCount").textContent = `${filtered.length} sujet${filtered.length > 1 ? "s" : ""}`;
+      $("exploreArticles").innerHTML = filtered.length ? filtered.slice(0, visibleCount).map(articleCard).join("") : `<div class="empty-state"><strong>Aucun résultat</strong>Essayez un autre mot-clé, média, date ou rubrique.</div>`;
+      $("loadMoreButton").hidden = filtered.length <= visibleCount;
+    }
+    function renderLibrary() {
+      document.querySelectorAll("[data-library-tab]").forEach(button => { const active = button.dataset.libraryTab === activeLibraryTab; button.classList.toggle("active", active); button.setAttribute("aria-selected", String(active)); });
+      const target = $("libraryContent"), library = new Map(allArticlesForSearch().map(item => [item.id,item]));
+      if (activeLibraryTab === "favorites") {
+        const saved = favorites.map(id => library.get(id)).filter(Boolean);
+        target.innerHTML = saved.length ? `<div class="article-list">${saved.map(articleCard).join("")}</div>` : `<div class="empty-state"><strong>Aucun favori</strong>Enregistrez une publication avec l'étoile pour la retrouver ici.</div>`;
+      } else if (activeLibraryTab === "folders") {
+        target.innerHTML = `<form class="folder-create" id="createFolderForm"><input class="field-input" id="newFolderName" type="text" maxlength="45" placeholder="Nom du nouveau dossier" aria-label="Nom du dossier"><button class="primary-button" type="submit">Créer</button></form><div id="folderList"></div>`; renderFolders();
+      } else if (activeLibraryTab === "archive") {
+        const saved = [...editorialArticlesFrom(archive)].sort((a,b) => articleDate(b)-articleDate(a)).slice(0,300);
+        target.innerHTML = saved.length ? `<p class="personal-note">${saved.length} sujets conservés localement.</p><div class="article-list">${saved.map(articleCard).join("")}</div>` : `<div class="empty-state"><strong>Votre archive est vide</strong>Les publications chargées seront conservées sur cet appareil.</div>`;
+      } else {
+        const viewed = recentlyRead.map(item => library.get(item.id)).filter(Boolean);
+        target.innerHTML = viewed.length ? `<div class="article-list">${viewed.map(articleCard).join("")}</div>` : `<div class="empty-state"><strong>Aucune lecture récente</strong>Les articles ouverts apparaîtront ici.</div>`;
+      }
+    }
+    function editorialArticlesFrom(items) {
+      const old = articles; articles = items; editorialCache = null; scoreCache.clear();
+      const result = editorialArticles(); articles = old; editorialCache = null; scoreCache.clear(); return result;
+    }
+    function renderFolders() {
+      const target = $("folderList"); if (!target) return;
+      if (!folders.length) { target.innerHTML = `<div class="empty-state"><strong>Aucun dossier créé</strong>Organisez vos articles par thème ou par projet.</div>`; return; }
+      const library = new Map(allArticlesForSearch().map(item => [item.id,item]));
+      target.innerHTML = folders.map(folder => {
+        const items = (folder.articleIds || []).map(id => library.get(id)).filter(Boolean), opened = openedFolderId === folder.id;
+        return `<section class="folder-card"><div class="folder-head"><div><strong>${escapeHTML(folder.name)}</strong><small>${items.length} article${items.length > 1 ? "s" : ""}</small></div><div><button class="quiet-button" type="button" data-open-folder="${escapeHTML(folder.id)}">${opened ? "Masquer" : "Ouvrir"}</button><button class="quiet-button" type="button" data-delete-folder="${escapeHTML(folder.id)}" aria-label="Supprimer le dossier">×</button></div></div>${opened ? `<div class="folder-content">${items.length ? `<div class="article-list">${items.map(item => articleCard(item,{folderId:folder.id})).join("")}</div>` : `<p class="personal-note">Ce dossier ne contient pas encore d'article.</p>`}</div>` : ""}</section>`;
+      }).join("");
+    }
+    function setLibraryTab(tab) { activeLibraryTab = tab; renderLibrary(); }
+    function openReader(id) {
+      const article = findArticle(id); if (!article) return;
+      recentlyRead = [{ id, openedAt: new Date().toISOString() }, ...recentlyRead.filter(item => item.id !== id)].slice(0,40); writeStore(STORAGE.recentlyRead, recentlyRead);
+      $("readerMeta").textContent = [article.source, article.category, articleDate(article) ? formatDate(articleDate(article), { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) : "Date non indiquée"].join(" · ");
+      $("readerTitle").textContent = article.title; $("readerCopy").textContent = article.description || "Aucun résumé n'a été transmis par le flux RSS. Consultez la source originale.";
+      $("readerOriginalLink").href = safeURL(article.link);
+      const fav = $("readerFavoriteButton"); fav.dataset.favorite = article.id; fav.textContent = articleIsFavorite(article.id) ? "★ Enregistré" : "☆ Enregistrer"; fav.classList.toggle("saved-button", articleIsFavorite(article.id));
+      $("readerSources").textContent = article.coverageSources?.length ? `Sujet également repéré dans ${article.coverageSources.join(", ")}. Rapprochement automatique, sans vérification des faits.` : "Cette publication est présentée depuis sa source originale.";
+      openOverlay("readerOverlay");
+    }
+    function openStoryGroup(index) {
+      const group = eventGroups()[Number(index)]; if (!group) return;
+      $("storyTitle").textContent = group.items[0].title;
+      $("storySummary").textContent = `${group.items.length} publications provenant de ${group.sources.length} médias distincts. Le rapprochement automatique des titres ne confirme pas l'exactitude des affirmations.`;
+      $("storyTimeline").innerHTML = [...group.items].sort((a,b) => articleDate(b)-articleDate(a)).map(article => `<article class="transcript-story"><small>${escapeHTML(article.source)} · ${escapeHTML(article.category)} · ${escapeHTML(formatDate(articleDate(article)))}</small><strong>${escapeHTML(article.title)}</strong><p>${escapeHTML(article.description || "Résumé indisponible.")}</p><button class="quiet-button" type="button" data-read="${escapeHTML(article.id)}">Lire cette publication →</button></article>`).join("");
+      openOverlay("storyOverlay");
+    }
+    function openOverlay(id) { const overlay = $(id); if (!overlay) return; overlay.hidden = false; overlay.setAttribute("aria-hidden", "false"); document.body.style.overflow = "hidden"; }
+    function closeOverlay(id) { const overlay = $(id); if (!overlay) return; overlay.hidden = true; overlay.setAttribute("aria-hidden", "true"); if (![...document.querySelectorAll(".overlay")].some(item => !item.hidden)) document.body.style.overflow = ""; }
+    function toggleFavorite(id) {
+      favorites = favorites.includes(id) ? favorites.filter(item => item !== id) : [...favorites,id]; writeStore(STORAGE.favorites, favorites);
+      renderHome(); if (activePage === "explorePage") renderExplore(); if (activePage === "libraryPage") renderLibrary();
+      const button = $("readerFavoriteButton"); if (button.dataset.favorite === id && !$("readerOverlay").hidden) { button.textContent = articleIsFavorite(id) ? "★ Enregistré" : "☆ Enregistrer"; button.classList.toggle("saved-button", articleIsFavorite(id)); }
+      haptic(); showToast(articleIsFavorite(id) ? "Ajouté aux favoris." : "Retiré des favoris.");
+    }
+    function openFolderPicker(articleId) {
+      folderTargetArticle = articleId;
+      $("folderChoices").innerHTML = folders.length ? folders.map(folder => `<button class="folder-choice" type="button" data-choose-folder="${escapeHTML(folder.id)}">${escapeHTML(folder.name)} · ${(folder.articleIds || []).length} article(s)</button>`).join("") : `<div class="empty-state">Aucun dossier. Créez-en un juste en dessous.</div>`;
+      $("quickFolderName").value = ""; openOverlay("folderOverlay");
+    }
+    function createFolder(name) {
+      const clean = cleanText(name).slice(0,45); if (!clean) { showToast("Donnez un nom au dossier."); return false; }
+      if (folders.some(folder => normalize(folder.name) === normalize(clean))) { showToast("Ce dossier existe déjà."); return false; }
+      folders.unshift({ id: `folder-${Date.now()}-${Math.random().toString(36).slice(2,6)}`, name: clean, articleIds: [] }); writeStore(STORAGE.folders, folders); return true;
+    }
+    function addToFolder(folderId, articleId) {
+      const folder = folders.find(item => item.id === folderId); if (!folder || !articleId) return;
+      if (!folder.articleIds.includes(articleId)) folder.articleIds.push(articleId); writeStore(STORAGE.folders, folders); closeOverlay("folderOverlay");
+      if (activePage === "libraryPage" && activeLibraryTab === "folders") renderLibrary(); showToast("Article ajouté au dossier.");
+    }
+    function showPage(pageId) {
+      if (!$(pageId)) return; activePage = pageId;
+      document.querySelectorAll(".page").forEach(page => { const active = page.id === pageId; page.classList.toggle("active", active); page.setAttribute("aria-hidden", String(!active)); });
+      document.querySelectorAll(".nav-button").forEach(button => { const active = button.dataset.page === pageId; button.classList.toggle("active", active); if (active) button.setAttribute("aria-current", "page"); else button.removeAttribute("aria-current"); });
+      if (pageId === "homePage") renderHome(); if (pageId === "explorePage") renderExplore(); if (pageId === "intelligencePage") renderIntelligenceV15(); if (pageId === "libraryPage") renderLibrary(); if (pageId === "settingsPage") renderPersonalizationControls();
+      window.scrollTo({ top: 0, behavior: preferences.reducedMotion ? "auto" : "smooth" });
+    }
+
+    function renderIntelligenceV15() {
+      const metrics = $("v15IntelMetrics"), topics = $("v15IntelTopics"), coverage = $("v15IntelCoverage"), top = $("v15IntelTop");
+      if (!metrics || !topics || !coverage || !top) return;
+      const editorial = editorialArticles();
+      const groups = eventGroups();
+      const sourceCount = allSources().length;
+      metrics.innerHTML = [[articles.length, "PUBLICATIONS"], [sourceCount, "MÉDIAS DISTINCTS"], [groups.length, "SUJETS MULTI-MÉDIAS"]]
+        .map(([value, label]) => `<div class="nx-intel-metric"><strong>${value}</strong><span>${label}</span></div>`).join("");
+      const counts = new Map();
+      articles.forEach(article => { const category = article.category || "Autres"; counts.set(category, (counts.get(category) || 0) + 1); });
+      const ordered = [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8);
+      const max = Math.max(1, ...ordered.map(item => item[1]));
+      topics.innerHTML = ordered.length ? ordered.map(([name, count]) => `<button class="nx-topic-row" type="button" data-quick-category="${escapeHTML(name)}"><span>${escapeHTML(name)}</span><i><b style="width:${Math.max(4, Math.round(count / max * 100))}%"></b></i><strong>${count}</strong></button>`).join("") : `<div class="empty-state">Les thèmes apparaîtront après le chargement du flux.</div>`;
+      const selectedGroups = groups.slice(0, 6);
+      coverage.innerHTML = selectedGroups.length ? selectedGroups.map((group, index) => `<button class="nx-coverage-row" type="button" data-story-group="${index}"><span class="nx-coverage-mark">${String(index + 1).padStart(2, "0")}</span><span class="nx-coverage-copy"><strong>${escapeHTML(group.items[0]?.title || "Sujet rapproché")}</strong><small>${group.sources.length} médias · ${group.items.length} publications · ${escapeHTML(formatDate(group.latest))}</small></span><span class="nx-coverage-arrow">↗</span></button>`).join("") : `<div class="empty-state">Les rapprochements multi-médias apparaîtront lorsque des publications suffisamment proches seront disponibles.</div>`;
+      const ranked = rankArticles(editorial, 5);
+      top.innerHTML = ranked.length ? ranked.map(articleCard).join("") : `<div class="empty-state">Aucune publication à classer pour le moment.</div>`;
+    }
+
+    function updateConnectionState() { const online = navigator.onLine; $("connectionState").classList.toggle("offline", !online); $("connectionLabel").textContent = online ? "En ligne" : "Hors ligne"; }
+
+    function renderPersonalizationControls() {
+      $("followedTopicChips").innerHTML = followedTopics.length ? followedTopics.map(topic => `<span class="token-chip">${escapeHTML(topic)}<button type="button" data-remove-topic="${escapeHTML(topic)}" aria-label="Retirer ${escapeHTML(topic)}">×</button></span>`).join("") : `<span class="personal-note">Aucun sujet suivi pour le moment.</span>`;
+      $("followedCategoryOptions").innerHTML = CATEGORY_ORDER.filter(category => category !== "Autres").map(category => `<label class="option-check"><input type="checkbox" data-follow-category="${escapeHTML(category)}" ${followedCategories.includes(category) ? "checked" : ""}>${escapeHTML(category)}</label>`).join("");
+      const sources = allSources();
+      $("preferredSourceOptions").innerHTML = sources.length ? sources.map(source => `<label class="option-check"><input type="checkbox" data-preferred-source="${escapeHTML(source)}" ${preferredSources.includes(source) ? "checked" : ""}>${escapeHTML(source)}</label>`).join("") : `<div class="personal-note">Les médias apparaîtront après le chargement du flux.</div>`;
+      applyPreferences();
+    }
+    function addFollowedTopic(value) {
+      const clean = cleanText(value).slice(0,42); if (!clean) return;
+      if (followedTopics.some(topic => normalize(topic) === normalize(clean))) { showToast("Ce sujet est déjà suivi."); return; }
+      followedTopics = [...followedTopics, clean].slice(0,20); writeStore(STORAGE.followedTopics, followedTopics); renderPersonalizationControls(); scoreCache.clear(); renderHome(); showToast("Sujet ajouté au briefing.");
+    }
+    function removeFollowedTopic(value) { followedTopics = followedTopics.filter(topic => normalize(topic) !== normalize(value)); writeStore(STORAGE.followedTopics, followedTopics); scoreCache.clear(); renderPersonalizationControls(); renderHome(); }
+    async function refreshNews() {
+      const button = $("refreshButton"), loading = $("loadingLine"); button.disabled = true; loading.hidden = false;
+      lastSyncText = "Synchronisation de news.json…"; $("lastUpdate").textContent = lastSyncText;
+      try {
+        const response = await fetch(`${NEWS_URL}?t=${Date.now()}`, { cache: "no-store" }); if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json(); if (!Array.isArray(data.articles)) throw new Error("Le fichier ne contient pas de liste d'articles.");
+        articles = normalizeArticleList(data.articles).sort((a,b) => articleDate(b)-articleDate(a)).slice(0,500); writeStore(STORAGE.articles, articles);
+        archive = uniqueArticles([...articles, ...archive]).sort((a,b) => articleDate(b)-articleDate(a)).slice(0,1500); writeStore(STORAGE.archive, archive);
+        setRaw("nexusLastUpdate", new Date().toISOString()); lastSyncText = `Mis à jour ${formatDate(new Date(), { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })} · ${articles.length} articles.`;
+        editorialCache = null; groupCache = null; scoreCache.clear(); articleTokenCache.clear(); canonicalURLCache.clear(); audioSegments = []; if (audioState !== "playing" && audioState !== "paused") audioState = "idle";
+        showToast("Actualités mises à jour.");
+      } catch (error) {
+        const cached = normalizeArticleList(readStore(STORAGE.articles, [])); if (cached.length) articles = cached;
+        const stamp = getRaw("nexusLastUpdate"); lastSyncText = articles.length ? `Connexion indisponible · cache local${stamp ? ` (dernière mise à jour ${formatDate(stamp)})` : ""}.` : `Flux indisponible (${error.message}). Réessayez plus tard.`;
+      } finally {
+        loading.hidden = true; button.disabled = false; renderHome(); updateConnectionState();
+        if (activePage === "explorePage") renderExplore(); if (activePage === "intelligencePage") renderIntelligenceV15(); if (activePage === "libraryPage") renderLibrary(); if (activePage === "settingsPage") renderPersonalizationControls();
+      }
+    }
+    function exportData() {
+      const keys = [...Object.values(STORAGE), "nexusLastUpdate", ...Object.values(AUDIO_STORAGE)];
+      const backup = { app: "NEXUS", format: 3, exportedAt: new Date().toISOString(), data: Object.fromEntries(keys.map(key => [key, getRaw(key)])) };
+      const blob = new Blob([JSON.stringify(backup,null,2)], { type: "application/json" }), url = URL.createObjectURL(blob), anchor = document.createElement("a");
+      anchor.href = url; anchor.download = `nexus-sauvegarde-${new Date().toISOString().slice(0,10)}.json`; anchor.click(); setTimeout(() => URL.revokeObjectURL(url), 1000); showToast("Sauvegarde préparée.");
+    }
+    async function importData(file) {
+      if (!file) return;
+      try {
+        const backup = JSON.parse(await file.text()); if (!backup?.data || !["NEXUS", "NEXUS Intelligence"].includes(backup.app)) throw new Error("Format inconnu");
+        const allowed = new Set([...Object.values(STORAGE), "nexusLastUpdate", ...Object.values(AUDIO_STORAGE)]);
+        Object.entries(backup.data).forEach(([key,value]) => { if (allowed.has(key) && (typeof value === "string" || value === null)) { if (value === null) removeRaw(key); else setRaw(key,value); } });
+        showToast("Sauvegarde importée. Rechargement…"); setTimeout(() => location.reload(), 500);
+      } catch (_) { showToast("Fichier de sauvegarde invalide ou incompatible."); }
+    }
+    function resetPreferences() {
+      if (!confirm("Réinitialiser l'apparence et les préférences du briefing ? Vos favoris et dossiers seront conservés.")) return;
+      preferences = { ...DEFAULT_PREFERENCES }; followedTopics = []; followedCategories = []; preferredSources = [];
+      writeStore(STORAGE.followedTopics, followedTopics); writeStore(STORAGE.followedCategories, followedCategories); writeStore(STORAGE.preferredSources, preferredSources); scoreCache.clear(); savePreferences(); renderPersonalizationControls(); renderHome(); showToast("Préférences réinitialisées.");
+    }
+
+    document.addEventListener("click", event => {
+      const target = event.target;
+      const page = target.closest("[data-page]"); if (page) { showPage(page.dataset.page); return; }
+      const read = target.closest("[data-read]"); if (read) { if (!$("storyOverlay").hidden) closeOverlay("storyOverlay"); if (target.closest("#searchOverlay")) closeOverlay("searchOverlay"); openReader(read.dataset.read); return; }
+      const favorite = target.closest("[data-favorite]"); if (favorite) { toggleFavorite(favorite.dataset.favorite); return; }
+      const folder = target.closest("[data-folder]"); if (folder) { openFolderPicker(folder.dataset.folder); return; }
+      const close = target.closest("[data-close-overlay]"); if (close) { closeOverlay(close.dataset.closeOverlay); return; }
+      const quick = target.closest("[data-quick-category]"); if (quick) { activeCategory = quick.dataset.quickCategory; visibleCount = 12; $("exploreSearch").value = ""; showPage("explorePage"); return; }
+      const category = target.closest("[data-category]"); if (category) { activeCategory = category.dataset.category; visibleCount = 12; renderExplore(); return; }
+      const story = target.closest("[data-story-group]"); if (story) { openStoryGroup(story.dataset.storyGroup); return; }
+      const tab = target.closest("[data-library-tab]"); if (tab) { setLibraryTab(tab.dataset.libraryTab); return; }
+      const openFolder = target.closest("[data-open-folder]"); if (openFolder) { openedFolderId = openedFolderId === openFolder.dataset.openFolder ? null : openFolder.dataset.openFolder; renderFolders(); return; }
+      const deleteFolder = target.closest("[data-delete-folder]"); if (deleteFolder) { const id = deleteFolder.dataset.deleteFolder; if (confirm("Supprimer ce dossier ? Les articles restent dans les archives et favoris.")) { folders = folders.filter(item => item.id !== id); writeStore(STORAGE.folders, folders); renderLibrary(); showToast("Dossier supprimé."); } return; }
+      const removeFromFolder = target.closest("[data-remove-folder-article]"); if (removeFromFolder) { const [folderId,articleId] = removeFromFolder.dataset.removeFolderArticle.split("|"); const item = folders.find(folder => folder.id === folderId); if (item) { item.articleIds = item.articleIds.filter(id => id !== articleId); writeStore(STORAGE.folders, folders); renderFolders(); showToast("Article retiré du dossier."); } return; }
+      const chooseFolder = target.closest("[data-choose-folder]"); if (chooseFolder) { addToFolder(chooseFolder.dataset.chooseFolder, folderTargetArticle); return; }
+      const themeMode = target.closest("[data-theme-mode]"); if (themeMode) { preferences.themeMode = themeMode.dataset.themeMode === "light" ? "light" : "dark"; savePreferences(false); haptic(); return; }
+      const palette = target.closest("[data-palette]"); if (palette) { preferences.palette = palette.dataset.palette; const pair = PALETTES[preferences.palette]; if (pair) { preferences.customAccent = pair[0]; preferences.customAccent2 = pair[1]; } savePreferences(); haptic(); return; }
+      const removeTopic = target.closest("[data-remove-topic]"); if (removeTopic) { removeFollowedTopic(removeTopic.dataset.removeTopic); return; }
+      const history = target.closest("[data-history-search]"); if (history) { $("globalSearchInput").value = history.dataset.historySearch; renderGlobalSearch(); return; }
+    });
+
+    $("openSearch").addEventListener("click", () => { $("globalSearchInput").value = ""; renderGlobalSearch(); openOverlay("searchOverlay"); setTimeout(() => $("globalSearchInput").focus(), 30); });
+    $("refreshButton").addEventListener("click", refreshNews);
+    $("openSettingsV15").addEventListener("click", () => showPage("settingsPage"));
+    $("globalSearchInput").addEventListener("input", renderGlobalSearch);
+    $("globalSearchInput").addEventListener("keydown", event => { if (event.key === "Enter") { addSearchHistory(event.target.value); const first = document.querySelector("#globalSearchResults [data-read]"); if (first) first.click(); } });
+    $("homeSearch").addEventListener("keydown", event => { if (event.key === "Enter") { addSearchHistory(event.target.value); showPage("explorePage"); $("exploreSearch").value = event.target.value; renderExplore(); } });
+    $("exploreSearch").addEventListener("input", () => { visibleCount = 12; renderExplore(); });
+    $("exploreSearch").addEventListener("keydown", event => { if (event.key === "Enter") addSearchHistory(event.target.value); });
+    $("clearExploreSearch").addEventListener("click", () => { $("exploreSearch").value = ""; visibleCount = 12; renderExplore(); });
+    ["sortSelect", "dateFilter", "sourceFilter"].forEach(id => $(id).addEventListener("change", () => { visibleCount = 12; renderExplore(); }));
+    $("loadMoreButton").addEventListener("click", () => { visibleCount += 12; renderExplore(); });
+    $("audioPlayButton").addEventListener("click", toggleAudio);
+    $("audioStopButton").addEventListener("click", () => stopAudio(true));
+    $("audioNextButton").addEventListener("click", () => seekAudio(audioSegmentIndex + 1));
+    $("audioProgress").addEventListener("change", event => seekAudio(event.target.value));
+    $("audioVoiceSelect").addEventListener("change", event => { audioVoiceURI = event.target.value; setRaw(AUDIO_STORAGE.voice, audioVoiceURI); if (audioState === "playing") startAudio(); });
+    $("audioSpeedSelect").value = String(audioRate);
+    $("audioSpeedSelect").addEventListener("change", event => { audioRate = Math.min(1.3, Math.max(.85, Number(event.target.value) || 1)); setRaw(AUDIO_STORAGE.rate, String(audioRate)); if (audioState === "playing") startAudio(); });
+    $("audioCopyButton").addEventListener("click", async () => {
+      if (!audioTranscriptText) return;
+      try {
+        if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(audioTranscriptText);
+        else { const field = document.createElement("textarea"); field.value = audioTranscriptText; field.style.position = "fixed"; field.style.opacity = "0"; document.body.appendChild(field); field.select(); const copied = document.execCommand("copy"); field.remove(); if (!copied) throw new Error("copy unavailable"); }
+        showToast("Transcription copiée.");
+      } catch (_) { showToast("Copie impossible dans ce navigateur."); }
+    });
+    document.querySelectorAll("[data-audio-mode]").forEach(button => button.addEventListener("click", () => {
+      const mode = button.dataset.audioMode === "complete" ? "complete" : "flash"; if (mode === audioMode) return;
+      stopAudio(true); audioMode = mode; setRaw(AUDIO_STORAGE.mode, audioMode); audioSegments = []; buildAudioEpisode();
+    }));
+    document.addEventListener("submit", event => {
+      if (event.target.id === "createFolderForm") { event.preventDefault(); const input = $("newFolderName"); if (createFolder(input.value)) { openedFolderId = folders[0].id; renderLibrary(); showToast("Dossier créé."); } }
+      if (event.target.id === "topicForm") { event.preventDefault(); const input = $("topicInput"); addFollowedTopic(input.value); input.value = ""; }
+    });
+    $("quickCreateFolder").addEventListener("click", () => { const input = $("quickFolderName"); if (!createFolder(input.value)) return; const created = folders[0]; if (folderTargetArticle) addToFolder(created.id, folderTargetArticle); else closeOverlay("folderOverlay"); renderLibrary(); showToast("Dossier créé."); });
+
+    const bindings = {
+      densitySelect: ["density", String], cardStyleSelect: ["cardStyle", String],
+      motionProfile: ["motionProfile", String], briefingCount: ["briefingCount", Number]
+    };
+    Object.entries(bindings).forEach(([id,[key,cast]]) => $(id).addEventListener("change", event => { preferences[key] = cast(event.target.value); savePreferences(); }));
+    $("fontSizeRange").addEventListener("input", event => { preferences.fontSize = Number(event.target.value); savePreferences(false); });
+    $("radiusRange").addEventListener("input", event => { preferences.radius = Number(event.target.value); savePreferences(false); });
+    $("summaryToggle").addEventListener("change", event => { preferences.showSummaries = event.target.checked; savePreferences(); });
+    $("motionToggle").addEventListener("change", event => { preferences.reducedMotion = event.target.checked; savePreferences(false); });
+    $("hapticsToggle").addEventListener("change", event => { preferences.haptics = event.target.checked; savePreferences(false); });
+    $("customAccent").addEventListener("input", event => { preferences.customAccent = event.target.value; preferences.palette = "custom"; savePreferences(false); });
+    $("customAccent2").addEventListener("input", event => { preferences.customAccent2 = event.target.value; preferences.palette = "custom"; savePreferences(false); });
+    $("customAccent3").addEventListener("input", event => { preferences.customAccent3 = event.target.value; preferences.palette = "custom"; savePreferences(false); });
+    $("customAccent3Enabled").addEventListener("change", event => { preferences.customAccent3Enabled = event.target.checked; savePreferences(false); });
+    $("applyCustomPalette").addEventListener("click", () => { preferences.palette = "custom"; savePreferences(); showToast("Composition personnalisée appliquée."); });
+    $("followedCategoryOptions").addEventListener("change", event => {
+      const input = event.target.closest("[data-follow-category]"); if (!input) return;
+      const category = input.dataset.followCategory; followedCategories = input.checked ? [...new Set([...followedCategories, category])] : followedCategories.filter(item => item !== category);
+      writeStore(STORAGE.followedCategories, followedCategories); scoreCache.clear(); renderHome();
+    });
+    $("preferredSourceOptions").addEventListener("change", event => {
+      const input = event.target.closest("[data-preferred-source]"); if (!input) return;
+      const source = input.dataset.preferredSource; preferredSources = input.checked ? [...new Set([...preferredSources, source])] : preferredSources.filter(item => item !== source);
+      writeStore(STORAGE.preferredSources, preferredSources); scoreCache.clear(); renderHome();
+    });
+    $("exportDataButton").addEventListener("click", exportData);
+    $("importDataButton").addEventListener("click", () => $("importDataFile").click());
+    $("importDataFile").addEventListener("change", event => importData(event.target.files?.[0]));
+    $("clearSearchHistory").addEventListener("click", () => { searchHistory = []; writeStore(STORAGE.searchHistory, searchHistory); showToast("Historique de recherche effacé."); });
+    $("clearReadingHistory").addEventListener("click", () => { recentlyRead = []; writeStore(STORAGE.recentlyRead, recentlyRead); renderLibrary(); showToast("Lectures récentes effacées."); });
+    $("resetPreferences").addEventListener("click", resetPreferences);
+    window.addEventListener("online", updateConnectionState); window.addEventListener("offline", updateConnectionState);
+    window.addEventListener("pagehide", () => { if (speechSupported()) { try { window.speechSynthesis.cancel(); } catch (_) {} } });
+    if (speechSupported()) { refreshAudioVoices(); window.speechSynthesis.addEventListener?.("voiceschanged", refreshAudioVoices); }
+
+    function initialize() {
+      applyPreferences(); updateConnectionState();
+      $("todayDate").textContent = new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long" }).format(new Date());
+      const lastUpdate = getRaw("nexusLastUpdate");
+      lastSyncText = articles.length ? `Cache local · ${articles.length} articles${lastUpdate ? ` · dernière mise à jour ${formatDate(lastUpdate)}` : ""}.` : "Chargement du flux d'actualités…";
+      renderHome(); renderExplore();
+      refreshAudioVoices(); updateAudioControls();
+      refreshNews();
+      if ("serviceWorker" in navigator && location.protocol === "https:") window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}), { once: true });
+    }
+    initialize();
+  </script>
+</body>
+</html>
