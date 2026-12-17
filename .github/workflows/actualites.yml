@@ -1,4 +1,3 @@
-
 name: Actualites NEXUS
 
 on:
@@ -22,46 +21,53 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Restaurer les caches
+      - name: Restaurer le modele de traduction
         uses: actions/cache@v4
         with:
-          path: |
-            ~/.cache/pip
-            ~/.local/share/argos-translate/packages
-          key: argos-en-fr-v1-${{ runner.os }}-py311
+          path: ~/.local/share/argos-translate/packages
+          key: argos-en-fr-cpu-v2-${{ runner.os }}-py311
 
-      - name: Installer Argos si necessaire
+      - name: Installer PyTorch CPU compatible avec Argos
         run: |
-          python -c "import argostranslate" || pip install argostranslate
+          python -m pip install --upgrade pip
+          python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.5.1+cpu"
+
+      - name: Installer Argos Translate
+        run: python -m pip install argostranslate
 
       - name: Verifier le modele anglais-francais
         run: |
           python - <<'PY'
+          import torch
           import argostranslate.package
+          import argostranslate.translate
+
+          print("PyTorch:", torch.__version__)
+          if not torch.__version__.startswith("2.5.1"):
+              raise SystemExit("Version PyTorch inattendue : le modele Argos en-fr doit utiliser 2.5.1 CPU.")
 
           installed = argostranslate.package.get_installed_packages()
-
-          exists = any(
-              p.from_code == "en" and p.to_code == "fr"
-              for p in installed
-          )
+          exists = any(p.from_code == "en" and p.to_code == "fr" for p in installed)
 
           if not exists:
               print("Installation du modele anglais-francais...")
               argostranslate.package.update_package_index()
-
               packages = argostranslate.package.get_available_packages()
-
-              package = next(
-                  p for p in packages
-                  if p.from_code == "en" and p.to_code == "fr"
-              )
-
-              argostranslate.package.install_from_path(
-                  package.download()
-              )
+              package = next((p for p in packages if p.from_code == "en" and p.to_code == "fr"), None)
+              if package is None:
+                  raise SystemExit("Aucun modele Argos anglais-francais disponible dans l'index.")
+              argostranslate.package.install_from_path(package.download())
           else:
               print("Modele anglais-francais deja present.")
+
+          languages = argostranslate.translate.get_installed_languages()
+          en = next(lang for lang in languages if lang.code == "en")
+          fr = next(lang for lang in languages if lang.code == "fr")
+          translator = en.get_translation(fr)
+          probe = translator.translate("The latest developments are being closely monitored.")
+          print("Test de traduction :", probe)
+          if not probe or "latest developments" in probe.lower():
+              raise SystemExit("Le modele anglais-francais ne traduit pas correctement le texte de test.")
           PY
 
       - name: Recuperer les actualites
