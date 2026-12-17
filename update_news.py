@@ -1,4 +1,4 @@
-"""NEXUS V4.1 — RSS collector with optional image/audio/video metadata.
+"""NEXUS V4.2 — RSS collector with optional image/audio/video metadata.
 
 Keeps the existing news.json schema compatible and adds imageUrl, audioUrl,
 videoUrl and mediaUrl only when a feed supplies a direct media URL.
@@ -118,20 +118,30 @@ def load_translation_cache():
 
 
 def load_translator():
+    """Load and validate the English-to-French model before collecting feeds."""
     if argos_translate is None:
-        print("Argos Translate absent ; les textes resteront dans leur langue source.")
+        print("ERREUR TRADUCTION : Argos Translate absent. Les articles anglais ne seront pas traduits.")
         return None
     try:
         languages = argos_translate.get_installed_languages()
         english = next((lang for lang in languages if lang.code == "en"), None)
         french = next((lang for lang in languages if lang.code == "fr"), None)
-        if english and french:
-            print("Moteur anglais-français chargé.")
-            return english.get_translation(french)
-    except Exception as error:  # Keep RSS collection working if translation fails.
-        print(f"Traducteur indisponible : {error}")
-    print("Modèle anglais-français introuvable ; les textes resteront dans leur langue source.")
-    return None
+        if not english or not french:
+            print("ERREUR TRADUCTION : langues en/fr non installées.")
+            return None
+        translator = english.get_translation(french)
+        # Force the model to load now. This catches incompatible PyTorch/Stanza
+        # checkpoints before the RSS loop and makes the Action log explicit.
+        probe = "The latest developments are being closely monitored."
+        translated_probe = clean_text(translator.translate(probe))
+        if not translated_probe or translated_probe.casefold() == probe.casefold():
+            print("ERREUR TRADUCTION : le modèle ne renvoie pas de traduction française.")
+            return None
+        print(f"Moteur anglais-français opérationnel : {translated_probe}")
+        return translator
+    except Exception as error:
+        print(f"ERREUR TRADUCTION : impossible de charger le modèle anglais-français : {error}")
+        return None
 
 
 def clean_text(value):
@@ -212,7 +222,7 @@ def translate_text(text, source, translator):
     if len(text) > MAX_DESCRIPTION_LENGTH:
         text = text[:MAX_DESCRIPTION_LENGTH].rsplit(" ", 1)[0]
     cached = CACHE_TRADUCTIONS.get(text)
-    if cached:
+    if cached and clean_text(cached).casefold() != text.casefold():
         return cached
     try:
         translated = translator.translate(text)
@@ -220,7 +230,7 @@ def translate_text(text, source, translator):
             CACHE_TRADUCTIONS[text] = translated
             return translated
     except Exception as error:
-        print(f"Erreur de traduction ({source}) : {error}")
+        print(f"ERREUR TRADUCTION ({source}) : {error}")
     return text
 
 
@@ -267,7 +277,7 @@ def date_sort_value(value):
 def fetch_feed(feed):
     category, source, url = feed
     try:
-        request = urllib.request.Request(url, headers={"User-Agent": "NEXUS-News/4.1 (+RSS reader)"})
+        request = urllib.request.Request(url, headers={"User-Agent": "NEXUS-News/4.2 (+RSS reader)"})
         with urllib.request.urlopen(request, timeout=REQUEST_TIMEOUT) as response:
             xml = response.read()
         root = ET.fromstring(xml)
@@ -318,7 +328,9 @@ def main():
     translator = load_translator()
     articles = []
     seen = set()
-    print("Démarrage de la récupération NEXUS V4.1...")
+    translated_titles = 0
+    translated_descriptions = 0
+    print("Démarrage de la récupération NEXUS V4.2...")
     with ThreadPoolExecutor(max_workers=12) as executor:
         futures = [executor.submit(fetch_feed, feed) for feed in FEEDS]
         for future in as_completed(futures):
@@ -333,8 +345,12 @@ def main():
                 if link in seen:
                     continue
                 seen.add(link)
-                article["title"] = translate_text(article["title"], source, translator)
-                article["description"] = translate_text(article["description"], source, translator)
+                original_title = article["title"]
+                original_description = article["description"]
+                article["title"] = translate_text(original_title, source, translator)
+                article["description"] = translate_text(original_description, source, translator)
+                translated_titles += int(article["title"] != original_title)
+                translated_descriptions += int(article["description"] != original_description and bool(original_description))
                 articles.append(article)
                 added += 1
             print(f"OK : {source} — {category} ({added} nouveaux articles)")
@@ -353,6 +369,10 @@ def main():
     print(f"Articles avec image : {sum(bool(article.get('imageUrl')) for article in articles)}")
     print(f"Articles avec audio : {sum(bool(article.get('audioUrl')) for article in articles)}")
     print(f"Articles avec vidéo : {sum(bool(article.get('videoUrl')) for article in articles)}")
+    print(f"Titres traduits : {translated_titles}")
+    print(f"Descriptions traduites : {translated_descriptions}")
+    if translator is None:
+        print("ATTENTION : la collecte a continué sans traduction. Vérifier les étapes Argos/PyTorch du workflow.")
     print("Actualisation terminée.")
 
 
