@@ -1,12 +1,25 @@
 name: Actualites NEXUS
 
 on:
+  push:
+    branches:
+      - v8-development
+    paths:
+      - ".github/workflows/actualites.yml"
+      - "update_news.py"
+      - "nexus_intelligence.py"
+      - "integrate_v5.py"
+      - "test_*.py"
   schedule:
     - cron: "3,18,33,48 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: nexus-news-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   update-news:
@@ -20,6 +33,12 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+
+      - name: Verifier la syntaxe Python
+        run: python -m py_compile update_news.py nexus_intelligence.py integrate_v5.py test_nexus_intelligence.py test_update_news.py test_integration.py
+
+      - name: Executer les tests NEXUS
+        run: python -m unittest -v test_nexus_intelligence test_update_news test_integration
 
       - name: Restaurer le modele de traduction
         uses: actions/cache@v4
@@ -70,13 +89,42 @@ jobs:
               raise SystemExit("Le modele anglais-francais ne traduit pas correctement le texte de test.")
           PY
 
-      - name: Recuperer les actualites
+      - name: Recuperer les actualites recentes
         run: python -u update_news.py
 
-      - name: Enregistrer les actualites
+      - name: Construire les dossiers documentaires V5
+        run: python -u nexus_intelligence.py
+
+      - name: Integrer NEXUS V5 dans index.html
+        run: python -u integrate_v5.py
+
+      - name: Verifier les fichiers generes
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          for name in ("news.json", "events.json", "events_report.json", "index.html"):
+              path = Path(name)
+              if not path.is_file() or path.stat().st_size == 0:
+                  raise SystemExit(f"Fichier absent ou vide : {name}")
+
+          with Path("events.json").open(encoding="utf-8") as handle:
+              events = json.load(handle)
+          with Path("events_report.json").open(encoding="utf-8") as handle:
+              report = json.load(handle)
+
+          if not isinstance(events.get("events"), list):
+              raise SystemExit("Format events.json invalide")
+          if "event_count" not in report:
+              raise SystemExit("Rapport events_report.json incomplet")
+          print(f"Validation OK : {events.get('article_count', 0)} articles, {len(events['events'])} dossiers.")
+          PY
+
+      - name: Enregistrer les fichiers NEXUS
         run: |
           git config user.name "NEXUS Bot"
           git config user.email "nexus-bot@users.noreply.github.com"
-          git add news.json translations_cache.json
-          git diff --cached --quiet || git commit -m "Actualisation des actualites"
+          git add news.json translations_cache.json events.json events_report.json index.html
+          git diff --cached --quiet || git commit -m "Actualisation NEXUS V5"
           git push
