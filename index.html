@@ -786,6 +786,7 @@ body {
     .v5-source-title{display:block;width:100%;padding:0;border:0;background:transparent;color:var(--text);text-align:left;font-size:calc(10px * var(--type-scale,1));font-weight:700;line-height:1.45;cursor:pointer}
     .v5-source-excerpt{margin:6px 0 0;color:var(--muted);font-size:calc(9px * var(--type-scale,1));line-height:1.6;overflow-wrap:anywhere}
     .v5-caveat{margin:10px 0 0;padding-top:8px;border-top:1px solid var(--line);color:var(--muted);font-size:calc(8px * var(--type-scale,1));line-height:1.55}
+    @media(max-width:600px){.topbar,.audio-dock{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.page.active{animation:none!important}:root[data-cards=\"glass\"] .surface{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}
   `;
   document.getElementById('nexusV5ComparisonStyles')?.remove();
   document.head.appendChild(nexusV5Style);
@@ -795,6 +796,7 @@ body {
   let nexusV5EventsLoadedAt = 0;
   let nexusV5EventsRetryAt = 0;
   let nexusV5EventsError = '';
+  let nexusV5ArticleLookup = new Map();
 
   const nexusV5StopWords = new Set((
     'a an and are as at be been being but by can could did do does for from had has have he her hers him his how i if in into is it its may might more most must my no not of on or our out over she should so than that the their theirs them then there these they this those through to too under up us was we were what when where which who will with would you your '
@@ -853,7 +855,7 @@ body {
 
   function nexusV5OpenControl(member, label, className) {
     const link = String(member.link || '');
-    const localArticle = link ? allArticles().find(article => article.id === link || article.link === link) : null;
+    const localArticle = link ? nexusV5ArticleLookup.get(link) || null : null;
     const title = escapeHTML(label || member.title || 'Article sans titre');
     if (localArticle) return `<button class="${className}" type="button" data-open="${escapeHTML(localArticle.id)}">${title}</button>`;
     const safeLink = safeURL(link);
@@ -864,6 +866,12 @@ body {
   function renderCoverage() {
     const target = $('#coverageGroups');
     if (!target) return;
+
+    nexusV5ArticleLookup = new Map();
+    articles.forEach(article => {
+      if (article.id) nexusV5ArticleLookup.set(article.id, article);
+      if (article.link) nexusV5ArticleLookup.set(article.link, article);
+    });
 
     const cacheIsFresh = nexusV5EventsCache && (Date.now() - nexusV5EventsLoadedAt < 90000);
     if (!cacheIsFresh && !nexusV5EventsPromise && Date.now() >= nexusV5EventsRetryAt) {
@@ -944,6 +952,67 @@ body {
     }).join('');
 
     target.innerHTML = `<p class="notice">${count} dossiers proposés · ${articleCount} articles analysés · actualisation ${escapeHTML(generatedLabel)}. Les rapprochements sont des aides à la lecture, pas des faits vérifiés.</p>${cards}`;
+  }
+
+  // NEXUS V5.3 — performance: build heavy analysis panels only when requested.
+  function renderAnalysis() {
+    const sources = [...new Set(articles.map(article => article.source).filter(Boolean))]
+      .sort((a,b) => a.localeCompare(b,'fr'));
+    $('#analysisArticles').textContent = articles.length;
+    $('#analysisSources').textContent = sources.length;
+
+    if (analysisTab === 'overview') {
+      const counts = new Map();
+      articles.forEach(article => {
+        const key = article.category || 'Autres';
+        counts.set(key, (counts.get(key) || 0) + 1);
+      });
+      const sorted = [...counts.entries()].sort((a,b) => b[1] - a[1]);
+      $('#categoryStats').innerHTML = sorted.length
+        ? sorted.map(([name,count]) => `<div class="topic-row"><span>${escapeHTML(name)}</span><span class="topic-count">${count} publication${count===1?'':'s'}</span></div>`).join('')
+        : '<div class="empty">Aucune donnée à analyser.</div>';
+      $('#sourceList').innerHTML = sources.length
+        ? sources.map(source => `<button class="source-pill" type="button" data-open-source="${escapeHTML(source)}">${escapeHTML(source)}</button>`).join('')
+        : '<span class="notice">Aucune source disponible.</span>';
+      renderWeeklyTrend();
+    } else if (analysisTab === 'media') {
+      renderMediaDirectory();
+    } else if (analysisTab === 'coverage') {
+      renderCoverage();
+    }
+
+    $$('[data-analysis-tab]').forEach(button => {
+      const active = button.dataset.analysisTab === analysisTab;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-selected', String(active));
+    });
+    $$('[data-analysis-panel]').forEach(panel => {
+      panel.hidden = panel.dataset.analysisPanel !== analysisTab;
+    });
+  }
+
+  function renderAll() {
+    renderHome();
+    if ($('#page-news').classList.contains('active')) renderNews();
+    if ($('#page-studio').classList.contains('active')) renderPreferences();
+    if ($('#page-library').classList.contains('active')) renderLibrary();
+    if ($('#page-analysis').classList.contains('active')) renderAnalysis();
+  }
+
+  function navigate(page) {
+    if (!['home','news','analysis','library','studio'].includes(page)) page = 'home';
+    $$('.page').forEach(section => section.classList.toggle('active', section.id === `page-${page}`));
+    $$('.nav-button').forEach(button => {
+      const active = button.dataset.page === page;
+      button.classList.toggle('active', active);
+      if (active) button.setAttribute('aria-current','page');
+      else button.removeAttribute('aria-current');
+    });
+    if (page === 'news') renderNews();
+    if (page === 'analysis') renderAnalysis();
+    if (page === 'library') renderLibrary();
+    if (page === 'studio') renderPreferences();
+    window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
   }
 
   if ('serviceWorker' in navigator && location.protocol === 'https:') {

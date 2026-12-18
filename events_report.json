@@ -1,38 +1,38 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-18T20:59:50.933467+00:00",
+  "generated_at": "2026-12-18T21:11:10.685992+00:00",
   "input_article_count": 273,
   "valid_unique_article_count": 273,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 7,
-  "grouped_article_count": 16,
-  "unmatched_article_count": 257,
+  "event_count": 6,
+  "grouped_article_count": 13,
+  "unmatched_article_count": 260,
   "source_count": 38,
   "threshold": 0.34,
   "window_hours": 96,
   "events": [
     {
-      "id": "77d72e491a5e",
+      "id": "439d65f96f87",
       "title": "Attentat de la basilique de Nice: Brahim Aouissaoui condamné en appel à la perpétuité réelle",
-      "article_count": 4,
-      "source_count": 4,
+      "article_count": 3,
+      "source_count": 3,
       "sources": [
         "franceinfo",
         "Le Monde",
-        "Libération",
         "RFI"
       ],
       "keywords": [
-        "attentat",
-        "basilique",
-        "perpetuite",
         "nice",
-        "condamne",
+        "basilique",
+        "attentat",
+        "perpetuite",
+        "auteur",
         "reelle",
+        "condamne",
         "appel"
       ],
-      "match_score": 0.5834,
-      "match_floor": 0.4443,
+      "match_score": 0.5588,
+      "match_floor": 0.4756,
       "match_label": "Signal textuel fort"
     },
     {
@@ -45,17 +45,17 @@
         "Libération"
       ],
       "keywords": [
-        "sebastien",
         "lecornu",
+        "sebastien",
         "droite",
         "censure",
-        "budget",
         "adopte",
+        "budget",
         "ministre",
         "premier"
       ],
-      "match_score": 0.3543,
-      "match_floor": 0.3543,
+      "match_score": 0.3542,
+      "match_floor": 0.3542,
       "match_label": "À vérifier"
     },
     {
@@ -70,38 +70,15 @@
       "keywords": [
         "marathon",
         "gauche",
-        "definitivement",
         "motions",
+        "definitivement",
         "censure",
-        "budget",
-        "adopte",
-        "quatre"
+        "dernieres",
+        "quatre",
+        "adopte"
       ],
       "match_score": 0.374,
       "match_floor": 0.374,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "9c0d3ce52cde",
-      "title": "Manifestation à Paris : le recours contre l'interdiction du parcours République-Nation rejeté",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "France 24",
-        "Le Figaro"
-      ],
-      "keywords": [
-        "manifestation",
-        "rejete",
-        "organisateurs",
-        "propose",
-        "recours",
-        "prefecture",
-        "vincennes",
-        "statique"
-      ],
-      "match_score": 0.3466,
-      "match_floor": 0.3466,
       "match_label": "À vérifier"
     },
     {
@@ -114,14 +91,14 @@
         "RFI"
       ],
       "keywords": [
+        "finul",
         "autorise",
         "continuer",
-        "finul",
         "missions",
         "liban",
         "onu",
-        "certaines",
-        "conseil"
+        "conseil",
+        "certaines"
       ],
       "match_score": 0.6551,
       "match_floor": 0.6551,
@@ -137,17 +114,17 @@
         "Le Monde"
       ],
       "keywords": [
-        "confirme",
-        "manifestations",
         "justice",
+        "confirme",
         "parcours",
-        "interdiction",
+        "manifestations",
         "nation",
         "republique",
+        "interdiction",
         "paris"
       ],
-      "match_score": 0.4175,
-      "match_floor": 0.4175,
+      "match_score": 0.4179,
+      "match_floor": 0.4179,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -166,8 +143,8 @@
         "alternative",
         "extreme",
         "interdiction",
-        "allemagne",
-        "droite"
+        "droite",
+        "allemagne"
       ],
       "match_score": 0.5293,
       "match_floor": 0.5293,
@@ -176,19 +153,19 @@
   ],
   "review_candidates": [
     {
-      "article_index": 14,
-      "matched_index": 9,
-      "score": 0.3543,
+      "article_index": 20,
+      "matched_index": 15,
+      "score": 0.3542,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.1212,
       "shared_terms": [
-        "sebastien",
         "lecornu",
+        "sebastien",
         "droite",
         "censure",
-        "budget",
         "adopte",
+        "budget",
         "ministre",
         "premier"
       ],
@@ -211,8 +188,8 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 18,
-      "matched_index": 17,
+      "article_index": 24,
+      "matched_index": 23,
       "score": 0.374,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5714,
@@ -220,13 +197,13 @@
       "shared_terms": [
         "marathon",
         "gauche",
-        "definitivement",
         "motions",
+        "definitivement",
         "censure",
-        "budget",
-        "adopte",
-        "quatre",
         "dernieres",
+        "quatre",
+        "adopte",
+        "budget",
         "etat",
         "apres",
         "ete"
@@ -251,67 +228,25 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 34,
-      "matched_index": 19,
-      "score": 0.3466,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.25,
-      "shared_terms": [
-        "manifestation",
-        "rejete",
-        "organisateurs",
-        "propose",
-        "recours",
-        "prefecture",
-        "vincennes",
-        "statique",
-        "parcours",
-        "rassemblement",
-        "nation",
-        "republique"
-      ],
-      "shared_title_terms": [
-        "manifestation",
-        "recours",
-        "rejete"
-      ],
-      "anchor_terms": [
-        "cours",
-        "manifestation",
-        "nation",
-        "parcours",
-        "prefecture",
-        "propose",
-        "rassemblement",
-        "recours",
-        "rejete",
-        "republique",
-        "statique",
-        "vincennes"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 53,
-      "matched_index": 43,
-      "score": 0.6882,
+      "article_index": 58,
+      "matched_index": 48,
+      "score": 0.6898,
       "title_jaccard": 0.9,
       "title_overlap": 1.0,
       "description_jaccard": 0.1579,
       "shared_terms": [
-        "peine",
-        "aouissaoui",
-        "assises",
-        "speciale",
         "brahim",
-        "attentat",
-        "basilique",
-        "perpetuite",
+        "aouissaoui",
+        "speciale",
+        "assises",
         "nice",
-        "auteur",
+        "basilique",
+        "peine",
+        "attentat",
+        "perpetuite",
         "cour",
-        "condamne"
+        "auteur",
+        "reelle"
       ],
       "shared_title_terms": [
         "aouissaoui",
@@ -343,20 +278,52 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 57,
-      "matched_index": 52,
-      "score": 0.4175,
+      "article_index": 62,
+      "matched_index": 25,
+      "score": 0.3557,
+      "title_jaccard": 0.3846,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "parcours",
+        "mobilisation",
+        "nation",
+        "republique",
+        "interdiction",
+        "paris",
+        "decembre"
+      ],
+      "shared_title_terms": [
+        "interdiction",
+        "nation",
+        "parcours",
+        "paris",
+        "republique"
+      ],
+      "anchor_terms": [
+        "interdiction",
+        "nation",
+        "parcours",
+        "paris",
+        "republique"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 62,
+      "matched_index": 57,
+      "score": 0.4179,
       "title_jaccard": 0.4375,
       "title_overlap": 0.7778,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "confirme",
-        "manifestations",
         "justice",
+        "confirme",
         "parcours",
-        "interdiction",
+        "manifestations",
         "nation",
         "republique",
+        "interdiction",
         "paris",
         "decembre"
       ],
@@ -381,20 +348,20 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 59,
-      "matched_index": 53,
-      "score": 0.5104,
+      "article_index": 64,
+      "matched_index": 58,
+      "score": 0.5111,
       "title_jaccard": 0.6667,
       "title_overlap": 0.8,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "attentat",
-        "basilique",
-        "perpetuite",
         "nice",
+        "basilique",
+        "attentat",
+        "perpetuite",
         "auteur",
-        "condamne",
         "reelle",
+        "condamne",
         "appel"
       ],
       "shared_title_terms": [
@@ -420,20 +387,20 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 59,
-      "matched_index": 43,
-      "score": 0.475,
+      "article_index": 64,
+      "matched_index": 48,
+      "score": 0.4756,
       "title_jaccard": 0.5833,
       "title_overlap": 0.7778,
       "description_jaccard": 0.0217,
       "shared_terms": [
-        "attentat",
-        "basilique",
-        "perpetuite",
         "nice",
+        "basilique",
+        "attentat",
+        "perpetuite",
         "auteur",
-        "condamne",
         "reelle",
+        "condamne",
         "appel",
         "trois"
       ],
@@ -458,161 +425,21 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 61,
-      "matched_index": 43,
-      "score": 0.7287,
-      "title_jaccard": 0.9,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.3158,
-      "shared_terms": [
-        "assises",
-        "speciale",
-        "aouissaoui",
-        "brahim",
-        "basilique",
-        "attentat",
-        "nice",
-        "perpetuite",
-        "cour",
-        "condamne",
-        "reelle",
-        "tue"
-      ],
-      "shared_title_terms": [
-        "aouissaoui",
-        "appel",
-        "attentat",
-        "basilique",
-        "brahim",
-        "condamne",
-        "nice",
-        "perpetuite",
-        "reelle"
-      ],
-      "anchor_terms": [
-        "aouissaoui",
-        "appel",
-        "assises",
-        "attentat",
-        "avait",
-        "basilique",
-        "brahim",
-        "condamne",
-        "contre",
-        "cour",
-        "decembre",
-        "nice",
-        "paris",
-        "perpetuite",
-        "personnes",
-        "reelle",
-        "speciale",
-        "trois"
-      ],
-      "delta_hours": 0.5
-    },
-    {
-      "article_index": 61,
-      "matched_index": 53,
-      "score": 0.654,
-      "title_jaccard": 0.8182,
-      "title_overlap": 0.9,
-      "description_jaccard": 0.2,
-      "shared_terms": [
-        "aouissaoui",
-        "assises",
-        "speciale",
-        "brahim",
-        "attentat",
-        "basilique",
-        "perpetuite",
-        "nice",
-        "cour",
-        "condamne",
-        "reelle",
-        "appel"
-      ],
-      "shared_title_terms": [
-        "aouissaoui",
-        "appel",
-        "attentat",
-        "basilique",
-        "brahim",
-        "condamne",
-        "nice",
-        "perpetuite",
-        "reelle"
-      ],
-      "anchor_terms": [
-        "aouissaoui",
-        "appel",
-        "assises",
-        "attentat",
-        "basilique",
-        "brahim",
-        "condamne",
-        "cour",
-        "nice",
-        "paris",
-        "perpetuite",
-        "reelle",
-        "speciale"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 61,
-      "matched_index": 59,
-      "score": 0.4443,
-      "title_jaccard": 0.5385,
-      "title_overlap": 0.7,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "attentat",
-        "basilique",
-        "perpetuite",
-        "nice",
-        "condamne",
-        "reelle",
-        "appel",
-        "trois"
-      ],
-      "shared_title_terms": [
-        "appel",
-        "attentat",
-        "basilique",
-        "condamne",
-        "nice",
-        "perpetuite",
-        "reelle"
-      ],
-      "anchor_terms": [
-        "appel",
-        "attentat",
-        "basilique",
-        "condamne",
-        "nice",
-        "perpetuite",
-        "reelle"
-      ],
-      "delta_hours": 0.1
-    },
-    {
-      "article_index": 76,
-      "matched_index": 51,
+      "article_index": 80,
+      "matched_index": 56,
       "score": 0.6551,
       "title_jaccard": 1.0,
       "title_overlap": 1.0,
       "description_jaccard": 0.0588,
       "shared_terms": [
+        "finul",
         "autorise",
         "continuer",
-        "finul",
         "missions",
         "liban",
         "onu",
-        "certaines",
         "conseil",
+        "certaines",
         "securite"
       ],
       "shared_title_terms": [
@@ -640,8 +467,8 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 129,
-      "matched_index": 84,
+      "article_index": 130,
+      "matched_index": 88,
       "score": 0.5293,
       "title_jaccard": 0.5833,
       "title_overlap": 0.875,
@@ -653,8 +480,8 @@
         "alternative",
         "extreme",
         "interdiction",
-        "allemagne",
         "droite",
+        "allemagne",
         "etats"
       ],
       "shared_title_terms": [
