@@ -1,7 +1,10 @@
 import unittest
-from datetime import datetime, timezone
+from datetime import timedelta
 
-from nexus_intelligence import analyze_payload, parse_date, score_pair, prepare_articles, build_idf
+from nexus_intelligence import (
+    analyze_payload, parse_date, score_pair, prepare_articles, build_idf,
+    tokens, cluster_articles,
+)
 
 
 def article(title, source, date="Fri, 18 Dec 2026 10:00:00 GMT", description="", category="Monde", link=None):
@@ -34,6 +37,7 @@ class IntelligenceTests(unittest.TestCase):
         self.assertEqual(len(events["events"]), 1)
         self.assertEqual(events["events"][0]["source_count"], 2)
         self.assertEqual(report["grouped_article_count"], 2)
+        self.assertIn(events["events"][0]["match_label"], {"Signal textuel fort", "Signal textuel modéré", "À vérifier"})
 
     def test_unrelated_articles_are_not_grouped(self):
         payload = {"articles": [
@@ -106,10 +110,61 @@ class IntelligenceTests(unittest.TestCase):
         self.assertEqual(report["grouped_article_count"], 8)
         self.assertTrue(all(event["source_count"] == 2 for event in events["events"]))
 
+    def test_generic_image_roundups_do_not_group(self):
+        payload = {"articles": [
+            article("2026 en images", "The New York Times", description="Les images marquantes de l'année 2026.", category="Monde"),
+            article("Les 11 plus incroyables images de la nature de 2026", "Scientific American",
+                    description="Une sélection de photographies de la nature publiées pendant l'année.", category="Sciences"),
+        ]}
+        events, _ = analyze_payload(payload)
+        self.assertEqual(events["events"], [])
+
+    def test_year_only_is_not_a_shared_anchor(self):
+        self.assertNotIn("2026", tokens("Les événements de 2026 en images"))
+        self.assertNotIn("images", tokens("Les événements de 2026 en images"))
+
+    def test_cross_media_clusters_need_two_sources(self):
+        payload = {"articles": [
+            article("Le studio confirme la suite du jeu 007 First Light", "BBC News",
+                    description="IO Interactive confirme une suite au jeu 007 First Light."),
+            article("007 First Light aura une suite, annonce IO Interactive", "The Verge",
+                    description="Le studio IO Interactive travaille sur la suite du jeu James Bond 007 First Light."),
+        ]}
+        events, _ = analyze_payload(payload)
+        self.assertEqual(len(events["events"]), 1)
+        self.assertEqual(events["events"][0]["source_count"], 2)
+
+    def test_pair_score_rejects_generic_image_overlap(self):
+        prepared = prepare_articles([
+            article("2026 en images", "Media A", description="Les images marquantes de l'année 2026."),
+            article("Les images de la nature en 2026", "Media B", description="Une sélection de photographies de la nature de l'année."),
+        ])
+        pair = score_pair(prepared[0], prepared[1], build_idf(prepared))
+        self.assertIsNone(pair)
+
+    def test_event_includes_non_probability_match_cues(self):
+        payload = {"articles": [
+            article("TikTok condamné à une amende record par l'Union européenne", "Media A",
+                    description="La Commission européenne sanctionne TikTok pour sa conception addictive."),
+            article("L'Union européenne inflige une amende à TikTok", "Media B",
+                    description="TikTok reçoit une sanction de la Commission européenne concernant sa conception."),
+        ]}
+        events, _ = analyze_payload(payload)
+        self.assertEqual(len(events["events"]), 1)
+        self.assertIn("match_score", events["events"][0])
+        self.assertIn("match_floor", events["events"][0])
+        self.assertIn("match_label", events["events"][0])
+        self.assertNotIn("probability", events["events"][0])
+
     def test_empty_or_malformed_payload_fails_clearly(self):
         events, report = analyze_payload({"articles": []})
         self.assertEqual(events["event_count"], 0)
         self.assertEqual(report["valid_unique_article_count"], 0)
+
+    def test_invalid_articles_are_skipped(self):
+        events, report = analyze_payload({"articles": [None, {}, article("Titre valide assez précis", "Media A")]})
+        self.assertEqual(report["valid_unique_article_count"], 1)
+        self.assertEqual(events["event_count"], 0)
 
 
 if __name__ == "__main__":
