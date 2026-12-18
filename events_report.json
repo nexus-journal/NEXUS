@@ -1,0 +1,445 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-18T19:12:30.564011+00:00",
+  "input_article_count": 275,
+  "valid_unique_article_count": 275,
+  "duplicate_or_invalid_article_count": 0,
+  "event_count": 7,
+  "grouped_article_count": 16,
+  "unmatched_article_count": 259,
+  "source_count": 38,
+  "threshold": 0.31,
+  "window_hours": 96,
+  "events": [
+    {
+      "id": "6ebc9d519654",
+      "title": "Les Etats allemands votent pour l'interdiction du parti d'extrême droite AfD",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "BBC News",
+        "Sky News",
+        "The New York Times"
+      ],
+      "keywords": [
+        "afd",
+        "allemands",
+        "interdiction",
+        "allemagne",
+        "extreme",
+        "droite",
+        "etats"
+      ]
+    },
+    {
+      "id": "9e545b0760d1",
+      "title": "007 retournera - James Bond suite du jeu révélé être dans les œuvres",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "BBC News",
+        "The Guardian",
+        "The Verge"
+      ],
+      "keywords": [
+        "bond",
+        "first",
+        "light",
+        "studio",
+        "007",
+        "suite",
+        "jeu"
+      ]
+    },
+    {
+      "id": "9f99bc019f78",
+      "title": "EN DIRECT - Budget 2027 : les dernières motions de censure bientôt examinées, avant le vote des députés",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "France 24",
+        "Le Figaro"
+      ],
+      "keywords": [
+        "sociale",
+        "senatoriale",
+        "apprete",
+        "budgetaire",
+        "sortir",
+        "tunnel",
+        "faveur",
+        "tensions"
+      ]
+    },
+    {
+      "id": "3690b96ca1f5",
+      "title": "Un policier mis en examen et placé en détention provisoire pour viol sur un mineur étranger non accompagné",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "franceinfo",
+        "Libération"
+      ],
+      "keywords": [
+        "viol",
+        "accompagne",
+        "etranger",
+        "detention",
+        "policier",
+        "mineur",
+        "viole",
+        "soupconne"
+      ]
+    },
+    {
+      "id": "76c02dd3ea48",
+      "title": "EN DIRECT – Budget 2027 : Lecornu annonce qu’il saisira le Conseil constitutionnel",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "franceinfo",
+        "Libération"
+      ],
+      "keywords": [
+        "saisira",
+        "constitutionnel",
+        "lecornu",
+        "censure",
+        "conseil",
+        "annonce",
+        "ministre",
+        "2027"
+      ]
+    },
+    {
+      "id": "34675d601beb",
+      "title": "Fincantieri remporte un contrat de 1,2 milliard de dollars pour les navires d'atterrissage de la marine américaine",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Defense News",
+        "Naval News"
+      ],
+      "keywords": [
+        "fincantieri",
+        "navires",
+        "chantier",
+        "valeur",
+        "milliard",
+        "americaine",
+        "naval",
+        "marine"
+      ]
+    },
+    {
+      "id": "bec6f328dddd",
+      "title": "2026 en images",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Scientific American",
+        "The New York Times"
+      ],
+      "keywords": [
+        "images",
+        "2026"
+      ]
+    }
+  ],
+  "review_candidates": [
+    {
+      "article_index": 28,
+      "matched_index": 27,
+      "score": 0.4428,
+      "title_jaccard": 0.375,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.125,
+      "shared_terms": [
+        "saisira",
+        "constitutionnel",
+        "lecornu",
+        "censure",
+        "conseil",
+        "annonce",
+        "ministre",
+        "2027",
+        "premier"
+      ],
+      "shared_title_terms": [
+        "2027",
+        "annonce",
+        "conseil",
+        "constitutionnel",
+        "lecornu",
+        "saisira"
+      ],
+      "delta_hours": 0.0
+    },
+    {
+      "article_index": 34,
+      "matched_index": 3,
+      "score": 0.586,
+      "title_jaccard": 0.6667,
+      "title_overlap": 0.8889,
+      "description_jaccard": 0.0909,
+      "shared_terms": [
+        "viol",
+        "accompagne",
+        "etranger",
+        "detention",
+        "policier",
+        "mineur",
+        "viole",
+        "soupconne",
+        "provisoire",
+        "place",
+        "examen",
+        "non"
+      ],
+      "shared_title_terms": [
+        "accompagne",
+        "etranger",
+        "examen",
+        "mineur",
+        "mis",
+        "non",
+        "policier",
+        "viol"
+      ],
+      "delta_hours": 0.7
+    },
+    {
+      "article_index": 88,
+      "matched_index": 2,
+      "score": 0.3636,
+      "title_jaccard": 0.1176,
+      "title_overlap": 0.2222,
+      "description_jaccard": 0.5128,
+      "shared_terms": [
+        "sociale",
+        "senatoriale",
+        "apprete",
+        "budgetaire",
+        "sortir",
+        "tunnel",
+        "faveur",
+        "tensions",
+        "definitive",
+        "budgets",
+        "adoption",
+        "censure"
+      ],
+      "shared_title_terms": [
+        "budget",
+        "vote"
+      ],
+      "delta_hours": 2.5
+    },
+    {
+      "article_index": 93,
+      "matched_index": 67,
+      "score": 0.3488,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.1538,
+      "shared_terms": [
+        "fincantieri",
+        "navires",
+        "chantier",
+        "valeur",
+        "milliard",
+        "americaine",
+        "naval",
+        "marine",
+        "dollars"
+      ],
+      "shared_title_terms": [
+        "americaine",
+        "fincantieri",
+        "marine",
+        "navires"
+      ],
+      "delta_hours": 0.7
+    },
+    {
+      "article_index": 107,
+      "matched_index": 20,
+      "score": 0.4749,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.087,
+      "shared_terms": [
+        "afd",
+        "allemands",
+        "interdiction",
+        "allemagne",
+        "extreme",
+        "droite",
+        "etats"
+      ],
+      "shared_title_terms": [
+        "afd",
+        "allemands",
+        "droite",
+        "etats",
+        "extreme",
+        "interdiction"
+      ],
+      "delta_hours": 3.0
+    },
+    {
+      "article_index": 109,
+      "matched_index": 20,
+      "score": 0.5449,
+      "title_jaccard": 0.5833,
+      "title_overlap": 0.875,
+      "description_jaccard": 0.1154,
+      "shared_terms": [
+        "afd",
+        "alternative",
+        "allemands",
+        "interdiction",
+        "parti",
+        "allemagne",
+        "extreme",
+        "droite",
+        "etats"
+      ],
+      "shared_title_terms": [
+        "afd",
+        "allemands",
+        "droite",
+        "etats",
+        "extreme",
+        "interdiction",
+        "parti"
+      ],
+      "delta_hours": 3.1
+    },
+    {
+      "article_index": 109,
+      "matched_index": 20,
+      "score": 0.4331,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.1667,
+      "shared_terms": [
+        "afd",
+        "allemands",
+        "soutenu",
+        "interdiction",
+        "allemagne",
+        "extreme",
+        "droite",
+        "etats"
+      ],
+      "shared_title_terms": [
+        "afd",
+        "allemands",
+        "droite",
+        "etats",
+        "extreme",
+        "interdiction"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 120,
+      "matched_index": 38,
+      "score": 0.3211,
+      "title_jaccard": 0.1667,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.1765,
+      "shared_terms": [
+        "bond",
+        "first",
+        "light",
+        "studio",
+        "007",
+        "james",
+        "suite",
+        "jeu",
+        "dit"
+      ],
+      "shared_title_terms": [
+        "007",
+        "suite"
+      ],
+      "delta_hours": 2.8
+    },
+    {
+      "article_index": 138,
+      "matched_index": 38,
+      "score": 0.3194,
+      "title_jaccard": 0.1667,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.1852,
+      "shared_terms": [
+        "suivi",
+        "bond",
+        "interactive",
+        "first",
+        "light",
+        "studio",
+        "007",
+        "succes",
+        "cree",
+        "suite",
+        "developpement",
+        "jeu"
+      ],
+      "shared_title_terms": [
+        "007",
+        "suite"
+      ],
+      "delta_hours": 1.3
+    },
+    {
+      "article_index": 138,
+      "matched_index": 38,
+      "score": 0.3072,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.1429,
+      "shared_terms": [
+        "hakan",
+        "abrak",
+        "bond",
+        "first",
+        "light",
+        "studio",
+        "007",
+        "suite",
+        "jeu"
+      ],
+      "shared_title_terms": [
+        "007",
+        "bond",
+        "suite"
+      ],
+      "delta_hours": 4.1
+    },
+    {
+      "article_index": 170,
+      "matched_index": 68,
+      "score": 0.3391,
+      "title_jaccard": 0.3333,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.0476,
+      "shared_terms": [
+        "images",
+        "2026"
+      ],
+      "shared_title_terms": [
+        "2026",
+        "images"
+      ],
+      "delta_hours": 5.7
+    }
+  ],
+  "notes": [
+    "Les regroupements sont des propositions heuristiques, pas des faits vérifiés.",
+    "Les articles originaux sont conservés dans events.json pour permettre l'ouverture des sources.",
+    "Le score sert au tri technique et ne doit pas être présenté comme une probabilité statistique."
+  ]
+}

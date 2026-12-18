@@ -544,7 +544,7 @@ body {
       if(!title||!link)return null;
       const rawContent=[item['content:encoded'],item.content_encoded,item.contentEncoded,item.content_html,item.contentHtml,item.fullText,item.full_text,item.fullContent,item.full_content,item.content,item.description,item.summary,item.excerpt,item.contentSnippet];
       const contentTexts=rawContent.map(htmlToText).filter(Boolean).sort((a,b)=>b.length-a.length);
-      const description=(contentTexts[0]||'').slice(0,10000);
+      const translatedDescription=htmlToText(item.description||item.summary||item.excerpt||'');const originalDescription=htmlToText(item.originalDescription||'');const description=(translatedDescription||contentTexts[0]||originalDescription).slice(0,10000);
       const imageSource=rawContent.map(contentToString).find(value=>value.includes('<img'))||'';
       const imageFromHtml=imageSource.match(/<img[^>]+(?:src|data-src)=["']([^"']+)["']/i)?.[1];
       const enclosure=item.enclosure||item.enclosures||item.media||item.media_content||item.mediaContent;
@@ -552,7 +552,7 @@ body {
       const audioUrl=safeURL(item.audioUrl||item.audio_url||item.audio||item.podcastUrl||item.podcast_url||'');
       const videoUrl=safeURL(item.videoUrl||item.video_url||item.video||'');
       const mediaUrl=safeURL(item.mediaUrl||item.media_url||'');
-      return{id:link,title,link,description,date:String(item.date||item.published||item.publishedAt||item.published_at||''),source:String(item.source||item.author||'Source').slice(0,120),category:String(item.category||'Autres').slice(0,60),imageUrl,audioUrl,videoUrl,mediaUrl};
+      return{id:link,title,originalTitle:String(item.originalTitle||item.title||'').trim().slice(0,500),link,description,originalDescription:String(item.originalDescription||'').slice(0,10000),date:String(item.date||item.published||item.publishedAt||item.published_at||''),source:String(item.source||item.author||'Source').slice(0,120),category:String(item.category||'Autres').slice(0,60),imageUrl,audioUrl,videoUrl,mediaUrl};
     };
     function uniqueArticles(items){const map=new Map();for(const raw of Array.isArray(items)?items:[]){const item=normalizeArticle(raw);if(item&&!map.has(item.id))map.set(item.id,item)}return[...map.values()].sort((a,b)=>validDate(b.date)-validDate(a.date))}
 
@@ -762,6 +762,92 @@ body {
     $('#saveProfileButton').addEventListener('click',saveProfile);$('#restoreProfileButton').addEventListener('click',restoreProfile);$('#deleteProfileButton').addEventListener('click',deleteProfile);$('#resetStudioButton').addEventListener('click',resetStudio);$('#fontSizeRange').addEventListener('input',event=>{settings.fontSize=Number(event.target.value)||14;applySettings();$('#fontSizeValue').textContent=`${settings.fontSize} px`});$('#cardBorderSelect').addEventListener('change',event=>{settings.cardBorder=event.target.value;applySettings()});$('#contentWidth').addEventListener('change',event=>{settings.width=event.target.value;applySettings()});$('#motionSelect').addEventListener('change',event=>{settings.motion=event.target.value;applySettings()});$('#accentColor').addEventListener('input',event=>{settings.accent=normalizeHex(event.target.value);applySettings()});$('#imageSizeSelect').addEventListener('change',event=>{settings.imageSize=event.target.value;applySettings()});$('#cornerRadiusRange').addEventListener('input',event=>{settings.cornerRadius=Number(event.target.value)||14;applySettings();$('#cornerRadiusValue').textContent=`${settings.cornerRadius} px`});$('#audioSpeed').addEventListener('change',event=>changeAudioSpeed(event.target.value));$('#audioToggle').addEventListener('click',pauseAudio);$('#audioPrevious').addEventListener('click',()=>skipAudio(-1));$('#audioNext').addEventListener('click',()=>skipAudio(1));$('#audioStop').addEventListener('click',stopAudio);$('#exportDataButton').addEventListener('click',exportData);$('#importDataButton').addEventListener('click',()=>$('#importDataInput').click());$('#importDataInput').addEventListener('change',event=>importData(event.target.files?.[0]));
 
     favorites=[...new Set(favorites.filter(item=>typeof item==='string'))];later=[...new Set(later.filter(item=>typeof item==='string'))];readIds=[...new Set(readIds.filter(item=>typeof item==='string'))];history=history.filter(entry=>entry&&typeof entry.id==='string'&&entry.article).slice(0,120);readIds=[...new Set([...readIds,...history.map(entry=>entry.id)])].slice(0,900);archive=uniqueArticles([...archive,...history.map(entry=>entry.article)]).slice(0,1200);savedSnapshots=uniqueArticles([...savedSnapshots,...favorites.map(id=>archive.find(article=>article.id===id)||history.find(entry=>entry.id===id)?.article).filter(Boolean)]);laterSnapshots=uniqueArticles([...laterSnapshots,...later.map(id=>archive.find(article=>article.id===id)||history.find(entry=>entry.id===id)?.article).filter(Boolean)]);writeJSON(KEYS.archive,archive);persistLibrary();
+  /* NEXUS V5.0 — moteur d'événements */
+  let nexusV5EventsCache = null;
+  let nexusV5EventsPromise = null;
+  let nexusV5EventsLoadedAt = 0;
+  let nexusV5EventsRetryAt = 0;
+  let nexusV5EventsError = '';
+
+  function renderCoverage() {
+    const target = $('#coverageGroups');
+    if (!target) return;
+
+    const cacheIsFresh = nexusV5EventsCache && (Date.now() - nexusV5EventsLoadedAt < 90000);
+    if (!cacheIsFresh && !nexusV5EventsPromise && Date.now() >= nexusV5EventsRetryAt) {
+      nexusV5EventsPromise = fetch(`./events.json?t=${Date.now()}`, { cache: 'no-store' })
+        .then(response => {
+          if (!response.ok) throw new Error(`events.json · HTTP ${response.status}`);
+          return response.json();
+        })
+        .then(data => {
+          if (!data || !Array.isArray(data.events)) throw new Error('Format events.json invalide');
+          nexusV5EventsCache = data;
+          nexusV5EventsLoadedAt = Date.now();
+          nexusV5EventsError = '';
+        })
+        .catch(error => {
+          nexusV5EventsError = error?.message || 'Dossiers indisponibles';
+          nexusV5EventsRetryAt = Date.now() + 60000;
+          console.warn('NEXUS V5 : dossiers non disponibles', error);
+          setTimeout(() => { nexusV5EventsRetryAt = 0; renderCoverage(); }, 60000);
+        })
+        .finally(() => {
+          nexusV5EventsPromise = null;
+          renderCoverage();
+        });
+    }
+
+    if (!nexusV5EventsCache) {
+      target.innerHTML = `<div class="surface empty">${nexusV5EventsError ? 'Les dossiers ne sont pas disponibles pour le moment. La nouvelle tentative sera automatique.' : 'Chargement des dossiers documentaires…'}</div>`;
+      return;
+    }
+
+    const events = nexusV5EventsCache.events.slice(0, 12);
+    const count = Number(nexusV5EventsCache.event_count ?? events.length);
+    const articleCount = Number(nexusV5EventsCache.article_count ?? 0);
+    const generated = nexusV5EventsCache.generated_at ? new Date(nexusV5EventsCache.generated_at) : null;
+    const generatedLabel = generated && !Number.isNaN(generated.getTime())
+      ? generated.toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' })
+      : 'date inconnue';
+
+    if (!events.length) {
+      target.innerHTML = `<div class="surface empty">Aucun rapprochement inter-médias suffisamment solide pour le moment.<p class="notice">${articleCount} articles examinés · moteur documentaire V5 · actualisation ${escapeHTML(generatedLabel)}</p></div>`;
+      return;
+    }
+
+    const cards = events.map((item, index) => {
+      const sources = Array.isArray(item.sources) ? item.sources : [];
+      const members = Array.isArray(item.articles) ? item.articles : [];
+      const keywords = Array.isArray(item.keywords) ? item.keywords.slice(0, 5) : [];
+      const rows = members.slice(0, 5).map(member => {
+        const link = String(member.link || '');
+        const localArticle = link ? allArticles().find(article => article.id === link || article.link === link) : null;
+        const title = escapeHTML(member.title || 'Article sans titre');
+        const meta = escapeHTML([member.source || 'Média', member.date && validDate(member.date) ? formatDate(member.date) : ''].filter(Boolean).join(' · '));
+        if (localArticle) {
+          return `<button class="coverage-article" type="button" data-open="${escapeHTML(localArticle.id)}"><strong>${title}</strong><span>${meta}</span></button>`;
+        }
+        const safeLink = safeURL(link);
+        if (safeLink) {
+          return `<a class="coverage-article" href="${escapeHTML(safeLink)}" target="_blank" rel="noopener noreferrer"><strong>${title}</strong><span>${meta} · Lire à la source ↗</span></a>`;
+        }
+        return `<div class="coverage-article"><strong>${title}</strong><span>${meta}</span></div>`;
+      }).join('');
+      const sourceLabel = `${sources.length || Number(item.source_count || 0)} média${(sources.length || Number(item.source_count || 0)) > 1 ? 's' : ''}`;
+      const articleLabel = `${members.length || Number(item.article_count || 0)} article${(members.length || Number(item.article_count || 0)) > 1 ? 's' : ''}`;
+      return `<section class="coverage-group surface"><div class="coverage-heading"><strong>Dossier proposé ${index + 1}</strong><small>${escapeHTML(sourceLabel)} · ${escapeHTML(articleLabel)}</small></div><h3>${escapeHTML(item.title || 'Événement sans titre')}</h3>${keywords.length ? `<p class="notice">Repères : ${escapeHTML(keywords.join(' · '))}</p>` : ''}${rows || '<p class="notice">Aucun article détaillé dans ce dossier.</p>'}</section>`;
+    }).join('');
+
+    target.innerHTML = `<p class="notice">${count} dossiers proposés · ${articleCount} articles analysés · actualisation ${escapeHTML(generatedLabel)}. Les rapprochements sont des aides à la lecture, pas des faits vérifiés.</p>${cards}`;
+  }
+
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    navigator.serviceWorker.register('./sw.js', { scope: './' })
+      .then(registration => console.info('NEXUS : cache hors ligne activé', registration.scope))
+      .catch(error => console.warn('NEXUS : enregistrement du cache impossible', error));
+  }
+
     applySettings();renderProfiles();renderAll();setStatus(articles.length?'Mode hors ligne':'Connexion');refreshNews();
   })();
   </script>
