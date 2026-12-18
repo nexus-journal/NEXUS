@@ -51,6 +51,30 @@ class IntegrationTests(unittest.TestCase):
         self.assertIn("ne prouve pas une contradiction", INTEGRATION_JS)
         self.assertIn("pas une probabilité", INTEGRATION_JS)
 
+    def test_analysis_panels_are_rendered_lazily(self):
+        self.assertIn("if (analysisTab === 'overview')", INTEGRATION_JS)
+        self.assertIn("else if (analysisTab === 'media')", INTEGRATION_JS)
+        self.assertIn("else if (analysisTab === 'coverage')", INTEGRATION_JS)
+
+    def test_render_all_skips_hidden_analysis_page(self):
+        self.assertIn("if ($('#page-analysis').classList.contains('active')) renderAnalysis();", INTEGRATION_JS)
+        self.assertIn("if ($('#page-news').classList.contains('active')) renderNews();", INTEGRATION_JS)
+        self.assertIn("if ($('#page-studio').classList.contains('active')) renderPreferences();", INTEGRATION_JS)
+
+    def test_navigation_renders_analysis_only_when_opened(self):
+        self.assertIn("if (page === 'news') renderNews();", INTEGRATION_JS)
+        self.assertIn("if (page === 'analysis') renderAnalysis();", INTEGRATION_JS)
+
+    def test_article_lookup_is_built_once_instead_of_scanning_archive_per_link(self):
+        self.assertIn("nexusV5ArticleLookup = new Map();", INTEGRATION_JS)
+        self.assertIn("nexusV5ArticleLookup.get(link)", INTEGRATION_JS)
+        self.assertNotIn("allArticles().find(article => article.id === link", INTEGRATION_JS)
+
+    def test_mobile_effects_are_reduced(self):
+        self.assertIn("@media(max-width:600px)", INTEGRATION_JS)
+        self.assertIn("backdrop-filter:none!important", INTEGRATION_JS)
+        self.assertIn("animation:none!important", INTEGRATION_JS)
+
     def test_rejects_unexpected_file_without_mutating(self):
         with self.assertRaises(ValueError):
             patch_index("<html><script>nothing here</script></html>")
