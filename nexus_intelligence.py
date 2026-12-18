@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""NEXUS Foundation 02 — deterministic, local-first event grouping.
+"""NEXUS V5.2 — conservative, source-based cross-media event grouping.
 
-Uses only the Python standard library. It does not call an AI API and does not
-modify source articles. Output is intended for NEXUS's static frontend.
+Uses only Python's standard library. The engine is deterministic, local-first,
+and preserves the original feed records for audit and source opening.
 """
 from __future__ import annotations
 
@@ -19,19 +19,21 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 DEFAULT_WINDOW_HOURS = 96
-DEFAULT_THRESHOLD = 0.31
+DEFAULT_THRESHOLD = 0.34
 MAX_CANDIDATE_PAIRS = 500
 
 STOPWORDS = set((
     "a an and are as at be been being but by can could did do does for from had has have he her hers him his how i if in into is it its may might more most must my no not of on or our out over she should so than that the their theirs them then there these they this those through to too under up us was we were what when where which who will with would you your"
     " le la les l de du des un une et en à au aux pour par sur dans avec sans que qui quoi dont ce cette ces son sa ses leur leurs est sont être avoir a ont été se il elle ils elles nous vous on plus moins comme après avant selon alors mais ou où fait faire tout tous toute toutes pas depuis entre vers aussi bien encore très chaque plusieurs cette celui celle ceux celles donc car ni si ne je tu mon ma mes tes ton ta notre votre leurs eux lui on y d'une d'un s'est c'est qu'il qu'elle"
     " aujourd'hui hier demain matin soir lundi mardi mercredi jeudi vendredi samedi dimanche janvier février mars avril mai juin juillet août septembre octobre novembre décembre"
+    " image images photo photos vidéo videos videos galerie galeries album albums diaporama pictures picture gallery galleries photos year en direct live liveblog direct revue review roundup recap récapitulatif récap bilan semaine week"
 ).split())
 
 TOKEN_RE = re.compile(r"[a-z0-9]{2,}")
 TRACKING_KEYS = {"fbclid", "gclid", "mc_cid", "mc_eid", "ref", "source"}
+YEAR_RE = re.compile(r"^(?:19|20)\d{2}$")
 
 
 def clean_text(value: Any) -> str:
@@ -50,7 +52,10 @@ def fold_text(value: Any) -> str:
 
 
 def tokens(value: Any) -> set[str]:
-    return {t for t in TOKEN_RE.findall(fold_text(value)) if t not in STOPWORDS and len(t) > 2}
+    return {
+        term for term in TOKEN_RE.findall(fold_text(value))
+        if term not in STOPWORDS and len(term) > 2 and not YEAR_RE.fullmatch(term)
+    }
 
 
 def parse_date(value: Any) -> datetime | None:
@@ -74,7 +79,7 @@ def parse_date(value: Any) -> datetime | None:
 
 
 def canonical_link(value: Any) -> str:
-    """Normalize common tracking noise for identity checks, not for display."""
+    """Normalize common tracking noise for identity checks, not display."""
     from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
     raw = clean_text(value)
     if not raw:
@@ -95,8 +100,6 @@ def canonical_link(value: Any) -> str:
 
 
 def article_text(article: dict[str, Any], key: str, original_key: str) -> str:
-    # Compare/display translated French text when it exists; keep the publisher's
-    # original separately in the raw article for audit and source fidelity.
     translated = clean_text(article.get(key))
     return translated or clean_text(article.get(original_key))
 
@@ -115,17 +118,18 @@ def prepare_articles(raw_articles: list[dict[str, Any]]) -> list[dict[str, Any]]
         if identity:
             seen.add(identity)
         date = parse_date(article.get("date"))
+        description = article_text(article, "description", "originalDescription")
         prepared.append({
             "raw": article,
             "title": title,
-            "description": article_text(article, "description", "originalDescription"),
+            "description": description,
             "source": clean_text(article.get("source")) or "Source inconnue",
             "category": clean_text(article.get("category")) or "Autres",
             "link": link,
             "identity": identity,
             "date": date,
             "title_tokens": tokens(title),
-            "description_tokens": tokens(article_text(article, "description", "originalDescription")),
+            "description_tokens": tokens(description),
         })
     prepared.sort(key=lambda x: x["date"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
     return prepared
@@ -136,10 +140,7 @@ def weighted_jaccard(a: set[str], b: set[str], idf: dict[str, float]) -> float:
         return 0.0
     union = a | b
     denom = sum(idf.get(t, 1.0) for t in union)
-    if not denom:
-        return 0.0
-    numer = sum(idf.get(t, 1.0) for t in a & b)
-    return numer / denom
+    return sum(idf.get(t, 1.0) for t in a & b) / denom if denom else 0.0
 
 
 def jaccard(a: set[str], b: set[str]) -> float:
@@ -153,50 +154,62 @@ def overlap_coefficient(a: set[str], b: set[str]) -> float:
 def build_idf(articles: list[dict[str, Any]]) -> dict[str, float]:
     df: Counter[str] = Counter()
     for item in articles:
-        all_terms = item["title_tokens"] | item["description_tokens"]
-        df.update(all_terms)
+        df.update(item["title_tokens"] | item["description_tokens"])
     total = max(1, len(articles))
     return {term: math.log(1 + (total + 1) / (count + 1)) + 1.0 for term, count in df.items()}
+
+
+def _anchor_terms(terms: set[str]) -> set[str]:
+    # Years and broad media-format terms have already been removed by tokens().
+    # Three-letter acronyms such as AfD and ESA remain useful identifiers.
+    return {term for term in terms if len(term) >= 4 or term in {"afd", "esa", "om", "onu", "uefa"}}
 
 
 def score_pair(a: dict[str, Any], b: dict[str, Any], idf: dict[str, float],
                window_hours: int = DEFAULT_WINDOW_HOURS) -> dict[str, Any] | None:
     if a["identity"] and a["identity"] == b["identity"]:
         return None
-    # A dossier is a cross-media comparison, not a way to merge one outlet's
-    # separate feed sections (which can duplicate or cover related topics).
     if a["source"].casefold() == b["source"].casefold():
         return None
+
     da, db = a["date"], b["date"]
     delta_hours = abs((da - db).total_seconds()) / 3600 if da and db else None
     if delta_hours is not None and delta_hours > window_hours:
         return None
 
     ta, tb = a["title_tokens"], b["title_tokens"]
-    ca = ta | a["description_tokens"]
-    cb = tb | b["description_tokens"]
+    da_tokens, db_tokens = a["description_tokens"], b["description_tokens"]
+    ca, cb = ta | da_tokens, tb | db_tokens
     shared_title = ta & tb
     shared_all = ca & cb
-    if not shared_title and len(shared_all) < 3:
+    shared_title_anchors = _anchor_terms(shared_title)
+    shared_description_anchors = _anchor_terms(da_tokens & db_tokens)
+
+    # Do not let a year, generic photo roundup, or one broad topic word create
+    # a cross-media dossier by itself. Require a recognisable shared anchor.
+    title_evidence = bool(shared_title_anchors) and (
+        len(shared_title) >= 2 or overlap_coefficient(ta, tb) >= 0.45
+        or jaccard(da_tokens, db_tokens) >= 0.16
+    )
+    description_evidence = len(shared_description_anchors) >= 2 and jaccard(da_tokens, db_tokens) >= 0.18
+    if not title_evidence and not description_evidence:
         return None
 
     title_j = jaccard(ta, tb)
     title_cover = overlap_coefficient(ta, tb)
-    desc_j = jaccard(a["description_tokens"], b["description_tokens"])
+    desc_j = jaccard(da_tokens, db_tokens)
     weighted = weighted_jaccard(ca, cb, idf)
-    # Rare shared words carry more signal than common terms such as "France".
-    rare_shared = [t for t in shared_all if idf.get(t, 1.0) >= 1.55]
+    rare_shared = [term for term in shared_all if idf.get(term, 1.0) >= 1.55]
     rare_signal = min(1.0, len(rare_shared) / 4.0)
 
-    score = (0.32 * title_j + 0.18 * title_cover + 0.14 * desc_j
-             + 0.24 * weighted + 0.12 * rare_signal)
+    score = (0.35 * title_j + 0.17 * title_cover + 0.18 * desc_j
+             + 0.20 * weighted + 0.10 * rare_signal)
     if a["category"] != b["category"]:
-        score *= 0.92
+        score *= 0.90
     if delta_hours is not None and delta_hours > 48:
-        score *= 0.92
+        score *= 0.94
 
-    # Candidate floor avoids joining articles on one common word only.
-    if score < 0.20 or (len(shared_title) == 0 and len(rare_shared) < 3):
+    if score < 0.24:
         return None
     return {
         "score": round(min(1.0, score), 4),
@@ -205,6 +218,7 @@ def score_pair(a: dict[str, Any], b: dict[str, Any], idf: dict[str, float],
         "description_jaccard": round(desc_j, 4),
         "shared_terms": sorted(shared_all, key=lambda t: idf.get(t, 1.0), reverse=True)[:12],
         "shared_title_terms": sorted(shared_title),
+        "anchor_terms": sorted(shared_title_anchors | shared_description_anchors),
         "delta_hours": round(delta_hours, 1) if delta_hours is not None else None,
     }
 
@@ -213,15 +227,15 @@ def dynamic_threshold(pair: dict[str, Any], base: float = DEFAULT_THRESHOLD) -> 
     delta = pair.get("delta_hours")
     threshold = base
     if delta is not None and delta > 48:
-        threshold += 0.04
+        threshold += 0.035
     if delta is not None and delta > 72:
-        threshold += 0.04
+        threshold += 0.035
     return threshold
 
 
 def cluster_articles(articles: list[dict[str, Any]], threshold: float = DEFAULT_THRESHOLD,
                      window_hours: int = DEFAULT_WINDOW_HOURS) -> tuple[list[list[int]], list[dict[str, Any]]]:
-    """Greedy, cohesion-aware clustering; avoids blind transitive union-find merges."""
+    """Greedy clustering with anchor checks and support against weak bridge matches."""
     idf = build_idf(articles)
     clusters: list[list[int]] = []
     pair_rows: list[dict[str, Any]] = []
@@ -234,36 +248,35 @@ def cluster_articles(articles: list[dict[str, Any]], threshold: float = DEFAULT_
             for member_idx in cluster:
                 pair = score_pair(article, articles[member_idx], idf, window_hours)
                 if pair:
-                    comparisons.append(pair)
+                    comparisons.append((member_idx, pair))
             if not comparisons:
                 continue
-            comparisons.sort(key=lambda p: p["score"], reverse=True)
-            best = comparisons[0]
+            comparisons.sort(key=lambda row: row[1]["score"], reverse=True)
+            best = comparisons[0][1]
             required = dynamic_threshold(best, threshold)
-            # Require one convincing match and reasonable support from a second
-            # member for larger clusters. One weak bridge cannot merge dossiers.
             if best["score"] < required:
                 continue
-            if len(cluster) >= 2 and len(comparisons) >= 2:
-                if comparisons[1]["score"] < max(0.18, required - 0.14):
+            # For groups of 3+, a new article must have more than one reasonable
+            # connection; one weak bridge cannot fuse two unrelated stories.
+            if len(cluster) >= 2:
+                support = [row[1]["score"] for row in comparisons if row[1]["score"] >= max(0.22, required - 0.10)]
+                if len(support) < 2:
                     continue
             if best["score"] > best_score:
                 best_score, best_cluster = best["score"], cluster_idx
-                for comparison in comparisons[:3]:
-                    pair_rows.append({"article_index": idx, "matched_index": cluster[0], **comparison})
+                for member_idx, comparison in comparisons[:3]:
+                    pair_rows.append({"article_index": idx, "matched_index": member_idx, **comparison})
 
         if best_cluster >= 0:
             clusters[best_cluster].append(idx)
         else:
             clusters.append([idx])
 
-    # Keep only useful, multi-article clusters and sort members by date.
-    result = []
-    for cluster in clusters:
-        if len(cluster) >= 2:
-            result.append(cluster)
-    result.sort(key=lambda group: (len({articles[i]["source"] for i in group}), len(group),
-                                   articles[group[0]]["date"] or datetime.min.replace(tzinfo=timezone.utc)), reverse=True)
+    result = [cluster for cluster in clusters if len(cluster) >= 2]
+    result.sort(key=lambda group: (
+        len({articles[i]["source"] for i in group}), len(group),
+        articles[group[0]]["date"] or datetime.min.replace(tzinfo=timezone.utc)
+    ), reverse=True)
     return result, pair_rows
 
 
@@ -273,16 +286,32 @@ def make_event(group: list[int], articles: list[dict[str, Any]], idf: dict[str, 
     title = members[0]["title"]
     sources = sorted({item["source"] for item in members}, key=str.casefold)
     shared = set.intersection(*(item["title_tokens"] | item["description_tokens"] for item in members)) if members else set()
-    # For evolving coverage, common words across every member can be empty.
     if not shared:
-        counts = Counter(t for item in members for t in (item["title_tokens"] | item["description_tokens"]))
-        shared = {t for t, n in counts.items() if n >= 2}
+        counts = Counter(term for item in members for term in (item["title_tokens"] | item["description_tokens"]))
+        shared = {term for term, count in counts.items() if count >= 2}
     url_seed = "|".join(sorted(item["identity"] or item["link"] for item in members))
     signature = "|".join((title, members[0]["category"], url_seed))
     event_id = hashlib.sha1(signature.encode("utf-8")).hexdigest()[:12]
     raw_articles = [item["raw"] for item in members]
     newest = members[0]["date"]
     oldest = min((item["date"] for item in members if item["date"]), default=None)
+
+    pair_scores = []
+    for i, first in enumerate(members):
+        for second in members[i + 1:]:
+            pair = score_pair(first, second, idf)
+            if pair:
+                pair_scores.append(pair["score"])
+    average_score = sum(pair_scores) / len(pair_scores) if pair_scores else 0.0
+    floor_score = min(pair_scores) if pair_scores else 0.0
+    # Labels are editorial review cues, never calibrated probabilities.
+    if average_score >= 0.52 and floor_score >= 0.34:
+        match_label = "Signal textuel fort"
+    elif average_score >= 0.39 and floor_score >= 0.27:
+        match_label = "Signal textuel modéré"
+    else:
+        match_label = "À vérifier"
+
     return {
         "id": event_id,
         "title": title,
@@ -293,6 +322,9 @@ def make_event(group: list[int], articles: list[dict[str, Any]], idf: dict[str, 
         "first_seen": oldest.isoformat() if oldest else None,
         "last_updated": newest.isoformat() if newest else None,
         "keywords": sorted(shared, key=lambda t: idf.get(t, 1.0), reverse=True)[:8],
+        "match_score": round(average_score, 4),
+        "match_floor": round(floor_score, 4),
+        "match_label": match_label,
         "articles": raw_articles,
     }
 
@@ -321,12 +353,13 @@ def analyze_payload(payload: dict[str, Any], threshold: float = DEFAULT_THRESHOL
         "source_count": len({item["source"] for item in articles}),
         "threshold": threshold,
         "window_hours": window_hours,
-        "events": [{k: e[k] for k in ("id", "title", "article_count", "source_count", "sources", "keywords")} for e in events],
+        "events": [{k: e[k] for k in ("id", "title", "article_count", "source_count", "sources", "keywords", "match_score", "match_floor", "match_label")} for e in events],
         "review_candidates": pair_rows[:MAX_CANDIDATE_PAIRS],
         "notes": [
             "Les regroupements sont des propositions heuristiques, pas des faits vérifiés.",
             "Les articles originaux sont conservés dans events.json pour permettre l'ouverture des sources.",
-            "Le score sert au tri technique et ne doit pas être présenté comme une probabilité statistique."
+            "Les indices textuels servent au tri et à la relecture; ils ne sont pas des probabilités.",
+            "Les titres génériques de type galerie, bilan ou revue sont écartés comme preuves autonomes.",
         ],
     }
     events_payload = {
@@ -341,7 +374,7 @@ def analyze_payload(payload: dict[str, Any], threshold: float = DEFAULT_THRESHOL
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Construit les dossiers d'événements NEXUS.")
+    parser = argparse.ArgumentParser(description="Construit les dossiers d'événements NEXUS V5.2.")
     parser.add_argument("--input", default="news.json")
     parser.add_argument("--output", default="events.json")
     parser.add_argument("--report", default="events_report.json")
