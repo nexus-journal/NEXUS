@@ -38,6 +38,7 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
     .v5-source-title{display:block;width:100%;padding:0;border:0;background:transparent;color:var(--text);text-align:left;font-size:calc(10px * var(--type-scale,1));font-weight:700;line-height:1.45;cursor:pointer}
     .v5-source-excerpt{margin:6px 0 0;color:var(--muted);font-size:calc(9px * var(--type-scale,1));line-height:1.6;overflow-wrap:anywhere}
     .v5-caveat{margin:10px 0 0;padding-top:8px;border-top:1px solid var(--line);color:var(--muted);font-size:calc(8px * var(--type-scale,1));line-height:1.55}
+    .coverage-group,.media-card{content-visibility:auto;contain-intrinsic-size:auto 230px}
     @media(max-width:600px){.topbar,.audio-dock{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.page.active{animation:none!important}:root[data-cards=\"glass\"] .surface{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}
   `;
   document.getElementById('nexusV5ComparisonStyles')?.remove();
@@ -49,6 +50,33 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
   let nexusV5EventsRetryAt = 0;
   let nexusV5EventsError = '';
   let nexusV5ArticleLookup = new Map();
+
+  // V5.4: keep expensive analysis output stable until a new news.json array arrives.
+  let nexusV54ArticlesRef = null;
+  let nexusV54AnalysisSources = [];
+  let nexusV54OverviewBuiltFor = null;
+  let nexusV54MediaBuiltFor = null;
+  let nexusV54CoverageArticlesRef = null;
+  let nexusV54CoverageEventsRef = null;
+  let nexusV54CoverageMarkup = '';
+
+  function nexusV54PrepareAnalysisData() {
+    if (nexusV54ArticlesRef === articles) return;
+    nexusV54ArticlesRef = articles;
+    nexusV54OverviewBuiltFor = null;
+    nexusV54MediaBuiltFor = null;
+    nexusV54CoverageArticlesRef = null;
+    nexusV54CoverageEventsRef = null;
+    nexusV54CoverageMarkup = '';
+    nexusV5ArticleLookup = new Map();
+    const sources = new Set();
+    articles.forEach(article => {
+      if (article.id) nexusV5ArticleLookup.set(article.id, article);
+      if (article.link) nexusV5ArticleLookup.set(article.link, article);
+      if (article.source) sources.add(article.source);
+    });
+    nexusV54AnalysisSources = [...sources].sort((a,b) => a.localeCompare(b,'fr'));
+  }
 
   const nexusV5StopWords = new Set((
     'a an and are as at be been being but by can could did do does for from had has have he her hers him his how i if in into is it its may might more most must my no not of on or our out over she should so than that the their theirs them then there these they this those through to too under up us was we were what when where which who will with would you your '
@@ -119,11 +147,7 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
     const target = $('#coverageGroups');
     if (!target) return;
 
-    nexusV5ArticleLookup = new Map();
-    articles.forEach(article => {
-      if (article.id) nexusV5ArticleLookup.set(article.id, article);
-      if (article.link) nexusV5ArticleLookup.set(article.link, article);
-    });
+    nexusV54PrepareAnalysisData();
 
     const cacheIsFresh = nexusV5EventsCache && (Date.now() - nexusV5EventsLoadedAt < 90000);
     if (!cacheIsFresh && !nexusV5EventsPromise && Date.now() >= nexusV5EventsRetryAt) {
@@ -155,6 +179,13 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
       return;
     }
 
+    // Reuse the already-rendered dossiers when the articles and events payloads are unchanged.
+    if (nexusV54CoverageArticlesRef === articles &&
+        nexusV54CoverageEventsRef === nexusV5EventsCache && nexusV54CoverageMarkup) {
+      if (target.innerHTML !== nexusV54CoverageMarkup) target.innerHTML = nexusV54CoverageMarkup;
+      return;
+    }
+
     const events = nexusV5EventsCache.events.slice(0, 12);
     const count = Number(nexusV5EventsCache.event_count ?? events.length);
     const articleCount = Number(nexusV5EventsCache.article_count ?? 0);
@@ -162,7 +193,11 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
     const generatedLabel = generated ? generated.toLocaleString('fr-FR', { dateStyle:'short', timeStyle:'short' }) : 'date inconnue';
 
     if (!events.length) {
-      target.innerHTML = `<div class="surface empty">Aucun rapprochement inter-médias suffisamment solide pour le moment.<p class="notice">${articleCount} articles examinés · moteur documentaire V5 · actualisation ${escapeHTML(generatedLabel)}</p></div>`;
+      const markup = `<div class="surface empty">Aucun rapprochement inter-médias suffisamment solide pour le moment.<p class="notice">${articleCount} articles examinés · moteur documentaire V5 · actualisation ${escapeHTML(generatedLabel)}</p></div>`;
+      target.innerHTML = markup;
+      nexusV54CoverageArticlesRef = articles;
+      nexusV54CoverageEventsRef = nexusV5EventsCache;
+      nexusV54CoverageMarkup = markup;
       return;
     }
 
@@ -174,10 +209,11 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
       const sharedTerms = nexusV5CommonTerms(members);
       const lexicalIndex = nexusV5LexicalIndex(members);
       const signalLabel = lexicalIndex >= 38 ? 'Signal textuel marqué' : lexicalIndex >= 20 ? 'Signal textuel modéré' : 'À vérifier';
-      const firstDate = members.map(member => nexusV5Date(member.date)).filter(Boolean).sort((a,b)=>a-b)[0];
-      const lastDate = members.map(member => nexusV5Date(member.date)).filter(Boolean).sort((a,b)=>b-a)[0];
-      const periodLabel = firstDate && lastDate
-        ? `${firstDate.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})} – ${lastDate.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})}`
+      const dates = members.map(member => nexusV5Date(member.date)).filter(Boolean);
+      const firstDate = dates.length ? Math.min(...dates.map(date => date.getTime())) : NaN;
+      const lastDate = dates.length ? Math.max(...dates.map(date => date.getTime())) : NaN;
+      const periodLabel = Number.isFinite(firstDate) && Number.isFinite(lastDate)
+        ? `${new Date(firstDate).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})} – ${new Date(lastDate).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})}`
         : 'Période non disponible';
 
       const timeline = members.slice().sort((a,b)=>(nexusV5Date(a.date)?.getTime()||0)-(nexusV5Date(b.date)?.getTime()||0))
@@ -203,17 +239,20 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
       </section>`;
     }).join('');
 
-    target.innerHTML = `<p class="notice">${count} dossiers proposés · ${articleCount} articles analysés · actualisation ${escapeHTML(generatedLabel)}. Les rapprochements sont des aides à la lecture, pas des faits vérifiés.</p>${cards}`;
+    const markup = `<p class="notice">${count} dossiers proposés · ${articleCount} articles analysés · actualisation ${escapeHTML(generatedLabel)}. Les rapprochements sont des aides à la lecture, pas des faits vérifiés.</p>${cards}`;
+    target.innerHTML = markup;
+    nexusV54CoverageArticlesRef = articles;
+    nexusV54CoverageEventsRef = nexusV5EventsCache;
+    nexusV54CoverageMarkup = markup;
   }
 
-  // NEXUS V5.3 — performance: build heavy analysis panels only when requested.
+  // NEXUS V5.4 — no hidden-page rendering and memoized analysis panels.
   function renderAnalysis() {
-    const sources = [...new Set(articles.map(article => article.source).filter(Boolean))]
-      .sort((a,b) => a.localeCompare(b,'fr'));
+    nexusV54PrepareAnalysisData();
     $('#analysisArticles').textContent = articles.length;
-    $('#analysisSources').textContent = sources.length;
+    $('#analysisSources').textContent = nexusV54AnalysisSources.length;
 
-    if (analysisTab === 'overview') {
+    if (analysisTab === 'overview' && nexusV54OverviewBuiltFor !== articles) {
       const counts = new Map();
       articles.forEach(article => {
         const key = article.category || 'Autres';
@@ -223,12 +262,14 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
       $('#categoryStats').innerHTML = sorted.length
         ? sorted.map(([name,count]) => `<div class="topic-row"><span>${escapeHTML(name)}</span><span class="topic-count">${count} publication${count===1?'':'s'}</span></div>`).join('')
         : '<div class="empty">Aucune donnée à analyser.</div>';
-      $('#sourceList').innerHTML = sources.length
-        ? sources.map(source => `<button class="source-pill" type="button" data-open-source="${escapeHTML(source)}">${escapeHTML(source)}</button>`).join('')
+      $('#sourceList').innerHTML = nexusV54AnalysisSources.length
+        ? nexusV54AnalysisSources.map(source => `<button class="source-pill" type="button" data-open-source="${escapeHTML(source)}">${escapeHTML(source)}</button>`).join('')
         : '<span class="notice">Aucune source disponible.</span>';
       renderWeeklyTrend();
-    } else if (analysisTab === 'media') {
+      nexusV54OverviewBuiltFor = articles;
+    } else if (analysisTab === 'media' && nexusV54MediaBuiltFor !== articles) {
       renderMediaDirectory();
+      nexusV54MediaBuiltFor = articles;
     } else if (analysisTab === 'coverage') {
       renderCoverage();
     }
@@ -244,7 +285,8 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
   }
 
   function renderAll() {
-    renderHome();
+    // Update only the visible page. The home briefing is intentionally not rebuilt behind other tabs.
+    if ($('#page-home').classList.contains('active')) renderHome();
     if ($('#page-news').classList.contains('active')) renderNews();
     if ($('#page-studio').classList.contains('active')) renderPreferences();
     if ($('#page-library').classList.contains('active')) renderLibrary();
@@ -260,6 +302,7 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
       if (active) button.setAttribute('aria-current','page');
       else button.removeAttribute('aria-current');
     });
+    if (page === 'home') renderHome();
     if (page === 'news') renderNews();
     if (page === 'analysis') renderAnalysis();
     if (page === 'library') renderLibrary();
@@ -326,16 +369,18 @@ def main() -> int:
         print(f"ERREUR INTÉGRATION NEXUS : {error}", file=sys.stderr)
         return 1
     if updated == original:
-        print("NEXUS V5.3 : optimisation déjà installée, aucune modification nécessaire.")
+        print("NEXUS V5.4 : optimisation déjà installée, aucune modification nécessaire.")
         return 0
     temp_path = INDEX_PATH.with_suffix(".html.tmp")
     temp_path.write_text(updated, encoding="utf-8")
     temp_path.replace(INDEX_PATH)
-    print("NEXUS V5.3 : optimisation de l’interface réussie.")
+    print("NEXUS V5.4 : cache des analyses et rendu ciblé activés.")
     print("- Chronologie des publications ajoutée.")
     print("- Comparaison des titres et extraits de chaque média ajoutée.")
     print("- Repères communs et indice lexical indicatif ajoutés.")
-    print("- Analyses et dossiers construits uniquement à l’ouverture de leur onglet.")
+    print("- Pages cachées non recalculées en arrière-plan.")
+    print("- Vue Panorama et catalogue médias mémorisés tant que news.json ne change pas.")
+    print("- Dossiers documentaires mémorisés tant que news.json/events.json ne changent pas.")
     print("- Liens des articles résolus via une table de correspondance unique.")
     print("- Flous et animations coûteux réduits sur mobile.")
     print("- Bloc précédent remplacé sans dupliquer l'intégration.")
