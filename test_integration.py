@@ -52,8 +52,8 @@ class IntegrationTests(unittest.TestCase):
         self.assertIn("pas une probabilité", INTEGRATION_JS)
 
     def test_analysis_panels_are_rendered_lazily(self):
-        self.assertIn("if (analysisTab === 'overview')", INTEGRATION_JS)
-        self.assertIn("else if (analysisTab === 'media')", INTEGRATION_JS)
+        self.assertIn("if (analysisTab === 'overview' && nexusV54OverviewBuiltFor !== articles)", INTEGRATION_JS)
+        self.assertIn("else if (analysisTab === 'media' && nexusV54MediaBuiltFor !== articles)", INTEGRATION_JS)
         self.assertIn("else if (analysisTab === 'coverage')", INTEGRATION_JS)
 
     def test_render_all_skips_hidden_analysis_page(self):
@@ -70,10 +70,34 @@ class IntegrationTests(unittest.TestCase):
         self.assertIn("nexusV5ArticleLookup.get(link)", INTEGRATION_JS)
         self.assertNotIn("allArticles().find(article => article.id === link", INTEGRATION_JS)
 
+    def test_offscreen_analysis_cards_use_content_visibility(self):
+        self.assertIn("content-visibility:auto", INTEGRATION_JS)
+        self.assertIn("contain-intrinsic-size:auto 230px", INTEGRATION_JS)
+
     def test_mobile_effects_are_reduced(self):
         self.assertIn("@media(max-width:600px)", INTEGRATION_JS)
         self.assertIn("backdrop-filter:none!important", INTEGRATION_JS)
         self.assertIn("animation:none!important", INTEGRATION_JS)
+
+    def test_analysis_panels_are_cached_by_articles_reference(self):
+        self.assertIn("nexusV54OverviewBuiltFor !== articles", INTEGRATION_JS)
+        self.assertIn("nexusV54MediaBuiltFor !== articles", INTEGRATION_JS)
+        self.assertIn("nexusV54CoverageEventsRef === nexusV5EventsCache", INTEGRATION_JS)
+
+    def test_article_lookup_is_rebuilt_only_when_news_array_changes(self):
+        self.assertIn("if (nexusV54ArticlesRef === articles) return;", INTEGRATION_JS)
+        self.assertIn("nexusV54PrepareAnalysisData();", INTEGRATION_JS)
+
+    def test_render_all_updates_only_the_visible_page(self):
+        self.assertIn("if ($('#page-home').classList.contains('active')) renderHome();", INTEGRATION_JS)
+        self.assertNotIn("function renderAll() {\n    renderHome();", INTEGRATION_JS)
+
+    def test_home_is_refreshed_when_navigating_back_to_it(self):
+        self.assertIn("if (page === 'home') renderHome();", INTEGRATION_JS)
+
+    def test_cached_dossier_markup_is_reused(self):
+        self.assertIn("target.innerHTML = nexusV54CoverageMarkup", INTEGRATION_JS)
+        self.assertIn("nexusV54CoverageMarkup = markup", INTEGRATION_JS)
 
     def test_rejects_unexpected_file_without_mutating(self):
         with self.assertRaises(ValueError):
