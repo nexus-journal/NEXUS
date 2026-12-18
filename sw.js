@@ -1,6 +1,9 @@
-const CACHE_NAME = "nexus-v5";
+/* NEXUS V5.0 — cache adapté au sous-chemin GitHub Pages /NEXUS/ */
+const CACHE_NAME = "nexus-v6";
 const CORE_FILES = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
-const NEWS_KEY = new URL("/news.json", self.location.origin).href;
+const APP_BASE = new URL("./", self.location.href);
+const NEWS_KEY = new URL("news.json", APP_BASE).href;
+const EVENTS_KEY = new URL("events.json", APP_BASE).href;
 const MAX_RUNTIME_ENTRIES = 80;
 
 self.addEventListener("install", event => {
@@ -8,11 +11,12 @@ self.addEventListener("install", event => {
     const cache = await caches.open(CACHE_NAME);
     await Promise.all(CORE_FILES.map(async file => {
       try {
-        const response = await fetch(file, { cache: "reload" });
-        if (response.ok) await cache.put(file, response);
+        const url = new URL(file, APP_BASE).href;
+        const response = await fetch(url, { cache: "reload" });
+        if (response.ok) await cache.put(url, response);
       } catch (_) {}
     }));
-    self.skipWaiting();
+    await self.skipWaiting();
   })());
 });
 
@@ -25,10 +29,6 @@ self.addEventListener("activate", event => {
   })());
 });
 
-function normalizedNewsRequest() {
-  return new Request(NEWS_KEY, { method: "GET" });
-}
-
 async function networkFirst(request, cacheKey = request) {
   const cache = await caches.open(CACHE_NAME);
   try {
@@ -39,7 +39,8 @@ async function networkFirst(request, cacheKey = request) {
     const cached = await cache.match(cacheKey);
     if (cached) return cached;
     return new Response("Contenu indisponible hors ligne.", {
-      status: 503, headers: { "Content-Type": "text/plain; charset=utf-8" }
+      status: 503,
+      headers: { "Content-Type": "text/plain; charset=utf-8" }
     });
   }
 }
@@ -60,8 +61,8 @@ async function trimCache(cache) {
   const keys = await cache.keys();
   const runtime = keys.filter(request => {
     const url = new URL(request.url);
-    return !url.pathname.endsWith("/news.json") &&
-      !CORE_FILES.some(file => new URL(file, self.location.href).href === url.href);
+    return url.href !== NEWS_KEY && url.href !== EVENTS_KEY &&
+      !CORE_FILES.some(file => new URL(file, APP_BASE).href === url.href);
   });
   if (runtime.length > MAX_RUNTIME_ENTRIES) {
     await Promise.all(runtime.slice(0, runtime.length - MAX_RUNTIME_ENTRIES)
@@ -75,8 +76,12 @@ self.addEventListener("fetch", event => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  if (url.pathname.endsWith("/news.json")) {
-    event.respondWith(networkFirst(request, normalizedNewsRequest()));
+  if (url.href.split("?")[0] === NEWS_KEY) {
+    event.respondWith(networkFirst(request, new Request(NEWS_KEY)));
+    return;
+  }
+  if (url.href.split("?")[0] === EVENTS_KEY) {
+    event.respondWith(networkFirst(request, new Request(EVENTS_KEY)));
     return;
   }
   if (request.mode === "navigate" || url.pathname.endsWith(".html") ||
