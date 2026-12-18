@@ -1,92 +1,39 @@
 {
-  "schema_version": 2,
-  "generated_at": "2026-12-18T20:47:23.365707+00:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-18T20:59:50.933467+00:00",
   "input_article_count": 273,
   "valid_unique_article_count": 273,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 12,
-  "grouped_article_count": 31,
-  "unmatched_article_count": 242,
+  "event_count": 7,
+  "grouped_article_count": 16,
+  "unmatched_article_count": 257,
   "source_count": 38,
-  "threshold": 0.31,
+  "threshold": 0.34,
   "window_hours": 96,
   "events": [
     {
-      "id": "2b595dffcf16",
-      "title": "Manifestation à Paris : le recours contre l'interdiction du parcours République-Nation rejeté",
-      "article_count": 5,
-      "source_count": 5,
-      "sources": [
-        "France 24",
-        "franceinfo",
-        "Le Figaro",
-        "Le Monde",
-        "Libération"
-      ],
-      "keywords": [
-        "nation",
-        "republique",
-        "paris",
-        "decembre"
-      ]
-    },
-    {
-      "id": "8e73ab574fe4",
-      "title": "Le budget de l'Etat pour 2027 est définitivement adopté, après un marathon de près de trois mois au Parlement",
+      "id": "77d72e491a5e",
+      "title": "Attentat de la basilique de Nice: Brahim Aouissaoui condamné en appel à la perpétuité réelle",
       "article_count": 4,
       "source_count": 4,
       "sources": [
         "franceinfo",
-        "Le Figaro",
         "Le Monde",
-        "RFI"
-      ],
-      "keywords": [
-        "definitivement",
-        "budget",
-        "apres"
-      ]
-    },
-    {
-      "id": "4f2de27e5e31",
-      "title": "Attentat de la basilique de Nice: Brahim Aouissaoui condamné en appel à la perpétuité réelle",
-      "article_count": 3,
-      "source_count": 3,
-      "sources": [
-        "franceinfo",
         "Libération",
         "RFI"
       ],
       "keywords": [
-        "basilique",
         "attentat",
-        "aouissaoui",
+        "basilique",
         "perpetuite",
-        "speciale",
-        "brahim",
         "nice",
-        "assises"
-      ]
-    },
-    {
-      "id": "9e545b0760d1",
-      "title": "007 retournera - James Bond suite du jeu révélé être dans les œuvres",
-      "article_count": 3,
-      "source_count": 3,
-      "sources": [
-        "BBC News",
-        "The Guardian",
-        "The Verge"
+        "condamne",
+        "reelle",
+        "appel"
       ],
-      "keywords": [
-        "light",
-        "first",
-        "studio",
-        "007",
-        "bond",
-        "suite",
-        "jeu"
-      ]
+      "match_score": 0.5834,
+      "match_floor": 0.4443,
+      "match_label": "Signal textuel fort"
     },
     {
       "id": "7845009d6599",
@@ -98,53 +45,64 @@
         "Libération"
       ],
       "keywords": [
-        "lecornu",
         "sebastien",
+        "lecornu",
         "droite",
         "censure",
-        "adopte",
         "budget",
+        "adopte",
         "ministre",
-        "2027"
-      ]
+        "premier"
+      ],
+      "match_score": 0.3543,
+      "match_floor": 0.3543,
+      "match_label": "À vérifier"
     },
     {
-      "id": "f27f1ad8d1ba",
-      "title": "Le Liban se félicite avec prudence de la résolution de l'ONU sur le retrait progressif des soldats de la paix",
+      "id": "6054e34ce2fb",
+      "title": "Le budget de l'Etat pour 2027 est définitivement adopté, après un marathon de près de trois mois au Parlement",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "Al Jazeera",
-        "BBC News"
+        "franceinfo",
+        "RFI"
       ],
       "keywords": [
-        "paix",
-        "soldats",
-        "resolution",
-        "liban",
-        "onu",
-        "retrait"
-      ]
+        "marathon",
+        "gauche",
+        "definitivement",
+        "motions",
+        "censure",
+        "budget",
+        "adopte",
+        "quatre"
+      ],
+      "match_score": 0.374,
+      "match_floor": 0.374,
+      "match_label": "À vérifier"
     },
     {
-      "id": "fc22e571bb19",
-      "title": "EN DIRECT, guerre en Ukraine : Valeri Zaloujny, ambassadeur ukrainien au Royaume-Uni et rival de Volodymyr Zelensky, démissionne",
+      "id": "9c0d3ce52cde",
+      "title": "Manifestation à Paris : le recours contre l'interdiction du parcours République-Nation rejeté",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "Financial Times",
-        "Le Monde"
+        "France 24",
+        "Le Figaro"
       ],
       "keywords": [
-        "ambassadeur",
-        "demissionne",
-        "volodymyr",
-        "guerre",
-        "royaume",
-        "uni",
-        "ukraine",
-        "president"
-      ]
+        "manifestation",
+        "rejete",
+        "organisateurs",
+        "propose",
+        "recours",
+        "prefecture",
+        "vincennes",
+        "statique"
+      ],
+      "match_score": 0.3466,
+      "match_floor": 0.3466,
+      "match_label": "À vérifier"
     },
     {
       "id": "418d65c6c0d9",
@@ -156,33 +114,41 @@
         "RFI"
       ],
       "keywords": [
-        "continuer",
         "autorise",
+        "continuer",
         "finul",
         "missions",
         "liban",
         "onu",
         "certaines",
         "conseil"
-      ]
+      ],
+      "match_score": 0.6551,
+      "match_floor": 0.6551,
+      "match_label": "Signal textuel fort"
     },
     {
-      "id": "c1249f8a5031",
-      "title": "Congrès Le projet de loi sur les fermes tant attendu est rempli de compromis climatiques",
+      "id": "3a5273fd66b5",
+      "title": "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris, alors que les autorités craignent un samedi sous haute tension",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "Grist",
-        "NPR"
+        "franceinfo",
+        "Le Monde"
       ],
       "keywords": [
-        "attendu",
-        "legislation",
-        "tant",
-        "projet",
-        "congres",
-        "loi"
-      ]
+        "confirme",
+        "manifestations",
+        "justice",
+        "parcours",
+        "interdiction",
+        "nation",
+        "republique",
+        "paris"
+      ],
+      "match_score": 0.4175,
+      "match_floor": 0.4175,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "9479a6799550",
@@ -200,239 +166,109 @@
         "alternative",
         "extreme",
         "interdiction",
-        "droite",
-        "allemagne"
-      ]
-    },
-    {
-      "id": "34675d601beb",
-      "title": "Fincantieri remporte un contrat de 1,2 milliard de dollars pour les navires d'atterrissage de la marine américaine",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Defense News",
-        "Naval News"
+        "allemagne",
+        "droite"
       ],
-      "keywords": [
-        "fincantieri",
-        "valeur",
-        "chantier",
-        "americaine",
-        "milliard",
-        "navires",
-        "naval",
-        "marine"
-      ]
-    },
-    {
-      "id": "bec6f328dddd",
-      "title": "2026 en images",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Scientific American",
-        "The New York Times"
-      ],
-      "keywords": [
-        "images",
-        "2026"
-      ]
+      "match_score": 0.5293,
+      "match_floor": 0.5293,
+      "match_label": "Signal textuel fort"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 5,
-      "matched_index": 4,
-      "score": 0.4206,
-      "title_jaccard": 0.3571,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.1463,
+      "article_index": 14,
+      "matched_index": 9,
+      "score": 0.3543,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1212,
+      "shared_terms": [
+        "sebastien",
+        "lecornu",
+        "droite",
+        "censure",
+        "budget",
+        "adopte",
+        "ministre",
+        "premier"
+      ],
+      "shared_title_terms": [
+        "adopte",
+        "budget",
+        "lecornu",
+        "sebastien"
+      ],
+      "anchor_terms": [
+        "adopte",
+        "budget",
+        "censure",
+        "droite",
+        "lecornu",
+        "ministre",
+        "premier",
+        "sebastien"
+      ],
+      "delta_hours": 0.0
+    },
+    {
+      "article_index": 18,
+      "matched_index": 17,
+      "score": 0.374,
+      "title_jaccard": 0.3077,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.15,
       "shared_terms": [
         "marathon",
         "gauche",
         "definitivement",
         "motions",
         "censure",
-        "adopte",
         "budget",
+        "adopte",
         "quatre",
         "dernieres",
         "etat",
-        "2027",
-        "apres"
+        "apres",
+        "ete"
       ],
       "shared_title_terms": [
-        "2027",
         "adopte",
         "budget",
         "definitivement",
         "marathon"
       ],
-      "delta_hours": 0.1
-    },
-    {
-      "article_index": 9,
-      "matched_index": 0,
-      "score": 0.39,
-      "title_jaccard": 0.3571,
-      "title_overlap": 0.5556,
-      "description_jaccard": 0.1176,
-      "shared_terms": [
-        "lecornu",
-        "sebastien",
-        "droite",
-        "censure",
+      "anchor_terms": [
         "adopte",
         "budget",
-        "ministre",
-        "2027",
-        "premier"
-      ],
-      "shared_title_terms": [
-        "2027",
-        "adopte",
-        "budget",
-        "lecornu",
-        "sebastien"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 12,
-      "matched_index": 4,
-      "score": 0.3214,
-      "title_jaccard": 0.2667,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "textes",
-        "parlement",
-        "definitivement",
-        "budget",
-        "2027",
-        "apres"
-      ],
-      "shared_title_terms": [
-        "2027",
-        "budget",
-        "definitivement",
-        "parlement"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 12,
-      "matched_index": 4,
-      "score": 0.2924,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.0714,
-      "shared_terms": [
-        "adoptes",
-        "definitivement",
-        "sociale",
-        "budget",
-        "2027",
-        "securite",
-        "apres"
-      ],
-      "shared_title_terms": [
-        "2027",
-        "budget",
-        "definitivement"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 15,
-      "matched_index": 4,
-      "score": 0.3472,
-      "title_jaccard": 0.2353,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.1739,
-      "shared_terms": [
-        "definitivement",
-        "motions",
         "censure",
-        "budget",
-        "quatre",
+        "definitivement",
         "dernieres",
-        "etat",
-        "mois",
-        "deux",
-        "apres"
-      ],
-      "shared_title_terms": [
-        "apres",
-        "definitivement",
-        "etat",
-        "mois"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 15,
-      "matched_index": 4,
-      "score": 0.2208,
-      "title_jaccard": 0.125,
-      "title_overlap": 0.25,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "adoptes",
-        "definitivement",
-        "budget",
-        "apres"
-      ],
-      "shared_title_terms": [
-        "adoptes",
-        "definitivement"
+        "gauche",
+        "marathon",
+        "motions",
+        "quatre"
       ],
       "delta_hours": 0.1
     },
     {
-      "article_index": 15,
-      "matched_index": 4,
-      "score": 0.2165,
-      "title_jaccard": 0.0588,
-      "title_overlap": 0.125,
-      "description_jaccard": 0.087,
-      "shared_terms": [
-        "adoptes",
-        "definitivement",
-        "budgets",
-        "motions",
-        "censure",
-        "france",
-        "budget",
-        "quatre",
-        "dernieres",
-        "etat",
-        "apres"
-      ],
-      "shared_title_terms": [
-        "definitivement"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 22,
-      "matched_index": 6,
-      "score": 0.3685,
+      "article_index": 34,
+      "matched_index": 19,
+      "score": 0.3466,
       "title_jaccard": 0.2,
       "title_overlap": 0.3333,
       "description_jaccard": 0.25,
       "shared_terms": [
         "manifestation",
-        "organisateurs",
         "rejete",
+        "organisateurs",
         "propose",
         "recours",
         "prefecture",
-        "statique",
         "vincennes",
+        "statique",
         "parcours",
-        "nation",
         "rassemblement",
+        "nation",
         "republique"
       ],
       "shared_title_terms": [
@@ -440,189 +276,41 @@
         "recours",
         "rejete"
       ],
+      "anchor_terms": [
+        "cours",
+        "manifestation",
+        "nation",
+        "parcours",
+        "prefecture",
+        "propose",
+        "rassemblement",
+        "recours",
+        "rejete",
+        "republique",
+        "statique",
+        "vincennes"
+      ],
       "delta_hours": 0.4
     },
     {
-      "article_index": 30,
-      "matched_index": 6,
-      "score": 0.3365,
-      "title_jaccard": 0.1875,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.1944,
-      "shared_terms": [
-        "manifestation",
-        "organisateurs",
-        "propose",
-        "prefecture",
-        "statique",
-        "vincennes",
-        "justice",
-        "nation",
-        "rassemblement",
-        "republique",
-        "paris",
-        "cours"
-      ],
-      "shared_title_terms": [
-        "decembre",
-        "justice",
-        "manifestation"
-      ],
-      "delta_hours": 0.1
-    },
-    {
-      "article_index": 30,
-      "matched_index": 6,
-      "score": 0.2788,
-      "title_jaccard": 0.1176,
-      "title_overlap": 0.2222,
-      "description_jaccard": 0.1915,
-      "shared_terms": [
-        "propose",
-        "manifestation",
-        "organisateurs",
-        "prefecture",
-        "statique",
-        "vincennes",
-        "nation",
-        "rassemblement",
-        "republique",
-        "paris",
-        "cours",
-        "contre"
-      ],
-      "shared_title_terms": [
-        "manifestation",
-        "paris"
-      ],
-      "delta_hours": 0.5
-    },
-    {
-      "article_index": 36,
-      "matched_index": 28,
-      "score": 0.3122,
-      "title_jaccard": 0.2353,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "paix",
-        "soldats",
-        "resolution",
-        "liban",
-        "onu",
-        "retrait"
-      ],
-      "shared_title_terms": [
-        "liban",
-        "paix",
-        "retrait",
-        "soldats"
-      ],
-      "delta_hours": 0.1
-    },
-    {
-      "article_index": 41,
-      "matched_index": 6,
-      "score": 0.3757,
-      "title_jaccard": 0.2857,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.1818,
-      "shared_terms": [
-        "jaunes",
-        "gilets",
-        "prefecture",
-        "statique",
-        "vincennes",
-        "parcours",
-        "nation",
-        "interdiction",
-        "rassemblement",
-        "republique",
-        "paris",
-        "cours"
-      ],
-      "shared_title_terms": [
-        "interdiction",
-        "nation",
-        "paris",
-        "republique"
-      ],
-      "delta_hours": 0.6
-    },
-    {
-      "article_index": 41,
-      "matched_index": 6,
-      "score": 0.3206,
-      "title_jaccard": 0.125,
-      "title_overlap": 0.2222,
-      "description_jaccard": 0.3448,
-      "shared_terms": [
-        "prefecture",
-        "statique",
-        "vincennes",
-        "interdit",
-        "justice",
-        "police",
-        "parcours",
-        "nation",
-        "rassemblement",
-        "republique",
-        "paris",
-        "cours"
-      ],
-      "shared_title_terms": [
-        "decembre",
-        "justice"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 41,
-      "matched_index": 6,
-      "score": 0.3039,
-      "title_jaccard": 0.1875,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.1111,
-      "shared_terms": [
-        "cgt",
-        "prefecture",
-        "statique",
-        "vincennes",
-        "justice",
-        "nation",
-        "rassemblement",
-        "republique",
-        "paris",
-        "cours",
-        "avait",
-        "decembre"
-      ],
-      "shared_title_terms": [
-        "decembre",
-        "justice",
-        "paris"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 42,
-      "matched_index": 32,
-      "score": 0.6951,
+      "article_index": 53,
+      "matched_index": 43,
+      "score": 0.6882,
       "title_jaccard": 0.9,
       "title_overlap": 1.0,
-      "description_jaccard": 0.15,
+      "description_jaccard": 0.1579,
       "shared_terms": [
-        "basilique",
-        "attentat",
-        "aouissaoui",
-        "perpetuite",
-        "speciale",
-        "assises",
-        "nice",
         "peine",
+        "aouissaoui",
+        "assises",
+        "speciale",
         "brahim",
+        "attentat",
+        "basilique",
+        "perpetuite",
+        "nice",
         "auteur",
-        "reelle",
+        "cour",
         "condamne"
       ],
       "shared_title_terms": [
@@ -636,27 +324,52 @@
         "perpetuite",
         "reelle"
       ],
+      "anchor_terms": [
+        "aouissaoui",
+        "appel",
+        "assises",
+        "attentat",
+        "basilique",
+        "brahim",
+        "condamne",
+        "cour",
+        "nice",
+        "paris",
+        "peine",
+        "perpetuite",
+        "reelle",
+        "speciale"
+      ],
       "delta_hours": 0.2
     },
     {
-      "article_index": 45,
-      "matched_index": 6,
-      "score": 0.5067,
-      "title_jaccard": 0.6364,
+      "article_index": 57,
+      "matched_index": 52,
+      "score": 0.4175,
+      "title_jaccard": 0.4375,
       "title_overlap": 0.7778,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "manifestations",
         "confirme",
+        "manifestations",
         "justice",
         "parcours",
-        "nation",
         "interdiction",
+        "nation",
         "republique",
         "paris",
         "decembre"
       ],
       "shared_title_terms": [
+        "confirme",
+        "decembre",
+        "interdiction",
+        "justice",
+        "nation",
+        "paris",
+        "republique"
+      ],
+      "anchor_terms": [
         "confirme",
         "decembre",
         "interdiction",
@@ -668,97 +381,102 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 45,
-      "matched_index": 6,
-      "score": 0.3748,
-      "title_jaccard": 0.3846,
-      "title_overlap": 0.5556,
+      "article_index": 59,
+      "matched_index": 53,
+      "score": 0.5104,
+      "title_jaccard": 0.6667,
+      "title_overlap": 0.8,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "mobilisation",
-        "parcours",
-        "interdiction",
-        "nation",
-        "republique",
-        "paris",
-        "decembre"
-      ],
-      "shared_title_terms": [
-        "interdiction",
-        "nation",
-        "parcours",
-        "paris",
-        "republique"
-      ],
-      "delta_hours": 0.8
-    },
-    {
-      "article_index": 45,
-      "matched_index": 6,
-      "score": 0.2595,
-      "title_jaccard": 0.1875,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "justice",
-        "nation",
-        "republique",
-        "paris",
-        "decembre"
-      ],
-      "shared_title_terms": [
-        "decembre",
-        "justice",
-        "paris"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 47,
-      "matched_index": 33,
-      "score": 0.3468,
-      "title_jaccard": 0.3125,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.0286,
-      "shared_terms": [
-        "ambassadeur",
-        "demissionne",
-        "volodymyr",
-        "guerre",
-        "royaume",
-        "uni",
-        "ukraine",
-        "president"
-      ],
-      "shared_title_terms": [
-        "ambassadeur",
-        "demissionne",
-        "royaume",
-        "ukraine",
-        "uni"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 48,
-      "matched_index": 32,
-      "score": 0.7433,
-      "title_jaccard": 0.9,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.3333,
-      "shared_terms": [
-        "2020",
         "attentat",
-        "aouissaoui",
-        "nice",
-        "assises",
         "basilique",
         "perpetuite",
-        "brahim",
-        "speciale",
-        "appel",
+        "nice",
+        "auteur",
+        "condamne",
         "reelle",
-        "condamne"
+        "appel"
+      ],
+      "shared_title_terms": [
+        "appel",
+        "attentat",
+        "auteur",
+        "basilique",
+        "condamne",
+        "nice",
+        "perpetuite",
+        "reelle"
+      ],
+      "anchor_terms": [
+        "appel",
+        "attentat",
+        "auteur",
+        "basilique",
+        "condamne",
+        "nice",
+        "perpetuite",
+        "reelle"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 59,
+      "matched_index": 43,
+      "score": 0.475,
+      "title_jaccard": 0.5833,
+      "title_overlap": 0.7778,
+      "description_jaccard": 0.0217,
+      "shared_terms": [
+        "attentat",
+        "basilique",
+        "perpetuite",
+        "nice",
+        "auteur",
+        "condamne",
+        "reelle",
+        "appel",
+        "trois"
+      ],
+      "shared_title_terms": [
+        "appel",
+        "attentat",
+        "basilique",
+        "condamne",
+        "nice",
+        "perpetuite",
+        "reelle"
+      ],
+      "anchor_terms": [
+        "appel",
+        "attentat",
+        "basilique",
+        "condamne",
+        "nice",
+        "perpetuite",
+        "reelle"
+      ],
+      "delta_hours": 0.4
+    },
+    {
+      "article_index": 61,
+      "matched_index": 43,
+      "score": 0.7287,
+      "title_jaccard": 0.9,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.3158,
+      "shared_terms": [
+        "assises",
+        "speciale",
+        "aouissaoui",
+        "brahim",
+        "basilique",
+        "attentat",
+        "nice",
+        "perpetuite",
+        "cour",
+        "condamne",
+        "reelle",
+        "tue"
       ],
       "shared_title_terms": [
         "aouissaoui",
@@ -770,29 +488,49 @@
         "nice",
         "perpetuite",
         "reelle"
+      ],
+      "anchor_terms": [
+        "aouissaoui",
+        "appel",
+        "assises",
+        "attentat",
+        "avait",
+        "basilique",
+        "brahim",
+        "condamne",
+        "contre",
+        "cour",
+        "decembre",
+        "nice",
+        "paris",
+        "perpetuite",
+        "personnes",
+        "reelle",
+        "speciale",
+        "trois"
       ],
       "delta_hours": 0.5
     },
     {
-      "article_index": 48,
-      "matched_index": 32,
-      "score": 0.6591,
+      "article_index": 61,
+      "matched_index": 53,
+      "score": 0.654,
       "title_jaccard": 0.8182,
       "title_overlap": 0.9,
-      "description_jaccard": 0.1852,
+      "description_jaccard": 0.2,
       "shared_terms": [
-        "basilique",
-        "attentat",
         "aouissaoui",
-        "perpetuite",
-        "speciale",
         "assises",
-        "nice",
+        "speciale",
         "brahim",
-        "reelle",
+        "attentat",
+        "basilique",
+        "perpetuite",
+        "nice",
+        "cour",
         "condamne",
-        "appel",
-        "cour"
+        "reelle",
+        "appel"
       ],
       "shared_title_terms": [
         "aouissaoui",
@@ -805,29 +543,90 @@
         "perpetuite",
         "reelle"
       ],
+      "anchor_terms": [
+        "aouissaoui",
+        "appel",
+        "assises",
+        "attentat",
+        "basilique",
+        "brahim",
+        "condamne",
+        "cour",
+        "nice",
+        "paris",
+        "perpetuite",
+        "reelle",
+        "speciale"
+      ],
       "delta_hours": 0.3
     },
     {
-      "article_index": 66,
-      "matched_index": 40,
-      "score": 0.6592,
+      "article_index": 61,
+      "matched_index": 59,
+      "score": 0.4443,
+      "title_jaccard": 0.5385,
+      "title_overlap": 0.7,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "attentat",
+        "basilique",
+        "perpetuite",
+        "nice",
+        "condamne",
+        "reelle",
+        "appel",
+        "trois"
+      ],
+      "shared_title_terms": [
+        "appel",
+        "attentat",
+        "basilique",
+        "condamne",
+        "nice",
+        "perpetuite",
+        "reelle"
+      ],
+      "anchor_terms": [
+        "appel",
+        "attentat",
+        "basilique",
+        "condamne",
+        "nice",
+        "perpetuite",
+        "reelle"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 76,
+      "matched_index": 51,
+      "score": 0.6551,
       "title_jaccard": 1.0,
       "title_overlap": 1.0,
-      "description_jaccard": 0.0571,
+      "description_jaccard": 0.0588,
       "shared_terms": [
-        "continuer",
         "autorise",
+        "continuer",
         "finul",
         "missions",
         "liban",
         "onu",
         "certaines",
         "conseil",
-        "2027",
         "securite"
       ],
       "shared_title_terms": [
-        "2027",
+        "autorise",
+        "certaines",
+        "conseil",
+        "continuer",
+        "finul",
+        "liban",
+        "missions",
+        "onu",
+        "securite"
+      ],
+      "anchor_terms": [
         "autorise",
         "certaines",
         "conseil",
@@ -841,59 +640,9 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 113,
-      "matched_index": 98,
-      "score": 0.3484,
-      "title_jaccard": 0.2857,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.1538,
-      "shared_terms": [
-        "fincantieri",
-        "valeur",
-        "chantier",
-        "americaine",
-        "milliard",
-        "navires",
-        "naval",
-        "marine",
-        "dollars"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "fincantieri",
-        "marine",
-        "navires"
-      ],
-      "delta_hours": 0.7
-    },
-    {
-      "article_index": 122,
-      "matched_index": 67,
-      "score": 0.3266,
-      "title_jaccard": 0.3125,
-      "title_overlap": 0.5556,
-      "description_jaccard": 0.037,
-      "shared_terms": [
-        "attendu",
-        "legislation",
-        "tant",
-        "projet",
-        "congres",
-        "loi"
-      ],
-      "shared_title_terms": [
-        "attendu",
-        "congres",
-        "loi",
-        "projet",
-        "tant"
-      ],
-      "delta_hours": 3.2
-    },
-    {
-      "article_index": 125,
-      "matched_index": 76,
-      "score": 0.5469,
+      "article_index": 129,
+      "matched_index": 84,
+      "score": 0.5293,
       "title_jaccard": 0.5833,
       "title_overlap": 0.875,
       "description_jaccard": 0.1154,
@@ -904,8 +653,8 @@
         "alternative",
         "extreme",
         "interdiction",
-        "droite",
         "allemagne",
+        "droite",
         "etats"
       ],
       "shared_title_terms": [
@@ -917,105 +666,24 @@
         "interdiction",
         "parti"
       ],
+      "anchor_terms": [
+        "afd",
+        "allemagne",
+        "allemands",
+        "alternative",
+        "droite",
+        "etats",
+        "extreme",
+        "interdiction",
+        "parti"
+      ],
       "delta_hours": 3.1
-    },
-    {
-      "article_index": 133,
-      "matched_index": 83,
-      "score": 0.3211,
-      "title_jaccard": 0.1667,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.1765,
-      "shared_terms": [
-        "light",
-        "first",
-        "studio",
-        "007",
-        "bond",
-        "james",
-        "suite",
-        "jeu",
-        "dit"
-      ],
-      "shared_title_terms": [
-        "007",
-        "suite"
-      ],
-      "delta_hours": 2.8
-    },
-    {
-      "article_index": 149,
-      "matched_index": 83,
-      "score": 0.3194,
-      "title_jaccard": 0.1667,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.1852,
-      "shared_terms": [
-        "light",
-        "first",
-        "studio",
-        "007",
-        "succes",
-        "interactive",
-        "bond",
-        "suivi",
-        "cree",
-        "suite",
-        "developpement",
-        "jeu"
-      ],
-      "shared_title_terms": [
-        "007",
-        "suite"
-      ],
-      "delta_hours": 1.3
-    },
-    {
-      "article_index": 149,
-      "matched_index": 83,
-      "score": 0.3071,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.1429,
-      "shared_terms": [
-        "abrak",
-        "hakan",
-        "light",
-        "first",
-        "studio",
-        "007",
-        "bond",
-        "suite",
-        "jeu"
-      ],
-      "shared_title_terms": [
-        "007",
-        "bond",
-        "suite"
-      ],
-      "delta_hours": 4.1
-    },
-    {
-      "article_index": 176,
-      "matched_index": 99,
-      "score": 0.3394,
-      "title_jaccard": 0.3333,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.0476,
-      "shared_terms": [
-        "images",
-        "2026"
-      ],
-      "shared_title_terms": [
-        "2026",
-        "images"
-      ],
-      "delta_hours": 5.7
     }
   ],
   "notes": [
     "Les regroupements sont des propositions heuristiques, pas des faits vérifiés.",
     "Les articles originaux sont conservés dans events.json pour permettre l'ouverture des sources.",
-    "Le score sert au tri technique et ne doit pas être présenté comme une probabilité statistique."
+    "Les indices textuels servent au tri et à la relecture; ils ne sont pas des probabilités.",
+    "Les titres génériques de type galerie, bilan ou revue sont écartés comme preuves autonomes."
   ]
 }
