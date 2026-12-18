@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Safely integrate the NEXUS V5 events view into the known V4.6 index.
+"""Safely integrate the NEXUS V5 documentary comparison view into V4.6.
 
-The script is intentionally conservative: it verifies all expected V4.6
-anchors before writing, performs one atomic update, and is idempotent.
+This updater can both install the first V5 block and replace an older V5 block.
+It only presents data found in events.json; it does not invent summaries or
+claim that lexical similarity is a probability or a fact check.
 """
 from __future__ import annotations
 
@@ -11,13 +12,106 @@ import sys
 
 INDEX_PATH = Path("index.html")
 MARKER = "/* NEXUS V5.0 — moteur d'événements */"
+BOOTSTRAP_ANCHOR = "    applySettings();renderProfiles();renderAll();setStatus(articles.length?'Mode hors ligne':'Connexion');refreshNews();"
 
 INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
+  const nexusV5Style = document.createElement('style');
+  nexusV5Style.id = 'nexusV5ComparisonStyles';
+  nexusV5Style.textContent = `
+    .v5-dossier-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:9px}
+    .v5-signal{display:inline-flex;align-items:center;gap:6px;padding:5px 8px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:calc(8px * var(--type-scale,1));font-weight:750;letter-spacing:.04em}
+    .v5-signal-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+    .v5-dossier-title{margin:0 0 9px;font-size:calc(15px * var(--type-scale,1));line-height:1.35;letter-spacing:-.025em}
+    .v5-shared{margin:8px 0 12px;color:var(--muted);font-size:calc(9px * var(--type-scale,1));line-height:1.6}
+    .v5-detail{margin-top:9px;border-top:1px solid var(--line);padding-top:9px}
+    .v5-detail summary{cursor:pointer;list-style:none;color:var(--accent);font-size:calc(10px * var(--type-scale,1));font-weight:760}
+    .v5-detail summary::-webkit-details-marker{display:none}
+    .v5-detail summary:after{content:'＋';float:right}
+    .v5-detail[open] summary:after{content:'−'}
+    .v5-timeline{position:relative;display:grid;gap:0;margin:12px 0 4px;padding:0 0 0 14px;list-style:none;border-left:1px solid var(--line)}
+    .v5-timeline li{position:relative;padding:0 0 13px 10px;min-width:0}
+    .v5-timeline li:before{content:'';position:absolute;left:-18px;top:5px;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--surface)}
+    .v5-time{display:block;margin-bottom:3px;color:var(--muted);font-size:calc(8px * var(--type-scale,1));font-variant-numeric:tabular-nums}
+    .v5-timeline-title{display:block;width:100%;padding:0;border:0;background:transparent;color:var(--text);text-align:left;font-size:calc(10px * var(--type-scale,1));font-weight:700;line-height:1.45;cursor:pointer}
+    .v5-source-card{padding:10px 0;border-top:1px solid var(--line)}
+    .v5-source-name{display:block;margin-bottom:4px;color:var(--accent);font-size:calc(9px * var(--type-scale,1));font-weight:800;letter-spacing:.04em}
+    .v5-source-title{display:block;width:100%;padding:0;border:0;background:transparent;color:var(--text);text-align:left;font-size:calc(10px * var(--type-scale,1));font-weight:700;line-height:1.45;cursor:pointer}
+    .v5-source-excerpt{margin:6px 0 0;color:var(--muted);font-size:calc(9px * var(--type-scale,1));line-height:1.6;overflow-wrap:anywhere}
+    .v5-caveat{margin:10px 0 0;padding-top:8px;border-top:1px solid var(--line);color:var(--muted);font-size:calc(8px * var(--type-scale,1));line-height:1.55}
+  `;
+  document.getElementById('nexusV5ComparisonStyles')?.remove();
+  document.head.appendChild(nexusV5Style);
+
   let nexusV5EventsCache = null;
   let nexusV5EventsPromise = null;
   let nexusV5EventsLoadedAt = 0;
   let nexusV5EventsRetryAt = 0;
   let nexusV5EventsError = '';
+
+  const nexusV5StopWords = new Set((
+    'a an and are as at be been being but by can could did do does for from had has have he her hers him his how i if in into is it its may might more most must my no not of on or our out over she should so than that the their theirs them then there these they this those through to too under up us was we were what when where which who will with would you your '
+    + 'le la les l de du des un une et en à au aux pour par sur dans avec sans que qui quoi dont ce cette ces son sa ses leur leurs est sont être avoir a ont été se il elle ils elles nous vous on plus moins comme après avant selon alors mais ou où fait faire tout tous toute toutes pas depuis entre vers aussi bien encore très chaque plusieurs celui celle ceux celles donc car ni si ne je tu mon ma mes tes ton ta notre votre eux lui y'
+  ).split(/\s+/));
+
+  function nexusV5Tokens(value) {
+    return [...new Set(String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .toLocaleLowerCase('fr').replace(/[^a-z0-9]+/g, ' ').trim().split(/\s+/)
+      .filter(word => word.length > 3 && !nexusV5StopWords.has(word)))];
+  }
+
+  function nexusV5Jaccard(left, right) {
+    const a = new Set(left), b = new Set(right);
+    if (!a.size || !b.size) return 0;
+    let common = 0;
+    a.forEach(word => { if (b.has(word)) common++; });
+    return common / (a.size + b.size - common);
+  }
+
+  function nexusV5Date(value) {
+    const date = value ? new Date(value) : null;
+    return date && !Number.isNaN(date.getTime()) ? date : null;
+  }
+
+  function nexusV5DateLabel(value) {
+    const date = nexusV5Date(value);
+    return date ? date.toLocaleString('fr-FR', { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' }) : 'Date non précisée';
+  }
+
+  function nexusV5CommonTerms(members) {
+    const frequency = new Map();
+    members.forEach(member => {
+      const terms = new Set(nexusV5Tokens([member.title, member.description, member.originalDescription].join(' ')));
+      terms.forEach(term => frequency.set(term, (frequency.get(term) || 0) + 1));
+    });
+    return [...frequency.entries()].filter(([, count]) => count >= 2)
+      .sort((a,b) => b[1]-a[1] || b[0].length-a[0].length).slice(0,6).map(([term]) => term);
+  }
+
+  function nexusV5LexicalIndex(members) {
+    const tokens = members.map(member => ({
+      title: nexusV5Tokens(member.title),
+      body: nexusV5Tokens([member.description, member.originalDescription].join(' '))
+    }));
+    const scores = [];
+    for (let i=0; i<tokens.length; i++) {
+      for (let j=i+1; j<tokens.length; j++) {
+        const titleScore = nexusV5Jaccard(tokens[i].title, tokens[j].title);
+        const bodyScore = nexusV5Jaccard(tokens[i].body, tokens[j].body);
+        scores.push((titleScore * .65) + (bodyScore * .35));
+      }
+    }
+    return scores.length ? Math.round(scores.reduce((sum,value)=>sum+value,0)/scores.length*100) : 0;
+  }
+
+  function nexusV5OpenControl(member, label, className) {
+    const link = String(member.link || '');
+    const localArticle = link ? allArticles().find(article => article.id === link || article.link === link) : null;
+    const title = escapeHTML(label || member.title || 'Article sans titre');
+    if (localArticle) return `<button class="${className}" type="button" data-open="${escapeHTML(localArticle.id)}">${title}</button>`;
+    const safeLink = safeURL(link);
+    if (safeLink) return `<a class="${className}" href="${escapeHTML(safeLink)}" target="_blank" rel="noopener noreferrer">${title} ↗</a>`;
+    return `<span class="${className}">${title}</span>`;
+  }
 
   function renderCoverage() {
     const target = $('#coverageGroups');
@@ -56,10 +150,8 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
     const events = nexusV5EventsCache.events.slice(0, 12);
     const count = Number(nexusV5EventsCache.event_count ?? events.length);
     const articleCount = Number(nexusV5EventsCache.article_count ?? 0);
-    const generated = nexusV5EventsCache.generated_at ? new Date(nexusV5EventsCache.generated_at) : null;
-    const generatedLabel = generated && !Number.isNaN(generated.getTime())
-      ? generated.toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' })
-      : 'date inconnue';
+    const generated = nexusV5Date(nexusV5EventsCache.generated_at);
+    const generatedLabel = generated ? generated.toLocaleString('fr-FR', { dateStyle:'short', timeStyle:'short' }) : 'date inconnue';
 
     if (!events.length) {
       target.innerHTML = `<div class="surface empty">Aucun rapprochement inter-médias suffisamment solide pour le moment.<p class="notice">${articleCount} articles examinés · moteur documentaire V5 · actualisation ${escapeHTML(generatedLabel)}</p></div>`;
@@ -67,26 +159,40 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
     }
 
     const cards = events.map((item, index) => {
-      const sources = Array.isArray(item.sources) ? item.sources : [];
-      const members = Array.isArray(item.articles) ? item.articles : [];
-      const keywords = Array.isArray(item.keywords) ? item.keywords.slice(0, 5) : [];
-      const rows = members.slice(0, 5).map(member => {
-        const link = String(member.link || '');
-        const localArticle = link ? allArticles().find(article => article.id === link || article.link === link) : null;
-        const title = escapeHTML(member.title || 'Article sans titre');
-        const meta = escapeHTML([member.source || 'Média', member.date && validDate(member.date) ? formatDate(member.date) : ''].filter(Boolean).join(' · '));
-        if (localArticle) {
-          return `<button class="coverage-article" type="button" data-open="${escapeHTML(localArticle.id)}"><strong>${title}</strong><span>${meta}</span></button>`;
-        }
-        const safeLink = safeURL(link);
-        if (safeLink) {
-          return `<a class="coverage-article" href="${escapeHTML(safeLink)}" target="_blank" rel="noopener noreferrer"><strong>${title}</strong><span>${meta} · Lire à la source ↗</span></a>`;
-        }
-        return `<div class="coverage-article"><strong>${title}</strong><span>${meta}</span></div>`;
+      const members = (Array.isArray(item.articles) ? item.articles : []).slice()
+        .sort((a,b) => (nexusV5Date(b.date)?.getTime() || 0) - (nexusV5Date(a.date)?.getTime() || 0));
+      const sources = [...new Set(members.map(member => member.source).filter(Boolean))];
+      const keywords = Array.isArray(item.keywords) ? item.keywords.slice(0,5) : [];
+      const sharedTerms = nexusV5CommonTerms(members);
+      const lexicalIndex = nexusV5LexicalIndex(members);
+      const signalLabel = lexicalIndex >= 38 ? 'Signal textuel marqué' : lexicalIndex >= 20 ? 'Signal textuel modéré' : 'À vérifier';
+      const firstDate = members.map(member => nexusV5Date(member.date)).filter(Boolean).sort((a,b)=>a-b)[0];
+      const lastDate = members.map(member => nexusV5Date(member.date)).filter(Boolean).sort((a,b)=>b-a)[0];
+      const periodLabel = firstDate && lastDate
+        ? `${firstDate.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})} – ${lastDate.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})}`
+        : 'Période non disponible';
+
+      const timeline = members.slice().sort((a,b)=>(nexusV5Date(a.date)?.getTime()||0)-(nexusV5Date(b.date)?.getTime()||0))
+        .map(member => `<li><time class="v5-time">${escapeHTML(nexusV5DateLabel(member.date))} · ${escapeHTML(member.source || 'Média inconnu')}</time>${nexusV5OpenControl(member, member.title, 'v5-timeline-title')}</li>`).join('');
+
+      const comparisons = members.map(member => {
+        const excerpt = String(member.description || member.originalDescription || '').trim();
+        const clipped = excerpt.length > 420 ? `${excerpt.slice(0,417).trim()}…` : excerpt;
+        return `<article class="v5-source-card"><span class="v5-source-name">${escapeHTML(member.source || 'Média inconnu')} · ${escapeHTML(nexusV5DateLabel(member.date))}</span>${nexusV5OpenControl(member, member.title, 'v5-source-title')}${clipped ? `<p class="v5-source-excerpt">${escapeHTML(clipped)}</p>` : '<p class="v5-source-excerpt">Aucun résumé transmis par ce média dans le flux.</p>'}</article>`;
       }).join('');
-      const sourceLabel = `${sources.length || Number(item.source_count || 0)} média${(sources.length || Number(item.source_count || 0)) > 1 ? 's' : ''}`;
-      const articleLabel = `${members.length || Number(item.article_count || 0)} article${(members.length || Number(item.article_count || 0)) > 1 ? 's' : ''}`;
-      return `<section class="coverage-group surface"><div class="coverage-heading"><strong>Dossier proposé ${index + 1}</strong><small>${escapeHTML(sourceLabel)} · ${escapeHTML(articleLabel)}</small></div><h3>${escapeHTML(item.title || 'Événement sans titre')}</h3>${keywords.length ? `<p class="notice">Repères : ${escapeHTML(keywords.join(' · '))}</p>` : ''}${rows || '<p class="notice">Aucun article détaillé dans ce dossier.</p>'}</section>`;
+
+      const termLine = sharedTerms.length ? sharedTerms.join(' · ') : keywords.join(' · ');
+      const timelineDetails = timeline
+        ? `<details class="v5-detail"><summary>Chronologie des publications (${members.length})</summary><ol class="v5-timeline">${timeline}</ol><p class="v5-caveat">Ordre établi à partir des dates transmises par les flux RSS.</p></details>` : '';
+      const comparisonDetails = comparisons
+        ? `<details class="v5-detail"><summary>Comparer les couvertures (${sources.length} médias)</summary><p class="v5-caveat">Titres et extraits ci-dessous : contenus transmis par chaque média, conservés dans le flux NEXUS.</p>${comparisons}<p class="v5-caveat">Une différence de formulation ou de résumé ne prouve pas une contradiction. NEXUS ne vérifie pas ici les faits dans les articles complets.</p></details>` : '';
+
+      return `<section class="coverage-group surface">
+        <div class="v5-dossier-top"><div class="coverage-heading" style="margin:0"><strong>Dossier proposé ${index + 1}</strong><small>${sources.length} média${sources.length===1?'':'s'} · ${members.length} article${members.length===1?'':'s'}</small></div><span class="v5-signal"><i class="v5-signal-dot"></i>${escapeHTML(signalLabel)} · ${lexicalIndex}/100</span></div>
+        <h3 class="v5-dossier-title">${escapeHTML(item.title || 'Événement sans titre')}</h3>
+        <p class="v5-shared">${termLine ? `Repères récurrents : ${escapeHTML(termLine)}` : 'Aucun terme suffisamment récurrent dans les résumés disponibles.'}<br><span>${escapeHTML(periodLabel)} · Indice lexical indicatif, pas une probabilité.</span></p>
+        ${timelineDetails}${comparisonDetails}
+      </section>`;
     }).join('');
 
     target.innerHTML = `<p class="notice">${count} dossiers proposés · ${articleCount} articles analysés · actualisation ${escapeHTML(generatedLabel)}. Les rapprochements sont des aides à la lecture, pas des faits vérifiés.</p>${cards}`;
@@ -101,45 +207,42 @@ INTEGRATION_JS = r'''  /* NEXUS V5.0 — moteur d'événements */
 
 
 def patch_index(source: str) -> str:
+    """Install V5 in a clean V4.6 file or upgrade a previously injected V5 block."""
     if MARKER in source:
-        return source
-    if "V4.6" not in source or "NOIR ARCHITECTURAL" not in source:
-        raise ValueError("Le fichier fourni ne correspond pas au V4.6 NOIR ARCHITECTURAL attendu.")
-    if "function renderCoverage(){" not in source:
-        raise ValueError("Ancre renderCoverage() introuvable : aucun changement effectué.")
+        marker_position = source.index(MARKER)
+        start = source.rfind("\n", 0, marker_position) + 1
+        end = source.find(BOOTSTRAP_ANCHOR, marker_position)
+        if end < 0:
+            raise ValueError("Ancre d'initialisation après le bloc V5 introuvable : aucun changement effectué.")
+        patched = source[:start] + INTEGRATION_JS + "\n" + source[end:]
+    else:
+        if "V4.6" not in source or "NOIR ARCHITECTURAL" not in source:
+            raise ValueError("Le fichier fourni ne correspond pas au V4.6 NOIR ARCHITECTURAL attendu.")
+        old_description = "const description=(contentTexts[0]||'').slice(0,10000);"
+        new_description = (
+            "const translatedDescription=htmlToText(item.description||item.summary||item.excerpt||'');"
+            "const originalDescription=htmlToText(item.originalDescription||'');"
+            "const description=(translatedDescription||contentTexts[0]||originalDescription).slice(0,10000);"
+        )
+        old_return = "return{id:link,title,link,description,date:String(item.date"
+        new_return = (
+            "return{id:link,title,originalTitle:String(item.originalTitle||item.title||'').trim().slice(0,500),"
+            "link,description,originalDescription:String(item.originalDescription||'').slice(0,10000),date:String(item.date"
+        )
+        if old_description not in source or old_return not in source:
+            raise ValueError("Ancres de normalisation V4.6 introuvables : aucun changement effectué.")
+        if source.count(BOOTSTRAP_ANCHOR) != 1:
+            raise ValueError("Ancre d'initialisation V4.6 introuvable ou ambiguë : aucun changement effectué.")
+        patched = source.replace(old_description, new_description, 1)
+        patched = patched.replace(old_return, new_return, 1)
+        patched = patched.replace(BOOTSTRAP_ANCHOR, INTEGRATION_JS + "\n" + BOOTSTRAP_ANCHOR, 1)
 
-    old_description = "const description=(contentTexts[0]||'').slice(0,10000);"
-    new_description = (
-        "const translatedDescription=htmlToText(item.description||item.summary||item.excerpt||'');"
-        "const originalDescription=htmlToText(item.originalDescription||'');"
-        "const description=(translatedDescription||contentTexts[0]||originalDescription).slice(0,10000);"
-    )
-    if old_description not in source:
-        raise ValueError("Ancre de description V4.6 introuvable : aucun changement effectué.")
-
-    old_return = "return{id:link,title,link,description,date:String(item.date"
-    new_return = (
-        "return{id:link,title,originalTitle:String(item.originalTitle||item.title||'').trim().slice(0,500),"
-        "link,description,originalDescription:String(item.originalDescription||'').slice(0,10000),date:String(item.date"
-    )
-    if old_return not in source:
-        raise ValueError("Ancre de normalisation V4.6 introuvable : aucun changement effectué.")
-
-    bootstrap_anchor = "    applySettings();renderProfiles();renderAll();setStatus(articles.length?'Mode hors ligne':'Connexion');refreshNews();"
-    if source.count(bootstrap_anchor) != 1:
-        raise ValueError("Ancre d'initialisation V4.6 introuvable ou ambiguë : aucun changement effectué.")
-
-    patched = source.replace(old_description, new_description, 1)
-    patched = patched.replace(old_return, new_return, 1)
-    # Variables are declared before the first renderAll() call to avoid a
-    # temporal-dead-zone error when renderCoverage() is invoked at startup.
-    patched = patched.replace(bootstrap_anchor, INTEGRATION_JS + "\n" + bootstrap_anchor, 1)
     if MARKER not in patched or "navigator.serviceWorker.register('./sw.js'" not in patched:
         raise ValueError("Vérification après intégration échouée : fichier original conservé.")
-    if patched.index(MARKER) > patched.index("    applySettings();renderProfiles();renderAll();"):
+    if patched.index(MARKER) > patched.index(BOOTSTRAP_ANCHOR):
         raise ValueError("Le moteur V5 a été injecté après l'initialisation de l'interface.")
-    if patched.count("function renderCoverage()") < 2:
-        raise ValueError("La fonction de couverture V5 n'a pas été ajoutée correctement.")
+    if "Chronologie des publications" not in patched or "Comparer les couvertures" not in patched:
+        raise ValueError("Les nouvelles vues V5 ne sont pas présentes après intégration.")
     return patched
 
 
@@ -154,16 +257,16 @@ def main() -> int:
         print(f"ERREUR INTÉGRATION NEXUS : {error}", file=sys.stderr)
         return 1
     if updated == original:
-        print("NEXUS V5 : index.html déjà intégré, aucune modification nécessaire.")
+        print("NEXUS V5.1 : intégration déjà à jour, aucune modification nécessaire.")
         return 0
     temp_path = INDEX_PATH.with_suffix(".html.tmp")
     temp_path.write_text(updated, encoding="utf-8")
     temp_path.replace(INDEX_PATH)
-    print("NEXUS V5 : intégration réussie dans index.html (V4.6 conservé).")
-    print("- Écran Analyses connecté à events.json.")
-    print("- Ouverture des articles via le lecteur NEXUS.")
-    print("- Description traduite prioritaire, texte original conservé.")
-    print("- Service worker enregistré sur le chemin relatif du site.")
+    print("NEXUS V5.1 : mise à jour des dossiers documentaires réussie.")
+    print("- Chronologie des publications ajoutée.")
+    print("- Comparaison des titres et extraits de chaque média ajoutée.")
+    print("- Repères communs et indice lexical indicatif ajoutés.")
+    print("- Bloc précédent remplacé sans dupliquer l'intégration.")
     return 0
 
 
