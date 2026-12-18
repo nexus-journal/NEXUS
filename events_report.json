@@ -1,43 +1,87 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-18T21:18:43.847218+00:00",
-  "input_article_count": 273,
-  "valid_unique_article_count": 273,
+  "generated_at": "2026-12-18T22:47:50.379275+00:00",
+  "input_article_count": 272,
+  "valid_unique_article_count": 272,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 6,
-  "grouped_article_count": 13,
-  "unmatched_article_count": 260,
+  "grouped_article_count": 16,
+  "unmatched_article_count": 256,
   "source_count": 38,
   "threshold": 0.34,
   "window_hours": 96,
   "events": [
     {
-      "id": "439d65f96f87",
-      "title": "Attentat de la basilique de Nice: Brahim Aouissaoui condamné en appel à la perpétuité réelle",
+      "id": "5dd229f46f68",
+      "title": "Meurtre du PDG d’UnitedHealthcare : Luigi Mangione condamné à 35 ans de prison",
+      "article_count": 4,
+      "source_count": 4,
+      "sources": [
+        "Financial Times",
+        "franceinfo",
+        "Le Figaro",
+        "Le Monde"
+      ],
+      "keywords": [
+        "unitedhealthcare",
+        "meurtre",
+        "luigi",
+        "mangione",
+        "prison",
+        "condamne",
+        "ans"
+      ],
+      "match_score": 0.3995,
+      "match_floor": 0.3213,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "08a3da396934",
+      "title": "Luigi Mangione condamné à plus de 35 ans de prison pour avoir tué un directeur général des soins de santé",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Deutsche Welle"
+      ],
+      "keywords": [
+        "soins",
+        "luigi",
+        "mangione",
+        "sante",
+        "ans"
+      ],
+      "match_score": 0.3953,
+      "match_floor": 0.3458,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "48ac0423cf43",
+      "title": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles",
       "article_count": 3,
       "source_count": 3,
       "sources": [
         "franceinfo",
         "Le Monde",
-        "RFI"
+        "Libération"
       ],
       "keywords": [
-        "nice",
-        "perpetuite",
-        "attentat",
-        "basilique",
-        "condamne",
-        "auteur",
-        "reelle",
-        "appel"
+        "hamza",
+        "douane",
+        "elysee",
+        "collegien",
+        "macron",
+        "stage",
+        "decembre"
       ],
-      "match_score": 0.5589,
-      "match_floor": 0.4757,
-      "match_label": "Signal textuel fort"
+      "match_score": 0.3774,
+      "match_floor": 0.2946,
+      "match_label": "À vérifier"
     },
     {
-      "id": "7845009d6599",
-      "title": "EN DIRECT - Le budget 2027 adopté, Sébastien Lecornu salue un budget «solide, sérieux et sincère»",
+      "id": "b21656c08639",
+      "title": "Le budget 2027 adopté, Sébastien Lecornu salue un budget «solide, sérieux et sincère»",
       "article_count": 2,
       "source_count": 2,
       "sources": [
@@ -45,127 +89,680 @@
         "Libération"
       ],
       "keywords": [
-        "sebastien",
         "lecornu",
+        "sebastien",
         "droite",
         "censure",
-        "adopte",
         "budget",
+        "adopte",
         "ministre",
         "premier"
       ],
-      "match_score": 0.3542,
-      "match_floor": 0.3542,
+      "match_score": 0.355,
+      "match_floor": 0.355,
       "match_label": "À vérifier"
     },
     {
-      "id": "6054e34ce2fb",
-      "title": "Le budget de l'Etat pour 2027 est définitivement adopté, après un marathon de près de trois mois au Parlement",
+      "id": "81bd239ced53",
+      "title": "Budget 2027 : votre député a-t-il voté les quatre dernières motions de censure ?",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "franceinfo",
-        "RFI"
+        "Le Figaro",
+        "Libération"
       ],
       "keywords": [
-        "marathon",
-        "gauche",
+        "constitutionnel",
+        "rejet",
+        "adoptes",
         "definitivement",
+        "budgets",
         "motions",
-        "censure",
-        "quatre",
-        "adopte",
-        "dernieres"
+        "sociale",
+        "conseil"
       ],
-      "match_score": 0.374,
-      "match_floor": 0.374,
+      "match_score": 0.3418,
+      "match_floor": 0.3418,
       "match_label": "À vérifier"
     },
     {
-      "id": "418d65c6c0d9",
-      "title": "Liban : le Conseil de sécurité de l’ONU autorise la Finul à continuer certaines missions en 2027",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Monde",
-        "RFI"
-      ],
-      "keywords": [
-        "continuer",
-        "autorise",
-        "finul",
-        "missions",
-        "liban",
-        "onu",
-        "conseil",
-        "certaines"
-      ],
-      "match_score": 0.6551,
-      "match_floor": 0.6551,
-      "match_label": "Signal textuel fort"
-    },
-    {
-      "id": "3a5273fd66b5",
-      "title": "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris, alors que les autorités craignent un samedi sous haute tension",
+      "id": "f80dacbb8e26",
+      "title": "Les Bleues réalisent l’exploit contre les reines norvégiennes et rejoignent la finale de l’Euro de handball",
       "article_count": 2,
       "source_count": 2,
       "sources": [
         "franceinfo",
-        "Le Monde"
+        "Libération"
       ],
       "keywords": [
-        "confirme",
-        "parcours",
-        "justice",
-        "manifestations",
-        "nation",
-        "interdiction",
-        "republique",
-        "paris"
+        "finale",
+        "exploit",
+        "bleues",
+        "handball",
+        "rejoignent",
+        "realisent",
+        "euro",
+        "allemagne"
       ],
-      "match_score": 0.4178,
-      "match_floor": 0.4178,
+      "match_score": 0.3919,
+      "match_floor": 0.3919,
       "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "9479a6799550",
-      "title": "Les Etats allemands votent pour l'interdiction du parti d'extrême droite AfD",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Sky News",
-        "The New York Times"
-      ],
-      "keywords": [
-        "afd",
-        "allemands",
-        "alternative",
-        "parti",
-        "extreme",
-        "interdiction",
-        "allemagne",
-        "droite"
-      ],
-      "match_score": 0.5292,
-      "match_floor": 0.5292,
-      "match_label": "Signal textuel fort"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 22,
+      "article_index": 24,
       "matched_index": 18,
-      "score": 0.3542,
+      "score": 0.4378,
+      "title_jaccard": 0.4375,
+      "title_overlap": 0.875,
+      "description_jaccard": 0.0345,
+      "shared_terms": [
+        "unitedhealthcare",
+        "meurtre",
+        "luigi",
+        "mangione",
+        "prison",
+        "condamne",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "condamne",
+        "luigi",
+        "mangione",
+        "meurtre",
+        "prison",
+        "unitedhealthcare"
+      ],
+      "anchor_terms": [
+        "condamne",
+        "luigi",
+        "mangione",
+        "meurtre",
+        "prison",
+        "unitedhealthcare"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 25,
+      "matched_index": 24,
+      "score": 0.4655,
+      "title_jaccard": 0.45,
+      "title_overlap": 0.6429,
+      "description_jaccard": 0.1628,
+      "shared_terms": [
+        "pleine",
+        "rue",
+        "jeune",
+        "manhattan",
+        "assurance",
+        "patron",
+        "unitedhealthcare",
+        "brian",
+        "thompson",
+        "york",
+        "luigi",
+        "meurtre"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "condamne",
+        "luigi",
+        "mangione",
+        "meurtre",
+        "new",
+        "patron",
+        "prison",
+        "york"
+      ],
+      "anchor_terms": [
+        "assurance",
+        "brian",
+        "condamne",
+        "jeune",
+        "luigi",
+        "mangione",
+        "manhattan",
+        "meurtre",
+        "patron",
+        "prison",
+        "sante",
+        "thompson",
+        "york"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 25,
+      "matched_index": 18,
+      "score": 0.4035,
+      "title_jaccard": 0.375,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0556,
+      "shared_terms": [
+        "pdg",
+        "unitedhealthcare",
+        "meurtre",
+        "luigi",
+        "mangione",
+        "prison",
+        "condamne",
+        "avait",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "condamne",
+        "luigi",
+        "mangione",
+        "meurtre",
+        "prison"
+      ],
+      "anchor_terms": [
+        "avait",
+        "condamne",
+        "luigi",
+        "mangione",
+        "meurtre",
+        "prison"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 29,
+      "matched_index": 1,
+      "score": 0.3926,
+      "title_jaccard": 0.3636,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "soins",
+        "luigi",
+        "mangione",
+        "condamne",
+        "sante",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "condamne",
+        "luigi",
+        "mangione"
+      ],
+      "anchor_terms": [
+        "condamne",
+        "luigi",
+        "mangione"
+      ],
+      "delta_hours": 1.0
+    },
+    {
+      "article_index": 34,
+      "matched_index": 1,
+      "score": 0.4474,
+      "title_jaccard": 0.4615,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.1379,
+      "shared_terms": [
+        "soins",
+        "thompson",
+        "brian",
+        "meurtre",
+        "tue",
+        "luigi",
+        "mangione",
+        "prison",
+        "sante",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "luigi",
+        "mangione",
+        "prison",
+        "sante",
+        "soins"
+      ],
+      "anchor_terms": [
+        "brian",
+        "luigi",
+        "mangione",
+        "meurtre",
+        "prison",
+        "sante",
+        "soins",
+        "thompson"
+      ],
+      "delta_hours": 1.2
+    },
+    {
+      "article_index": 34,
+      "matched_index": 29,
+      "score": 0.3458,
+      "title_jaccard": 0.2727,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0769,
+      "shared_terms": [
+        "envers",
+        "soins",
+        "luigi",
+        "mangione",
+        "sante",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "luigi",
+        "mangione"
+      ],
+      "anchor_terms": [
+        "envers",
+        "luigi",
+        "mangione",
+        "sante"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 36,
+      "matched_index": 29,
+      "score": 0.3876,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.1,
+      "shared_terms": [
+        "colere",
+        "luigi",
+        "mangione",
+        "condamne",
+        "sante",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "condamne",
+        "luigi",
+        "mangione"
+      ],
+      "anchor_terms": [
+        "colere",
+        "condamne",
+        "luigi",
+        "mangione",
+        "sante"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 36,
+      "matched_index": 1,
+      "score": 0.3475,
+      "title_jaccard": 0.3571,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.125,
+      "shared_terms": [
+        "thompson",
+        "brian",
+        "meurtre",
+        "luigi",
+        "mangione",
+        "prison",
+        "condamne",
+        "sante",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "condamne",
+        "luigi",
+        "mangione",
+        "prison"
+      ],
+      "anchor_terms": [
+        "brian",
+        "condamne",
+        "luigi",
+        "mangione",
+        "meurtre",
+        "prison",
+        "thompson"
+      ],
+      "delta_hours": 1.2
+    },
+    {
+      "article_index": 36,
+      "matched_index": 34,
+      "score": 0.3419,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.2727,
+      "shared_terms": [
+        "thompson",
+        "brian",
+        "meurtre",
+        "luigi",
+        "mangione",
+        "prison",
+        "sante",
+        "americain",
+        "systeme",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "luigi",
+        "mangione",
+        "prison"
+      ],
+      "anchor_terms": [
+        "americain",
+        "brian",
+        "luigi",
+        "mangione",
+        "meurtre",
+        "prison",
+        "sante",
+        "systeme",
+        "thompson"
+      ],
+      "delta_hours": 0.0
+    },
+    {
+      "article_index": 36,
+      "matched_index": 18,
+      "score": 0.4179,
+      "title_jaccard": 0.5455,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "unitedhealthcare",
+        "meurtre",
+        "luigi",
+        "mangione",
+        "prison",
+        "condamne",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "condamne",
+        "luigi",
+        "mangione",
+        "prison",
+        "unitedhealthcare"
+      ],
+      "anchor_terms": [
+        "condamne",
+        "luigi",
+        "mangione",
+        "prison",
+        "unitedhealthcare"
+      ],
+      "delta_hours": 0.7
+    },
+    {
+      "article_index": 36,
+      "matched_index": 24,
+      "score": 0.3512,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.1034,
+      "shared_terms": [
+        "unitedhealthcare",
+        "thompson",
+        "brian",
+        "meurtre",
+        "luigi",
+        "mangione",
+        "prison",
+        "condamne",
+        "sante",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "condamne",
+        "luigi",
+        "mangione",
+        "prison",
+        "unitedhealthcare"
+      ],
+      "anchor_terms": [
+        "brian",
+        "condamne",
+        "luigi",
+        "mangione",
+        "prison",
+        "sante",
+        "thompson",
+        "unitedhealthcare"
+      ],
+      "delta_hours": 0.4
+    },
+    {
+      "article_index": 36,
+      "matched_index": 25,
+      "score": 0.3213,
+      "title_jaccard": 0.2778,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.1111,
+      "shared_terms": [
+        "unitedhealthcare",
+        "devenu",
+        "thompson",
+        "brian",
+        "meurtre",
+        "luigi",
+        "mangione",
+        "prison",
+        "condamne",
+        "sante",
+        "americain",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "condamne",
+        "luigi",
+        "mangione",
+        "prison"
+      ],
+      "anchor_terms": [
+        "brian",
+        "condamne",
+        "devenu",
+        "luigi",
+        "mangione",
+        "prison",
+        "sante",
+        "thompson"
+      ],
+      "delta_hours": 0.4
+    },
+    {
+      "article_index": 37,
+      "matched_index": 31,
+      "score": 0.3919,
+      "title_jaccard": 0.375,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0833,
+      "shared_terms": [
+        "finale",
+        "exploit",
+        "bleues",
+        "handball",
+        "rejoignent",
+        "realisent",
+        "euro",
+        "allemagne",
+        "apres"
+      ],
+      "shared_title_terms": [
+        "bleues",
+        "euro",
+        "exploit",
+        "finale",
+        "handball",
+        "realisent"
+      ],
+      "anchor_terms": [
+        "allemagne",
+        "apres",
+        "bleues",
+        "euro",
+        "exploit",
+        "finale",
+        "handball",
+        "realisent"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 40,
+      "matched_index": 7,
+      "score": 0.3472,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.5455,
+      "description_jaccard": 0.0952,
+      "shared_terms": [
+        "cuisines",
+        "presidentielles",
+        "hamza",
+        "douane",
+        "elysee",
+        "collegien",
+        "macron",
+        "stage",
+        "decembre"
+      ],
+      "shared_title_terms": [
+        "cuisines",
+        "douane",
+        "elysee",
+        "hamza",
+        "presidentielles",
+        "stage"
+      ],
+      "anchor_terms": [
+        "collegien",
+        "cuisines",
+        "decembre",
+        "douane",
+        "elysee",
+        "hamza",
+        "presidentielles",
+        "stage"
+      ],
+      "delta_hours": 1.1
+    },
+    {
+      "article_index": 56,
+      "matched_index": 7,
+      "score": 0.4904,
+      "title_jaccard": 0.28,
+      "title_overlap": 0.4667,
+      "description_jaccard": 0.64,
+      "shared_terms": [
+        "emmanuel",
+        "rendez",
+        "croise",
+        "elysees",
+        "abords",
+        "brigitte",
+        "raconte",
+        "douane",
+        "collegien",
+        "hamza",
+        "champs",
+        "elysee"
+      ],
+      "shared_title_terms": [
+        "aucun",
+        "douane",
+        "droit",
+        "elysee",
+        "hamza",
+        "passe",
+        "stage"
+      ],
+      "anchor_terms": [
+        "abords",
+        "apres",
+        "aucun",
+        "brigitte",
+        "champs",
+        "collegien",
+        "croise",
+        "decembre",
+        "douane",
+        "droit",
+        "elysee",
+        "elysees",
+        "emmanuel",
+        "hamza",
+        "macron",
+        "marche",
+        "noel",
+        "obtenu",
+        "passe",
+        "raconte",
+        "rendez",
+        "stage"
+      ],
+      "delta_hours": 1.7
+    },
+    {
+      "article_index": 56,
+      "matched_index": 40,
+      "score": 0.2946,
+      "title_jaccard": 0.2174,
+      "title_overlap": 0.4545,
+      "description_jaccard": 0.0513,
+      "shared_terms": [
+        "assure",
+        "hamza",
+        "douane",
+        "elysee",
+        "collegien",
+        "macron",
+        "connu",
+        "stage",
+        "decembre"
+      ],
+      "shared_title_terms": [
+        "douane",
+        "elysee",
+        "hamza",
+        "macron",
+        "stage"
+      ],
+      "anchor_terms": [
+        "collegien",
+        "decembre",
+        "douane",
+        "elysee",
+        "hamza",
+        "macron",
+        "stage"
+      ],
+      "delta_hours": 0.5
+    },
+    {
+      "article_index": 64,
+      "matched_index": 14,
+      "score": 0.355,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.1212,
       "shared_terms": [
-        "sebastien",
         "lecornu",
+        "sebastien",
         "droite",
         "censure",
-        "adopte",
         "budget",
+        "adopte",
         "ministre",
         "premier"
       ],
@@ -185,326 +782,46 @@
         "premier",
         "sebastien"
       ],
-      "delta_hours": 0.0
+      "delta_hours": 1.5
     },
     {
-      "article_index": 26,
-      "matched_index": 25,
-      "score": 0.374,
-      "title_jaccard": 0.3077,
-      "title_overlap": 0.5714,
-      "description_jaccard": 0.15,
+      "article_index": 70,
+      "matched_index": 16,
+      "score": 0.3418,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.2195,
       "shared_terms": [
-        "marathon",
-        "gauche",
+        "constitutionnel",
+        "rejet",
+        "adoptes",
         "definitivement",
+        "budgets",
         "motions",
+        "sociale",
+        "conseil",
         "censure",
-        "quatre",
-        "adopte",
-        "dernieres",
         "budget",
-        "etat",
-        "apres",
-        "ete"
+        "dernieres",
+        "quatre"
       ],
       "shared_title_terms": [
-        "adopte",
-        "budget",
-        "definitivement",
-        "marathon"
-      ],
-      "anchor_terms": [
-        "adopte",
-        "budget",
         "censure",
-        "definitivement",
-        "dernieres",
-        "gauche",
-        "marathon",
         "motions",
         "quatre"
       ],
-      "delta_hours": 0.1
-    },
-    {
-      "article_index": 60,
-      "matched_index": 50,
-      "score": 0.6898,
-      "title_jaccard": 0.9,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.1579,
-      "shared_terms": [
-        "speciale",
-        "aouissaoui",
-        "brahim",
-        "assises",
-        "nice",
-        "perpetuite",
-        "attentat",
-        "peine",
-        "basilique",
-        "cour",
-        "condamne",
-        "auteur"
-      ],
-      "shared_title_terms": [
-        "aouissaoui",
-        "appel",
-        "attentat",
-        "basilique",
-        "brahim",
-        "condamne",
-        "nice",
-        "perpetuite",
-        "reelle"
-      ],
       "anchor_terms": [
-        "aouissaoui",
-        "appel",
-        "assises",
-        "attentat",
-        "basilique",
-        "brahim",
-        "condamne",
-        "cour",
-        "nice",
-        "paris",
-        "peine",
-        "perpetuite",
-        "reelle",
-        "speciale"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 64,
-      "matched_index": 27,
-      "score": 0.3556,
-      "title_jaccard": 0.3846,
-      "title_overlap": 0.5556,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "parcours",
-        "mobilisation",
-        "nation",
-        "interdiction",
-        "republique",
-        "paris",
-        "decembre"
-      ],
-      "shared_title_terms": [
-        "interdiction",
-        "nation",
-        "parcours",
-        "paris",
-        "republique"
-      ],
-      "anchor_terms": [
-        "interdiction",
-        "nation",
-        "parcours",
-        "paris",
-        "republique"
-      ],
-      "delta_hours": 0.8
-    },
-    {
-      "article_index": 64,
-      "matched_index": 59,
-      "score": 0.4178,
-      "title_jaccard": 0.4375,
-      "title_overlap": 0.7778,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "confirme",
-        "parcours",
-        "justice",
-        "manifestations",
-        "nation",
-        "interdiction",
-        "republique",
-        "paris",
-        "decembre"
-      ],
-      "shared_title_terms": [
-        "confirme",
-        "decembre",
-        "interdiction",
-        "justice",
-        "nation",
-        "paris",
-        "republique"
-      ],
-      "anchor_terms": [
-        "confirme",
-        "decembre",
-        "interdiction",
-        "justice",
-        "nation",
-        "paris",
-        "republique"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 66,
-      "matched_index": 60,
-      "score": 0.5111,
-      "title_jaccard": 0.6667,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "nice",
-        "perpetuite",
-        "attentat",
-        "basilique",
-        "condamne",
-        "auteur",
-        "reelle",
-        "appel"
-      ],
-      "shared_title_terms": [
-        "appel",
-        "attentat",
-        "auteur",
-        "basilique",
-        "condamne",
-        "nice",
-        "perpetuite",
-        "reelle"
-      ],
-      "anchor_terms": [
-        "appel",
-        "attentat",
-        "auteur",
-        "basilique",
-        "condamne",
-        "nice",
-        "perpetuite",
-        "reelle"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 66,
-      "matched_index": 50,
-      "score": 0.4757,
-      "title_jaccard": 0.5833,
-      "title_overlap": 0.7778,
-      "description_jaccard": 0.0217,
-      "shared_terms": [
-        "nice",
-        "perpetuite",
-        "attentat",
-        "basilique",
-        "condamne",
-        "auteur",
-        "reelle",
-        "appel",
-        "trois"
-      ],
-      "shared_title_terms": [
-        "appel",
-        "attentat",
-        "basilique",
-        "condamne",
-        "nice",
-        "perpetuite",
-        "reelle"
-      ],
-      "anchor_terms": [
-        "appel",
-        "attentat",
-        "basilique",
-        "condamne",
-        "nice",
-        "perpetuite",
-        "reelle"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 82,
-      "matched_index": 58,
-      "score": 0.6551,
-      "title_jaccard": 1.0,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.0588,
-      "shared_terms": [
-        "continuer",
-        "autorise",
-        "finul",
-        "missions",
-        "liban",
-        "onu",
+        "censure",
         "conseil",
-        "certaines",
-        "securite"
+        "constitutionnel",
+        "dernieres",
+        "etat",
+        "motions",
+        "quatre",
+        "securite",
+        "sociale"
       ],
-      "shared_title_terms": [
-        "autorise",
-        "certaines",
-        "conseil",
-        "continuer",
-        "finul",
-        "liban",
-        "missions",
-        "onu",
-        "securite"
-      ],
-      "anchor_terms": [
-        "autorise",
-        "certaines",
-        "conseil",
-        "continuer",
-        "finul",
-        "liban",
-        "missions",
-        "onu",
-        "securite"
-      ],
-      "delta_hours": 0.7
-    },
-    {
-      "article_index": 131,
-      "matched_index": 90,
-      "score": 0.5292,
-      "title_jaccard": 0.5833,
-      "title_overlap": 0.875,
-      "description_jaccard": 0.1154,
-      "shared_terms": [
-        "afd",
-        "allemands",
-        "alternative",
-        "parti",
-        "extreme",
-        "interdiction",
-        "allemagne",
-        "droite",
-        "etats"
-      ],
-      "shared_title_terms": [
-        "afd",
-        "allemands",
-        "droite",
-        "etats",
-        "extreme",
-        "interdiction",
-        "parti"
-      ],
-      "anchor_terms": [
-        "afd",
-        "allemagne",
-        "allemands",
-        "alternative",
-        "droite",
-        "etats",
-        "extreme",
-        "interdiction",
-        "parti"
-      ],
-      "delta_hours": 3.1
+      "delta_hours": 1.8
     }
   ],
   "notes": [
