@@ -9,6 +9,8 @@ on:
       - "update_news.py"
       - "nexus_intelligence.py"
       - "integrate_v5.py"
+      - "event_memory.py"
+      - "integrate_memory.py"
       - "test_*.py"
   schedule:
     - cron: "3,18,33,48 * * * *"
@@ -35,10 +37,27 @@ jobs:
           python-version: "3.11"
 
       - name: Verifier la syntaxe Python
-        run: python -m py_compile update_news.py nexus_intelligence.py integrate_v5.py test_nexus_intelligence.py test_update_news.py test_integration.py
+        run: >-
+          python -m py_compile
+          update_news.py
+          nexus_intelligence.py
+          integrate_v5.py
+          event_memory.py
+          integrate_memory.py
+          test_nexus_intelligence.py
+          test_update_news.py
+          test_integration.py
+          test_event_memory.py
+          test_integrate_memory.py
 
       - name: Executer les tests NEXUS
-        run: python -m unittest -v test_nexus_intelligence test_update_news test_integration
+        run: >-
+          python -m unittest -v
+          test_nexus_intelligence
+          test_update_news
+          test_integration
+          test_event_memory
+          test_integrate_memory
 
       - name: Restaurer le modele de traduction
         uses: actions/cache@v4
@@ -77,7 +96,7 @@ jobs:
                   raise SystemExit("Aucun modele Argos anglais-francais disponible dans l'index.")
               argostranslate.package.install_from_path(package.download())
           else:
-              print("Modele anglais-francais deja present.")
+              print("Modele Argos deja present.")
 
           languages = argostranslate.translate.get_installed_languages()
           en = next(lang for lang in languages if lang.code == "en")
@@ -95,8 +114,14 @@ jobs:
       - name: Construire les dossiers documentaires V5
         run: python -u nexus_intelligence.py
 
+      - name: Mettre a jour la memoire documentaire V5.5
+        run: python -u event_memory.py
+
       - name: Integrer NEXUS V5 dans index.html
         run: python -u integrate_v5.py
+
+      - name: Integrer l'onglet Memoire V5.5
+        run: python -u integrate_memory.py
 
       - name: Verifier les fichiers generes
         run: |
@@ -104,7 +129,14 @@ jobs:
           import json
           from pathlib import Path
 
-          for name in ("news.json", "events.json", "events_report.json", "index.html"):
+          required_files = (
+              "news.json",
+              "events.json",
+              "events_report.json",
+              "event_history.json",
+              "index.html",
+          )
+          for name in required_files:
               path = Path(name)
               if not path.is_file() or path.stat().st_size == 0:
                   raise SystemExit(f"Fichier absent ou vide : {name}")
@@ -113,18 +145,30 @@ jobs:
               events = json.load(handle)
           with Path("events_report.json").open(encoding="utf-8") as handle:
               report = json.load(handle)
+          with Path("event_history.json").open(encoding="utf-8") as handle:
+              history = json.load(handle)
+          index_html = Path("index.html").read_text(encoding="utf-8")
 
           if not isinstance(events.get("events"), list):
               raise SystemExit("Format events.json invalide")
           if "event_count" not in report:
               raise SystemExit("Rapport events_report.json incomplet")
-          print(f"Validation OK : {events.get('article_count', 0)} articles, {len(events['events'])} dossiers.")
+          if history.get("schema_version") != 1 or not isinstance(history.get("events"), list):
+              raise SystemExit("Format event_history.json invalide")
+          if 'data-analysis-panel="memory"' not in index_html or "nexusV55RenderMemory" not in index_html:
+              raise SystemExit("L'onglet Memoire V5.5 n'est pas present dans index.html")
+
+          print(
+              f"Validation OK : {events.get('article_count', 0)} articles, "
+              f"{len(events['events'])} dossiers, "
+              f"{history.get('total_events', 0)} dossiers en memoire."
+          )
           PY
 
       - name: Enregistrer les fichiers NEXUS
         run: |
           git config user.name "NEXUS Bot"
           git config user.email "nexus-bot@users.noreply.github.com"
-          git add news.json translations_cache.json events.json events_report.json index.html
-          git diff --cached --quiet || git commit -m "Actualisation NEXUS V5"
+          git add news.json translations_cache.json events.json events_report.json event_history.json index.html
+          git diff --cached --quiet || git commit -m "Actualisation NEXUS V5.5 - memoire documentaire"
           git push
