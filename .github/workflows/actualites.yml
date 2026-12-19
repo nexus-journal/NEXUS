@@ -11,6 +11,8 @@ on:
       - "integrate_v5.py"
       - "event_memory.py"
       - "integrate_memory.py"
+      - "prepare_v56.py"
+      - "integrate_motion.py"
       - "test_*.py"
   schedule:
     - cron: "3,18,33,48 * * * *"
@@ -36,6 +38,9 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Calibrer le moteur documentaire V5.6
+        run: python -u prepare_v56.py
+
       - name: Verifier la syntaxe Python
         run: >-
           python -m py_compile
@@ -44,11 +49,15 @@ jobs:
           integrate_v5.py
           event_memory.py
           integrate_memory.py
+          prepare_v56.py
+          integrate_motion.py
           test_nexus_intelligence.py
           test_update_news.py
           test_integration.py
           test_event_memory.py
           test_integrate_memory.py
+          test_prepare_v56.py
+          test_integrate_motion.py
 
       - name: Executer les tests NEXUS
         run: >-
@@ -58,6 +67,8 @@ jobs:
           test_integration
           test_event_memory
           test_integrate_memory
+          test_prepare_v56
+          test_integrate_motion
 
       - name: Restaurer le modele de traduction
         uses: actions/cache@v4
@@ -111,7 +122,7 @@ jobs:
       - name: Recuperer les actualites recentes
         run: python -u update_news.py
 
-      - name: Construire les dossiers documentaires V5
+      - name: Construire les dossiers documentaires V5.6
         run: python -u nexus_intelligence.py
 
       - name: Mettre a jour la memoire documentaire V5.5
@@ -122,6 +133,9 @@ jobs:
 
       - name: Integrer l'onglet Memoire V5.5
         run: python -u integrate_memory.py
+
+      - name: Integrer les animations NEXUS Motion V1
+        run: python -u integrate_motion.py
 
       - name: Verifier les fichiers generes
         run: |
@@ -151,12 +165,14 @@ jobs:
 
           if not isinstance(events.get("events"), list):
               raise SystemExit("Format events.json invalide")
-          if "event_count" not in report:
-              raise SystemExit("Rapport events_report.json incomplet")
+          if "event_count" not in report or report["event_count"] != len(events["events"]):
+              raise SystemExit("Rapport events_report.json incoherent")
           if history.get("schema_version") != 1 or not isinstance(history.get("events"), list):
               raise SystemExit("Format event_history.json invalide")
           if 'data-analysis-panel="memory"' not in index_html or "nexusV55RenderMemory" not in index_html:
               raise SystemExit("L'onglet Memoire V5.5 n'est pas present dans index.html")
+          if "NEXUS MOTION V1" not in index_html or "nexus-motion-v1-script" not in index_html:
+              raise SystemExit("Les animations NEXUS Motion V1 ne sont pas presentes")
 
           print(
               f"Validation OK : {events.get('article_count', 0)} articles, "
@@ -169,6 +185,6 @@ jobs:
         run: |
           git config user.name "NEXUS Bot"
           git config user.email "nexus-bot@users.noreply.github.com"
-          git add news.json translations_cache.json events.json events_report.json event_history.json index.html
-          git diff --cached --quiet || git commit -m "Actualisation NEXUS V5.5 - memoire documentaire"
+          git add nexus_intelligence.py test_nexus_intelligence.py news.json translations_cache.json events.json events_report.json event_history.json index.html
+          git diff --cached --quiet || git commit -m "NEXUS V5.6 - calibration et animations Motion V1"
           git push
