@@ -1,9 +1,10 @@
-/* NEXUS V5.0 — cache adapté au sous-chemin GitHub Pages /NEXUS/ */
-const CACHE_NAME = "nexus-v6";
+/* NEXUS V5.5 — cache de la mémoire documentaire sous /NEXUS/ */
+const CACHE_NAME = "nexus-v7";
 const CORE_FILES = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 const APP_BASE = new URL("./", self.location.href);
 const NEWS_KEY = new URL("news.json", APP_BASE).href;
 const EVENTS_KEY = new URL("events.json", APP_BASE).href;
+const EVENT_HISTORY_KEY = new URL("event_history.json", APP_BASE).href;
 const MAX_RUNTIME_ENTRIES = 80;
 
 self.addEventListener("install", event => {
@@ -61,7 +62,7 @@ async function trimCache(cache) {
   const keys = await cache.keys();
   const runtime = keys.filter(request => {
     const url = new URL(request.url);
-    return url.href !== NEWS_KEY && url.href !== EVENTS_KEY &&
+    return url.href !== NEWS_KEY && url.href !== EVENTS_KEY && url.href !== EVENT_HISTORY_KEY &&
       !CORE_FILES.some(file => new URL(file, APP_BASE).href === url.href);
   });
   if (runtime.length > MAX_RUNTIME_ENTRIES) {
@@ -82,6 +83,10 @@ self.addEventListener("fetch", event => {
   }
   if (url.href.split("?")[0] === EVENTS_KEY) {
     event.respondWith(networkFirst(request, new Request(EVENTS_KEY)));
+    return;
+  }
+  if (url.href.split("?")[0] === EVENT_HISTORY_KEY) {
+    event.respondWith(networkFirst(request, new Request(EVENT_HISTORY_KEY)));
     return;
   }
   if (request.mode === "navigate" || url.pathname.endsWith(".html") ||
