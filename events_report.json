@@ -1,17 +1,348 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-19T16:18:33.561559+00:00",
-  "input_article_count": 264,
-  "valid_unique_article_count": 264,
+  "generated_at": "2026-12-19T16:53:42.167332+00:00",
+  "input_article_count": 270,
+  "valid_unique_article_count": 270,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 0,
-  "grouped_article_count": 0,
-  "unmatched_article_count": 264,
-  "source_count": 37,
-  "threshold": 0.34,
+  "event_count": 5,
+  "grouped_article_count": 11,
+  "unmatched_article_count": 259,
+  "source_count": 38,
+  "threshold": 0.3,
   "window_hours": 96,
-  "events": [],
-  "review_candidates": [],
+  "events": [
+    {
+      "id": "9cfb73af5717",
+      "title": "Un soldat américain condamné pour paris Nicolas Maduro Polymarket, acquitté sur d'autres",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "Financial Times",
+        "Sky News"
+      ],
+      "keywords": [
+        "soldat",
+        "polymarket",
+        "maduro",
+        "americain"
+      ],
+      "match_score": 0.3034,
+      "match_floor": 0.2603,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "d900459bc355",
+      "title": "La Roumanie dit que la Russie cible les navires dans les attaques de drones de la mer Noire",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Deutsche Welle",
+        "RFI"
+      ],
+      "keywords": [
+        "roumain",
+        "accuse",
+        "roumanie",
+        "noire",
+        "marchands",
+        "drones",
+        "navires",
+        "mer"
+      ],
+      "match_score": 0.3729,
+      "match_floor": 0.3729,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "0ada5e84284f",
+      "title": "EN DIRECT – Mobilisation du 19 décembre : à Paris, «ça pète de partout, il y a plein de nasses»",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "franceinfo",
+        "Libération"
+      ],
+      "keywords": [
+        "autorites",
+        "mobilisation",
+        "paris",
+        "decembre"
+      ],
+      "match_score": 0.3123,
+      "match_floor": 0.3123,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "c1249f8a5031",
+      "title": "Congrès Le projet de loi sur les fermes tant attendu est rempli de compromis climatiques",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Grist",
+        "NPR"
+      ],
+      "keywords": [
+        "attendu",
+        "legislation",
+        "projet",
+        "congres",
+        "tant",
+        "loi"
+      ],
+      "match_score": 0.3019,
+      "match_floor": 0.3019,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "34675d601beb",
+      "title": "Fincantieri remporte un contrat de 1,2 milliard de dollars pour les navires d'atterrissage de la marine américaine",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Defense News",
+        "Naval News"
+      ],
+      "keywords": [
+        "fincantieri",
+        "chantier",
+        "valeur",
+        "navires",
+        "milliard",
+        "americaine",
+        "naval",
+        "marine"
+      ],
+      "match_score": 0.3321,
+      "match_floor": 0.3321,
+      "match_label": "À vérifier"
+    }
+  ],
+  "review_candidates": [
+    {
+      "article_index": 15,
+      "matched_index": 6,
+      "score": 0.3123,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0323,
+      "shared_terms": [
+        "autorites",
+        "mobilisation",
+        "paris",
+        "decembre"
+      ],
+      "shared_title_terms": [
+        "decembre",
+        "mobilisation",
+        "paris"
+      ],
+      "anchor_terms": [
+        "autorites",
+        "decembre",
+        "mobilisation",
+        "paris"
+      ],
+      "delta_hours": 0.4
+    },
+    {
+      "article_index": 42,
+      "matched_index": 2,
+      "score": 0.3729,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.1373,
+      "shared_terms": [
+        "roumain",
+        "accuse",
+        "roumanie",
+        "noire",
+        "marchands",
+        "drones",
+        "navires",
+        "mer",
+        "russie",
+        "trois"
+      ],
+      "shared_title_terms": [
+        "drones",
+        "mer",
+        "navires",
+        "noire",
+        "roumanie",
+        "russie"
+      ],
+      "anchor_terms": [
+        "drones",
+        "marchands",
+        "navires",
+        "noire",
+        "roumain",
+        "roumanie",
+        "russie",
+        "trois"
+      ],
+      "delta_hours": 1.6
+    },
+    {
+      "article_index": 54,
+      "matched_index": 41,
+      "score": 0.3219,
+      "title_jaccard": 0.3846,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "polymarket",
+        "condamne",
+        "soldat",
+        "maduro",
+        "americain"
+      ],
+      "shared_title_terms": [
+        "americain",
+        "condamne",
+        "maduro",
+        "polymarket",
+        "soldat"
+      ],
+      "anchor_terms": [
+        "americain",
+        "condamne",
+        "maduro",
+        "polymarket",
+        "soldat"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 130,
+      "matched_index": 54,
+      "score": 0.3279,
+      "title_jaccard": 0.3571,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "400",
+        "capture",
+        "polymarket",
+        "soldat",
+        "maduro",
+        "parie",
+        "americain"
+      ],
+      "shared_title_terms": [
+        "americain",
+        "capture",
+        "maduro",
+        "parie",
+        "soldat"
+      ],
+      "anchor_terms": [
+        "americain",
+        "capture",
+        "maduro",
+        "parie",
+        "soldat"
+      ],
+      "delta_hours": 12.6
+    },
+    {
+      "article_index": 130,
+      "matched_index": 41,
+      "score": 0.2603,
+      "title_jaccard": 0.1875,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.0323,
+      "shared_terms": [
+        "nicolas",
+        "polymarket",
+        "soldat",
+        "fraude",
+        "maduro",
+        "americain"
+      ],
+      "shared_title_terms": [
+        "americain",
+        "maduro",
+        "soldat"
+      ],
+      "anchor_terms": [
+        "americain",
+        "fraude",
+        "maduro",
+        "soldat"
+      ],
+      "delta_hours": 13.3
+    },
+    {
+      "article_index": 181,
+      "matched_index": 172,
+      "score": 0.3321,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.1538,
+      "shared_terms": [
+        "fincantieri",
+        "chantier",
+        "valeur",
+        "navires",
+        "milliard",
+        "americaine",
+        "naval",
+        "marine",
+        "dollars"
+      ],
+      "shared_title_terms": [
+        "americaine",
+        "fincantieri",
+        "marine",
+        "navires"
+      ],
+      "anchor_terms": [
+        "americaine",
+        "chantier",
+        "dollars",
+        "fincantieri",
+        "marine",
+        "milliard",
+        "naval",
+        "navires",
+        "valeur"
+      ],
+      "delta_hours": 0.7
+    },
+    {
+      "article_index": 185,
+      "matched_index": 162,
+      "score": 0.3019,
+      "title_jaccard": 0.3125,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.037,
+      "shared_terms": [
+        "attendu",
+        "legislation",
+        "projet",
+        "congres",
+        "tant",
+        "loi"
+      ],
+      "shared_title_terms": [
+        "attendu",
+        "congres",
+        "loi",
+        "projet",
+        "tant"
+      ],
+      "anchor_terms": [
+        "attendu",
+        "congres",
+        "legislation",
+        "projet",
+        "tant"
+      ],
+      "delta_hours": 3.2
+    }
+  ],
   "notes": [
     "Les regroupements sont des propositions heuristiques, pas des faits vérifiés.",
     "Les articles originaux sont conservés dans events.json pour permettre l'ouverture des sources.",

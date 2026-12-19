@@ -2,7 +2,7 @@ import unittest
 from datetime import timedelta
 
 from nexus_intelligence import (
-    analyze_payload, parse_date, score_pair, prepare_articles, build_idf,
+    DEFAULT_THRESHOLD, analyze_payload, parse_date, score_pair, prepare_articles, build_idf,
     tokens, cluster_articles,
 )
 
@@ -93,6 +93,31 @@ class IntelligenceTests(unittest.TestCase):
         prepared = prepare_articles(payload["articles"])
         self.assertEqual(prepared[0]["title"], "Traduction française")
         self.assertEqual(prepared[0]["raw"]["originalTitle"], "Original title about the ESA mission")
+
+    def test_current_feed_level_paraphrases_group_at_calibrated_threshold(self):
+        payload = {"articles": [
+            article(
+                "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre",
+                "franceinfo",
+                date="Sat, 19 Dec 2026 17:14:41 +0100",
+                description="La nouvelle journée de mobilisation contre la vie chère a débuté samedi. Les autorités ont mobilisé 70 000 policiers et gendarmes sur l'ensemble du territoire.",
+                category="France",
+                link="https://franceinfo.example/mobilisation-paris",
+            ),
+            article(
+                "EN DIRECT – Mobilisation du 19 décembre : à Paris, «ça pète de partout, il y a plein de nasses»",
+                "Libération",
+                date="Sat, 19 Dec 2026 16:04:34 +0000",
+                description="Redoutant un 17 octobre bis, les autorités ont interdit les manifestations dans les centres-villes. A Paris, Bordeaux ou Marseille, des cortèges sauvages tentent d’y pénétrer provoquant des affrontements avec les forces de l’ordre.",
+                category="France",
+                link="https://liberation.example/mobilisation-19-decembre",
+            ),
+        ]}
+        self.assertEqual(DEFAULT_THRESHOLD, 0.30)
+        events, report = analyze_payload(payload)
+        self.assertEqual(report["event_count"], 1)
+        self.assertEqual(report["grouped_article_count"], 2)
+        self.assertEqual(events["events"][0]["source_count"], 2)
 
     def test_real_feed_headline_examples_form_four_cross_media_events(self):
         raw = [
