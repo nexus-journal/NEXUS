@@ -1,205 +1,183 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-19T06:59:39.732958+00:00",
-  "input_article_count": 263,
-  "valid_unique_article_count": 263,
+  "generated_at": "2026-12-19T12:58:38.772505+00:00",
+  "input_article_count": 271,
+  "valid_unique_article_count": 271,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 2,
-  "grouped_article_count": 5,
-  "unmatched_article_count": 258,
-  "source_count": 37,
+  "grouped_article_count": 4,
+  "unmatched_article_count": 267,
+  "source_count": 38,
   "threshold": 0.34,
   "window_hours": 96,
   "events": [
     {
-      "id": "5003edb68390",
-      "title": "Un soldat américain a été reconnu coupable de fraude par câble dans l'affaire des paris de Polymarket sur Maduro",
-      "article_count": 3,
-      "source_count": 3,
-      "sources": [
-        "CNBC",
-        "Deutsche Welle",
-        "Sky News"
-      ],
-      "keywords": [
-        "maduro",
-        "soldat",
-        "polymarket",
-        "fraude",
-        "americain",
-        "ete"
-      ],
-      "match_score": 0.4017,
-      "match_floor": 0.3572,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "3a34b84efbea",
-      "title": "États-Unis: Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
+      "id": "5a924deff035",
+      "title": "Alsace : l’impressionnant incendie à Molsheim sur un site industriel de Safran classé Seveso est maîtrisé",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "Deutsche Welle",
-        "RFI"
+        "Le Monde",
+        "Libération"
       ],
       "keywords": [
-        "luigi",
-        "mangione",
-        "prison",
-        "condamne",
-        "meurtre",
-        "americain",
-        "ans"
+        "safran",
+        "molsheim",
+        "feu",
+        "industriel",
+        "mesures",
+        "seveso",
+        "maitrise",
+        "site"
       ],
-      "match_score": 0.4277,
-      "match_floor": 0.4277,
+      "match_score": 0.488,
+      "match_floor": 0.488,
       "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "36ea2e1bc5b1",
+      "title": "Un soldat américain qui a gagné 400 000 $ sur Polymarket de Maduro pari condamné pour fraude par câble",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Engadget",
+        "Sky News"
+      ],
+      "keywords": [
+        "nicolas",
+        "400",
+        "venezuelien",
+        "soldat",
+        "polymarket",
+        "cable",
+        "maduro",
+        "fraude"
+      ],
+      "match_score": 0.3662,
+      "match_floor": 0.3662,
+      "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 66,
-      "matched_index": 52,
-      "score": 0.399,
-      "title_jaccard": 0.4615,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0741,
+      "article_index": 54,
+      "matched_index": 30,
+      "score": 0.401,
+      "title_jaccard": 0.2941,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.2143,
       "shared_terms": [
-        "maduro",
-        "soldat",
-        "polymarket",
-        "accuse",
-        "fraude",
-        "paris",
-        "americain",
-        "ete"
+        "toxicite",
+        "fumees",
+        "blessees",
+        "industriel",
+        "legerement",
+        "seveso",
+        "maitrise",
+        "site",
+        "incendie",
+        "prefecture",
+        "classe",
+        "risque"
       ],
       "shared_title_terms": [
-        "americain",
-        "fraude",
-        "maduro",
-        "paris",
-        "polymarket",
-        "soldat"
+        "classe",
+        "incendie",
+        "industriel",
+        "seveso",
+        "site"
       ],
       "anchor_terms": [
-        "accuse",
-        "americain",
-        "fraude",
-        "maduro",
-        "paris",
-        "polymarket",
-        "soldat"
+        "classe",
+        "fumees",
+        "incendie",
+        "industriel",
+        "maitrise",
+        "prefecture",
+        "risque",
+        "seveso",
+        "site",
+        "toxicite"
       ],
-      "delta_hours": 2.6
+      "delta_hours": 1.3
     },
     {
-      "article_index": 68,
-      "matched_index": 66,
-      "score": 0.4488,
-      "title_jaccard": 0.3846,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.25,
+      "article_index": 54,
+      "matched_index": 33,
+      "score": 0.488,
+      "title_jaccard": 0.5833,
+      "title_overlap": 0.7778,
+      "description_jaccard": 0.0682,
       "shared_terms": [
-        "venezuelien",
-        "maduro",
-        "nicolas",
-        "400",
-        "capture",
-        "soldat",
-        "polymarket",
-        "fraude",
-        "americain",
+        "safran",
+        "molsheim",
+        "feu",
+        "industriel",
+        "mesures",
+        "seveso",
+        "maitrise",
+        "site",
+        "incendie",
+        "classe",
         "ete"
       ],
       "shared_title_terms": [
+        "classe",
+        "incendie",
+        "industriel",
+        "molsheim",
+        "safran",
+        "seveso",
+        "site"
+      ],
+      "anchor_terms": [
+        "classe",
+        "incendie",
+        "industriel",
+        "mesures",
+        "molsheim",
+        "safran",
+        "seveso",
+        "site"
+      ],
+      "delta_hours": 1.1
+    },
+    {
+      "article_index": 105,
+      "matched_index": 57,
+      "score": 0.3662,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0938,
+      "shared_terms": [
+        "nicolas",
+        "400",
+        "venezuelien",
+        "soldat",
+        "polymarket",
+        "cable",
+        "maduro",
+        "fraude",
+        "americain"
+      ],
+      "shared_title_terms": [
+        "400",
         "americain",
-        "capture",
+        "cable",
         "fraude",
         "maduro",
         "soldat"
       ],
       "anchor_terms": [
         "americain",
-        "capture",
+        "cable",
         "fraude",
         "maduro",
         "nicolas",
-        "polymarket",
         "soldat",
         "venezuelien"
       ],
-      "delta_hours": 0.1
-    },
-    {
-      "article_index": 68,
-      "matched_index": 52,
-      "score": 0.3572,
-      "title_jaccard": 0.4,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.0323,
-      "shared_terms": [
-        "coupable",
-        "cable",
-        "reconnu",
-        "maduro",
-        "soldat",
-        "polymarket",
-        "fraude",
-        "americain",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "americain",
-        "cable",
-        "coupable",
-        "fraude",
-        "maduro",
-        "soldat"
-      ],
-      "anchor_terms": [
-        "americain",
-        "cable",
-        "coupable",
-        "fraude",
-        "maduro",
-        "soldat"
-      ],
-      "delta_hours": 2.6
-    },
-    {
-      "article_index": 102,
-      "matched_index": 9,
-      "score": 0.4277,
-      "title_jaccard": 0.5455,
-      "title_overlap": 0.8571,
-      "description_jaccard": 0.0667,
-      "shared_terms": [
-        "luigi",
-        "mangione",
-        "prison",
-        "condamne",
-        "meurtre",
-        "americain",
-        "ans"
-      ],
-      "shared_title_terms": [
-        "ans",
-        "condamne",
-        "luigi",
-        "mangione",
-        "meurtre",
-        "prison"
-      ],
-      "anchor_terms": [
-        "americain",
-        "condamne",
-        "luigi",
-        "mangione",
-        "meurtre",
-        "prison"
-      ],
-      "delta_hours": 9.0
+      "delta_hours": 8.3
     }
   ],
   "notes": [
