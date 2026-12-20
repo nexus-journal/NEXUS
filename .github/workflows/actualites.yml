@@ -5,15 +5,15 @@ on:
     branches:
       - v8-development
     paths:
-      - ".github/workflows/actualites.yml"
       - "update_news.py"
       - "nexus_intelligence.py"
-      - "integrate_v5.py"
       - "event_memory.py"
-      - "integrate_memory.py"
       - "prepare_v56.py"
-      - "integrate_motion.py"
-      - "test_*.py"
+      - "test_nexus_intelligence.py"
+      - "test_update_news.py"
+      - "test_event_memory.py"
+      - "test_prepare_v56.py"
+      - "validate_frontend.py"
   schedule:
     - cron: "3,18,33,48 * * * *"
   workflow_dispatch:
@@ -28,6 +28,7 @@ concurrency:
 jobs:
   update-news:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
       - name: Recuperer le depot
@@ -38,6 +39,11 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Configurer Node.js pour verifier JavaScript
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
       - name: Calibrer le moteur documentaire V5.6
         run: python -u prepare_v56.py
 
@@ -46,29 +52,24 @@ jobs:
           python -m py_compile
           update_news.py
           nexus_intelligence.py
-          integrate_v5.py
           event_memory.py
-          integrate_memory.py
           prepare_v56.py
-          integrate_motion.py
           test_nexus_intelligence.py
           test_update_news.py
-          test_integration.py
           test_event_memory.py
-          test_integrate_memory.py
           test_prepare_v56.py
-          test_integrate_motion.py
+          validate_frontend.py
 
-      - name: Executer les tests NEXUS
+      - name: Verifier l'interface NEXUS V5.9
+        run: python -u validate_frontend.py
+
+      - name: Executer les tests documentaires
         run: >-
           python -m unittest -v
           test_nexus_intelligence
           test_update_news
-          test_integration
           test_event_memory
-          test_integrate_memory
           test_prepare_v56
-          test_integrate_motion
 
       - name: Restaurer le modele de traduction
         uses: actions/cache@v4
@@ -97,7 +98,6 @@ jobs:
 
           installed = argostranslate.package.get_installed_packages()
           exists = any(p.from_code == "en" and p.to_code == "fr" for p in installed)
-
           if not exists:
               print("Installation du modele anglais-francais...")
               argostranslate.package.update_package_index()
@@ -128,63 +128,49 @@ jobs:
       - name: Mettre a jour la memoire documentaire V5.5
         run: python -u event_memory.py
 
-      - name: Integrer NEXUS V5 dans index.html
-        run: python -u integrate_v5.py
-
-      - name: Integrer l'onglet Memoire V5.5
-        run: python -u integrate_memory.py
-
-      - name: Integrer les animations NEXUS Motion V1
-        run: python -u integrate_motion.py
-
-      - name: Verifier les fichiers generes
+      - name: Verifier les donnees generees
         run: |
           python - <<'PY'
           import json
           from pathlib import Path
 
-          required_files = (
-              "news.json",
-              "events.json",
-              "events_report.json",
-              "event_history.json",
-              "index.html",
-          )
-          for name in required_files:
+          required = ("news.json", "events.json", "events_report.json", "event_history.json")
+          for name in required:
               path = Path(name)
               if not path.is_file() or path.stat().st_size == 0:
                   raise SystemExit(f"Fichier absent ou vide : {name}")
 
-          with Path("events.json").open(encoding="utf-8") as handle:
-              events = json.load(handle)
-          with Path("events_report.json").open(encoding="utf-8") as handle:
-              report = json.load(handle)
-          with Path("event_history.json").open(encoding="utf-8") as handle:
-              history = json.load(handle)
-          index_html = Path("index.html").read_text(encoding="utf-8")
+          def load(name):
+              with Path(name).open(encoding="utf-8") as handle:
+                  return json.load(handle)
 
+          news = load("news.json")
+          events = load("events.json")
+          report = load("events_report.json")
+          memory = load("event_history.json")
+
+          if not isinstance(news.get("articles"), list) or not news["articles"]:
+              raise SystemExit("news.json ne contient pas de liste d'articles valide.")
+          if int(news.get("count", len(news["articles"]))) != len(news["articles"]):
+              raise SystemExit("Le compteur d'articles de news.json est incoherent.")
           if not isinstance(events.get("events"), list):
-              raise SystemExit("Format events.json invalide")
-          if "event_count" not in report or report["event_count"] != len(events["events"]):
-              raise SystemExit("Rapport events_report.json incoherent")
-          if history.get("schema_version") != 1 or not isinstance(history.get("events"), list):
-              raise SystemExit("Format event_history.json invalide")
-          if 'data-analysis-panel="memory"' not in index_html or "nexusV55RenderMemory" not in index_html:
-              raise SystemExit("L'onglet Memoire V5.5 n'est pas present dans index.html")
-          if "NEXUS MOTION V1" not in index_html or "nexus-motion-v1-script" not in index_html:
-              raise SystemExit("Les animations NEXUS Motion V1 ne sont pas presentes")
+              raise SystemExit("Format events.json invalide.")
+          if report.get("event_count") != len(events["events"]):
+              raise SystemExit("Rapport events_report.json incoherent.")
+          if memory.get("schema_version") != 1 or not isinstance(memory.get("events"), list):
+              raise SystemExit("Format event_history.json invalide.")
 
           print(
-              f"Validation OK : {events.get('article_count', 0)} articles, "
+              f"Validation OK : {len(news['articles'])} articles, "
               f"{len(events['events'])} dossiers, "
-              f"{history.get('total_events', 0)} dossiers en memoire."
+              f"{memory.get('total_events', 0)} dossiers en memoire."
           )
           PY
 
-      - name: Enregistrer les fichiers NEXUS
+      - name: Enregistrer les donnees NEXUS
         run: |
           git config user.name "NEXUS Bot"
           git config user.email "nexus-bot@users.noreply.github.com"
-          git add nexus_intelligence.py test_nexus_intelligence.py news.json translations_cache.json events.json events_report.json event_history.json index.html
-          git diff --cached --quiet || git commit -m "NEXUS V5.6 - calibration et animations Motion V1"
+          git add nexus_intelligence.py test_nexus_intelligence.py news.json translations_cache.json events.json events_report.json event_history.json
+          git diff --cached --quiet || git commit -m "NEXUS - actualisation des donnees documentaires"
           git push
