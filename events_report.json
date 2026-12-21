@@ -1,80 +1,130 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-21T00:45:42.464684+00:00",
-  "input_article_count": 268,
-  "valid_unique_article_count": 268,
+  "generated_at": "2026-12-21T06:24:20.125599+00:00",
+  "input_article_count": 270,
+  "valid_unique_article_count": 270,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 8,
-  "grouped_article_count": 19,
-  "unmatched_article_count": 249,
+  "event_count": 7,
+  "grouped_article_count": 17,
+  "unmatched_article_count": 253,
   "source_count": 38,
   "threshold": 0.3,
   "window_hours": 96,
   "events": [
     {
-      "id": "aef1049437e6",
-      "title": "Les partisans du Hezbollah se mobilisent dans le centre de Beyrouth, ce qui renforce l'opposition gouvernementale",
+      "id": "6d7f1eccdc2f",
+      "title": "Le chanteur Frankie Valli, icône des sixties aux États-Unis et connu pour son tube Can’t take my eyes off you, est mort à 92 ans",
       "article_count": 4,
       "source_count": 4,
       "sources": [
-        "BBC News",
-        "Financial Times",
-        "NPR",
-        "The New York Times"
+        "franceinfo",
+        "Le Figaro",
+        "Le Monde",
+        "Libération"
       ],
       "keywords": [
-        "beyrouth",
-        "partisans",
-        "hezbollah"
+        "take",
+        "off",
+        "eyes",
+        "chanteur",
+        "frankie",
+        "valli",
+        "mort",
+        "ans"
       ],
-      "match_score": 0.3428,
-      "match_floor": 0.2689,
-      "match_label": "À vérifier"
+      "match_score": 0.4112,
+      "match_floor": 0.3505,
+      "match_label": "Signal textuel modéré"
     },
     {
-      "id": "d63a0fbc0666",
-      "title": "Le Sénat américain adopte un projet de loi sur le contrôle des exportations dans les préoccupations de Nvidia",
+      "id": "444a5a932bd0",
+      "title": "L'Ukraine lance de nouvelles frappes sur le pont clé de Crimée",
       "article_count": 3,
       "source_count": 3,
       "sources": [
+        "Deutsche Welle",
+        "Sky News",
+        "The New York Times"
+      ],
+      "keywords": [
+        "pont",
+        "crimee",
+        "occupee",
+        "russie",
+        "nouvelles",
+        "ukraine"
+      ],
+      "match_score": 0.4363,
+      "match_floor": 0.391,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "f77d9bb25c5e",
+      "title": "OpenAI stoppe l'expérience après que les agents de l'IA commencent à poursuivre leurs propres objectifs, y compris 'mariage de groupe'",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
         "CNBC",
+        "Sky News"
+      ],
+      "keywords": [
+        "agents",
+        "experimental",
+        "mariage",
+        "propres",
+        "compris",
+        "modele",
+        "objectifs",
+        "commence"
+      ],
+      "match_score": 0.326,
+      "match_floor": 0.326,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "ad516b6714fd",
+      "title": "Des dizaines de milliers de partisans du Hezbollah protestent en masse dans le centre de Beyrouth",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "BBC News",
+        "NPR"
+      ],
+      "keywords": [
+        "partisans",
+        "libanais",
+        "beyrouth",
+        "hezbollah",
+        "groupe",
+        "milliers",
+        "deux"
+      ],
+      "match_score": 0.3302,
+      "match_floor": 0.3302,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "cdd6c0e5615d",
+      "title": "Le Sénat américain adopte un projet de loi sur le contrôle des exportations dans les préoccupations de Nvidia",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
         "TechCrunch",
         "The Guardian"
       ],
       "keywords": [
+        "chambre",
         "exportations",
         "puces",
-        "chambre",
         "senat",
+        "americain",
+        "adopte",
         "loi",
         "projet"
       ],
-      "match_score": 0.3037,
-      "match_floor": 0.2726,
+      "match_score": 0.3624,
+      "match_floor": 0.3624,
       "match_label": "À vérifier"
-    },
-    {
-      "id": "72c56d66ce51",
-      "title": "Boxe : terrible désillusion pour Tony Yoka battu par K.-O. par Jarrell Miller",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Figaro",
-        "RFI"
-      ],
-      "keywords": [
-        "jarrell",
-        "pourtant",
-        "desillusion",
-        "round",
-        "yoka",
-        "tony",
-        "miller",
-        "boxe"
-      ],
-      "match_score": 0.4999,
-      "match_floor": 0.4999,
-      "match_label": "Signal textuel modéré"
     },
     {
       "id": "e5b8b69a5b5e",
@@ -89,80 +139,14 @@
         "carburant",
         "propergol",
         "fuite",
-        "spacex",
         "vol",
+        "spacex",
         "vaisseau",
         "essai",
-        "raison"
+        "lancement"
       ],
-      "match_score": 0.3243,
-      "match_floor": 0.3243,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "335225148ac8",
-      "title": "Nouvelles frappes sur le pont de Crimée de Poutine arrêtent le trafic ferroviaire, Ukraine dit",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "Deutsche Welle"
-      ],
-      "keywords": [
-        "pont",
-        "crimee",
-        "ukraine",
-        "nouvelles",
-        "dit"
-      ],
-      "match_score": 0.3461,
-      "match_floor": 0.3461,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "a81c6786aa3e",
-      "title": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "franceinfo",
-        "Libération"
-      ],
-      "keywords": [
-        "oms",
-        "coronavirus",
-        "mers",
-        "detectes",
-        "mortel",
-        "trois",
-        "cas",
-        "chine"
-      ],
-      "match_score": 0.6524,
-      "match_floor": 0.6524,
-      "match_label": "Signal textuel fort"
-    },
-    {
-      "id": "cd4eed3c52f8",
-      "title": "Un soldat américain a été reconnu coupable de fraude sur les paris de Maduro. Voici quoi savoir",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "NPR",
-        "Sky News"
-      ],
-      "keywords": [
-        "soldat",
-        "maduro",
-        "fraude",
-        "reconnu",
-        "coupable",
-        "americain",
-        "apres",
-        "ete"
-      ],
-      "match_score": 0.3112,
-      "match_floor": 0.3112,
+      "match_score": 0.3241,
+      "match_floor": 0.3241,
       "match_label": "À vérifier"
     },
     {
@@ -175,66 +159,317 @@
         "Naval News"
       ],
       "keywords": [
-        "navires",
-        "chantier",
         "valeur",
         "fincantieri",
+        "chantier",
+        "navires",
         "milliard",
         "dollars",
         "naval",
         "americaine"
       ],
-      "match_score": 0.3331,
-      "match_floor": 0.3331,
+      "match_score": 0.332,
+      "match_floor": 0.332,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 25,
-      "matched_index": 9,
-      "score": 0.4999,
-      "title_jaccard": 0.6,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0976,
+      "article_index": 10,
+      "matched_index": 1,
+      "score": 0.5496,
+      "title_jaccard": 0.6667,
+      "title_overlap": 0.9091,
+      "description_jaccard": 0.0385,
       "shared_terms": [
-        "jarrell",
-        "pourtant",
-        "desillusion",
-        "round",
-        "yoka",
-        "tony",
-        "miller",
-        "boxe",
-        "francais",
+        "tube",
+        "take",
+        "off",
+        "eyes",
+        "chanteur",
+        "frankie",
+        "valli",
+        "famille",
+        "connu",
+        "mort",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "chanteur",
+        "connu",
+        "eyes",
+        "frankie",
+        "mort",
+        "off",
+        "take",
+        "tube",
+        "valli"
+      ],
+      "anchor_terms": [
+        "chanteur",
+        "connu",
+        "eyes",
+        "famille",
+        "frankie",
+        "mort",
+        "take",
+        "tube",
+        "valli"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 19,
+      "matched_index": 1,
+      "score": 0.4658,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.8571,
+      "description_jaccard": 0.0938,
+      "shared_terms": [
+        "sixties",
+        "icone",
+        "seasons",
+        "four",
+        "take",
+        "off",
+        "eyes",
+        "chanteur",
+        "frankie",
+        "valli",
+        "connu",
+        "mort"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "frankie",
+        "icone",
+        "mort",
+        "sixties",
+        "valli"
+      ],
+      "anchor_terms": [
+        "chanteur",
+        "four",
+        "frankie",
+        "icone",
+        "mort",
+        "seasons",
+        "sixties",
+        "valli"
+      ],
+      "delta_hours": 0.5
+    },
+    {
+      "article_index": 19,
+      "matched_index": 10,
+      "score": 0.3505,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "take",
+        "off",
+        "eyes",
+        "chanteur",
+        "frankie",
+        "valli",
+        "connu",
+        "mort",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "frankie",
+        "mort",
+        "valli"
+      ],
+      "anchor_terms": [
+        "frankie",
+        "mort",
+        "valli"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 30,
+      "matched_index": 19,
+      "score": 0.3714,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1333,
+      "shared_terms": [
+        "seasons",
+        "four",
+        "voix",
+        "take",
+        "off",
+        "eyes",
+        "chanteur",
+        "frankie",
+        "valli",
+        "mort",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "frankie",
+        "mort",
+        "valli"
+      ],
+      "anchor_terms": [
+        "eyes",
+        "frankie",
+        "mort",
+        "take",
+        "valli",
+        "voix"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 30,
+      "matched_index": 10,
+      "score": 0.3696,
+      "title_jaccard": 0.3077,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "take",
+        "off",
+        "eyes",
+        "chanteur",
+        "frankie",
+        "valli",
+        "age",
+        "mort",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "chanteur",
+        "frankie",
+        "mort",
+        "valli"
+      ],
+      "anchor_terms": [
+        "chanteur",
+        "frankie",
+        "mort",
+        "valli"
+      ],
+      "delta_hours": 0.7
+    },
+    {
+      "article_index": 30,
+      "matched_index": 1,
+      "score": 0.3601,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0541,
+      "shared_terms": [
+        "seasons",
+        "four",
+        "take",
+        "off",
+        "eyes",
+        "chanteur",
+        "frankie",
+        "valli",
+        "avait",
+        "mort",
+        "ans",
+        "decembre"
+      ],
+      "shared_title_terms": [
+        "chanteur",
+        "frankie",
+        "mort",
+        "valli"
+      ],
+      "anchor_terms": [
+        "avait",
+        "chanteur",
+        "decembre",
+        "frankie",
+        "mort",
+        "valli"
+      ],
+      "delta_hours": 1.0
+    },
+    {
+      "article_index": 65,
+      "matched_index": 56,
+      "score": 0.326,
+      "title_jaccard": 0.2222,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.32,
+      "shared_terms": [
+        "agents",
+        "experimental",
+        "mariage",
+        "propres",
+        "compris",
+        "modele",
+        "objectifs",
+        "commence",
+        "openai",
         "apres"
       ],
       "shared_title_terms": [
-        "boxe",
-        "desillusion",
-        "jarrell",
-        "miller",
-        "tony",
-        "yoka"
+        "agents",
+        "apres",
+        "mariage",
+        "openai"
       ],
       "anchor_terms": [
+        "agents",
         "apres",
-        "boxe",
-        "desillusion",
-        "francais",
-        "jarrell",
-        "miller",
-        "pourtant",
-        "round",
-        "tony",
-        "yoka"
+        "commence",
+        "experimental",
+        "mariage",
+        "modele",
+        "objectifs",
+        "openai",
+        "propres"
       ],
-      "delta_hours": 1.1
+      "delta_hours": 1.9
     },
     {
-      "article_index": 37,
-      "matched_index": 26,
-      "score": 0.3243,
+      "article_index": 78,
+      "matched_index": 59,
+      "score": 0.4116,
+      "title_jaccard": 0.3636,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.1818,
+      "shared_terms": [
+        "peninsule",
+        "pont",
+        "crimee",
+        "occupee",
+        "russie",
+        "lance",
+        "nouvelles",
+        "ukraine"
+      ],
+      "shared_title_terms": [
+        "crimee",
+        "nouvelles",
+        "pont",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "crimee",
+        "nouvelles",
+        "occupee",
+        "peninsule",
+        "pont",
+        "ukraine"
+      ],
+      "delta_hours": 2.9
+    },
+    {
+      "article_index": 89,
+      "matched_index": 86,
+      "score": 0.3241,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1923,
@@ -242,12 +477,12 @@
         "carburant",
         "propergol",
         "fuite",
-        "spacex",
         "vol",
+        "spacex",
         "vaisseau",
         "essai",
-        "raison",
         "lancement",
+        "raison",
         "systeme",
         "apres"
       ],
@@ -269,19 +504,19 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 39,
-      "matched_index": 2,
-      "score": 0.3252,
+      "article_index": 91,
+      "matched_index": 74,
+      "score": 0.3624,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.075,
       "shared_terms": [
+        "chambre",
         "exportations",
         "puces",
-        "chambre",
         "senat",
-        "adopte",
         "americain",
+        "adopte",
         "loi",
         "projet"
       ],
@@ -302,268 +537,86 @@
       "delta_hours": 3.2
     },
     {
-      "article_index": 47,
-      "matched_index": 2,
-      "score": 0.3132,
-      "title_jaccard": 0.3125,
-      "title_overlap": 0.5556,
-      "description_jaccard": 0.0638,
+      "article_index": 96,
+      "matched_index": 78,
+      "score": 0.5062,
+      "title_jaccard": 0.5455,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.1429,
       "shared_terms": [
-        "nvidia",
-        "scandale",
-        "exportations",
-        "puces",
-        "chambre",
-        "senat",
-        "controle",
-        "loi",
-        "projet"
-      ],
-      "shared_title_terms": [
-        "controle",
-        "exportations",
-        "loi",
-        "nvidia",
-        "senat"
-      ],
-      "anchor_terms": [
-        "controle",
-        "exportations",
-        "nvidia",
-        "projet",
-        "puces",
-        "senat"
-      ],
-      "delta_hours": 4.2
-    },
-    {
-      "article_index": 47,
-      "matched_index": 39,
-      "score": 0.2726,
-      "title_jaccard": 0.1875,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.1333,
-      "shared_terms": [
-        "exportations",
-        "puces",
-        "chambre",
-        "senat",
-        "loi",
-        "projet"
-      ],
-      "shared_title_terms": [
-        "exportations",
-        "puces",
-        "senat"
-      ],
-      "anchor_terms": [
-        "exportations",
-        "projet",
-        "puces",
-        "senat"
-      ],
-      "delta_hours": 1.0
-    },
-    {
-      "article_index": 60,
-      "matched_index": 48,
-      "score": 0.6524,
-      "title_jaccard": 1.0,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "oms",
-        "coronavirus",
-        "mers",
-        "detectes",
-        "mortel",
-        "trois",
-        "cas",
-        "chine"
-      ],
-      "shared_title_terms": [
-        "cas",
-        "chine",
-        "coronavirus",
-        "detectes",
-        "mers",
-        "mortel",
-        "oms",
-        "trois"
-      ],
-      "anchor_terms": [
-        "chine",
-        "coronavirus",
-        "detectes",
-        "mers",
-        "mortel",
-        "trois"
-      ],
-      "delta_hours": 1.0
-    },
-    {
-      "article_index": 61,
-      "matched_index": 31,
-      "score": 0.3461,
-      "title_jaccard": 0.3571,
-      "title_overlap": 0.5556,
-      "description_jaccard": 0.0,
-      "shared_terms": [
+        "greves",
+        "coupe",
         "pont",
         "crimee",
-        "ukraine",
+        "occupee",
+        "russie",
         "nouvelles",
-        "dit"
+        "ukraine"
       ],
       "shared_title_terms": [
+        "coupe",
         "crimee",
-        "dit",
+        "greves",
         "nouvelles",
         "pont",
         "ukraine"
       ],
       "anchor_terms": [
+        "coupe",
         "crimee",
+        "greves",
         "nouvelles",
+        "occupee",
         "pont",
         "ukraine"
       ],
-      "delta_hours": 3.3
+      "delta_hours": 4.9
     },
     {
-      "article_index": 75,
-      "matched_index": 49,
-      "score": 0.3099,
+      "article_index": 96,
+      "matched_index": 59,
+      "score": 0.391,
       "title_jaccard": 0.3333,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.087,
-      "shared_terms": [
-        "centre",
-        "groupe",
-        "partisans",
-        "beyrouth",
-        "hezbollah"
-      ],
-      "shared_title_terms": [
-        "beyrouth",
-        "centre",
-        "hezbollah",
-        "partisans"
-      ],
-      "anchor_terms": [
-        "beyrouth",
-        "centre",
-        "groupe",
-        "hezbollah",
-        "partisans"
-      ],
-      "delta_hours": 1.7
-    },
-    {
-      "article_index": 77,
-      "matched_index": 75,
-      "score": 0.3643,
-      "title_jaccard": 0.3636,
       "title_overlap": 0.5714,
-      "description_jaccard": 0.0455,
+      "description_jaccard": 0.2,
       "shared_terms": [
-        "protestent",
-        "libanais",
-        "partisans",
-        "beyrouth",
-        "hezbollah"
+        "pont",
+        "crimee",
+        "occupee",
+        "russie",
+        "nouvelles",
+        "ukraine"
       ],
       "shared_title_terms": [
-        "beyrouth",
-        "hezbollah",
-        "partisans",
-        "protestent"
+        "crimee",
+        "nouvelles",
+        "pont",
+        "ukraine"
       ],
       "anchor_terms": [
-        "beyrouth",
-        "hezbollah",
-        "partisans",
-        "protestent"
+        "crimee",
+        "nouvelles",
+        "occupee",
+        "pont",
+        "russie",
+        "ukraine"
       ],
-      "delta_hours": 0.2
+      "delta_hours": 7.8
     },
     {
-      "article_index": 77,
-      "matched_index": 49,
-      "score": 0.2689,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.0909,
-      "shared_terms": [
-        "iran",
-        "beyrouth",
-        "partisans",
-        "hezbollah"
-      ],
-      "shared_title_terms": [
-        "beyrouth",
-        "hezbollah",
-        "partisans"
-      ],
-      "anchor_terms": [
-        "beyrouth",
-        "hezbollah",
-        "iran",
-        "partisans"
-      ],
-      "delta_hours": 1.8
-    },
-    {
-      "article_index": 101,
-      "matched_index": 77,
-      "score": 0.5109,
-      "title_jaccard": 0.5556,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.2174,
-      "shared_terms": [
-        "semaines",
-        "libanais",
-        "gouvernement",
-        "partisans",
-        "manifestations",
-        "beyrouth",
-        "hezbollah",
-        "grandes",
-        "contre"
-      ],
-      "shared_title_terms": [
-        "beyrouth",
-        "contre",
-        "gouvernement",
-        "hezbollah",
-        "partisans"
-      ],
-      "anchor_terms": [
-        "beyrouth",
-        "contre",
-        "gouvernement",
-        "grandes",
-        "hezbollah",
-        "manifestations",
-        "partisans",
-        "semaines"
-      ],
-      "delta_hours": 4.1
-    },
-    {
-      "article_index": 101,
-      "matched_index": 75,
-      "score": 0.3267,
+      "article_index": 115,
+      "matched_index": 57,
+      "score": 0.3302,
       "title_jaccard": 0.25,
       "title_overlap": 0.4286,
       "description_jaccard": 0.16,
       "shared_terms": [
-        "libanais",
-        "groupe",
         "partisans",
-        "milliers",
+        "libanais",
         "beyrouth",
         "hezbollah",
+        "groupe",
+        "milliers",
         "deux"
       ],
       "shared_title_terms": [
@@ -579,82 +632,20 @@
         "libanais",
         "partisans"
       ],
-      "delta_hours": 4.3
+      "delta_hours": 13.7
     },
     {
-      "article_index": 101,
-      "matched_index": 49,
-      "score": 0.2759,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.1111,
-      "shared_terms": [
-        "militant",
-        "groupe",
-        "partisans",
-        "beyrouth",
-        "hezbollah"
-      ],
-      "shared_title_terms": [
-        "beyrouth",
-        "hezbollah",
-        "partisans"
-      ],
-      "anchor_terms": [
-        "beyrouth",
-        "groupe",
-        "hezbollah",
-        "militant",
-        "partisans"
-      ],
-      "delta_hours": 5.9
-    },
-    {
-      "article_index": 176,
-      "matched_index": 138,
-      "score": 0.3112,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0526,
-      "shared_terms": [
-        "soldat",
-        "maduro",
-        "fraude",
-        "reconnu",
-        "coupable",
-        "americain",
-        "apres",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "americain",
-        "coupable",
-        "fraude",
-        "maduro",
-        "soldat"
-      ],
-      "anchor_terms": [
-        "americain",
-        "apres",
-        "coupable",
-        "fraude",
-        "maduro",
-        "soldat"
-      ],
-      "delta_hours": 22.8
-    },
-    {
-      "article_index": 209,
-      "matched_index": 205,
-      "score": 0.3331,
+      "article_index": 215,
+      "matched_index": 212,
+      "score": 0.332,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1538,
       "shared_terms": [
-        "navires",
-        "chantier",
         "valeur",
         "fincantieri",
+        "chantier",
+        "navires",
         "milliard",
         "dollars",
         "naval",
