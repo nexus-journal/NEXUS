@@ -1,5 +1,5 @@
 /* NEXUS V5.9 — cache versionné, données réseau prioritaires et mode hors ligne. */
-const CACHE_NAME = 'nexus-v8';
+const CACHE_NAME = 'nexus-v8-2';
 const APP_BASE = new URL('./', self.location.href);
 const CORE_FILES = [
   new URL('./', APP_BASE).href,
@@ -39,7 +39,11 @@ async function networkFirst(request, cacheKey = request) {
     return response;
   } catch (_) {
     const cached = await cache.match(cacheKey);
-    if (cached) return cached;
+    if (cached) {
+      const headers = new Headers(cached.headers);
+      headers.set('X-Nexus-Cache', '1');
+      return new Response(cached.body, { status: cached.status, statusText: cached.statusText, headers });
+    }
     return new Response('Contenu indisponible hors ligne.', {
       status: 503,
       headers: { 'Content-Type': 'text/plain; charset=utf-8' }
