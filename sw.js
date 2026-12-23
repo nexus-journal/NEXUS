@@ -1,10 +1,11 @@
 /* NEXUS V5.9 — cache versionné, données réseau prioritaires et mode hors ligne. */
-const CACHE_NAME = 'nexus-v8-2';
+const CACHE_NAME = 'nexus-v8-4';
 const APP_BASE = new URL('./', self.location.href);
 const CORE_FILES = [
   new URL('./', APP_BASE).href,
   new URL('index.html', APP_BASE).href,
-  new URL('manifest.json', APP_BASE).href
+  new URL('manifest.json', APP_BASE).href,
+  new URL('InstrumentSans.woff2', APP_BASE).href
 ];
 const DATA_FILES = ['news.json', 'events.json', 'event_history.json'];
 const DATA_KEYS = DATA_FILES.map(file => new URL(file, APP_BASE).href);
