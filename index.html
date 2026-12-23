@@ -9,6 +9,7 @@
   <link rel="manifest" href="./manifest.json">
   <title>NEXUS — Journal d'information · V5.9</title>
   <style>
+    @font-face { font-family: "Instrument Sans"; src: url("./InstrumentSans.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
     :root {
       color-scheme: dark;
       --bg: #0b0d0e;
@@ -29,7 +30,7 @@
       --shell-width: 980px;
       --page-gutter: 16px;
       --shadow: 0 12px 34px rgba(0, 0, 0, .18);
-      --font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
     :root[data-mode="light"] {
       color-scheme: light;
@@ -80,9 +81,9 @@
       color: var(--accent); font-size: calc(14px * var(--type-scale)); font-weight: 850; letter-spacing: -.05em;
     }
     .brand-name { font-size: calc(15px * var(--type-scale)); font-weight: 850; letter-spacing: .22em; line-height: 1.1; }
-    .brand-sub { margin-top: 3px; color: var(--muted); font-size: calc(11px * var(--type-scale)); letter-spacing: .13em; text-transform: uppercase; }
+    .brand-sub { margin-top: 3px; color: var(--muted); font-size: calc(12px * var(--type-scale)); letter-spacing: .13em; text-transform: uppercase; }
     .top-actions { display: flex; align-items: center; gap: 9px; }
-    .status { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: calc(11px * var(--type-scale)); white-space: nowrap; }
+    .status { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: calc(12px * var(--type-scale)); white-space: nowrap; }
     .status-dot { width: 7px; height: 7px; flex: none; border-radius: 50%; background: var(--muted); }
     .status.online .status-dot { background: var(--success); }
     .status.warning .status-dot { background: var(--warning); }
@@ -99,7 +100,7 @@
     .page { display: none; }
     .page.active { display: block; }
     .page-head { margin: 0 0 20px; }
-    .eyebrow { margin: 0 0 7px; color: var(--muted); font-size: calc(11px * var(--type-scale)); font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .eyebrow { margin: 0 0 7px; color: var(--muted); font-size: calc(12px * var(--type-scale)); font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
     h1 { margin: 0 0 8px; font-size: calc(clamp(29px, 6vw, 42px) * var(--type-scale)); line-height: 1.06; letter-spacing: -.055em; font-weight: 690; }
     h2 { margin: 0 0 5px; font-size: calc(19px * var(--type-scale)); line-height: 1.2; letter-spacing: -.035em; font-weight: 690; }
     h3 { margin: 0; font-size: calc(15px * var(--type-scale)); line-height: 1.4; letter-spacing: -.02em; font-weight: 680; }
@@ -115,7 +116,7 @@
     }
     .hero h1 { position: relative; max-width: 560px; z-index: 1; }
     .hero .lede { position: relative; z-index: 1; max-width: 540px; }
-    .hero-meta { position: relative; z-index: 1; display: flex; gap: 7px 13px; flex-wrap: wrap; margin-top: 16px; color: var(--muted); font-size: calc(11px * var(--type-scale)); }
+    .hero-meta { position: relative; z-index: 1; display: flex; gap: 7px 13px; flex-wrap: wrap; margin-top: 16px; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .hero-meta span { min-width: 0; }
     .freshness { color: var(--success); }
     .freshness.warning { color: var(--warning); }
@@ -124,27 +125,27 @@
     .resume-card { display: flex; align-items: center; gap: 10px; margin: 0 0 13px; padding: 11px 13px; }
     .resume-mark { width: 32px; height: 32px; flex: none; display: grid; place-items: center; border: 1px solid rgba(var(--accent-rgb), .3); border-radius: 9px; color: var(--accent); }
     .resume-copy { min-width: 0; flex: 1; }
-    .resume-copy small { display: block; color: var(--muted); font-size: calc(11px * var(--type-scale)); }
+    .resume-copy small { display: block; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .resume-copy button { display: block; max-width: 100%; padding: 0; border: 0; background: transparent; color: var(--text); font-size: calc(12px * var(--type-scale)); font-weight: 720; text-align: left; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; cursor: pointer; }
     .resume-dismiss { width: 36px; min-height: 36px; border: 1px solid var(--line); border-radius: 9px; background: transparent; color: var(--muted); }
     .briefing { padding: 17px; margin-bottom: 17px; }
     .briefing-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
     .briefing-title { font-size: calc(19px * var(--type-scale)); font-weight: 710; letter-spacing: -.04em; }
-    .briefing-stats { display: grid; justify-items: end; gap: 2px; color: var(--muted); font-size: calc(11px * var(--type-scale)); text-align: right; }
+    .briefing-stats { display: grid; justify-items: end; gap: 2px; color: var(--muted); font-size: calc(12px * var(--type-scale)); text-align: right; }
     .briefing-stats strong { color: var(--accent); font-size: calc(14px * var(--type-scale)); }
     .briefing-summary { max-width: 70ch; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.65; }
     .briefing-lead { padding: 14px 0 11px; border-top: 1px solid var(--line); }
-    .briefing-kicker { margin-bottom: 6px; color: var(--accent); font-size: calc(11px * var(--type-scale)); font-weight: 800; letter-spacing: .12em; }
+    .briefing-kicker { margin-bottom: 6px; color: var(--accent); font-size: calc(12px * var(--type-scale)); font-weight: 800; letter-spacing: .12em; }
     .briefing-lead-title { display: block; width: 100%; margin: 6px 0; padding: 0; border: 0; background: none; color: var(--text); font-size: calc(18px * var(--type-scale)); font-weight: 700; line-height: 1.34; text-align: left; cursor: pointer; }
     .briefing-lead-summary { margin: 0; color: var(--muted); font-size: calc(13px * var(--type-scale)); line-height: 1.65; }
     .briefing-list { display: grid; gap: 0; margin: 8px 0 12px; }
     .briefing-item { display: grid; grid-template-columns: 25px minmax(0,1fr); gap: 9px; padding: 10px 0; border-top: 1px solid var(--line); }
-    .briefing-index { color: var(--muted); font-size: calc(11px * var(--type-scale)); font-variant-numeric: tabular-nums; }
+    .briefing-index { color: var(--muted); font-size: calc(12px * var(--type-scale)); font-variant-numeric: tabular-nums; }
     .briefing-item button { padding: 0; border: 0; background: none; color: var(--text); font-size: calc(13px * var(--type-scale)); font-weight: 680; line-height: 1.42; text-align: left; cursor: pointer; }
-    .briefing-item small { display: block; margin-top: 4px; color: var(--muted); font-size: calc(11px * var(--type-scale)); line-height: 1.5; }
+    .briefing-item small { display: block; margin-top: 4px; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.5; }
     .briefing-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .briefing-duration { margin-left: auto; color: var(--muted); font-size: calc(11px * var(--type-scale)); }
-    .audio-status { min-height: 18px; margin-top: 8px; color: var(--muted); font-size: calc(11px * var(--type-scale)); }
+    .briefing-duration { margin-left: auto; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
+    .audio-status { min-height: 18px; margin-top: 8px; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .primary-button, .quiet-button, .text-button, .action-button, .profile-button {
       min-height: 42px; display: inline-flex; align-items: center; justify-content: center; gap: 7px;
       border-radius: 10px; font-size: calc(12px * var(--type-scale)); font-weight: 720; text-align: center;
@@ -154,8 +155,8 @@
     .text-button { min-height: 36px; padding: 4px 0; background: transparent; color: var(--accent); }
     .section-head { display: flex; align-items: end; justify-content: space-between; gap: 12px; margin: 24px 0 11px; }
     .section-head .eyebrow { margin-bottom: 4px; }
-    .meta { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; color: var(--muted); font-size: calc(11px * var(--type-scale)); }
-    .tag { color: var(--accent); font-size: calc(11px * var(--type-scale)); font-weight: 800; letter-spacing: .07em; text-transform: uppercase; }
+    .meta { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
+    .tag { color: var(--accent); font-size: calc(12px * var(--type-scale)); font-weight: 800; letter-spacing: .07em; text-transform: uppercase; }
     .story-list { display: grid; gap: 10px; }
     .story { display: grid; grid-template-columns: minmax(0, 1fr) 84px; gap: 12px; padding: 13px; }
     .story.no-image { grid-template-columns: minmax(0,1fr); }
@@ -176,70 +177,70 @@
     .search::placeholder, .text-input::placeholder { color: var(--muted); opacity: .8; }
     .category-row, .chip-row { display: flex; gap: 7px; overflow-x: auto; padding: 3px 0 10px; scrollbar-width: none; }
     .category-row::-webkit-scrollbar, .chip-row::-webkit-scrollbar { display: none; }
-    .chip { min-height: 36px; flex: none; padding: 7px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--muted); font-size: calc(11px * var(--type-scale)); white-space: nowrap; }
+    .chip { min-height: 36px; flex: none; padding: 7px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--muted); font-size: calc(12px * var(--type-scale)); white-space: nowrap; }
     .chip.active { border-color: rgba(var(--accent-rgb), .55); background: rgba(var(--accent-rgb), .11); color: var(--text); }
     .advanced-filters { margin: 3px 0 10px; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .advanced-filters summary { width: max-content; cursor: pointer; }
     .filter-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; margin-top: 10px; }
-    .results-line { margin: 5px 0 10px; color: var(--muted); font-size: calc(11px * var(--type-scale)); }
+    .results-line { margin: 5px 0 10px; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .load-more { display: flex; justify-content: center; margin: 16px 0; }
     .analysis-tabs, .library-tabs { display: flex; gap: 6px; overflow-x: auto; margin: 14px 0 13px; padding-bottom: 3px; scrollbar-width: none; }
-    .tab-button { min-height: 40px; flex: none; padding: 8px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--muted); font-size: calc(11px * var(--type-scale)); font-weight: 720; white-space: nowrap; }
+    .tab-button { min-height: 40px; flex: none; padding: 8px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--muted); font-size: calc(12px * var(--type-scale)); font-weight: 720; white-space: nowrap; }
     .tab-button[aria-selected="true"] { border-color: rgba(var(--accent-rgb), .52); background: rgba(var(--accent-rgb), .12); color: var(--text); }
     [role="tabpanel"] { min-width: 0; }
     .analysis-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 9px; }
     .analysis-tile { padding: 14px; }
     .analysis-number { margin: 6px 0 1px; font-size: calc(27px * var(--type-scale)); font-weight: 710; line-height: 1.05; letter-spacing: -.055em; font-variant-numeric: tabular-nums; }
-    .analysis-label { color: var(--muted); font-size: calc(11px * var(--type-scale)); }
+    .analysis-label { color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .topic-list { padding: 4px 13px; }
     .topic-row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: calc(12px * var(--type-scale)); }
     .topic-row:last-child { border-bottom: 0; }
-    .topic-count { color: var(--muted); font-size: calc(11px * var(--type-scale)); font-variant-numeric: tabular-nums; }
+    .topic-count { color: var(--muted); font-size: calc(12px * var(--type-scale)); font-variant-numeric: tabular-nums; }
     .source-list { display: flex; flex-wrap: wrap; gap: 7px; }
-    .source-pill { min-height: 36px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--muted); font-size: calc(11px * var(--type-scale)); }
-    .notice { margin: 10px 0 0; color: var(--muted); font-size: calc(11px * var(--type-scale)); line-height: 1.6; }
+    .source-pill { min-height: 36px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--muted); font-size: calc(12px * var(--type-scale)); }
+    .notice { margin: 10px 0 0; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.6; }
     .trend-panel { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; min-height: 130px; padding: 13px; align-items: end; }
     .trend-day { min-width: 0; display: grid; grid-template-rows: 18px 1fr 17px; gap: 5px; justify-items: center; text-align: center; }
-    .trend-count { color: var(--muted); font-size: calc(11px * var(--type-scale)); font-variant-numeric: tabular-nums; }
+    .trend-count { color: var(--muted); font-size: calc(12px * var(--type-scale)); font-variant-numeric: tabular-nums; }
     .trend-track { width: 100%; height: 76px; display: flex; align-items: end; overflow: hidden; border-radius: 5px; background: var(--surface-2); }
     .trend-bar { width: 100%; min-height: 3px; border-radius: 5px 5px 2px 2px; background: var(--accent); }
-    .trend-label { color: var(--muted); font-size: calc(11px * var(--type-scale)); text-transform: capitalize; }
+    .trend-label { color: var(--muted); font-size: calc(12px * var(--type-scale)); text-transform: capitalize; }
     .coverage-list, .memory-list { display: grid; gap: 10px; }
     .coverage-card, .memory-card { padding: 14px; }
     .coverage-top, .memory-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .coverage-score, .memory-status { padding: 4px 7px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: calc(11px * var(--type-scale)); font-weight: 760; }
+    .coverage-score, .memory-status { padding: 4px 7px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: calc(12px * var(--type-scale)); font-weight: 760; }
     .coverage-article { display: block; width: 100%; margin-top: 10px; padding: 10px 0 0; border: 0; border-top: 1px solid var(--line); background: transparent; text-align: left; cursor: pointer; }
     .coverage-article strong { display: block; font-size: calc(12px * var(--type-scale)); line-height: 1.45; }
-    .coverage-article small { display: block; margin-top: 4px; color: var(--muted); font-size: calc(11px * var(--type-scale)); }
+    .coverage-article small { display: block; margin-top: 4px; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .media-card { display: flex; align-items: center; gap: 11px; padding: 12px; }
-    .media-avatar { width: 36px; height: 36px; flex: none; display: grid; place-items: center; border: 1px solid rgba(var(--accent-rgb), .3); border-radius: 10px; background: rgba(var(--accent-rgb), .09); color: var(--accent); font-size: calc(11px * var(--type-scale)); font-weight: 850; }
+    .media-avatar { width: 36px; height: 36px; flex: none; display: grid; place-items: center; border: 1px solid rgba(var(--accent-rgb), .3); border-radius: 10px; background: rgba(var(--accent-rgb), .09); color: var(--accent); font-size: calc(12px * var(--type-scale)); font-weight: 850; }
     .media-copy { min-width: 0; flex: 1; }
-    .media-copy p { margin: 3px 0 0; color: var(--muted); font-size: calc(11px * var(--type-scale)); line-height: 1.5; }
-    .media-count { color: var(--muted); font-size: calc(11px * var(--type-scale)); white-space: nowrap; }
-    .memory-group { margin: 17px 0 8px; color: var(--muted); font-size: calc(11px * var(--type-scale)); font-weight: 820; letter-spacing: .13em; text-transform: uppercase; }
-    .memory-meta { margin: 4px 0 0; color: var(--muted); font-size: calc(11px * var(--type-scale)); line-height: 1.5; }
+    .media-copy p { margin: 3px 0 0; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.5; }
+    .media-count { color: var(--muted); font-size: calc(12px * var(--type-scale)); white-space: nowrap; }
+    .memory-group { margin: 17px 0 8px; color: var(--muted); font-size: calc(12px * var(--type-scale)); font-weight: 820; letter-spacing: .13em; text-transform: uppercase; }
+    .memory-meta { margin: 4px 0 0; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.5; }
     .memory-links { display: grid; gap: 7px; margin-top: 10px; }
-    .memory-links a { font-size: calc(11px * var(--type-scale)); line-height: 1.45; overflow-wrap: anywhere; }
+    .memory-links a { font-size: calc(12px * var(--type-scale)); line-height: 1.45; overflow-wrap: anywhere; }
     .memory-history { margin-top: 11px; padding-top: 10px; border-top: 1px solid var(--line); }
-    .memory-history summary { color: var(--accent); font-size: calc(11px * var(--type-scale)); font-weight: 750; cursor: pointer; }
+    .memory-history summary { color: var(--accent); font-size: calc(12px * var(--type-scale)); font-weight: 750; cursor: pointer; }
     .memory-history ol { display: grid; gap: 8px; margin: 10px 0 0; padding-left: 18px; }
-    .memory-history li { padding-left: 2px; color: var(--muted); font-size: calc(11px * var(--type-scale)); line-height: 1.5; }
+    .memory-history li { padding-left: 2px; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.5; }
     .studio-stack { display: grid; gap: 12px; }
     .studio-panel { padding: 16px; }
     .panel-head { margin-bottom: 12px; }
-    .panel-head p { margin: 4px 0 0; color: var(--muted); font-size: calc(11px * var(--type-scale)); }
-    .studio-label { margin: 15px 0 8px; color: var(--muted); font-size: calc(11px * var(--type-scale)); font-weight: 820; letter-spacing: .12em; text-transform: uppercase; }
+    .panel-head p { margin: 4px 0 0; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
+    .studio-label { margin: 15px 0 8px; color: var(--muted); font-size: calc(12px * var(--type-scale)); font-weight: 820; letter-spacing: .12em; text-transform: uppercase; }
     .studio-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); }
     .field-copy { min-width: 0; }
     .field-copy strong { display: block; font-size: calc(12px * var(--type-scale)); }
-    .field-copy small { display: block; margin-top: 3px; color: var(--muted); font-size: calc(11px * var(--type-scale)); line-height: 1.4; }
+    .field-copy small { display: block; margin-top: 3px; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.4; }
     .segmented { display: flex; gap: 3px; padding: 3px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-2); }
-    .segmented button { min-height: 34px; padding: 6px 9px; border: 0; border-radius: 6px; background: transparent; color: var(--muted); font-size: calc(11px * var(--type-scale)); cursor: pointer; }
+    .segmented button { min-height: 34px; padding: 6px 9px; border: 0; border-radius: 6px; background: transparent; color: var(--muted); font-size: calc(12px * var(--type-scale)); cursor: pointer; }
     .segmented button.active { background: var(--surface-3); color: var(--text); }
     input[type="range"] { width: 112px; accent-color: var(--accent); }
     input[type="color"] { width: 42px; height: 34px; padding: 2px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-2); }
     .pref-list { display: flex; flex-wrap: wrap; gap: 7px; }
-    .pref-chip { min-height: 36px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); color: var(--muted); font-size: calc(11px * var(--type-scale)); cursor: pointer; }
+    .pref-chip { min-height: 36px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); color: var(--muted); font-size: calc(12px * var(--type-scale)); cursor: pointer; }
     .pref-chip[aria-pressed="true"] { border-color: rgba(var(--accent-rgb), .52); background: rgba(var(--accent-rgb), .12); color: var(--text); }
     .profile-row { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 8px; }
     .backup-actions { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -251,7 +252,7 @@
       backdrop-filter: blur(16px);
     }
     .nav-inner { width: min(100%, 600px); display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; margin: 0 auto; }
-    .nav-button { min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 5px 2px; border-radius: 10px; background: transparent; color: var(--muted); font-size: calc(11px * var(--type-scale)); font-weight: 680; }
+    .nav-button { min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 5px 2px; border-radius: 10px; background: transparent; color: var(--muted); font-size: calc(12px * var(--type-scale)); font-weight: 680; }
     .nav-button svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
     .nav-button[aria-current="page"] { background: rgba(var(--accent-rgb), .1); color: var(--accent); }
     .reader-backdrop { position: fixed; inset: 0; z-index: 60; display: none; align-items: end; justify-content: center; padding: 14px; background: rgba(0,0,0,.62); backdrop-filter: blur(5px); }
@@ -264,15 +265,15 @@
     .reader-media audio, .reader-media video { display: block; width: 100%; max-height: 300px; margin: 10px 0; border-radius: 10px; background: var(--surface-2); }
     .reader-description { margin: 0 0 16px; color: var(--muted); font-size: calc(14px * var(--type-scale)); line-height: 1.75; white-space: pre-line; overflow-wrap: anywhere; }
     .reader-actions { display: flex; gap: 7px; flex-wrap: wrap; }
-    .reader-note { margin: 14px 0 0; color: var(--muted); font-size: calc(11px * var(--type-scale)); line-height: 1.55; }
+    .reader-note { margin: 14px 0 0; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.55; }
     .audio-dock { position: fixed; right: 12px; bottom: calc(78px + env(safe-area-inset-bottom)); left: 12px; z-index: 40; display: flex; align-items: center; gap: 10px; width: min(calc(100% - 24px), 580px); margin: 0 auto; padding: 10px 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface-3); box-shadow: var(--shadow); }
     .audio-dock[hidden] { display: none; }
     .audio-dock-copy { min-width: 0; flex: 1; }
-    .audio-dock-kicker { color: var(--muted); font-size: calc(11px * var(--type-scale)); font-weight: 820; letter-spacing: .12em; }
-    .audio-dock-title { overflow: hidden; margin-top: 2px; font-size: calc(11px * var(--type-scale)); font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
-    .audio-dock-meta { color: var(--muted); font-size: calc(11px * var(--type-scale)); }
+    .audio-dock-kicker { color: var(--muted); font-size: calc(12px * var(--type-scale)); font-weight: 820; letter-spacing: .12em; }
+    .audio-dock-title { overflow: hidden; margin-top: 2px; font-size: calc(12px * var(--type-scale)); font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+    .audio-dock-meta { color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .audio-dock .icon-button { width: 38px; height: 38px; }
-    .audio-speed { width: 72px; min-height: 38px; padding: 5px 6px; font-size: calc(11px * var(--type-scale)); }
+    .audio-speed { width: 72px; min-height: 38px; padding: 5px 6px; font-size: calc(12px * var(--type-scale)); }
     .toast { position: fixed; right: 16px; bottom: calc(145px + env(safe-area-inset-bottom)); left: 16px; z-index: 80; width: max-content; max-width: calc(100% - 32px); margin: 0 auto; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-3); color: var(--text); font-size: calc(12px * var(--type-scale)); opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity .16s, transform .16s; }
     .toast.show { opacity: 1; transform: translateY(0); }
     .visually-hidden { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important; }
@@ -295,18 +296,18 @@
     @media (max-width: 420px) {
       :root { --page-gutter: 13px; }
       .topbar-inner { min-height: 58px; }
-      .status { font-size: calc(11px * var(--type-scale)); }
+      .status { font-size: calc(12px * var(--type-scale)); }
       .hero { padding: 18px; }
       .filter-grid { grid-template-columns: 1fr 1fr; }
       .reader { padding: 15px; }
       .reader-actions > * { flex: 1 1 42%; }
-      .briefing-stats { font-size: calc(11px * var(--type-scale)); }
+      .briefing-stats { font-size: calc(12px * var(--type-scale)); }
       .analysis-tabs, .library-tabs { margin-right: -2px; }
     }
     /* Cibles tactiles confortables */
     .chip, .source-pill, .pref-chip, .text-button, .segmented button, .tab-button { min-height: 42px; }
     .action-button { width: 44px; min-height: 44px; }
-    .nav-button { font-size: min(calc(11px * var(--type-scale)), 12px); }
+    .nav-button { font-size: min(calc(12px * var(--type-scale)), 12px); }
     .briefing-stats strong { white-space: nowrap; }
     .briefing-stats span { white-space: nowrap; }
     .translated { padding: 1px 6px; border: 1px solid var(--line); border-radius: 999px; }
@@ -332,9 +333,7 @@
     :root[data-intensity="immersive"] .hero::after { border-color: rgba(var(--accent-rgb), .42); box-shadow: 0 0 0 24px rgba(var(--accent-rgb), .055), 0 0 0 48px rgba(var(--accent-rgb), .032); }
 
     /* Mouvements */
-    :root[data-motion="subtle"] .page.active { animation: page-in .2s ease-out; }
-    @keyframes page-in { from { opacity: 0; } to { opacity: 1; } }
-    :root[data-motion="off"] { scroll-behavior: auto; }
+        :root[data-motion="off"] { scroll-behavior: auto; }
     :root[data-motion="off"] *, :root[data-motion="off"] *::before, :root[data-motion="off"] *::after { animation: none !important; transition: none !important; }
 
     @media (max-width: 520px) {
@@ -350,6 +349,63 @@
     .brand-sub { font-size: 9px; white-space: nowrap; letter-spacing: .08em; }
     .briefing-item small, .briefing-lead-summary { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
     .briefing-lead-summary { -webkit-line-clamp: 5; }
+
+    /* Détails du système : sélection, curseur, appui, chiffres */
+    html { -webkit-tap-highlight-color: transparent; caret-color: var(--accent); scrollbar-color: var(--surface-3) transparent; }
+    ::selection { background: rgba(var(--accent-rgb), .32); color: var(--text); }
+    h1, h2, h3, .story-title, .briefing-lead-title { text-wrap: balance; }
+    .meta, .hero-meta, .analysis-number, .trend-count { font-variant-numeric: tabular-nums; }
+    button, .primary-button, .quiet-button { transition: transform .12s cubic-bezier(.16,1,.3,1), background-color .15s, border-color .15s; }
+    button:active:not(:disabled), a.primary-button:active { transform: scale(.97); }
+    .chip, .source-pill, .pref-chip, .text-button, .segmented button, .tab-button, .resume-dismiss { min-height: 44px; }
+    .brand-mark { flex: none; }
+
+    .home-grid { grid-template-columns: minmax(0, 1fr); }
+    .home-side { min-width: 0; }
+    @media (min-width: 760px) { .home-grid { grid-template-columns: minmax(0,1.35fr) minmax(260px,.85fr); } }
+    .brand-sub { overflow: hidden; text-overflow: ellipsis; }
+    .brand > div:last-child { min-width: 0; }
+
+    /* En-tête du matin : plus de slogan, l'essentiel d'abord */
+    .hero { margin-bottom: 8px; padding: 2px 2px 8px; overflow: visible; }
+    .hero h1 { margin-bottom: 10px; }
+    .hero::after { display: none; }
+    .since { display: flex; width: 100%; min-height: 48px; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 13px; border: 1px solid rgba(var(--accent-rgb), .34); border-radius: 14px 4px 14px 4px; background: rgba(var(--accent-rgb), .08); color: var(--text); text-align: left; cursor: pointer; font-size: calc(13px * var(--type-scale)); }
+    .hero-meta { margin-top: 10px; }
+    #resumeWrap { margin-top: 13px; }
+    .briefing { border-radius: 24px 6px 24px 6px; }
+    .story-desc, .briefing-lead-summary, .lede { font-size: calc(14px * var(--type-scale)); }
+    .briefing-item small { -webkit-line-clamp: 2; }
+
+    /* Flux : une ouverture, puis des lignes faciles à parcourir */
+    #newsStories .story-desc, #homeStories .story-desc, #libraryStories .story-desc { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+    #newsStories > .story:first-child:not(.no-image) { display: flex; flex-direction: column-reverse; border-radius: 6px 24px 6px 24px; }
+    #newsStories > .story:first-child .story-image { width: 100%; height: 180px; }
+    #newsStories > .story:first-child .story-title { font-size: calc(20px * var(--type-scale)); }
+    :root[data-cards="mat"] #newsStories > .story:not(:first-child) { padding-inline: 2px; border-width: 0 0 1px; border-radius: 0; background: transparent; box-shadow: none; }
+
+    /* Onglets et Studio sur téléphone */
+    .segmented button.active { background: var(--accent); color: var(--accent-ink); }
+    @media (max-width: 759px) {
+      .studio-row:has(#contentWidth) { display: none; }
+      .studio-row:has(.segmented) { flex-direction: column; align-items: stretch; }
+      .segmented button { flex: 1; font-size: calc(12px * var(--type-scale)); }
+      .analysis-tabs { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
+    }
+
+    /* Même sujet ailleurs */
+    .reader-related { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--line); }
+    .reader-related h3 { margin-bottom: 2px; }
+
+    /* Transitions natives entre les pages et ouverture du lecteur */
+    :root[data-motion="subtle"] .topbar { view-transition-name: topbar; }
+    :root[data-motion="subtle"] .bottom-nav { view-transition-name: bottomnav; }
+    ::view-transition-old(root) { animation: 120ms cubic-bezier(.16,1,.3,1) both fade-out; }
+    ::view-transition-new(root) { animation: 220ms cubic-bezier(.16,1,.3,1) both rise-in; }
+    @keyframes fade-out { to { opacity: 0; } }
+    @keyframes rise-in { from { opacity: 0; transform: translateY(10px); } }
+    :root[data-motion="subtle"] .reader-backdrop.open .reader { animation: sheet-in .28s cubic-bezier(.16,1,.3,1); }
+    @keyframes sheet-in { from { opacity: 0; transform: translateY(36px); } }
 
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
@@ -375,17 +431,16 @@
   <div class="shell">
     <main>
       <section class="page active" id="page-home" aria-labelledby="homeTitle">
-        <div class="hero surface">
+        <div class="hero">
           <p class="eyebrow" id="todayLabel">ÉDITION DU JOUR</p>
-          <h1 id="homeTitle">Comprendre le monde.<br>Sans le bruit.</h1>
-          <p class="lede">L'essentiel de l'actualité, les sources originales et une mémoire documentaire. Rien de superflu.</p>
+          <h1 id="homeTitle">L'essentiel</h1>
+          <button class="since" type="button" id="sinceLast" hidden></button>
           <div class="hero-meta">
             <span id="collectionLabel">Collecte NEXUS : en attente</span>
             <span id="verificationLabel">Vérification locale : —</span>
             <span id="articleCountLabel">0 publication</span>
           </div>
         </div>
-        <div id="resumeWrap" hidden></div>
         <div class="home-grid">
           <section class="briefing surface" aria-labelledby="briefingTitle">
             <div class="briefing-top">
@@ -404,6 +459,7 @@
             <div class="audio-status" id="briefingStatus" aria-live="polite"></div>
           </section>
           <div class="home-side">
+            <div id="resumeWrap" hidden></div>
             <div class="section-head"><div><p class="eyebrow">À RETENIR</p><h2>Dernières publications</h2></div><button class="text-button" type="button" data-go="news">Tout voir →</button></div>
             <div class="story-list" id="homeStories"><div class="surface empty">Les actualités apparaîtront ici.</div></div>
             <div class="section-head"><div><p class="eyebrow">VOTRE ESPACE</p><h2>Bibliothèque</h2></div><button class="text-button" type="button" data-go="library">Ouvrir →</button></div>
@@ -443,8 +499,9 @@
             <div class="surface analysis-tile"><div class="eyebrow">PUBLICATIONS</div><div class="analysis-number" id="analysisArticles">0</div><div class="analysis-label">Articles chargés</div></div>
             <div class="surface analysis-tile"><div class="eyebrow">MÉDIAS</div><div class="analysis-number" id="analysisSources">0</div><div class="analysis-label">Sources distinctes</div></div>
           </div>
-          <div class="section-head"><div><p class="eyebrow">ÉVOLUTION</p><h2>Publications sur 7 jours</h2></div></div>
+          <div class="section-head"><div><p class="eyebrow">ÉVOLUTION</p><h2>Articles chargés, par jour</h2></div></div>
           <div class="surface trend-panel" id="weeklyTrend"><div class="empty">En attente des dates.</div></div>
+          <p class="notice">Les flux ne gardent que les publications récentes : ce graphique ne mesure pas l'évolution de l'actualité.</p>
           <div class="section-head"><div><p class="eyebrow">RÉPARTITION</p><h2>Thèmes couverts</h2></div></div>
           <div class="surface topic-list" id="categoryStats"><div class="empty">En attente des données.</div></div>
           <div class="section-head"><div><p class="eyebrow">ORIGINES</p><h2>Sources présentes</h2></div></div>
@@ -549,6 +606,7 @@
         <button class="quiet-button" id="readerOriginal" type="button" hidden>Voir l'original</button>
         <button class="quiet-button" id="speakButton" type="button">Écouter le résumé</button>
       </div>
+      <section class="reader-related" id="readerRelated" hidden></section>
       <p class="reader-note">NEXUS affiche le titre et le résumé transmis par le média. La lecture audio porte sur ce résumé, pas sur l'article intégral. Le texte complet reste accessible sur le site de la source.</p>
     </article>
   </div>
@@ -583,7 +641,8 @@
     };
     const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]));
     const safeURL = value => {
-      try { const url = new URL(String(value || ''), location.href); return ['http:', 'https:'].includes(url.protocol) ? url.href : ''; }
+      if (!value) return '';
+      try { const url = new URL(String(value), location.href); return ['http:', 'https:'].includes(url.protocol) ? url.href : ''; }
       catch (_) { return ''; }
     };
     const parseDate = value => {
@@ -605,9 +664,15 @@
       if (!text) return 'Ce média n’a pas transmis de résumé dans le flux NEXUS.';
       const title = String(article?.title || '').trim();
       if (title && normalizeText(text).startsWith(normalizeText(title))) text = text.slice(title.length).replace(/^[\s:;,.—–-]+/, '').trim();
+      text = text
+        .replace(/\s*(?:The post|Le post|Le poste|Le message|L['’]article)\s.{0,240}?apparu en premier sur[\s\S]*$/i, '')
+        .replace(/\s*The post\s.{0,240}?appeared first on[\s\S]*$/i, '')
+        .replace(/\s*\[(?:…|\.\.\.)\]\s*$/, '…').trim();
       return text.replace(/^(?:Résumé|Description|À retenir|En bref)\s*[:—-]\s*/i, '').replace(/\s*(?:Lire la suite|En savoir plus|Read more|Continue reading|Click here)\s*$/i, '').trim();
     };
     const isTranslated = article => Boolean(article?.originalTitle && article.originalTitle !== article.title);
+    // Ignore aussi l'adresse du site enregistrée par erreur dans d'anciennes copies locales.
+    const mediaURL = value => { const url = safeURL(value); return url && url.split(/[?#]/)[0] !== location.href.split(/[?#]/)[0] ? url : ''; };
     function normalizeArticle(raw) {
       if (!raw || typeof raw !== 'object') return null;
       const link = safeURL(raw.link);
@@ -621,10 +686,10 @@
         date: String(raw.date || raw.published || raw.publishedAt || ''),
         source: String(raw.source || 'Source inconnue').slice(0, 120),
         category: String(raw.category || 'Autres').slice(0, 60),
-        imageUrl: safeURL(raw.imageUrl || raw.image_url || raw.image || raw.thumbnail || ''),
-        audioUrl: safeURL(raw.audioUrl || raw.audio_url || raw.audio || raw.podcastUrl || raw.podcast_url || ''),
-        videoUrl: safeURL(raw.videoUrl || raw.video_url || raw.video || ''),
-        mediaUrl: safeURL(raw.mediaUrl || raw.media_url || '')
+        imageUrl: mediaURL(raw.imageUrl || raw.image_url || raw.image || raw.thumbnail || ''),
+        audioUrl: mediaURL(raw.audioUrl || raw.audio_url || raw.audio || raw.podcastUrl || raw.podcast_url || ''),
+        videoUrl: mediaURL(raw.videoUrl || raw.video_url || raw.video || ''),
+        mediaUrl: mediaURL(raw.mediaUrl || raw.media_url || '')
       };
     }
     function uniqueArticles(items) {
@@ -673,6 +738,8 @@
     let audioRate = Number(readJSON('nexusCleanAudioSpeedV2', 1)) || 1;
     let memoryRequest = null;
     let offline = false;
+    const VISIT_KEY = 'nexusLastVisitV1';
+    let previousVisit = Number(readJSON(VISIT_KEY, 0)) || 0;
     let lastCheckAt = 0;
     let memoryLoadedAt = 0;
 
@@ -783,12 +850,12 @@
       collection.classList.toggle('warning', info.state === 'warning');
       collection.classList.toggle('danger', info.state === 'danger');
       if (offline) setStatus(articles.length ? 'Hors ligne' : 'Indisponible', 'warning');
-      else if (info.collected) setStatus(`Collecte ${ageLabel(info.age)}`, info.state === 'fresh' ? 'online' : 'warning');
+      else if (info.collected) setStatus(`Maj ${ageLabel(info.age)}`, info.state === 'fresh' ? 'online' : 'warning');
       else setStatus('En attente', 'normal');
     }
 
     function storyCard(article) {
-      const image = safeURL(article.imageUrl);
+      const image = mediaURL(article.imageUrl);
       const saved = isSaved(article.id); const queued = isLater(article.id); const read = isRead(article.id);
       return `<article class="story surface ${image ? '' : 'no-image'}">
         <div class="story-main">
@@ -807,11 +874,9 @@
     function renderBriefing() {
       const items = briefingArticles(); const sources = new Set(articles.map(item => item.source).filter(Boolean));
       const fresh = articles.filter(item => { const time = timestamp(item.date); return time > 0 && time <= Date.now() && Date.now() - time <= 86400000; }).length;
-      const counts = new Map(); articles.forEach(item => counts.set(item.category || 'Autres', (counts.get(item.category || 'Autres') || 0) + 1));
-      const mainCategories = [...counts.entries()].sort((a,b) => b[1] - a[1]).slice(0,3).map(([name,count]) => `${name} (${count})`).join(' · ') || 'répartition indisponible';
       $('#briefingEdition').textContent = `ÉDITION DU ${new Date().toLocaleDateString('fr-FR', { weekday:'long', day:'numeric', month:'long' })}`.toUpperCase();
       $('#briefingCount').textContent = `${items.length} sujets`; $('#briefingSourceCount').textContent = `${sources.size} médias`; $('#briefingFreshCount').textContent = `${fresh} sur 24 h`;
-      $('#briefingSummary').textContent = articles.length ? `${articles.length} publications issues de ${sources.size} médias, dont ${fresh} datées des dernières 24 heures. Thèmes les plus présents : ${mainCategories}. La sélection privilégie vos thèmes et médias suivis, puis les sujets repris par plusieurs médias, puis la fraîcheur.` : 'Les actualités apparaîtront ici dès que news.json sera disponible.';
+      $('#briefingSummary').textContent = articles.length ? 'Choisi selon vos préférences, les sujets repris par plusieurs médias, puis la fraîcheur.' : 'Les actualités apparaîtront ici dès que news.json sera disponible.';
       const lead = items[0];
       const leadSources = Number(lead ? eventByLink().get(lead.link)?.source_count || 0 : 0);
       $('#briefingLead').innerHTML = lead ? `<div class="briefing-kicker">À LA UNE · ${escapeHTML(lead.category || 'Autres')}</div><div class="meta">${escapeHTML(lead.source)} · ${escapeHTML(formatDate(lead.date))}${isTranslated(lead) ? ' · Traduction auto' : ''}${leadSources > 1 ? ` · ${leadSources} médias sur un sujet proche (rapprochement automatique)` : ''}</div><button class="briefing-lead-title" type="button" data-open="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</button><p class="briefing-lead-summary">${escapeHTML(articleSummary(lead))}</p>` : '<div class="empty">Aucune publication disponible pour préparer le briefing.</div>';
@@ -830,10 +895,28 @@
       wrap.hidden = false;
       wrap.innerHTML = `<section class="resume-card surface"><span class="resume-mark" aria-hidden="true">↗</span><div class="resume-copy"><small>REPRENDRE VOTRE LECTURE · ${escapeHTML(article.source || 'Source inconnue')}</small><button type="button" data-resume-open="${escapeHTML(article.id)}">${escapeHTML(article.title)}</button></div><button class="resume-dismiss" type="button" data-resume-dismiss aria-label="Masquer le rappel de lecture">×</button></section>`;
     }
+    const rememberVisit = () => writeJSON(VISIT_KEY, Date.now());
+    function renderSince() {
+      const button = $('#sinceLast');
+      const fresh = previousVisit ? articles.filter(item => timestamp(item.date) > previousVisit).length : 0;
+      const updated = previousVisit ? (Array.isArray(memoryData?.events) ? memoryData.events : [])
+        .filter(event => (event.snapshots || []).some(item => Number(item.new_article_count) > 0 && timestamp(item.observed_at) > previousVisit)).length : 0;
+      button.hidden = !fresh && !updated;
+      if (button.hidden) return;
+      const parts = [];
+      if (fresh) parts.push(`${fresh} nouvelle${fresh > 1 ? 's' : ''} publication${fresh > 1 ? 's' : ''}`);
+      if (updated) parts.push(`${updated} dossier${updated > 1 ? 's' : ''} mis à jour`);
+      button.dataset.since = updated ? 'memory' : 'news';
+      button.innerHTML = `<span><strong>Depuis votre dernière visite</strong><br>${escapeHTML(parts.join(' · '))}</span><span aria-hidden="true">→</span>`;
+    }
     function renderHome() {
+      const hour = new Date().getHours();
+      $('#homeTitle').textContent = hour >= 5 && hour < 12 ? 'L’essentiel ce matin' : hour < 18 && hour >= 12 ? 'L’essentiel du jour' : 'L’essentiel ce soir';
+      renderSince();
       $('#todayLabel').textContent = new Date().toLocaleDateString('fr-FR', { weekday:'long', day:'numeric', month:'long' }).toUpperCase();
       $('#articleCountLabel').textContent = `${articles.length} publication${articles.length === 1 ? '' : 's'}`;
-      $('#homeStories').innerHTML = articles.length ? prioritizedArticles().slice(0,3).map(storyCard).join('') : '<div class="surface empty">Aucune actualité disponible. Vérifiez que news.json est présent à côté de index.html.</div>';
+      const inBriefing = new Set(briefingArticles().map(item => item.id));
+      $('#homeStories').innerHTML = articles.length ? prioritizedArticles().filter(item => !inBriefing.has(item.id)).slice(0,3).map(storyCard).join('') : '<div class="surface empty">Aucune actualité disponible. Vérifiez que news.json est présent à côté de index.html.</div>';
       $('#homeSavedCount').textContent = favorites.length; $('#homeLaterCount').textContent = `${later.length} à lire plus tard`;
       renderResume(); renderBriefing(); renderFreshness();
     }
@@ -908,7 +991,7 @@
         const additions = Number(item.new_article_count || 0); const sources = Array.isArray(item.new_sources) ? item.new_sources : [];
         return `<li><strong>${escapeHTML(formatDate(item.observed_at))}</strong> — ${escapeHTML(item.title || 'Mise à jour')}<br>${additions ? `${additions} nouvel article${additions > 1 ? 's' : ''}` : 'Point de suivi'}${sources.length ? ` · nouveaux médias : ${escapeHTML(sources.join(', '))}` : ''}</li>`;
       }).join('');
-      return `<article class="memory-card surface"><div class="memory-top"><span class="tag">${escapeHTML(event.category || 'Autres')}</span><span class="memory-status">${event.status === 'active' ? 'EN SUIVI' : 'EN VEILLE'}</span></div><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><p class="memory-meta">Repéré le ${escapeHTML(formatDate(event.tracked_since || event.first_seen))} · Dernier signal ${escapeHTML(formatDate(event.last_seen))}</p><p class="memory-meta">${Number(event.total_articles_seen || 0)} articles conservés · ${Number(event.source_count || 0)} médias${event.sources?.length ? ` · ${escapeHTML(event.sources.slice(0,8).join(' · '))}` : ''}</p>${links ? `<div class="memory-links">${links}</div>` : ''}${timeline ? `<details class="memory-history"><summary>Voir les ${snapshots.length} observations enregistrées</summary><ol>${timeline}</ol></details>` : ''}</article>`;
+      return `<article class="memory-card surface"><div class="memory-top"><span class="tag">${escapeHTML(event.category || 'Autres')}</span><span class="memory-status">${event.status === 'active' ? 'EN SUIVI' : 'EN VEILLE'}</span></div><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><p class="memory-meta">Repéré le ${escapeHTML(formatDate(event.tracked_since || event.first_seen))} · Dernier signal ${escapeHTML(formatDate(event.last_seen))}</p><p class="memory-meta">${Number(event.total_articles_seen || 0)} articles conservés · ${Number(event.source_count || 0)} médias${event.sources?.length ? ` · ${escapeHTML(event.sources.slice(0,8).join(' · '))}` : ''}</p>${links ? `<div class="memory-links">${links}</div>` : ''}${timeline ? `<details class="memory-history"><summary>Historique : ${snapshots.length} observation${snapshots.length > 1 ? 's' : ''}</summary><ol>${timeline}</ol></details>` : ''}</article>`;
     }
     function renderMemory(data = memoryData) {
       const records = Array.isArray(data?.events) ? data.events : [];
@@ -972,24 +1055,33 @@
       if (activePage === 'analysis') renderAnalysis();
       if (activePage === 'library') renderLibrary();
     }
+    function transition(update) {
+      const still = settings.motion === 'off' || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!still && document.startViewTransition) document.startViewTransition(update); else update();
+    }
     function navigate(page, record = true) {
       if (!['home','news','analysis','library','studio'].includes(page)) page = 'home';
       if (record && page !== activePage) history.pushState({ page }, '');
+      const changed = page !== activePage;
       activePage = page;
-      $$('.page').forEach(section => section.classList.toggle('active', section.id === `page-${page}`));
-      $$('.nav-button').forEach(button => {
-        const selected = button.dataset.page === page;
-        if (selected) button.setAttribute('aria-current','page'); else button.removeAttribute('aria-current');
-      });
-      if (page === 'analysis') renderAnalysis();
-      if (page === 'library') renderLibrary();
-      if (page === 'studio') renderPreferences();
-      window.scrollTo({ top:0, behavior: settings.motion === 'off' || window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+      const show = () => {
+        $$('.page').forEach(section => section.classList.toggle('active', section.id === `page-${page}`));
+        $$('.nav-button').forEach(button => {
+          const selected = button.dataset.page === page;
+          if (selected) button.setAttribute('aria-current','page'); else button.removeAttribute('aria-current');
+        });
+        if (page === 'analysis') renderAnalysis();
+        if (page === 'library') renderLibrary();
+        if (page === 'studio') renderPreferences();
+        window.scrollTo({ top:0, behavior:'instant' });
+      };
+      if (changed) transition(show); else show();
     }
 
     function openReader(id) {
       const article = articleById(id); if (!article) return;
-      currentArticle = article; showingOriginal = false; previousFocus = document.activeElement;
+      if (!$('#readerBackdrop').classList.contains('open')) previousFocus = document.activeElement;
+      currentArticle = article; showingOriginal = false;
       if (!history.state?.reader) history.pushState({ page: activePage, reader: true }, '');
       rememberArticle(article);
       $('#readerCategory').textContent = article.category || 'ARTICLE';
@@ -998,17 +1090,25 @@
       if (isTranslated(article)) $('#readerMeta').textContent += ' · Traduction automatique';
       $('#readerDescription').textContent = articleSummary(article);
       const media = $('#readerMedia'); let mediaHTML = '';
-      if (article.videoUrl) mediaHTML += `<video controls preload="none" playsinline src="${escapeHTML(article.videoUrl)}">Votre navigateur ne prend pas en charge la vidéo.</video>`;
-      if (article.audioUrl) mediaHTML += `<audio controls preload="none" src="${escapeHTML(article.audioUrl)}">Votre navigateur ne prend pas en charge l’audio.</audio>`;
-      if (article.mediaUrl && !article.audioUrl && !article.videoUrl) mediaHTML += `<a href="${escapeHTML(article.mediaUrl)}" target="_blank" rel="noopener noreferrer">Ouvrir le média fourni ↗</a>`;
+      const videoUrl = mediaURL(article.videoUrl), audioUrl = mediaURL(article.audioUrl), mediaLink = mediaURL(article.mediaUrl), imageUrl = mediaURL(article.imageUrl);
+      if (videoUrl) mediaHTML += `<video controls preload="none" playsinline src="${escapeHTML(videoUrl)}">Votre navigateur ne prend pas en charge la vidéo.</video>`;
+      if (audioUrl) mediaHTML += `<audio controls preload="none" src="${escapeHTML(audioUrl)}">Votre navigateur ne prend pas en charge l’audio.</audio>`;
+      if (mediaLink && !audioUrl && !videoUrl) mediaHTML += `<a href="${escapeHTML(mediaLink)}" target="_blank" rel="noopener noreferrer">Ouvrir le média fourni ↗</a>`;
       media.innerHTML = mediaHTML; media.hidden = !mediaHTML;
-      $('#readerImage').hidden = !article.imageUrl;
-      if (article.imageUrl) $('#readerImage').src = article.imageUrl; else $('#readerImage').removeAttribute('src');
+      $('#readerImage').hidden = !imageUrl;
+      if (imageUrl) $('#readerImage').src = imageUrl; else $('#readerImage').removeAttribute('src');
       const originalAvailable = (article.originalTitle && article.originalTitle !== article.title) || (article.originalDescription && article.originalDescription !== article.description);
       $('#readerOriginal').hidden = !originalAvailable; $('#readerOriginal').textContent = 'Voir l’original';
       $('#originalLink').href = safeURL(article.link) || '#'; $('#originalLink').hidden = !safeURL(article.link);
       $('#readerBackdrop').classList.add('open'); document.body.style.overflow = 'hidden';
-      updateReaderActions(); renderAll(); $('#readerPanel').focus();
+      renderRelated(article);
+      updateReaderActions(); renderAll(); $('#readerPanel').focus(); $('#readerPanel').scrollTop = 0;
+    }
+    function renderRelated(article) {
+      const box = $('#readerRelated');
+      const others = (eventByLink().get(article.link)?.articles || []).filter(item => safeURL(item.link) && safeURL(item.link) !== article.link);
+      box.hidden = !others.length;
+      box.innerHTML = others.length ? '<h3>Même sujet ailleurs</h3><p class="notice">Rapprochement automatique, à vérifier.</p>' + others.slice(0,5).map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link)}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')}</small></button>`).join('') : '';
     }
     function toggleOriginal() {
       if (!currentArticle) return;
@@ -1236,6 +1336,10 @@
 
     document.addEventListener('click', event => {
       const target = event.target.closest('button, a'); if (!target) return;
+      if (target.dataset.since) {
+        if (target.dataset.since === 'memory') { analysisTab = 'memory'; navigate('analysis'); } else navigate('news');
+        return;
+      }
       if (target.dataset.page) { navigate(target.dataset.page); return; }
       if (target.dataset.go) { navigate(target.dataset.go); return; }
       if (target.dataset.open) { openReader(target.dataset.open); return; }
@@ -1332,8 +1436,13 @@
       if (page !== activePage) navigate(page, false);
     });
     document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible' && Date.now() - lastCheckAt > 5 * 60000) refreshNews();
+      if (document.visibilityState === 'hidden') { rememberVisit(); return; }
+      const stored = Number(readJSON(VISIT_KEY, 0)) || 0;
+      if (stored && Date.now() - stored > 30 * 60000) { previousVisit = stored; renderSince(); }
+      if (Date.now() - lastCheckAt > 5 * 60000) refreshNews();
     });
+
+    window.addEventListener('pagehide', rememberVisit);
 
     function init() {
       history.replaceState({ page: activePage }, '');
