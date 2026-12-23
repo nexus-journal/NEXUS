@@ -393,6 +393,19 @@
       .analysis-tabs { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
     }
 
+    /* Dossiers vivants */
+    .follow-button[aria-pressed="true"] { border-color: var(--accent); background: rgba(var(--accent-rgb), .14); }
+    .dossier-open { width: 100%; margin-top: 12px; }
+    .dossier-new { margin: 12px 0 0; padding: 10px 13px; border: 1px solid rgba(var(--accent-rgb), .34); border-radius: 14px 4px 14px 4px; background: rgba(var(--accent-rgb), .08); }
+    .signal { display: flex; gap: 3px; margin: 10px 0 4px; }
+    .signal i { height: 6px; flex: 1; border-radius: 2px; background: var(--surface-3); }
+    .signal i.on { background: var(--accent); }
+    .dossier-section { margin-top: 20px; }
+    .followed-row { display: block; width: 100%; min-height: 56px; margin-bottom: 8px; padding: 10px 13px; border: 1px solid var(--line); border-radius: 14px 4px 14px 4px; background: var(--surface); color: var(--text); text-align: left; cursor: pointer; }
+    .followed-row strong { display: block; font-size: calc(13px * var(--type-scale)); line-height: 1.4; }
+    .followed-row small { color: var(--muted); font-size: calc(12px * var(--type-scale)); }
+    :root[data-motion="subtle"] #dossierBackdrop.open .reader { animation: sheet-in .28s cubic-bezier(.16,1,.3,1); }
+
     /* Même sujet ailleurs */
     .reader-related { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--line); }
     .reader-related h3 { margin-bottom: 2px; }
@@ -460,6 +473,7 @@
           </section>
           <div class="home-side">
             <div id="resumeWrap" hidden></div>
+            <div id="followedWrap" hidden></div>
             <div class="section-head"><div><p class="eyebrow">À RETENIR</p><h2>Dernières publications</h2></div><button class="text-button" type="button" data-go="news">Tout voir →</button></div>
             <div class="story-list" id="homeStories"><div class="surface empty">Les actualités apparaîtront ici.</div></div>
             <div class="section-head"><div><p class="eyebrow">VOTRE ESPACE</p><h2>Bibliothèque</h2></div><button class="text-button" type="button" data-go="library">Ouvrir →</button></div>
@@ -590,6 +604,14 @@
     <button class="icon-button" id="audioClose" type="button" aria-label="Arrêter la lecture">×</button>
   </div>
 
+  <div class="reader-backdrop" id="dossierBackdrop">
+    <article class="reader" id="dossierPanel" role="dialog" aria-modal="true" aria-labelledby="dossierTitle" tabindex="-1">
+      <div class="reader-top"><span class="eyebrow" id="dossierCategory">DOSSIER</span><button class="icon-button" id="closeDossier" type="button" aria-label="Fermer le dossier">×</button></div>
+      <h2 class="reader-title" id="dossierTitle"></h2>
+      <div id="dossierBody"></div>
+    </article>
+  </div>
+
   <div class="reader-backdrop" id="readerBackdrop">
     <article class="reader" id="readerPanel" role="dialog" aria-modal="true" aria-labelledby="readerTitle" tabindex="-1">
       <div class="reader-top"><span class="eyebrow" id="readerCategory">ARTICLE</span><button class="icon-button" id="closeReader" type="button" aria-label="Fermer le lecteur">×</button></div>
@@ -605,6 +627,7 @@
         <button class="quiet-button" id="readerReadState" type="button">Marquer comme lu</button>
         <button class="quiet-button" id="readerOriginal" type="button" hidden>Voir l'original</button>
         <button class="quiet-button" id="speakButton" type="button">Écouter le résumé</button>
+        <button class="quiet-button" id="shareButton" type="button" hidden>Partager</button>
       </div>
       <section class="reader-related" id="readerRelated" hidden></section>
       <p class="reader-note">NEXUS affiche le titre et le résumé transmis par le média. La lecture audio porte sur ce résumé, pas sur l'article intégral. Le texte complet reste accessible sur le site de la source.</p>
@@ -739,6 +762,9 @@
     let memoryRequest = null;
     let offline = false;
     const VISIT_KEY = 'nexusLastVisitV1';
+    const FOLLOW_KEY = 'nexusFollowedV1';
+    let followed = readJSON(FOLLOW_KEY, []); if (!Array.isArray(followed)) followed = [];
+    let currentDossier = null;
     let previousVisit = Number(readJSON(VISIT_KEY, 0)) || 0;
     let lastCheckAt = 0;
     let memoryLoadedAt = 0;
@@ -879,7 +905,7 @@
       $('#briefingSummary').textContent = articles.length ? 'Choisi selon vos préférences, les sujets repris par plusieurs médias, puis la fraîcheur.' : 'Les actualités apparaîtront ici dès que news.json sera disponible.';
       const lead = items[0];
       const leadSources = Number(lead ? eventByLink().get(lead.link)?.source_count || 0 : 0);
-      $('#briefingLead').innerHTML = lead ? `<div class="briefing-kicker">À LA UNE · ${escapeHTML(lead.category || 'Autres')}</div><div class="meta">${escapeHTML(lead.source)} · ${escapeHTML(formatDate(lead.date))}${isTranslated(lead) ? ' · Traduction auto' : ''}${leadSources > 1 ? ` · ${leadSources} médias sur un sujet proche (rapprochement automatique)` : ''}</div><button class="briefing-lead-title" type="button" data-open="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</button><p class="briefing-lead-summary">${escapeHTML(articleSummary(lead))}</p>` : '<div class="empty">Aucune publication disponible pour préparer le briefing.</div>';
+      $('#briefingLead').innerHTML = lead ? `<div class="briefing-kicker">À LA UNE · ${escapeHTML(lead.category || 'Autres')}</div><div class="meta">${escapeHTML(lead.source)} · ${escapeHTML(formatDate(lead.date))}${isTranslated(lead) ? ' · Traduction auto' : ''}${leadSources > 1 ? ` · ${leadSources} médias sur un sujet proche (rapprochement automatique)` : ''}</div><button class="briefing-lead-title" type="button" data-open="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</button><p class="briefing-lead-summary">${escapeHTML(articleSummary(lead))}</p>${dossierButton(dossierForLink(lead.link), 'Suivre l’histoire')}` : '<div class="empty">Aucune publication disponible pour préparer le briefing.</div>';
       $('#briefingList').innerHTML = items.slice(1).map((item, index) => `<div class="briefing-item"><span class="briefing-index">0${index + 2}</span><div><button type="button" data-open="${escapeHTML(item.id)}">${escapeHTML(item.title)}</button><small>${escapeHTML(item.source)} · ${escapeHTML(articleSummary(item))}</small></div></div>`).join('');
       $('#briefingDuration').textContent = items.length ? `≈ ${estimateMinutes(items)} min` : '';
       $('#briefingPlay').disabled = !items.length || !('speechSynthesis' in window);
@@ -912,7 +938,7 @@
     function renderHome() {
       const hour = new Date().getHours();
       $('#homeTitle').textContent = hour >= 5 && hour < 12 ? 'L’essentiel ce matin' : hour < 18 && hour >= 12 ? 'L’essentiel du jour' : 'L’essentiel ce soir';
-      renderSince();
+      renderSince(); renderFollowed();
       $('#todayLabel').textContent = new Date().toLocaleDateString('fr-FR', { weekday:'long', day:'numeric', month:'long' }).toUpperCase();
       $('#articleCountLabel').textContent = `${articles.length} publication${articles.length === 1 ? '' : 's'}`;
       const inBriefing = new Set(briefingArticles().map(item => item.id));
@@ -980,8 +1006,63 @@
         const label = String(event.match_label || 'Rapprochement à examiner');
         const score = Number(event.match_score);
         const scoreText = Number.isFinite(score) ? `${Math.round(score * 100)}/100 · proximité textuelle` : 'Score non disponible';
-        return `<article class="coverage-card surface"><div class="coverage-top"><span class="tag">${escapeHTML(event.category || 'Autres')}</span><span class="coverage-score">${escapeHTML(label)}</span></div><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><p class="notice">${Number(event.source_count || event.sources?.length || 0)} médias · ${Number(event.article_count || members.length)} articles · ${escapeHTML(scoreText)}</p>${members.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link || '')}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}<p class="notice">Ce regroupement signale une similarité documentaire ; il ne constitue pas une vérification des faits ni une mesure de fiabilité.</p></article>`;
+        return `<article class="coverage-card surface"><div class="coverage-top"><span class="tag">${escapeHTML(event.category || 'Autres')}</span><span class="coverage-score">${escapeHTML(label)}</span></div><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3>${dossierButton(memoryRecords().find(record => record.source_event_id === event.id))}<p class="notice">${Number(event.source_count || event.sources?.length || 0)} médias · ${Number(event.article_count || members.length)} articles · ${escapeHTML(scoreText)}</p>${members.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link || '')}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}<p class="notice">Ce regroupement signale une similarité documentaire ; il ne constitue pas une vérification des faits ni une mesure de fiabilité.</p></article>`;
       }).join('') : '<div class="surface empty">Aucun dossier événementiel n’est disponible pour le moment.</div>';
+    }
+    const memoryRecords = () => Array.isArray(memoryData?.events) ? memoryData.events : [];
+    function dossierForLink(link) {
+      const event = eventByLink().get(link);
+      return memoryRecords().find(record => event && record.source_event_id === event.id)
+        || memoryRecords().find(record => (record.articles || []).some(item => safeURL(item.link) === link)) || null;
+    }
+    const dossierButton = (record, label = 'Ouvrir le dossier') => record?.stable_id ? `<button class="quiet-button dossier-open" type="button" data-dossier="${escapeHTML(record.stable_id)}">${escapeHTML(label)}</button>` : '';
+    const newSince = record => previousVisit ? (record.snapshots || []).filter(item => timestamp(item.observed_at) > previousVisit).reduce((sum, item) => sum + Number(item.new_article_count || 0), 0) : 0;
+    function renderDossier() {
+      const record = memoryRecords().find(item => item.stable_id === currentDossier); if (!record) return;
+      const fresh = newSince(record); const following = followed.includes(record.stable_id);
+      const media = Number(record.source_count || record.sources?.length || 0);
+      const items = [...(record.articles || [])].filter(item => safeURL(item.link)).sort((a, b) => timestamp(b.date) - timestamp(a.date));
+      const history = [...(record.snapshots || [])].reverse().slice(0, 10);
+      $('#dossierCategory').textContent = `${record.category || 'Autres'} · ${record.status === 'active' ? 'en suivi' : 'en veille'}`;
+      $('#dossierTitle').textContent = record.title || 'Événement sans titre';
+      $('#dossierBody').innerHTML = `<button class="quiet-button follow-button" type="button" data-follow="${escapeHTML(record.stable_id)}" aria-pressed="${following}">${following ? '✓ Suivi' : '＋ Suivre ce dossier'}</button>
+        ${fresh ? `<p class="dossier-new">${fresh} nouvel${fresh > 1 ? 's' : ''} article${fresh > 1 ? 's' : ''} depuis votre dernière visite.</p>` : ''}
+        <div class="signal" aria-hidden="true">${[1,2,3,4,5,6].map(n => `<i class="${n <= media ? 'on' : ''}"></i>`).join('')}</div>
+        <p class="memory-meta">${media} média${media > 1 ? 's' : ''} · repéré le ${escapeHTML(formatDate(record.tracked_since || record.first_seen))}</p>
+        <section class="dossier-section"><h3>Les titres, média par média</h3><p class="notice">Rapprochement automatique : ce n’est pas une vérification des faits.</p>
+        ${items.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link)}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}</section>
+        <section class="dossier-section memory-history"><h3>Chronologie des observations</h3><ol>${history.map(item => { const added = Number(item.new_article_count || 0); const sources = Array.isArray(item.new_sources) ? item.new_sources : []; return `<li><strong>${escapeHTML(formatDate(item.observed_at))}</strong><br>${added ? `${added} nouvel${added > 1 ? 's' : ''} article${added > 1 ? 's' : ''}` : 'Point de suivi'}${sources.length ? ` · ${escapeHTML(sources.join(', '))}` : ''}</li>`; }).join('')}</ol></section>`;
+    }
+    function renderFollowed() {
+      const wrap = $('#followedWrap');
+      const records = followed.map(id => memoryRecords().find(item => item.stable_id === id)).filter(Boolean);
+      wrap.hidden = !records.length;
+      wrap.innerHTML = records.length ? '<div class="section-head"><h2>Vos dossiers suivis</h2></div>' + records.map(record => { const fresh = newSince(record); return `<button class="followed-row" type="button" data-dossier="${escapeHTML(record.stable_id)}"><strong>${escapeHTML(record.title || 'Événement sans titre')}</strong><small>${fresh ? `${fresh} nouveau${fresh > 1 ? 'x' : ''} · ` : ''}dernier signal ${escapeHTML(formatDate(record.last_seen))}</small></button>`; }).join('') : '';
+    }
+    function openDossier(id) {
+      if (!memoryRecords().some(item => item.stable_id === id)) return;
+      if ($('#readerBackdrop').classList.contains('open')) {
+        // Depuis un article : on referme le lecteur et le dossier prend sa place dans l'historique.
+        hideReader(); history.replaceState({ page: activePage, dossier: id }, '');
+      } else history.pushState({ page: activePage, dossier: id }, '');
+      showDossier(id);
+    }
+    function showDossier(id) {
+      currentDossier = id; renderDossier();
+      $('#dossierBackdrop').classList.add('open'); document.body.style.overflow = 'hidden';
+      $('#dossierPanel').scrollTop = 0; $('#dossierPanel').focus();
+    }
+    function hideDossier() {
+      $('#dossierBackdrop').classList.remove('open'); currentDossier = null; document.body.style.overflow = '';
+    }
+    function closeDossier() {
+      hideDossier();
+      if (history.state?.dossier) history.back();
+    }
+    function toggleFollow(id) {
+      followed = followed.includes(id) ? followed.filter(item => item !== id) : [id, ...followed].slice(0, 30);
+      writeJSON(FOLLOW_KEY, followed); renderDossier(); renderFollowed();
+      toast(followed.includes(id) ? 'Dossier suivi : il apparaît sur l’accueil.' : 'Dossier retiré du suivi.');
     }
     function memoryCard(event) {
       const snapshots = Array.isArray(event.snapshots) ? event.snapshots.slice(-8).reverse() : [];
@@ -991,7 +1072,7 @@
         const additions = Number(item.new_article_count || 0); const sources = Array.isArray(item.new_sources) ? item.new_sources : [];
         return `<li><strong>${escapeHTML(formatDate(item.observed_at))}</strong> — ${escapeHTML(item.title || 'Mise à jour')}<br>${additions ? `${additions} nouvel article${additions > 1 ? 's' : ''}` : 'Point de suivi'}${sources.length ? ` · nouveaux médias : ${escapeHTML(sources.join(', '))}` : ''}</li>`;
       }).join('');
-      return `<article class="memory-card surface"><div class="memory-top"><span class="tag">${escapeHTML(event.category || 'Autres')}</span><span class="memory-status">${event.status === 'active' ? 'EN SUIVI' : 'EN VEILLE'}</span></div><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><p class="memory-meta">Repéré le ${escapeHTML(formatDate(event.tracked_since || event.first_seen))} · Dernier signal ${escapeHTML(formatDate(event.last_seen))}</p><p class="memory-meta">${Number(event.total_articles_seen || 0)} articles conservés · ${Number(event.source_count || 0)} médias${event.sources?.length ? ` · ${escapeHTML(event.sources.slice(0,8).join(' · '))}` : ''}</p>${links ? `<div class="memory-links">${links}</div>` : ''}${timeline ? `<details class="memory-history"><summary>Historique : ${snapshots.length} observation${snapshots.length > 1 ? 's' : ''}</summary><ol>${timeline}</ol></details>` : ''}</article>`;
+      return `<article class="memory-card surface"><div class="memory-top"><span class="tag">${escapeHTML(event.category || 'Autres')}</span><span class="memory-status">${event.status === 'active' ? 'EN SUIVI' : 'EN VEILLE'}</span></div><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><p class="memory-meta">Repéré le ${escapeHTML(formatDate(event.tracked_since || event.first_seen))} · Dernier signal ${escapeHTML(formatDate(event.last_seen))}</p><p class="memory-meta">${Number(event.total_articles_seen || 0)} articles conservés · ${Number(event.source_count || 0)} médias${event.sources?.length ? ` · ${escapeHTML(event.sources.slice(0,8).join(' · '))}` : ''}</p>${links ? `<div class="memory-links">${links}</div>` : ''}${timeline ? `<details class="memory-history"><summary>Historique : ${snapshots.length} observation${snapshots.length > 1 ? 's' : ''}</summary><ol>${timeline}</ol></details>` : ''}${dossierButton(event)}</article>`;
     }
     function renderMemory(data = memoryData) {
       const records = Array.isArray(data?.events) ? data.events : [];
@@ -1011,7 +1092,7 @@
         if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json();
       }).then(data => {
         if (!data || !Array.isArray(data.events)) throw new Error('Format de mémoire invalide');
-        memoryData = data; memoryLoadedAt = Date.now(); writeJSON(KEYS.memory, data); renderMemory(data);
+        memoryData = data; memoryLoadedAt = Date.now(); writeJSON(KEYS.memory, data); renderMemory(data); renderFollowed();
       }).catch(error => {
         renderMemory(memoryData);
         $('#memoryEvents').insertAdjacentHTML('afterbegin', `<div class="notice">Mémoire distante indisponible : ${escapeHTML(error.message)}. Les données locales éventuellement conservées restent affichées.</div>`);
@@ -1082,7 +1163,7 @@
       const article = articleById(id); if (!article) return;
       if (!$('#readerBackdrop').classList.contains('open')) previousFocus = document.activeElement;
       currentArticle = article; showingOriginal = false;
-      if (!history.state?.reader) history.pushState({ page: activePage, reader: true }, '');
+      if (!history.state?.reader) history.pushState({ page: activePage, reader: true, dossier: currentDossier }, '');
       rememberArticle(article);
       $('#readerCategory').textContent = article.category || 'ARTICLE';
       $('#readerMeta').textContent = `${article.source || 'Source inconnue'} · ${formatDate(article.date)}`;
@@ -1108,7 +1189,7 @@
       const box = $('#readerRelated');
       const others = (eventByLink().get(article.link)?.articles || []).filter(item => safeURL(item.link) && safeURL(item.link) !== article.link);
       box.hidden = !others.length;
-      box.innerHTML = others.length ? '<h3>Même sujet ailleurs</h3><p class="notice">Rapprochement automatique, à vérifier.</p>' + others.slice(0,5).map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link)}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')}</small></button>`).join('') : '';
+      box.innerHTML = others.length ? '<h3>Même sujet ailleurs</h3><p class="notice">Rapprochement automatique, à vérifier.</p>' + others.slice(0,5).map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link)}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')}</small></button>`).join('') + dossierButton(dossierForLink(article.link)) : '';
     }
     function toggleOriginal() {
       if (!currentArticle) return;
@@ -1123,7 +1204,7 @@
       if (history.state?.reader) history.back();
     }
     function hideReader() {
-      if (audioMode === 'article') stopAudio(); $('#readerBackdrop').classList.remove('open'); document.body.style.overflow = ''; currentArticle = null;
+      if (audioMode === 'article') stopAudio(); $('#readerBackdrop').classList.remove('open'); document.body.style.overflow = $('#dossierBackdrop').classList.contains('open') ? 'hidden' : ''; currentArticle = null;
       if (previousFocus && typeof previousFocus.focus === 'function') previousFocus.focus();
     }
     function updateReaderActions() {
@@ -1277,7 +1358,7 @@
       writeJSON(KEYS.settings, settings); renderPreferences(); renderHome();
     }
     function exportData() {
-      const data = { version:1, exportedAt:new Date().toISOString(), favorites, later, readIds, readHistory, savedSnapshots, laterSnapshots, settings, profiles };
+      const data = { version:1, exportedAt:new Date().toISOString(), favorites, later, readIds, readHistory, savedSnapshots, laterSnapshots, settings, profiles, followed };
       const blob = new Blob([JSON.stringify(data,null,2)], { type:'application/json' });
       const url = URL.createObjectURL(blob); const link = document.createElement('a'); link.href = url; link.download = `nexus-sauvegarde-${new Date().toISOString().slice(0,10)}.json`;
       document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url); $('#backupStatus').textContent = 'Sauvegarde exportée sur cet appareil.';
@@ -1296,6 +1377,7 @@
         settings.topics = Array.isArray(settings.topics) ? settings.topics : [];
         settings.sources = Array.isArray(settings.sources) ? settings.sources : [];
         profiles = Array.isArray(data.profiles) ? data.profiles : [];
+        if (Array.isArray(data.followed)) { followed = data.followed; writeJSON(FOLLOW_KEY, followed); }
         persistLibrary(); writeJSON(KEYS.settings,settings); writeJSON(KEYS.profiles,profiles);
         applySettings(); renderProfiles(); renderAll(); $('#backupStatus').textContent = 'Sauvegarde restaurée.';
       } catch (error) { $('#backupStatus').textContent = `Impossible de restaurer cette sauvegarde : ${error.message}`; }
@@ -1336,6 +1418,8 @@
 
     document.addEventListener('click', event => {
       const target = event.target.closest('button, a'); if (!target) return;
+      if (target.dataset.dossier) { openDossier(target.dataset.dossier); return; }
+      if (target.dataset.follow) { toggleFollow(target.dataset.follow); return; }
       if (target.dataset.since) {
         if (target.dataset.since === 'memory') { analysisTab = 'memory'; navigate('analysis'); } else navigate('news');
         return;
@@ -1369,7 +1453,8 @@
         const next = list[(index + (event.key === 'ArrowRight' ? 1 : -1) + list.length) % list.length];
         event.preventDefault(); next.focus(); next.click(); return;
       }
-      if (event.key === 'Escape' && $('#readerBackdrop').classList.contains('open')) closeReader();
+      if (event.key !== 'Escape') return;
+      if ($('#readerBackdrop').classList.contains('open')) closeReader(); else if ($('#dossierBackdrop').classList.contains('open')) closeDossier();
     });
     $('#searchInput').addEventListener('input', event => { searchQuery = event.target.value; pageLimit = 14; renderNews(); });
     $('#statusFilter').addEventListener('change', event => { statusFilter = event.target.value; renderNews(); });
@@ -1379,6 +1464,12 @@
     $('#loadMoreButton').addEventListener('click', () => { pageLimit += 14; renderNews(); });
     $('#refreshButton').addEventListener('click', refreshNews);
     $('#closeReader').addEventListener('click', closeReader);
+    $('#closeDossier').addEventListener('click', closeDossier);
+    $('#dossierBackdrop').addEventListener('click', event => { if (event.target === $('#dossierBackdrop')) closeDossier(); });
+    $('#shareButton').hidden = !navigator.share;
+    $('#shareButton').addEventListener('click', () => {
+      if (currentArticle && navigator.share) navigator.share({ title: currentArticle.title, url: currentArticle.link }).catch(() => {});
+    });
     $('#readerBackdrop').addEventListener('click', event => { if (event.target === $('#readerBackdrop')) closeReader(); });
     $('#readerFavorite').addEventListener('click', () => { if (currentArticle) { toggleFavorite(currentArticle.id); updateReaderActions(); } });
     $('#readerLater').addEventListener('click', () => { if (currentArticle) { toggleLater(currentArticle.id); updateReaderActions(); } });
@@ -1431,7 +1522,10 @@
       else if (image.id === 'readerImage') image.hidden = true;
     }, true);
     window.addEventListener('popstate', event => {
-      if ($('#readerBackdrop').classList.contains('open')) hideReader();
+      if ($('#readerBackdrop').classList.contains('open') && !event.state?.reader) hideReader();
+      const dossier = event.state?.dossier;
+      if (!dossier && $('#dossierBackdrop').classList.contains('open')) hideDossier();
+      else if (dossier && !$('#dossierBackdrop').classList.contains('open')) showDossier(dossier);
       const page = event.state?.page || 'home';
       if (page !== activePage) navigate(page, false);
     });
