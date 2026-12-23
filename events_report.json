@@ -1,40 +1,86 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-23T16:55:24.236291+00:00",
-  "input_article_count": 271,
-  "valid_unique_article_count": 271,
+  "generated_at": "2026-12-23T21:52:01.070443+00:00",
+  "input_article_count": 268,
+  "valid_unique_article_count": 268,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 8,
-  "grouped_article_count": 21,
-  "unmatched_article_count": 250,
-  "source_count": 39,
+  "event_count": 11,
+  "grouped_article_count": 30,
+  "unmatched_article_count": 238,
+  "source_count": 38,
   "threshold": 0.3,
   "window_hours": 96,
   "events": [
     {
-      "id": "06f596e1ff2c",
-      "title": "Serez-vous en vacances au moment du premier et du second tour de l'élection présidentielle, avancés d'une semaine ?",
-      "article_count": 5,
+      "id": "a8f234aec57a",
+      "title": "SpaceX de Musk dit qu'il a limité Starlink en Ukraine à l'utilisation de drones",
+      "article_count": 4,
       "source_count": 4,
       "sources": [
-        "France 24",
-        "franceinfo",
-        "Le Monde",
-        "RFI"
+        "BBC News",
+        "Defense News",
+        "The Guardian",
+        "The Verge"
       ],
       "keywords": [
-        "second",
-        "election",
-        "presidentielle",
-        "tour"
+        "starlink",
+        "utilisation",
+        "spacex",
+        "ukraine",
+        "dit"
       ],
-      "match_score": 0.4089,
-      "match_floor": 0.2435,
+      "match_score": 0.3848,
+      "match_floor": 0.3509,
       "match_label": "À vérifier"
     },
     {
-      "id": "2842077ef6ae",
-      "title": "Présidentielle 2027 : l’élection avancée d’une semaine, aux 11 et 25 avril prochains",
+      "id": "a300e90f9739",
+      "title": "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
+      "article_count": 4,
+      "source_count": 4,
+      "sources": [
+        "franceinfo",
+        "Le Figaro",
+        "Libération",
+        "RFI"
+      ],
+      "keywords": [
+        "pollard",
+        "interim",
+        "catherine",
+        "generale",
+        "onu",
+        "secretaire"
+      ],
+      "match_score": 0.425,
+      "match_floor": 0.2878,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "e3c716a1dca5",
+      "title": "États-Unis, Chine prolonger la trêve commerciale de six mois que Trump pèse la facture d'exportation de puces AI",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "CNBC",
+        "Financial Times",
+        "RFI"
+      ],
+      "keywords": [
+        "prolonger",
+        "commerciale",
+        "chine",
+        "treve",
+        "unis",
+        "etats"
+      ],
+      "match_score": 0.3771,
+      "match_floor": 0.3047,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "1341b338a201",
+      "title": "Un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin, leur pronostic vital engagé",
       "article_count": 3,
       "source_count": 3,
       "sources": [
@@ -43,55 +89,141 @@
         "Libération"
       ],
       "keywords": [
-        "avancee",
-        "election",
-        "presidentielle"
+        "pantin",
+        "vital",
+        "jumelles",
+        "pronostic",
+        "defenestre",
+        "compagne",
+        "engage",
+        "homme"
       ],
-      "match_score": 0.313,
-      "match_floor": 0.2661,
-      "match_label": "À vérifier"
+      "match_score": 0.6521,
+      "match_floor": 0.6145,
+      "match_label": "Signal textuel fort"
     },
     {
-      "id": "798bed8dfd70",
-      "title": "La Russie attaque l'Ukraine avant la trêve de Noël",
+      "id": "bb17a00c9565",
+      "title": "Ukraine: Le cessez-le-feu de Noël entre en vigueur",
       "article_count": 3,
       "source_count": 3,
       "sources": [
-        "Financial Times",
-        "Le Monde",
+        "Al Jazeera",
+        "Deutsche Welle",
         "The New York Times"
       ],
       "keywords": [
-        "treve",
         "russie",
         "ukraine",
         "noel"
       ],
-      "match_score": 0.3445,
-      "match_floor": 0.2924,
+      "match_score": 0.3706,
+      "match_floor": 0.2977,
       "match_label": "À vérifier"
     },
     {
-      "id": "1778305a2b80",
-      "title": "\"La guerre fait rage à proximité de nos frontières et nous en ressentons les effets\" : un \"objet volant\" en provenance de Russie abattu en Finlande",
+      "id": "641e8d6febdf",
+      "title": "Les frappes russes tuent au moins 7 heures à Kiev avant le cessez-le-feu de Noël",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "The Guardian"
+      ],
+      "keywords": [
+        "tuent",
+        "russes",
+        "cessez",
+        "kiev",
+        "feu",
+        "noel"
+      ],
+      "match_score": 0.3755,
+      "match_floor": 0.2857,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "d4ff0a3595a0",
+      "title": "Guerre en Ukraine : la trêve de 48 heures entre Kiev et Moscou vient de commencer",
       "article_count": 2,
       "source_count": 2,
       "sources": [
         "franceinfo",
-        "RFI"
+        "Le Monde"
       ],
       "keywords": [
-        "abattu",
-        "provenance",
-        "objet",
-        "finlande",
-        "volant",
-        "pilote",
-        "armee",
-        "russie"
+        "moscou",
+        "treve",
+        "kiev",
+        "guerre",
+        "ukraine",
+        "decembre"
       ],
-      "match_score": 0.4041,
-      "match_floor": 0.4041,
+      "match_score": 0.4243,
+      "match_floor": 0.4243,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "e389424ba8c2",
+      "title": "Tesla livre le premier Cybercab sans volant à un acheteur privé",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "TechCrunch",
+        "The Verge"
+      ],
+      "keywords": [
+        "volant",
+        "tesla",
+        "cybercab",
+        "prive",
+        "livre",
+        "livraison",
+        "premiere",
+        "premier"
+      ],
+      "match_score": 0.502,
+      "match_floor": 0.502,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "3a0b3e729bb5",
+      "title": "Les manifestations font cesser Beyrouth alors que les partisans du Hezbollah escaladent le gouvernement",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "BBC News",
+        "The New York Times"
+      ],
+      "keywords": [
+        "partisans",
+        "beyrouth",
+        "hezbollah",
+        "manifestations"
+      ],
+      "match_score": 0.3331,
+      "match_floor": 0.3331,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "7387158f01ab",
+      "title": "Des dizaines de morts dans le deuxième glissement de terrain pour frapper le Pérou en une semaine",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "BBC News"
+      ],
+      "keywords": [
+        "perou",
+        "glissement",
+        "morts",
+        "dizaines",
+        "deuxieme"
+      ],
+      "match_score": 0.4033,
+      "match_floor": 0.4033,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -105,628 +237,807 @@
       ],
       "keywords": [
         "immediat",
-        "action",
         "aucun",
+        "action",
         "plan",
-        "declare",
         "iran",
         "militaire",
+        "declare",
         "trump"
       ],
-      "match_score": 0.3229,
-      "match_floor": 0.3229,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "3ba9c2f39eb1",
-      "title": "Le gui revendique le record mondial du plus grand génome jamais assemblé",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "The Guardian"
-      ],
-      "keywords": [
-        "gui",
-        "organisme",
-        "genome",
-        "revendique",
-        "mondial",
-        "record",
-        "grand"
-      ],
-      "match_score": 0.4394,
-      "match_floor": 0.4394,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "047a48681074",
-      "title": "Supermoon de la veille de Noël: La pleine lune la plus proche depuis 2018 se lève ce soir! Voici à quoi s'attendre",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "Space.com"
-      ],
-      "keywords": [
-        "veille",
-        "supermoon",
-        "pleine",
-        "lune",
-        "noel",
-        "decembre"
-      ],
-      "match_score": 0.3161,
-      "match_floor": 0.3161,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "2b40e24e33b4",
-      "title": "SpaceX complète le vaisseau Starship Double Catch pour la première fois, l'utilisation en pleine réutilisabilité",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "TechCrunch",
-        "Universe Today"
-      ],
-      "keywords": [
-        "starship",
-        "booster",
-        "spacex",
-        "vaisseau",
-        "fois",
-        "premiere"
-      ],
-      "match_score": 0.3055,
-      "match_floor": 0.3055,
+      "match_score": 0.3227,
+      "match_floor": 0.3227,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 24,
+      "article_index": 3,
       "matched_index": 0,
-      "score": 0.3615,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.1026,
+      "score": 0.3789,
+      "title_jaccard": 0.4167,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.0222,
       "shared_terms": [
-        "avancee",
-        "prochains",
-        "elysee",
-        "demande",
-        "election",
-        "presidentielle",
-        "avait",
-        "annonce"
+        "limite",
+        "starlink",
+        "musk",
+        "utilisation",
+        "spacex",
+        "ukraine",
+        "dit"
       ],
       "shared_title_terms": [
-        "avancee",
-        "election",
-        "presidentielle"
+        "dit",
+        "spacex",
+        "starlink",
+        "ukraine",
+        "utilisation"
       ],
       "anchor_terms": [
-        "annonce",
-        "avait",
-        "avancee",
-        "demande",
-        "election",
-        "elysee",
-        "presidentielle"
+        "spacex",
+        "starlink",
+        "ukraine",
+        "utilisation"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 8,
+      "matched_index": 1,
+      "score": 0.4591,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.875,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "prolonger",
+        "commerciale",
+        "treve",
+        "chine",
+        "mois",
+        "unis",
+        "etats"
+      ],
+      "shared_title_terms": [
+        "chine",
+        "commerciale",
+        "etats",
+        "mois",
+        "prolonger",
+        "treve",
+        "unis"
+      ],
+      "anchor_terms": [
+        "chine",
+        "commerciale",
+        "etats",
+        "mois",
+        "prolonger",
+        "treve",
+        "unis"
       ],
       "delta_hours": 0.3
     },
     {
-      "article_index": 32,
-      "matched_index": 0,
-      "score": 0.3113,
-      "title_jaccard": 0.2727,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "avancee",
-        "election",
-        "presidentielle"
-      ],
-      "shared_title_terms": [
-        "avancee",
-        "election",
-        "presidentielle"
-      ],
-      "anchor_terms": [
-        "avancee",
-        "election",
-        "presidentielle"
-      ],
-      "delta_hours": 0.5
-    },
-    {
-      "article_index": 32,
-      "matched_index": 24,
-      "score": 0.2661,
-      "title_jaccard": 0.1667,
-      "title_overlap": 0.3,
-      "description_jaccard": 0.1667,
-      "shared_terms": [
-        "avancee",
-        "finalement",
-        "lieu",
-        "dates",
-        "election",
-        "presidentielle"
-      ],
-      "shared_title_terms": [
-        "avancee",
-        "election",
-        "presidentielle"
-      ],
-      "anchor_terms": [
-        "avancee",
-        "dates",
-        "election",
-        "finalement",
-        "lieu",
-        "presidentielle"
-      ],
-      "delta_hours": 0.1
-    },
-    {
-      "article_index": 33,
+      "article_index": 14,
       "matched_index": 8,
-      "score": 0.3313,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.0,
+      "score": 0.3675,
+      "title_jaccard": 0.4167,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.102,
       "shared_terms": [
+        "bessent",
+        "scott",
+        "tresor",
+        "prolonger",
+        "commerciale",
+        "secretaire",
         "treve",
-        "russie",
-        "ukraine",
-        "noel"
+        "chine",
+        "unis",
+        "etats",
+        "deux"
       ],
       "shared_title_terms": [
-        "noel",
-        "russie",
+        "chine",
+        "commerciale",
+        "etats",
         "treve",
-        "ukraine"
+        "unis"
       ],
       "anchor_terms": [
-        "noel",
-        "russie",
+        "bessent",
+        "chine",
+        "commerciale",
+        "deux",
+        "etats",
+        "scott",
+        "secretaire",
+        "tresor",
         "treve",
-        "ukraine"
+        "unis"
       ],
-      "delta_hours": 0.5
+      "delta_hours": 0.3
     },
     {
-      "article_index": 48,
-      "matched_index": 15,
-      "score": 0.4504,
-      "title_jaccard": 0.4,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.1562,
+      "article_index": 14,
+      "matched_index": 1,
+      "score": 0.3047,
+      "title_jaccard": 0.2941,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.1132,
       "shared_terms": [
-        "second",
-        "finalement",
-        "lieu",
-        "elysee",
-        "dates",
-        "election",
-        "presidentielle",
-        "politiques",
-        "tour",
-        "premier"
+        "prolonger",
+        "commerciale",
+        "treve",
+        "chine",
+        "jusqu",
+        "unis",
+        "etats"
       ],
       "shared_title_terms": [
-        "premier",
-        "presidentielle",
-        "second",
-        "tour"
+        "chine",
+        "commerciale",
+        "etats",
+        "treve",
+        "unis"
       ],
       "anchor_terms": [
-        "dates",
-        "elysee",
-        "finalement",
-        "lieu",
-        "politiques",
-        "premier",
-        "presidentielle",
-        "second",
-        "tour"
+        "chine",
+        "commerciale",
+        "etats",
+        "jusqu",
+        "treve",
+        "unis"
       ],
       "delta_hours": 0.6
     },
     {
-      "article_index": 50,
-      "matched_index": 29,
-      "score": 0.4041,
-      "title_jaccard": 0.375,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.037,
-      "shared_terms": [
-        "abattu",
-        "provenance",
-        "objet",
-        "finlande",
-        "volant",
-        "pilote",
-        "armee",
-        "russie",
-        "air"
-      ],
-      "shared_title_terms": [
-        "abattu",
-        "finlande",
-        "objet",
-        "provenance",
-        "russie",
-        "volant"
-      ],
-      "anchor_terms": [
-        "abattu",
-        "finlande",
-        "objet",
-        "pilote",
-        "provenance",
-        "russie",
-        "volant"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 79,
-      "matched_index": 48,
-      "score": 0.5999,
-      "title_jaccard": 0.8333,
+      "article_index": 16,
+      "matched_index": 11,
+      "score": 0.7259,
+      "title_jaccard": 1.0,
       "title_overlap": 1.0,
-      "description_jaccard": 0.0455,
+      "description_jaccard": 0.1579,
       "shared_terms": [
-        "avance",
-        "second",
-        "dates",
-        "election",
-        "presidentielle",
-        "politiques",
-        "tour",
-        "premier"
+        "pantin",
+        "vital",
+        "jumelles",
+        "pronostic",
+        "defenestre",
+        "compagne",
+        "engage",
+        "homme",
+        "pris",
+        "mois",
+        "ete"
       ],
       "shared_title_terms": [
-        "avance",
-        "premier",
-        "presidentielle",
-        "second",
-        "tour"
+        "compagne",
+        "defenestre",
+        "engage",
+        "homme",
+        "jumelles",
+        "mois",
+        "pantin",
+        "pronostic",
+        "vital"
       ],
       "anchor_terms": [
-        "avance",
-        "dates",
-        "politiques",
-        "premier",
-        "presidentielle",
-        "second",
-        "tour"
+        "compagne",
+        "defenestre",
+        "engage",
+        "homme",
+        "jumelles",
+        "mois",
+        "pantin",
+        "pris",
+        "pronostic",
+        "vital"
       ],
-      "delta_hours": 0.8
+      "delta_hours": 0.3
     },
     {
-      "article_index": 79,
-      "matched_index": 15,
-      "score": 0.4703,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.08,
-      "shared_terms": [
-        "second",
-        "dates",
-        "vacances",
-        "election",
-        "presidentielle",
-        "politiques",
-        "tour",
-        "premier"
-      ],
-      "shared_title_terms": [
-        "election",
-        "premier",
-        "presidentielle",
-        "second",
-        "tour"
-      ],
-      "anchor_terms": [
-        "dates",
-        "election",
-        "politiques",
-        "premier",
-        "presidentielle",
-        "second",
-        "tour"
-      ],
-      "delta_hours": 1.4
-    },
-    {
-      "article_index": 80,
-      "matched_index": 0,
-      "score": 0.3012,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0488,
-      "shared_terms": [
-        "avancee",
-        "elysee",
-        "election",
-        "presidentielle",
-        "annonce"
-      ],
-      "shared_title_terms": [
-        "election",
-        "presidentielle"
-      ],
-      "anchor_terms": [
-        "annonce",
-        "election",
-        "elysee",
-        "presidentielle"
-      ],
-      "delta_hours": 1.7
-    },
-    {
-      "article_index": 80,
-      "matched_index": 24,
-      "score": 0.2556,
-      "title_jaccard": 0.1333,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.1429,
-      "shared_terms": [
-        "avancee",
-        "lieu",
-        "elysee",
-        "election",
-        "presidentielle",
-        "annonce",
-        "decembre"
-      ],
-      "shared_title_terms": [
-        "election",
-        "presidentielle"
-      ],
-      "anchor_terms": [
-        "annonce",
-        "decembre",
-        "election",
-        "elysee",
-        "lieu",
-        "presidentielle"
-      ],
-      "delta_hours": 1.3
-    },
-    {
-      "article_index": 80,
-      "matched_index": 32,
-      "score": 0.25,
-      "title_jaccard": 0.1429,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.12,
-      "shared_terms": [
-        "avancee",
-        "lieu",
-        "election",
-        "presidentielle"
-      ],
-      "shared_title_terms": [
-        "election",
-        "presidentielle"
-      ],
-      "anchor_terms": [
-        "election",
-        "lieu",
-        "presidentielle"
-      ],
-      "delta_hours": 1.2
-    },
-    {
-      "article_index": 80,
-      "matched_index": 15,
-      "score": 0.3265,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0741,
-      "shared_terms": [
-        "avances",
-        "second",
-        "lieu",
-        "elysee",
-        "election",
-        "presidentielle",
-        "tour"
-      ],
-      "shared_title_terms": [
-        "avances",
-        "election",
-        "presidentielle"
-      ],
-      "anchor_terms": [
-        "avances",
-        "election",
-        "elysee",
-        "lieu",
-        "presidentielle"
-      ],
-      "delta_hours": 1.4
-    },
-    {
-      "article_index": 80,
-      "matched_index": 48,
-      "score": 0.2896,
-      "title_jaccard": 0.1,
-      "title_overlap": 0.2,
-      "description_jaccard": 0.3333,
-      "shared_terms": [
-        "eviter",
-        "lendemain",
-        "second",
-        "tres",
-        "lieu",
-        "elysee",
-        "1er",
-        "election",
-        "presidentielle",
-        "france",
-        "tour",
-        "annonce"
-      ],
-      "shared_title_terms": [
-        "presidentielle"
-      ],
-      "anchor_terms": [
-        "annonce",
-        "decembre",
-        "election",
-        "elysee",
-        "eviter",
-        "lendemain",
-        "lieu",
-        "presidentielle",
-        "second",
-        "tour",
-        "tres"
-      ],
-      "delta_hours": 0.8
-    },
-    {
-      "article_index": 80,
-      "matched_index": 79,
-      "score": 0.2435,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "second",
-        "election",
-        "presidentielle",
-        "tour"
-      ],
-      "shared_title_terms": [
-        "election",
-        "presidentielle"
-      ],
-      "anchor_terms": [
-        "election",
-        "presidentielle"
-      ],
-      "delta_hours": 0.0
-    },
-    {
-      "article_index": 81,
-      "matched_index": 79,
-      "score": 0.6045,
-      "title_jaccard": 0.8333,
+      "article_index": 19,
+      "matched_index": 16,
+      "score": 0.616,
+      "title_jaccard": 0.6667,
       "title_overlap": 1.0,
-      "description_jaccard": 0.0513,
+      "description_jaccard": 0.1786,
       "shared_terms": [
-        "avance",
-        "second",
-        "dates",
-        "election",
-        "presidentielle",
-        "politiques",
-        "tour",
-        "premier"
+        "bebes",
+        "temoins",
+        "tabac",
+        "pantin",
+        "vital",
+        "jumelles",
+        "pronostic",
+        "defenestre",
+        "compagne",
+        "engage",
+        "homme",
+        "passe"
       ],
       "shared_title_terms": [
-        "avance",
-        "premier",
-        "presidentielle",
-        "second",
-        "tour"
+        "compagne",
+        "defenestre",
+        "homme",
+        "jumelles",
+        "mois",
+        "pantin"
       ],
       "anchor_terms": [
-        "avance",
-        "dates",
-        "politiques",
-        "premier",
-        "presidentielle",
-        "second",
-        "tour"
+        "bebes",
+        "compagne",
+        "defenestre",
+        "homme",
+        "jumelles",
+        "mois",
+        "pantin",
+        "passe",
+        "tabac",
+        "temoins"
       ],
       "delta_hours": 0.1
     },
     {
-      "article_index": 81,
-      "matched_index": 15,
-      "score": 0.448,
-      "title_jaccard": 0.4,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.1429,
+      "article_index": 19,
+      "matched_index": 11,
+      "score": 0.6145,
+      "title_jaccard": 0.6667,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.16,
       "shared_terms": [
-        "second",
-        "finalement",
-        "elysee",
-        "dates",
-        "election",
-        "presidentielle",
-        "politiques",
-        "tour",
-        "premier"
+        "grievement",
+        "blesse",
+        "defenestre",
+        "hospitalise",
+        "pantin",
+        "vital",
+        "jumelles",
+        "pronostic",
+        "compagne",
+        "engage",
+        "homme",
+        "mois"
       ],
       "shared_title_terms": [
-        "premier",
-        "presidentielle",
-        "second",
-        "tour"
+        "compagne",
+        "defenestre",
+        "homme",
+        "jumelles",
+        "mois",
+        "pantin"
       ],
       "anchor_terms": [
-        "dates",
-        "elysee",
-        "finalement",
-        "politiques",
-        "premier",
-        "presidentielle",
-        "second",
-        "tour"
+        "blesse",
+        "compagne",
+        "defenestre",
+        "grievement",
+        "homme",
+        "hospitalise",
+        "jumelles",
+        "mois",
+        "pantin"
       ],
-      "delta_hours": 1.5
+      "delta_hours": 0.4
     },
     {
-      "article_index": 81,
-      "matched_index": 80,
-      "score": 0.2478,
-      "title_jaccard": 0.1,
-      "title_overlap": 0.2,
-      "description_jaccard": 0.2286,
+      "article_index": 30,
+      "matched_index": 29,
+      "score": 0.3813,
+      "title_jaccard": 0.375,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0,
       "shared_terms": [
-        "lendemain",
-        "second",
-        "elysee",
-        "1er",
-        "election",
-        "presidentielle",
-        "tour",
-        "annonce"
+        "pollard",
+        "interim",
+        "antonio",
+        "catherine",
+        "generale",
+        "guterres",
+        "onu",
+        "secretaire"
       ],
       "shared_title_terms": [
-        "presidentielle"
+        "catherine",
+        "generale",
+        "interim",
+        "onu",
+        "pollard",
+        "secretaire"
       ],
       "anchor_terms": [
-        "annonce",
-        "election",
-        "elysee",
-        "lendemain",
-        "presidentielle",
-        "second",
-        "tour"
+        "catherine",
+        "generale",
+        "interim",
+        "onu",
+        "pollard",
+        "secretaire"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 31,
+      "matched_index": 12,
+      "score": 0.5014,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.2727,
+      "shared_terms": [
+        "heures",
+        "russie",
+        "cessez",
+        "feu",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "cessez",
+        "feu",
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "cessez",
+        "heures",
+        "noel",
+        "russie",
+        "ukraine"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 35,
+      "matched_index": 29,
+      "score": 0.3921,
+      "title_jaccard": 0.3846,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.0606,
+      "shared_terms": [
+        "nommee",
+        "diplomate",
+        "guyanienne",
+        "pollard",
+        "interim",
+        "antonio",
+        "catherine",
+        "generale",
+        "guterres",
+        "onu",
+        "secretaire"
+      ],
+      "shared_title_terms": [
+        "catherine",
+        "guyanienne",
+        "interim",
+        "onu",
+        "pollard"
+      ],
+      "anchor_terms": [
+        "antonio",
+        "catherine",
+        "guterres",
+        "guyanienne",
+        "interim",
+        "onu",
+        "pollard"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 35,
+      "matched_index": 30,
+      "score": 0.2878,
+      "title_jaccard": 0.2222,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.0256,
+      "shared_terms": [
+        "pollard",
+        "interim",
+        "antonio",
+        "catherine",
+        "generale",
+        "guterres",
+        "onu",
+        "secretaire"
+      ],
+      "shared_title_terms": [
+        "catherine",
+        "interim",
+        "onu",
+        "pollard"
+      ],
+      "anchor_terms": [
+        "catherine",
+        "interim",
+        "onu",
+        "pollard",
+        "secretaire"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 37,
+      "matched_index": 29,
+      "score": 0.6607,
+      "title_jaccard": 1.0,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "nommee",
+        "diplomate",
+        "guyanienne",
+        "pollard",
+        "interim",
+        "catherine",
+        "generale",
+        "onu",
+        "secretaire"
+      ],
+      "shared_title_terms": [
+        "catherine",
+        "diplomate",
+        "generale",
+        "guyanienne",
+        "interim",
+        "nommee",
+        "onu",
+        "pollard",
+        "secretaire"
+      ],
+      "anchor_terms": [
+        "catherine",
+        "diplomate",
+        "generale",
+        "guyanienne",
+        "interim",
+        "nommee",
+        "onu",
+        "pollard",
+        "secretaire"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 37,
+      "matched_index": 35,
+      "score": 0.424,
+      "title_jaccard": 0.3846,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.2273,
+      "shared_terms": [
+        "officiellement",
+        "fevrier",
+        "nommee",
+        "diplomate",
+        "guyanienne",
+        "pollard",
+        "interim",
+        "catherine",
+        "generale",
+        "onu",
+        "1er",
+        "secretaire"
+      ],
+      "shared_title_terms": [
+        "catherine",
+        "guyanienne",
+        "interim",
+        "onu",
+        "pollard"
+      ],
+      "anchor_terms": [
+        "catherine",
+        "decembre",
+        "diplomate",
+        "fevrier",
+        "generale",
+        "guyanienne",
+        "interim",
+        "nommee",
+        "officiellement",
+        "onu",
+        "pollard",
+        "secretaire"
       ],
       "delta_hours": 0.0
     },
     {
-      "article_index": 98,
-      "matched_index": 8,
-      "score": 0.4099,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.04,
+      "article_index": 37,
+      "matched_index": 30,
+      "score": 0.4041,
+      "title_jaccard": 0.375,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.1163,
       "shared_terms": [
-        "frappe",
+        "organisation",
+        "conseil",
+        "pollard",
+        "interim",
+        "catherine",
+        "generale",
+        "onu",
+        "general",
+        "secretaire",
+        "securite"
+      ],
+      "shared_title_terms": [
+        "catherine",
+        "generale",
+        "interim",
+        "onu",
+        "pollard",
+        "secretaire"
+      ],
+      "anchor_terms": [
+        "catherine",
+        "conseil",
+        "general",
+        "generale",
+        "interim",
+        "onu",
+        "organisation",
+        "pollard",
+        "secretaire",
+        "securite"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 47,
+      "matched_index": 13,
+      "score": 0.4243,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.7143,
+      "description_jaccard": 0.0444,
+      "shared_terms": [
+        "moscou",
         "treve",
-        "personnes",
+        "kiev",
+        "guerre",
+        "ukraine",
+        "decembre"
+      ],
+      "shared_title_terms": [
+        "guerre",
+        "kiev",
+        "moscou",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "decembre",
+        "guerre",
+        "kiev",
+        "moscou",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 1.5
+    },
+    {
+      "article_index": 53,
+      "matched_index": 0,
+      "score": 0.3949,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0408,
+      "shared_terms": [
+        "autorisee",
+        "starlink",
+        "musk",
+        "non",
+        "utilisation",
+        "spacex",
+        "drones",
+        "ukraine",
+        "dit"
+      ],
+      "shared_title_terms": [
+        "dit",
+        "drones",
+        "spacex",
+        "starlink",
+        "ukraine",
+        "utilisation"
+      ],
+      "anchor_terms": [
+        "drones",
+        "spacex",
+        "starlink",
+        "ukraine",
+        "utilisation"
+      ],
+      "delta_hours": 2.3
+    },
+    {
+      "article_index": 53,
+      "matched_index": 3,
+      "score": 0.3719,
+      "title_jaccard": 0.4615,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0923,
+      "shared_terms": [
+        "ralentissement",
+        "ralenti",
+        "elon",
+        "starlink",
+        "musk",
+        "utilisation",
+        "spacex",
+        "ukraine",
+        "dit"
+      ],
+      "shared_title_terms": [
+        "dit",
+        "ralenti",
+        "spacex",
+        "starlink",
+        "ukraine",
+        "utilisation"
+      ],
+      "anchor_terms": [
+        "elon",
+        "musk",
+        "ralenti",
+        "ralentissement",
+        "spacex",
+        "starlink",
+        "ukraine",
+        "utilisation"
+      ],
+      "delta_hours": 2.2
+    },
+    {
+      "article_index": 55,
+      "matched_index": 17,
+      "score": 0.502,
+      "title_jaccard": 0.625,
+      "title_overlap": 0.8333,
+      "description_jaccard": 0.0652,
+      "shared_terms": [
+        "volant",
+        "tesla",
+        "cybercab",
+        "prive",
+        "livre",
+        "livraison",
+        "premiere",
+        "premier"
+      ],
+      "shared_title_terms": [
+        "cybercab",
+        "livre",
+        "premier",
+        "prive",
+        "tesla"
+      ],
+      "anchor_terms": [
+        "cybercab",
+        "livraison",
+        "livre",
+        "premier",
+        "premiere",
+        "prive",
+        "tesla"
+      ],
+      "delta_hours": 1.7
+    },
+    {
+      "article_index": 60,
+      "matched_index": 53,
+      "score": 0.4582,
+      "title_jaccard": 0.6667,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.0426,
+      "shared_terms": [
+        "autorisee",
+        "ralenti",
+        "starlink",
+        "non",
+        "utilisation",
+        "spacex",
+        "drones",
+        "declare",
+        "ukraine",
+        "dit"
+      ],
+      "shared_title_terms": [
+        "autorisee",
+        "dit",
+        "non",
+        "ralenti",
+        "spacex",
+        "starlink",
+        "ukraine",
+        "utilisation"
+      ],
+      "anchor_terms": [
+        "autorisee",
+        "declare",
+        "drones",
+        "ralenti",
+        "spacex",
+        "starlink",
+        "ukraine",
+        "utilisation"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 60,
+      "matched_index": 3,
+      "score": 0.3541,
+      "title_jaccard": 0.4615,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "ralenti",
+        "starlink",
+        "utilisation",
+        "spacex",
+        "ukraine",
+        "dit"
+      ],
+      "shared_title_terms": [
+        "dit",
+        "ralenti",
+        "spacex",
+        "starlink",
+        "ukraine",
+        "utilisation"
+      ],
+      "anchor_terms": [
+        "ralenti",
+        "spacex",
+        "starlink",
+        "ukraine",
+        "utilisation"
+      ],
+      "delta_hours": 2.5
+    },
+    {
+      "article_index": 60,
+      "matched_index": 0,
+      "score": 0.3509,
+      "title_jaccard": 0.3846,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "autorisee",
+        "starlink",
+        "non",
+        "drone",
+        "utilisation",
+        "spacex",
+        "drones",
+        "ukraine",
+        "dit"
+      ],
+      "shared_title_terms": [
+        "dit",
+        "spacex",
+        "starlink",
+        "ukraine",
+        "utilisation"
+      ],
+      "anchor_terms": [
+        "spacex",
+        "starlink",
+        "ukraine",
+        "utilisation"
+      ],
+      "delta_hours": 2.6
+    },
+    {
+      "article_index": 65,
+      "matched_index": 31,
+      "score": 0.3128,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0,
+      "shared_terms": [
         "russie",
         "ukraine",
         "noel"
@@ -734,61 +1045,364 @@
       "shared_title_terms": [
         "noel",
         "russie",
-        "treve",
         "ukraine"
       ],
       "anchor_terms": [
         "noel",
-        "personnes",
         "russie",
-        "treve",
         "ukraine"
       ],
-      "delta_hours": 2.1
+      "delta_hours": 1.8
     },
     {
-      "article_index": 98,
-      "matched_index": 33,
-      "score": 0.2924,
-      "title_jaccard": 0.2857,
-      "title_overlap": 0.5714,
-      "description_jaccard": 0.0571,
+      "article_index": 65,
+      "matched_index": 12,
+      "score": 0.2977,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.0714,
       "shared_terms": [
-        "treve",
+        "capitale",
         "russie",
+        "kiev",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "capitale",
+        "kiev",
+        "noel",
+        "ukraine"
+      ],
+      "delta_hours": 2.4
+    },
+    {
+      "article_index": 68,
+      "matched_index": 12,
+      "score": 0.4133,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.0645,
+      "shared_terms": [
+        "cessez",
+        "kiev",
+        "feu",
         "ukraine",
         "noel",
         "ete"
       ],
       "shared_title_terms": [
+        "cessez",
+        "feu",
         "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "cessez",
+        "kiev",
+        "noel",
+        "ukraine"
+      ],
+      "delta_hours": 2.7
+    },
+    {
+      "article_index": 68,
+      "matched_index": 31,
+      "score": 0.3341,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "cessez",
+        "feu",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "cessez",
+        "feu",
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "cessez",
+        "noel",
+        "ukraine"
+      ],
+      "delta_hours": 2.0
+    },
+    {
+      "article_index": 68,
+      "matched_index": 65,
+      "score": 0.2643,
+      "title_jaccard": 0.1667,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.08,
+      "shared_terms": [
+        "attaque",
+        "kiev",
+        "personnes",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "attaque",
+        "kiev",
+        "noel",
+        "ukraine"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 68,
+      "matched_index": 33,
+      "score": 0.4507,
+      "title_jaccard": 0.5455,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "frappes",
+        "tuent",
+        "russes",
+        "cessez",
+        "kiev",
+        "feu",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "cessez",
+        "feu",
+        "frappes",
+        "noel",
+        "russes",
+        "tuent"
+      ],
+      "anchor_terms": [
+        "cessez",
+        "frappes",
+        "noel",
+        "russes",
+        "tuent"
+      ],
+      "delta_hours": 2.0
+    },
+    {
+      "article_index": 89,
+      "matched_index": 65,
+      "score": 0.3479,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.08,
+      "shared_terms": [
+        "capitale",
+        "frappe",
         "russie",
+        "treve",
+        "kiev",
+        "personnes",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
         "treve",
         "ukraine"
       ],
       "anchor_terms": [
+        "capitale",
+        "frappe",
+        "kiev",
         "noel",
-        "russie",
+        "personnes",
         "treve",
         "ukraine"
       ],
       "delta_hours": 1.6
     },
     {
+      "article_index": 89,
+      "matched_index": 12,
+      "score": 0.2916,
+      "title_jaccard": 0.1818,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.1765,
+      "shared_terms": [
+        "capitale",
+        "heures",
+        "russie",
+        "cessez",
+        "kiev",
+        "feu",
+        "ukraine",
+        "noel",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "capitale",
+        "cessez",
+        "heures",
+        "kiev",
+        "noel",
+        "russie",
+        "ukraine"
+      ],
+      "delta_hours": 4.0
+    },
+    {
+      "article_index": 89,
+      "matched_index": 31,
+      "score": 0.2555,
+      "title_jaccard": 0.1538,
+      "title_overlap": 0.2857,
+      "description_jaccard": 0.1556,
+      "shared_terms": [
+        "missiles",
+        "heures",
+        "russie",
+        "cessez",
+        "feu",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "cessez",
+        "heures",
+        "missiles",
+        "noel",
+        "russie",
+        "ukraine"
+      ],
+      "delta_hours": 3.4
+    },
+    {
+      "article_index": 89,
+      "matched_index": 68,
+      "score": 0.3902,
+      "title_jaccard": 0.4167,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.0556,
+      "shared_terms": [
+        "tuent",
+        "russes",
+        "cessez",
+        "kiev",
+        "feu",
+        "personnes",
+        "ukraine",
+        "noel",
+        "contre",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "personnes",
+        "russes",
+        "tuent",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "contre",
+        "kiev",
+        "noel",
+        "personnes",
+        "russes",
+        "tuent",
+        "ukraine"
+      ],
+      "delta_hours": 1.4
+    },
+    {
+      "article_index": 89,
+      "matched_index": 33,
+      "score": 0.2857,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.0566,
+      "shared_terms": [
+        "moscou",
+        "tuent",
+        "russes",
+        "heures",
+        "frappe",
+        "cessez",
+        "kiev",
+        "feu",
+        "noel",
+        "apres"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "russes",
+        "tuent"
+      ],
+      "anchor_terms": [
+        "apres",
+        "frappe",
+        "moscou",
+        "noel",
+        "russes",
+        "tuent"
+      ],
+      "delta_hours": 3.4
+    },
+    {
       "article_index": 100,
-      "matched_index": 72,
-      "score": 0.3229,
+      "matched_index": 41,
+      "score": 0.3331,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0385,
+      "shared_terms": [
+        "partisans",
+        "beyrouth",
+        "hezbollah",
+        "manifestations"
+      ],
+      "shared_title_terms": [
+        "beyrouth",
+        "hezbollah",
+        "manifestations",
+        "partisans"
+      ],
+      "anchor_terms": [
+        "beyrouth",
+        "hezbollah",
+        "manifestations",
+        "partisans"
+      ],
+      "delta_hours": 3.5
+    },
+    {
+      "article_index": 142,
+      "matched_index": 125,
+      "score": 0.3227,
       "title_jaccard": 0.375,
       "title_overlap": 0.5455,
       "description_jaccard": 0.0213,
       "shared_terms": [
         "immediat",
-        "action",
         "aucun",
+        "action",
         "plan",
-        "declare",
         "iran",
         "militaire",
+        "declare",
         "trump",
         "apres"
       ],
@@ -811,98 +1425,34 @@
       "delta_hours": 1.1
     },
     {
-      "article_index": 165,
-      "matched_index": 147,
-      "score": 0.3161,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.2222,
-      "shared_terms": [
-        "veille",
-        "supermoon",
-        "pleine",
-        "lune",
-        "noel",
-        "decembre"
-      ],
-      "shared_title_terms": [
-        "noel",
-        "supermoon",
-        "veille"
-      ],
-      "anchor_terms": [
-        "decembre",
-        "lune",
-        "noel",
-        "pleine",
-        "supermoon",
-        "veille"
-      ],
-      "delta_hours": 4.9
-    },
-    {
-      "article_index": 168,
-      "matched_index": 113,
-      "score": 0.4394,
-      "title_jaccard": 0.5,
+      "article_index": 177,
+      "matched_index": 48,
+      "score": 0.4033,
+      "title_jaccard": 0.5556,
       "title_overlap": 0.7143,
-      "description_jaccard": 0.0889,
+      "description_jaccard": 0.0,
       "shared_terms": [
-        "gui",
-        "organisme",
-        "genome",
-        "revendique",
-        "mondial",
-        "record",
-        "grand"
+        "perou",
+        "glissement",
+        "morts",
+        "dizaines",
+        "deuxieme"
       ],
       "shared_title_terms": [
-        "genome",
-        "gui",
-        "mondial",
-        "record",
-        "revendique"
+        "deuxieme",
+        "dizaines",
+        "glissement",
+        "morts",
+        "perou"
       ],
       "anchor_terms": [
-        "genome",
-        "grand",
-        "mondial",
-        "organisme",
-        "record",
-        "revendique"
+        "deuxieme",
+        "dizaines",
+        "glissement",
+        "morts",
+        "perou"
       ],
-      "delta_hours": 7.3
-    },
-    {
-      "article_index": 191,
-      "matched_index": 186,
-      "score": 0.3055,
-      "title_jaccard": 0.2857,
-      "title_overlap": 0.5714,
-      "description_jaccard": 0.1163,
-      "shared_terms": [
-        "starship",
-        "booster",
-        "spacex",
-        "vaisseau",
-        "fois",
-        "premiere"
-      ],
-      "shared_title_terms": [
-        "fois",
-        "premiere",
-        "spacex",
-        "starship"
-      ],
-      "anchor_terms": [
-        "booster",
-        "fois",
-        "premiere",
-        "spacex",
-        "starship",
-        "vaisseau"
-      ],
-      "delta_hours": 1.0
+      "delta_hours": 9.5
     }
   ],
   "notes": [
