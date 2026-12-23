@@ -2,7 +2,8 @@ name: Notifications NEXUS
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "52 6 * * *"
+      timezone: "Europe/Paris"
   workflow_dispatch:
 
 jobs:
