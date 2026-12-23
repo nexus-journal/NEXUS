@@ -1,39 +1,34 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-23T02:58:29.619549+00:00",
+  "generated_at": "2026-12-23T09:37:16.370610+00:00",
   "input_article_count": 274,
   "valid_unique_article_count": 274,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 12,
-  "grouped_article_count": 36,
-  "unmatched_article_count": 238,
+  "event_count": 8,
+  "grouped_article_count": 29,
+  "unmatched_article_count": 245,
   "source_count": 39,
   "threshold": 0.3,
   "window_hours": 96,
   "events": [
     {
-      "id": "31f364d667da",
-      "title": "Trump dit «pas de plan immédiat» pour une nouvelle action militaire contre l'Iran",
-      "article_count": 9,
-      "source_count": 9,
+      "id": "d2b6cad73da0",
+      "title": "EN DIRECT - Mort de Clint Eastwood : le monde du cinéma rend hommage au géant d’Hollywood",
+      "article_count": 7,
+      "source_count": 5,
       "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "CNBC",
         "Deutsche Welle",
         "Financial Times",
         "franceinfo",
         "Le Figaro",
-        "Sky News",
-        "The Guardian"
+        "Libération"
       ],
       "keywords": [
-        "iran",
-        "eisenkot",
-        "trump"
+        "eastwood",
+        "clint"
       ],
-      "match_score": 0.3864,
-      "match_floor": 0.2463,
+      "match_score": 0.3183,
+      "match_floor": 0.2547,
       "match_label": "À vérifier"
     },
     {
@@ -54,33 +49,53 @@
         "fois",
         "premiere"
       ],
-      "match_score": 0.3687,
-      "match_floor": 0.3041,
+      "match_score": 0.3695,
+      "match_floor": 0.3047,
       "match_label": "À vérifier"
     },
     {
-      "id": "70e00702b39c",
-      "title": "A Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
-      "article_count": 3,
-      "source_count": 3,
+      "id": "80b3538b7265",
+      "title": "Les frappes russes tuent au moins 10 personnes en Ukraine à la veille du cessez-le-feu de Noël",
+      "article_count": 4,
+      "source_count": 4,
       "sources": [
-        "France 24",
-        "Le Monde",
-        "Libération"
+        "Al Jazeera",
+        "BBC News",
+        "Deutsche Welle",
+        "The Guardian"
       ],
       "keywords": [
-        "glucksmann",
-        "ecologistes",
-        "marseille",
-        "candidat",
-        "kessaci",
-        "raphael",
-        "amine",
-        "militant"
+        "cessez",
+        "feu",
+        "kiev",
+        "russes",
+        "ukraine",
+        "noel"
       ],
-      "match_score": 0.348,
-      "match_floor": 0.3173,
+      "match_score": 0.3738,
+      "match_floor": 0.2503,
       "match_label": "À vérifier"
+    },
+    {
+      "id": "e589964970de",
+      "title": "Trump et Eisenkot ont-ils conclu un accord sur la guerre en Iran en première réunion ?",
+      "article_count": 4,
+      "source_count": 4,
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "CNBC",
+        "NPR"
+      ],
+      "keywords": [
+        "eisenkot",
+        "rencontre",
+        "iran",
+        "trump"
+      ],
+      "match_score": 0.4408,
+      "match_floor": 0.2965,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "ca53f6c78499",
@@ -94,166 +109,57 @@
       ],
       "keywords": [
         "ftc",
-        "poursuit",
         "roblox",
-        "enfants",
-        "securite"
+        "poursuit",
+        "securite",
+        "enfants"
       ],
       "match_score": 0.4783,
       "match_floor": 0.3824,
       "match_label": "Signal textuel modéré"
     },
     {
-      "id": "d7296517a1a7",
-      "title": "Clint Eastwood, acteur et réalisateur, 1930-2026",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Financial Times",
-        "Le Monde"
-      ],
-      "keywords": [
-        "realisateur",
-        "acteur",
-        "eastwood",
-        "clint"
-      ],
-      "match_score": 0.4201,
-      "match_floor": 0.4201,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "221973ec9fc5",
-      "title": "Clint Eastwood, légende du cinéma américain, est mort à l’âge de 96 ans",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Figaro",
-        "RFI"
-      ],
-      "keywords": [
-        "cinema",
-        "times",
-        "rapporte",
-        "acteur",
-        "york",
-        "eastwood",
-        "clint",
-        "mort"
-      ],
-      "match_score": 0.5346,
-      "match_floor": 0.5346,
-      "match_label": "Signal textuel fort"
-    },
-    {
-      "id": "60fe0cc013af",
-      "title": "Manifestations du gouvernement anti-Eisenkot en Israël",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "The New York Times"
-      ],
-      "keywords": [
-        "manifestations",
-        "israeliens",
-        "milliers",
-        "israel",
-        "gadi",
-        "gouvernement",
-        "eisenkot",
-        "ministre"
-      ],
-      "match_score": 0.4284,
-      "match_floor": 0.4284,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "9e1bd2e686bf",
-      "title": "SpaceX complète une double prise historique de fusée orbitale",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "BBC News"
-      ],
-      "keywords": [
-        "orbitale",
-        "prise",
-        "double",
-        "historique",
-        "fusee",
-        "spacex"
-      ],
-      "match_score": 0.5248,
-      "match_floor": 0.5248,
-      "match_label": "Signal textuel fort"
-    },
-    {
-      "id": "84095a23fc42",
-      "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
+      "id": "e7660af4f4f9",
+      "title": "Hongkong : le militant prodémocratie condamné à 20 ans de prison Jimmy Lai hospitalisé, les Etats-Unis demandent sa libération «humanitaire»",
       "article_count": 2,
       "source_count": 2,
       "sources": [
         "franceinfo",
-        "Le Monde"
+        "Libération"
       ],
       "keywords": [
-        "kiev",
-        "frappes",
-        "missiles",
-        "russes",
-        "heures",
-        "six",
-        "ukraine",
-        "trois"
+        "magnat",
+        "demandent",
+        "humanitaire",
+        "condamne",
+        "hospitalise",
+        "medias",
+        "lai",
+        "jimmy"
       ],
-      "match_score": 0.3155,
-      "match_floor": 0.3155,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "11e04e98a847",
-      "title": "La Russie frappe Kiev avant le cessez-le-feu de Noël — maire",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "Deutsche Welle"
-      ],
-      "keywords": [
-        "attaques",
-        "russie",
-        "cessez",
-        "feu",
-        "ukraine",
-        "noel",
-        "contre"
-      ],
-      "match_score": 0.3429,
-      "match_floor": 0.3429,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "e377a11f81ba",
-      "title": "Ce que nous savons sur le nouveau missile balistique ukrainien",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "The War Zone"
-      ],
-      "keywords": [
-        "balistique",
-        "ukrainien",
-        "missile",
-        "frappe",
-        "nouveau",
-        "premiere"
-      ],
-      "match_score": 0.4092,
-      "match_floor": 0.4092,
+      "match_score": 0.4907,
+      "match_floor": 0.4907,
       "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "b60d77852c26",
+      "title": "Le Royaume-Uni renouvelle les appels à la libération de Jimmy Lai suite aux rapports d'hospitalisation",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "BBC News",
+        "Sky News"
+      ],
+      "keywords": [
+        "lai",
+        "jimmy",
+        "liberation",
+        "uni",
+        "royaume"
+      ],
+      "match_score": 0.3075,
+      "match_floor": 0.3075,
+      "match_label": "À vérifier"
     },
     {
       "id": "93b0043324c1",
@@ -265,12 +171,12 @@
         "The Verge"
       ],
       "keywords": [
-        "panne",
-        "jouer",
         "xbox",
-        "normale",
+        "jouer",
+        "panne",
         "connecter",
         "joueurs",
+        "normale",
         "jeux",
         "apres"
       ],
@@ -281,51 +187,297 @@
   ],
   "review_candidates": [
     {
-      "article_index": 10,
+      "article_index": 5,
       "matched_index": 2,
-      "score": 0.4201,
-      "title_jaccard": 0.5,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.027,
+      "score": 0.361,
+      "title_jaccard": 0.3077,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1351,
       "shared_terms": [
+        "inspecteur",
+        "leone",
+        "sergio",
+        "cinema",
         "realisateur",
-        "acteur",
+        "mort",
+        "clint",
         "eastwood",
-        "clint"
+        "age",
+        "americain",
+        "ans"
       ],
       "shared_title_terms": [
+        "cinema",
+        "clint",
+        "eastwood",
+        "mort"
+      ],
+      "anchor_terms": [
+        "cinema",
+        "clint",
+        "eastwood",
+        "inspecteur",
+        "leone",
+        "mort",
+        "realisateur",
+        "sergio"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 10,
+      "matched_index": 7,
+      "score": 0.4752,
+      "title_jaccard": 0.5455,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0833,
+      "shared_terms": [
+        "zaporizhzhia",
+        "frappes",
+        "cessez",
+        "feu",
+        "kiev",
+        "russes",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "cessez",
+        "feu",
+        "frappes",
+        "noel",
+        "russes",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "cessez",
+        "frappes",
+        "kiev",
+        "noel",
+        "russes",
+        "ukraine",
+        "zaporizhzhia"
+      ],
+      "delta_hours": 0.0
+    },
+    {
+      "article_index": 12,
+      "matched_index": 5,
+      "score": 0.3861,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0303,
+      "shared_terms": [
+        "cinema",
+        "films",
+        "clint",
+        "mort",
+        "eastwood",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "cinema",
+        "clint",
+        "eastwood",
+        "mort"
+      ],
+      "anchor_terms": [
+        "cinema",
+        "clint",
+        "eastwood",
+        "films",
+        "mort"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 12,
+      "matched_index": 2,
+      "score": 0.3791,
+      "title_jaccard": 0.3636,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0667,
+      "shared_terms": [
+        "cinema",
         "acteur",
+        "clint",
+        "mort",
+        "eastwood",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "cinema",
+        "clint",
+        "eastwood",
+        "mort"
+      ],
+      "anchor_terms": [
+        "acteur",
+        "cinema",
+        "clint",
+        "eastwood",
+        "mort"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 22,
+      "matched_index": 2,
+      "score": 0.338,
+      "title_jaccard": 0.1818,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.2222,
+      "shared_terms": [
+        "decennies",
+        "hollywood",
+        "realisateur",
+        "acteur",
+        "clint",
+        "mort",
+        "age",
+        "eastwood",
+        "americain",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "clint",
+        "eastwood"
+      ],
+      "anchor_terms": [
+        "acteur",
+        "americain",
+        "clint",
+        "decennies",
+        "eastwood",
+        "realisateur"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 22,
+      "matched_index": 5,
+      "score": 0.2912,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0294,
+      "shared_terms": [
+        "realisateur",
+        "clint",
+        "mort",
+        "age",
+        "eastwood",
+        "americain",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "clint",
+        "eastwood"
+      ],
+      "anchor_terms": [
         "clint",
         "eastwood",
         "realisateur"
+      ],
+      "delta_hours": 0.5
+    },
+    {
+      "article_index": 28,
+      "matched_index": 4,
+      "score": 0.4907,
+      "title_jaccard": 0.55,
+      "title_overlap": 0.7857,
+      "description_jaccard": 0.0312,
+      "shared_terms": [
+        "magnat",
+        "demandent",
+        "humanitaire",
+        "condamne",
+        "hospitalise",
+        "medias",
+        "lai",
+        "jimmy",
+        "liberation",
+        "prison",
+        "unis",
+        "etats"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "condamne",
+        "demandent",
+        "etats",
+        "hospitalise",
+        "humanitaire",
+        "jimmy",
+        "lai",
+        "liberation",
+        "prison",
+        "unis"
+      ],
+      "anchor_terms": [
+        "condamne",
+        "demandent",
+        "etats",
+        "hospitalise",
+        "humanitaire",
+        "jimmy",
+        "liberation",
+        "prison",
+        "unis"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 36,
+      "matched_index": 2,
+      "score": 0.3678,
+      "title_jaccard": 0.3571,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.0909,
+      "shared_terms": [
+        "rend",
+        "hommage",
+        "realisateur",
+        "acteur",
+        "eastwood",
+        "mort",
+        "clint",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "clint",
+        "eastwood",
+        "hommage",
+        "mort",
+        "rend"
       ],
       "anchor_terms": [
         "acteur",
         "clint",
         "eastwood",
-        "realisateur"
+        "hommage",
+        "mort",
+        "realisateur",
+        "rend"
       ],
-      "delta_hours": 0.4
+      "delta_hours": 1.4
     },
     {
-      "article_index": 11,
-      "matched_index": 10,
-      "score": 0.325,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.125,
+      "article_index": 36,
+      "matched_index": 12,
+      "score": 0.3377,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1667,
       "shared_terms": [
-        "cinema",
-        "realisateur",
-        "histoire",
+        "cineaste",
+        "films",
         "acteur",
-        "eastwood",
-        "clint",
+        "avait",
         "mort",
-        "age",
-        "ans",
-        "americain",
-        "decembre"
+        "clint",
+        "eastwood",
+        "ans"
       ],
       "shared_title_terms": [
         "clint",
@@ -333,22 +485,558 @@
         "mort"
       ],
       "anchor_terms": [
-        "americain",
+        "acteur",
+        "avait",
         "clint",
-        "decembre",
         "eastwood",
-        "mort",
-        "realisateur"
+        "films",
+        "mort"
       ],
-      "delta_hours": 0.3
+      "delta_hours": 1.2
     },
     {
-      "article_index": 11,
-      "matched_index": 2,
-      "score": 0.262,
-      "title_jaccard": 0.2222,
+      "article_index": 36,
+      "matched_index": 22,
+      "score": 0.2995,
+      "title_jaccard": 0.1667,
       "title_overlap": 0.5,
-      "description_jaccard": 0.0333,
+      "description_jaccard": 0.1154,
+      "shared_terms": [
+        "legendaire",
+        "realisateur",
+        "acteur",
+        "mort",
+        "clint",
+        "eastwood",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "clint",
+        "eastwood"
+      ],
+      "anchor_terms": [
+        "acteur",
+        "clint",
+        "eastwood",
+        "realisateur"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 43,
+      "matched_index": 2,
+      "score": 0.3835,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.1081,
+      "shared_terms": [
+        "harry",
+        "hollywood",
+        "acteur",
+        "clint",
+        "mort",
+        "age",
+        "eastwood",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "clint",
+        "eastwood",
+        "hollywood",
+        "mort"
+      ],
+      "anchor_terms": [
+        "acteur",
+        "clint",
+        "eastwood",
+        "harry",
+        "hollywood",
+        "mort"
+      ],
+      "delta_hours": 1.5
+    },
+    {
+      "article_index": 43,
+      "matched_index": 12,
+      "score": 0.3602,
+      "title_jaccard": 0.375,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.1786,
+      "shared_terms": [
+        "cineaste",
+        "films",
+        "acteur",
+        "mort",
+        "clint",
+        "eastwood",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "clint",
+        "eastwood",
+        "mort"
+      ],
+      "anchor_terms": [
+        "acteur",
+        "cineaste",
+        "clint",
+        "eastwood",
+        "films",
+        "mort"
+      ],
+      "delta_hours": 1.4
+    },
+    {
+      "article_index": 43,
+      "matched_index": 22,
+      "score": 0.3086,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1333,
+      "shared_terms": [
+        "hollywood",
+        "acteur",
+        "clint",
+        "mort",
+        "age",
+        "eastwood",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "clint",
+        "eastwood"
+      ],
+      "anchor_terms": [
+        "acteur",
+        "clint",
+        "eastwood",
+        "mort"
+      ],
+      "delta_hours": 0.9
+    },
+    {
+      "article_index": 47,
+      "matched_index": 7,
+      "score": 0.3933,
+      "title_jaccard": 0.4167,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.0566,
+      "shared_terms": [
+        "tuent",
+        "cessez",
+        "personnes",
+        "feu",
+        "kiev",
+        "russes",
+        "ukraine",
+        "contre",
+        "noel",
+        "deux",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "personnes",
+        "russes",
+        "tuent",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "deux",
+        "kiev",
+        "noel",
+        "personnes",
+        "russes",
+        "tuent",
+        "ukraine"
+      ],
+      "delta_hours": 1.6
+    },
+    {
+      "article_index": 47,
+      "matched_index": 10,
+      "score": 0.2812,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.0612,
+      "shared_terms": [
+        "tuant",
+        "cessez",
+        "russie",
+        "feu",
+        "kiev",
+        "russes",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "russes",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "kiev",
+        "noel",
+        "russes",
+        "russie",
+        "tuant",
+        "ukraine"
+      ],
+      "delta_hours": 1.6
+    },
+    {
+      "article_index": 53,
+      "matched_index": 37,
+      "score": 0.3075,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0714,
+      "shared_terms": [
+        "lai",
+        "jimmy",
+        "liberation",
+        "uni",
+        "royaume"
+      ],
+      "shared_title_terms": [
+        "jimmy",
+        "lai",
+        "liberation",
+        "royaume",
+        "uni"
+      ],
+      "anchor_terms": [
+        "jimmy",
+        "liberation",
+        "royaume"
+      ],
+      "delta_hours": 1.0
+    },
+    {
+      "article_index": 59,
+      "matched_index": 10,
+      "score": 0.4573,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.7143,
+      "description_jaccard": 0.0968,
+      "shared_terms": [
+        "zaporizhzhia",
+        "cessez",
+        "russie",
+        "feu",
+        "kiev",
+        "russes",
+        "frappe",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "cessez",
+        "feu",
+        "frappe",
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "cessez",
+        "frappe",
+        "kiev",
+        "noel",
+        "russie",
+        "ukraine",
+        "zaporizhzhia"
+      ],
+      "delta_hours": 3.0
+    },
+    {
+      "article_index": 59,
+      "matched_index": 7,
+      "score": 0.3854,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.1515,
+      "shared_terms": [
+        "zaporizhzhia",
+        "cessez",
+        "personnes",
+        "feu",
+        "kiev",
+        "russes",
+        "ukraine",
+        "contre",
+        "noel",
+        "deux",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "cessez",
+        "feu",
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "cessez",
+        "contre",
+        "deux",
+        "kiev",
+        "noel",
+        "ukraine",
+        "zaporizhzhia"
+      ],
+      "delta_hours": 3.0
+    },
+    {
+      "article_index": 59,
+      "matched_index": 47,
+      "score": 0.2503,
+      "title_jaccard": 0.1538,
+      "title_overlap": 0.2857,
+      "description_jaccard": 0.0847,
+      "shared_terms": [
+        "attaques",
+        "cessez",
+        "russie",
+        "personnes",
+        "feu",
+        "kiev",
+        "russes",
+        "ukraine",
+        "contre",
+        "noel",
+        "deux",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "deux",
+        "kiev",
+        "noel",
+        "personnes",
+        "russie",
+        "ukraine"
+      ],
+      "delta_hours": 1.5
+    },
+    {
+      "article_index": 61,
+      "matched_index": 45,
+      "score": 0.3815,
+      "title_jaccard": 0.2667,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.2857,
+      "shared_terms": [
+        "reunion",
+        "israel",
+        "eisenkot",
+        "president",
+        "rencontre",
+        "iran",
+        "trump",
+        "americain",
+        "premiere"
+      ],
+      "shared_title_terms": [
+        "eisenkot",
+        "iran",
+        "reunion",
+        "trump"
+      ],
+      "anchor_terms": [
+        "americain",
+        "eisenkot",
+        "iran",
+        "israel",
+        "premiere",
+        "president",
+        "rencontre",
+        "reunion",
+        "trump"
+      ],
+      "delta_hours": 1.7
+    },
+    {
+      "article_index": 62,
+      "matched_index": 61,
+      "score": 0.4781,
+      "title_jaccard": 0.4667,
+      "title_overlap": 0.6364,
+      "description_jaccard": 0.2143,
+      "shared_terms": [
+        "immediat",
+        "israel",
+        "israelien",
+        "eisenkot",
+        "president",
+        "rencontre",
+        "plan",
+        "iran",
+        "militaire",
+        "action",
+        "trump",
+        "ministre"
+      ],
+      "shared_title_terms": [
+        "action",
+        "eisenkot",
+        "immediat",
+        "iran",
+        "militaire",
+        "plan",
+        "trump"
+      ],
+      "anchor_terms": [
+        "action",
+        "eisenkot",
+        "immediat",
+        "iran",
+        "israelien",
+        "militaire",
+        "ministre",
+        "plan",
+        "premier",
+        "president",
+        "rencontre",
+        "trump"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 62,
+      "matched_index": 45,
+      "score": 0.2965,
+      "title_jaccard": 0.1875,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.1786,
+      "shared_terms": [
+        "gadi",
+        "israel",
+        "eisenkot",
+        "president",
+        "rencontre",
+        "iran",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "eisenkot",
+        "iran",
+        "trump"
+      ],
+      "anchor_terms": [
+        "eisenkot",
+        "gadi",
+        "iran",
+        "president",
+        "rencontre",
+        "trump"
+      ],
+      "delta_hours": 1.7
+    },
+    {
+      "article_index": 81,
+      "matched_index": 62,
+      "score": 0.628,
+      "title_jaccard": 0.8182,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.3333,
+      "shared_terms": [
+        "immediat",
+        "gadi",
+        "israelien",
+        "eisenkot",
+        "rencontre",
+        "plan",
+        "iran",
+        "militaire",
+        "action",
+        "trump",
+        "ministre",
+        "nouvelles"
+      ],
+      "shared_title_terms": [
+        "action",
+        "contre",
+        "dit",
+        "immediat",
+        "iran",
+        "militaire",
+        "nouvelle",
+        "plan",
+        "trump"
+      ],
+      "anchor_terms": [
+        "action",
+        "apres",
+        "contre",
+        "eisenkot",
+        "gadi",
+        "immediat",
+        "iran",
+        "israelien",
+        "militaire",
+        "ministre",
+        "nouvelle",
+        "nouvelles",
+        "plan",
+        "premier",
+        "rencontre",
+        "trump"
+      ],
+      "delta_hours": 3.0
+    },
+    {
+      "article_index": 81,
+      "matched_index": 61,
+      "score": 0.42,
+      "title_jaccard": 0.4286,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.2143,
+      "shared_terms": [
+        "immediat",
+        "israelien",
+        "eisenkot",
+        "rencontre",
+        "plan",
+        "iran",
+        "militaire",
+        "action",
+        "trump",
+        "ministre",
+        "premiere",
+        "apres"
+      ],
+      "shared_title_terms": [
+        "action",
+        "immediat",
+        "iran",
+        "militaire",
+        "plan",
+        "trump"
+      ],
+      "anchor_terms": [
+        "action",
+        "immediat",
+        "iran",
+        "israelien",
+        "militaire",
+        "ministre",
+        "plan",
+        "premier",
+        "premiere",
+        "rencontre",
+        "trump"
+      ],
+      "delta_hours": 3.1
+    },
+    {
+      "article_index": 85,
+      "matched_index": 22,
+      "score": 0.3015,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0417,
       "shared_terms": [
         "realisateur",
         "acteur",
@@ -364,88 +1052,61 @@
         "eastwood",
         "realisateur"
       ],
-      "delta_hours": 0.7
+      "delta_hours": 6.3
     },
     {
-      "article_index": 11,
-      "matched_index": 5,
-      "score": 0.5346,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.3182,
+      "article_index": 85,
+      "matched_index": 43,
+      "score": 0.2904,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0645,
       "shared_terms": [
-        "cinema",
-        "times",
-        "rapporte",
+        "prime",
+        "films",
         "acteur",
-        "york",
-        "eastwood",
         "clint",
-        "mort",
-        "new",
-        "age",
-        "ans",
-        "americain"
+        "eastwood"
       ],
       "shared_title_terms": [
-        "ans",
-        "cinema",
         "clint",
-        "eastwood",
-        "mort"
+        "eastwood"
       ],
       "anchor_terms": [
-        "acteur",
-        "cinema",
         "clint",
         "eastwood",
-        "mort",
-        "rapporte",
-        "times",
-        "york"
+        "films",
+        "prime"
       ],
-      "delta_hours": 0.6
+      "delta_hours": 5.4
     },
     {
-      "article_index": 13,
-      "matched_index": 0,
-      "score": 0.3814,
-      "title_jaccard": 0.4167,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.1379,
+      "article_index": 85,
+      "matched_index": 12,
+      "score": 0.2761,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0435,
       "shared_terms": [
-        "immediat",
-        "rencontre",
-        "israelien",
-        "plan",
-        "iran",
-        "eisenkot",
-        "dit",
-        "trump",
-        "contre"
+        "films",
+        "acteur",
+        "eastwood",
+        "clint"
       ],
       "shared_title_terms": [
-        "dit",
-        "immediat",
-        "iran",
-        "plan",
-        "trump"
+        "clint",
+        "eastwood"
       ],
       "anchor_terms": [
-        "contre",
-        "eisenkot",
-        "immediat",
-        "iran",
-        "israelien",
-        "plan",
-        "rencontre",
-        "trump"
+        "clint",
+        "eastwood",
+        "films"
       ],
-      "delta_hours": 0.9
+      "delta_hours": 6.8
     },
     {
-      "article_index": 18,
-      "matched_index": 15,
+      "article_index": 90,
+      "matched_index": 89,
       "score": 0.329,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
@@ -471,369 +1132,19 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 24,
-      "matched_index": 13,
-      "score": 0.5168,
-      "title_jaccard": 0.6364,
-      "title_overlap": 0.875,
-      "description_jaccard": 0.0784,
-      "shared_terms": [
-        "immediat",
-        "rencontre",
-        "president",
-        "israelien",
-        "plan",
-        "iran",
-        "eisenkot",
-        "americain",
-        "dit",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "dit",
-        "eisenkot",
-        "immediat",
-        "iran",
-        "plan",
-        "rencontre",
-        "trump"
-      ],
-      "anchor_terms": [
-        "americain",
-        "eisenkot",
-        "immediat",
-        "iran",
-        "israelien",
-        "plan",
-        "president",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 0.9
-    },
-    {
-      "article_index": 24,
-      "matched_index": 0,
-      "score": 0.4074,
-      "title_jaccard": 0.4615,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.1923,
-      "shared_terms": [
-        "benjamin",
-        "immediat",
-        "action",
-        "rencontre",
-        "israelien",
-        "gadi",
-        "plan",
-        "iran",
-        "eisenkot",
-        "ministre",
-        "dit",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "action",
-        "dit",
-        "immediat",
-        "iran",
-        "plan",
-        "trump"
-      ],
-      "anchor_terms": [
-        "action",
-        "apres",
-        "benjamin",
-        "eisenkot",
-        "gadi",
-        "immediat",
-        "iran",
-        "israelien",
-        "ministre",
-        "plan",
-        "premier",
-        "premiere",
-        "trump"
-      ],
-      "delta_hours": 1.8
-    },
-    {
-      "article_index": 27,
-      "matched_index": 0,
-      "score": 0.6135,
-      "title_jaccard": 0.7273,
-      "title_overlap": 0.8889,
-      "description_jaccard": 0.2143,
-      "shared_terms": [
-        "immediat",
-        "militaire",
-        "action",
-        "rencontre",
-        "gadi",
-        "plan",
-        "iran",
-        "eisenkot",
-        "nouvelle",
-        "ministre",
-        "dit",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "action",
-        "dit",
-        "immediat",
-        "iran",
-        "militaire",
-        "nouvelle",
-        "plan",
-        "trump"
-      ],
-      "anchor_terms": [
-        "action",
-        "apres",
-        "eisenkot",
-        "gadi",
-        "immediat",
-        "iran",
-        "militaire",
-        "ministre",
-        "nouvelle",
-        "plan",
-        "premier",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 2.0
-    },
-    {
-      "article_index": 27,
-      "matched_index": 13,
-      "score": 0.4432,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.1739,
-      "shared_terms": [
-        "immediat",
-        "israel",
-        "rencontre",
-        "president",
-        "plan",
-        "iran",
-        "eisenkot",
-        "americain",
-        "dit",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "dit",
-        "immediat",
-        "iran",
-        "israel",
-        "plan",
-        "trump"
-      ],
-      "anchor_terms": [
-        "americain",
-        "eisenkot",
-        "immediat",
-        "iran",
-        "israel",
-        "plan",
-        "president",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 1.1
-    },
-    {
-      "article_index": 27,
-      "matched_index": 24,
-      "score": 0.3909,
-      "title_jaccard": 0.4286,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.1915,
-      "shared_terms": [
-        "immediat",
-        "aide",
-        "action",
-        "rencontre",
-        "president",
-        "gadi",
-        "plan",
-        "iran",
-        "eisenkot",
-        "americain",
-        "ministre",
-        "nouveau"
-      ],
-      "shared_title_terms": [
-        "action",
-        "dit",
-        "immediat",
-        "iran",
-        "plan",
-        "trump"
-      ],
-      "anchor_terms": [
-        "action",
-        "aide",
-        "americain",
-        "apres",
-        "eisenkot",
-        "gadi",
-        "immediat",
-        "iran",
-        "ministre",
-        "nouveau",
-        "plan",
-        "premier",
-        "president",
-        "trump"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 30,
-      "matched_index": 13,
-      "score": 0.4244,
-      "title_jaccard": 0.3846,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.3158,
-      "shared_terms": [
-        "floride",
-        "immediat",
-        "israel",
-        "rencontre",
-        "president",
-        "israelien",
-        "plan",
-        "iran",
-        "eisenkot",
-        "americain",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "immediat",
-        "iran",
-        "israel",
-        "plan",
-        "trump"
-      ],
-      "anchor_terms": [
-        "americain",
-        "eisenkot",
-        "floride",
-        "immediat",
-        "iran",
-        "israel",
-        "israelien",
-        "plan",
-        "president",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 1.5
-    },
-    {
-      "article_index": 30,
-      "matched_index": 27,
-      "score": 0.4075,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.4444,
-      "shared_terms": [
-        "immediat",
-        "israel",
-        "rencontre",
-        "president",
-        "gadi",
-        "plan",
-        "iran",
-        "eisenkot",
-        "americain",
-        "ministre",
-        "nouveau",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "immediat",
-        "iran",
-        "israel",
-        "plan",
-        "trump"
-      ],
-      "anchor_terms": [
-        "americain",
-        "eisenkot",
-        "gadi",
-        "immediat",
-        "iran",
-        "israel",
-        "ministre",
-        "nouveau",
-        "plan",
-        "premier",
-        "president",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 30,
-      "matched_index": 0,
-      "score": 0.3383,
-      "title_jaccard": 0.2667,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.28,
-      "shared_terms": [
-        "exprime",
-        "immediat",
-        "rencontre",
-        "israelien",
-        "gadi",
-        "plan",
-        "iran",
-        "eisenkot",
-        "ministre",
-        "trump",
-        "premier"
-      ],
-      "shared_title_terms": [
-        "immediat",
-        "iran",
-        "plan",
-        "trump"
-      ],
-      "anchor_terms": [
-        "eisenkot",
-        "exprime",
-        "gadi",
-        "immediat",
-        "iran",
-        "israelien",
-        "ministre",
-        "plan",
-        "premier",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 2.4
-    },
-    {
-      "article_index": 44,
-      "matched_index": 15,
-      "score": 0.4235,
+      "article_index": 100,
+      "matched_index": 89,
+      "score": 0.4239,
       "title_jaccard": 0.4545,
       "title_overlap": 0.8333,
       "description_jaccard": 0.1714,
       "shared_terms": [
         "recupere",
-        "orbite",
-        "lancement",
         "starship",
-        "systeme",
+        "lancement",
+        "orbite",
         "spacex",
+        "systeme",
         "fois",
         "premiere",
         "ete"
@@ -858,16 +1169,16 @@
       "delta_hours": 2.2
     },
     {
-      "article_index": 44,
-      "matched_index": 18,
-      "score": 0.3948,
+      "article_index": 100,
+      "matched_index": 90,
+      "score": 0.3958,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
         "prise",
-        "etape",
         "starship",
+        "etape",
         "fusee",
         "spacex",
         "fois",
@@ -894,382 +1205,19 @@
       "delta_hours": 1.9
     },
     {
-      "article_index": 59,
-      "matched_index": 32,
-      "score": 0.3155,
-      "title_jaccard": 0.2857,
-      "title_overlap": 0.4615,
-      "description_jaccard": 0.0513,
-      "shared_terms": [
-        "kiev",
-        "frappes",
-        "missiles",
-        "russes",
-        "heures",
-        "six",
-        "ukraine",
-        "trois"
-      ],
-      "shared_title_terms": [
-        "frappes",
-        "kiev",
-        "missiles",
-        "russes",
-        "six",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "frappes",
-        "heures",
-        "kiev",
-        "missiles",
-        "russes",
-        "trois",
-        "ukraine"
-      ],
-      "delta_hours": 1.6
-    },
-    {
-      "article_index": 64,
-      "matched_index": 13,
-      "score": 0.3143,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.1111,
-      "shared_terms": [
-        "immediat",
-        "israel",
-        "rencontre",
-        "israelien",
-        "plan",
-        "iran",
-        "eisenkot",
-        "trump",
-        "contre"
-      ],
-      "shared_title_terms": [
-        "eisenkot",
-        "rencontre",
-        "trump"
-      ],
-      "anchor_terms": [
-        "contre",
-        "eisenkot",
-        "israel",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 3.5
-    },
-    {
-      "article_index": 64,
-      "matched_index": 24,
-      "score": 0.3133,
-      "title_jaccard": 0.2667,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.0727,
-      "shared_terms": [
-        "immediat",
-        "rencontre",
-        "israelien",
-        "plan",
-        "iran",
-        "eisenkot",
-        "ministre",
-        "nouveau",
-        "trump",
-        "premiere",
-        "premier"
-      ],
-      "shared_title_terms": [
-        "eisenkot",
-        "premiere",
-        "rencontre",
-        "trump"
-      ],
-      "anchor_terms": [
-        "eisenkot",
-        "iran",
-        "premiere",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 2.6
-    },
-    {
-      "article_index": 65,
-      "matched_index": 64,
-      "score": 0.4431,
-      "title_jaccard": 0.5833,
-      "title_overlap": 0.7778,
-      "description_jaccard": 0.0741,
-      "shared_terms": [
-        "rencontre",
-        "israelien",
-        "iran",
-        "eisenkot",
-        "ministre",
-        "nouveau",
-        "trump",
-        "deux",
-        "premier"
-      ],
-      "shared_title_terms": [
-        "eisenkot",
-        "israelien",
-        "ministre",
-        "nouveau",
-        "premier",
-        "rencontre",
-        "trump"
-      ],
-      "anchor_terms": [
-        "deux",
-        "eisenkot",
-        "iran",
-        "israelien",
-        "ministre",
-        "nouveau",
-        "premier",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 0.0
-    },
-    {
-      "article_index": 65,
-      "matched_index": 13,
-      "score": 0.2738,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.1364,
-      "shared_terms": [
-        "floride",
-        "rencontre",
-        "president",
-        "israelien",
-        "iran",
-        "eisenkot",
-        "americain",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "eisenkot",
-        "rencontre",
-        "trump"
-      ],
-      "anchor_terms": [
-        "americain",
-        "eisenkot",
-        "floride",
-        "president",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 3.5
-    },
-    {
-      "article_index": 65,
-      "matched_index": 30,
-      "score": 0.2712,
-      "title_jaccard": 0.1111,
-      "title_overlap": 0.2,
-      "description_jaccard": 0.1429,
-      "shared_terms": [
-        "floride",
-        "rencontre",
-        "president",
-        "israelien",
-        "gadi",
-        "donald",
-        "iran",
-        "eisenkot",
-        "americain",
-        "ministre",
-        "nouveau",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "donald",
-        "trump"
-      ],
-      "anchor_terms": [
-        "americain",
-        "donald",
-        "floride",
-        "president",
-        "trump"
-      ],
-      "delta_hours": 2.0
-    },
-    {
-      "article_index": 66,
-      "matched_index": 64,
-      "score": 0.5726,
-      "title_jaccard": 0.6923,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.037,
-      "shared_terms": [
-        "rencontre",
-        "israelien",
-        "iran",
-        "eisenkot",
-        "ministre",
-        "nouveau",
-        "trump",
-        "fois",
-        "premiere",
-        "premier"
-      ],
-      "shared_title_terms": [
-        "eisenkot",
-        "fois",
-        "israelien",
-        "ministre",
-        "nouveau",
-        "premier",
-        "premiere",
-        "rencontre",
-        "trump"
-      ],
-      "anchor_terms": [
-        "eisenkot",
-        "fois",
-        "israelien",
-        "ministre",
-        "nouveau",
-        "premier",
-        "premiere",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 0.1
-    },
-    {
-      "article_index": 66,
-      "matched_index": 65,
-      "score": 0.3911,
-      "title_jaccard": 0.4375,
-      "title_overlap": 0.7,
-      "description_jaccard": 0.0455,
-      "shared_terms": [
-        "floride",
-        "rencontre",
-        "israelien",
-        "donald",
-        "iran",
-        "eisenkot",
-        "ministre",
-        "nouveau",
-        "trump",
-        "premier"
-      ],
-      "shared_title_terms": [
-        "eisenkot",
-        "israelien",
-        "ministre",
-        "nouveau",
-        "premier",
-        "rencontre",
-        "trump"
-      ],
-      "anchor_terms": [
-        "eisenkot",
-        "floride",
-        "israelien",
-        "ministre",
-        "nouveau",
-        "premier",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 0.1
-    },
-    {
-      "article_index": 66,
-      "matched_index": 24,
-      "score": 0.3373,
-      "title_jaccard": 0.2778,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.1277,
-      "shared_terms": [
-        "jour",
-        "rencontre",
-        "israelien",
-        "donald",
-        "iran",
-        "eisenkot",
-        "ministre",
-        "nouveau",
-        "trump",
-        "premiere",
-        "premier"
-      ],
-      "shared_title_terms": [
-        "eisenkot",
-        "iran",
-        "premiere",
-        "rencontre",
-        "trump"
-      ],
-      "anchor_terms": [
-        "donald",
-        "eisenkot",
-        "iran",
-        "israelien",
-        "ministre",
-        "nouveau",
-        "premier",
-        "premiere",
-        "rencontre",
-        "trump"
-      ],
-      "delta_hours": 2.7
-    },
-    {
-      "article_index": 76,
-      "matched_index": 71,
-      "score": 0.3429,
-      "title_jaccard": 0.3077,
-      "title_overlap": 0.5714,
-      "description_jaccard": 0.0323,
-      "shared_terms": [
-        "attaques",
-        "russie",
-        "cessez",
-        "feu",
-        "ukraine",
-        "noel",
-        "contre"
-      ],
-      "shared_title_terms": [
-        "cessez",
-        "feu",
-        "noel",
-        "russie"
-      ],
-      "anchor_terms": [
-        "cessez",
-        "noel",
-        "russie",
-        "ukraine"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 78,
-      "matched_index": 18,
-      "score": 0.3509,
+      "article_index": 117,
+      "matched_index": 90,
+      "score": 0.3519,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1795,
       "shared_terms": [
         "superieure",
         "complete",
-        "marque",
         "prise",
-        "etape",
         "starship",
+        "etape",
+        "marque",
         "spacex",
         "fois",
         "premiere",
@@ -1295,17 +1243,17 @@
       "delta_hours": 3.8
     },
     {
-      "article_index": 78,
-      "matched_index": 15,
-      "score": 0.338,
+      "article_index": 117,
+      "matched_index": 89,
+      "score": 0.3387,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1667,
       "shared_terms": [
-        "lancement",
         "starship",
-        "systeme",
+        "lancement",
         "spacex",
+        "systeme",
         "fois",
         "premiere",
         "ete"
@@ -1327,23 +1275,23 @@
       "delta_hours": 4.2
     },
     {
-      "article_index": 78,
-      "matched_index": 44,
-      "score": 0.3252,
+      "article_index": 117,
+      "matched_index": 100,
+      "score": 0.3263,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
       "description_jaccard": 0.1818,
       "shared_terms": [
         "orbital",
-        "prise",
-        "armes",
         "double",
-        "lancement",
-        "vaisseau",
-        "etape",
+        "prise",
         "starship",
-        "systeme",
+        "etape",
+        "vaisseau",
+        "lancement",
+        "armes",
         "spacex",
+        "systeme",
         "fois",
         "premiere"
       ],
@@ -1371,46 +1319,9 @@
       "delta_hours": 1.9
     },
     {
-      "article_index": 97,
-      "matched_index": 14,
-      "score": 0.4284,
-      "title_jaccard": 0.2857,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.4,
-      "shared_terms": [
-        "manifestations",
-        "israeliens",
-        "milliers",
-        "israel",
-        "gadi",
-        "gouvernement",
-        "eisenkot",
-        "ministre",
-        "contre",
-        "premier"
-      ],
-      "shared_title_terms": [
-        "israel",
-        "manifestations"
-      ],
-      "anchor_terms": [
-        "contre",
-        "eisenkot",
-        "gadi",
-        "gouvernement",
-        "israel",
-        "israeliens",
-        "manifestations",
-        "milliers",
-        "ministre",
-        "premier"
-      ],
-      "delta_hours": 5.1
-    },
-    {
-      "article_index": 103,
-      "matched_index": 15,
-      "score": 0.5249,
+      "article_index": 127,
+      "matched_index": 89,
+      "score": 0.5262,
       "title_jaccard": 0.625,
       "title_overlap": 0.8333,
       "description_jaccard": 0.1429,
@@ -1438,18 +1349,18 @@
       "delta_hours": 5.2
     },
     {
-      "article_index": 103,
-      "matched_index": 44,
-      "score": 0.3762,
+      "article_index": 127,
+      "matched_index": 100,
+      "score": 0.3771,
       "title_jaccard": 0.4167,
       "title_overlap": 0.7143,
       "description_jaccard": 0.119,
       "shared_terms": [
         "recupere",
-        "vaisseau",
         "starship",
-        "spatial",
+        "vaisseau",
         "fusee",
+        "spatial",
         "spacex",
         "fois",
         "premiere"
@@ -1474,16 +1385,16 @@
       "delta_hours": 2.9
     },
     {
-      "article_index": 103,
-      "matched_index": 18,
-      "score": 0.3203,
+      "article_index": 127,
+      "matched_index": 90,
+      "score": 0.3211,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
       "description_jaccard": 0.1667,
       "shared_terms": [
         "starship",
-        "vol",
         "fusee",
+        "vol",
         "spacex",
         "fois",
         "premiere"
@@ -1503,222 +1414,19 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 107,
-      "matched_index": 44,
-      "score": 0.4238,
-      "title_jaccard": 0.4545,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.1842,
-      "shared_terms": [
-        "prise",
-        "double",
-        "etape",
-        "starship",
-        "fusee",
-        "spacex",
-        "fois",
-        "premiere",
-        "deux",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "double",
-        "fusee",
-        "prise",
-        "spacex",
-        "starship"
-      ],
-      "anchor_terms": [
-        "deux",
-        "double",
-        "etape",
-        "fois",
-        "fusee",
-        "premiere",
-        "prise",
-        "spacex",
-        "starship"
-      ],
-      "delta_hours": 3.2
-    },
-    {
-      "article_index": 107,
-      "matched_index": 78,
-      "score": 0.2957,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.1795,
-      "shared_terms": [
-        "superieure",
-        "marque",
-        "prise",
-        "double",
-        "etape",
-        "starship",
-        "spacex",
-        "fois",
-        "premiere",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "double",
-        "spacex",
-        "starship"
-      ],
-      "anchor_terms": [
-        "double",
-        "etape",
-        "fois",
-        "marque",
-        "premiere",
-        "prise",
-        "spacex",
-        "starship",
-        "superieure"
-      ],
-      "delta_hours": 1.3
-    },
-    {
-      "article_index": 107,
-      "matched_index": 15,
-      "score": 0.262,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.1579,
-      "shared_terms": [
-        "starship",
-        "spacex",
-        "fois",
-        "premiere",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "spacex",
-        "starship"
-      ],
-      "anchor_terms": [
-        "fois",
-        "premiere",
-        "spacex",
-        "starship"
-      ],
-      "delta_hours": 5.5
-    },
-    {
-      "article_index": 107,
-      "matched_index": 26,
-      "score": 0.5248,
-      "title_jaccard": 0.625,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.05,
-      "shared_terms": [
-        "orbitale",
-        "prise",
-        "double",
-        "historique",
-        "fusee",
-        "spacex"
-      ],
-      "shared_title_terms": [
-        "double",
-        "fusee",
-        "historique",
-        "prise",
-        "spacex"
-      ],
-      "anchor_terms": [
-        "double",
-        "fusee",
-        "historique",
-        "prise",
-        "spacex"
-      ],
-      "delta_hours": 4.6
-    },
-    {
-      "article_index": 109,
-      "matched_index": 84,
-      "score": 0.3994,
-      "title_jaccard": 0.4,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.1026,
-      "shared_terms": [
-        "ralliement",
-        "glucksmann",
-        "ecologistes",
-        "marseille",
-        "candidat",
-        "kessaci",
-        "raphael",
-        "amine",
-        "militant",
-        "campagne"
-      ],
-      "shared_title_terms": [
-        "amine",
-        "glucksmann",
-        "kessaci",
-        "marseille",
-        "ralliement",
-        "raphael"
-      ],
-      "anchor_terms": [
-        "amine",
-        "campagne",
-        "candidat",
-        "ecologistes",
-        "glucksmann",
-        "kessaci",
-        "marseille",
-        "militant",
-        "ralliement",
-        "raphael"
-      ],
-      "delta_hours": 1.0
-    },
-    {
-      "article_index": 131,
-      "matched_index": 110,
-      "score": 0.4092,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.1212,
-      "shared_terms": [
-        "balistique",
-        "ukrainien",
-        "missile",
-        "frappe",
-        "nouveau",
-        "premiere"
-      ],
-      "shared_title_terms": [
-        "balistique",
-        "missile",
-        "ukrainien"
-      ],
-      "anchor_terms": [
-        "balistique",
-        "frappe",
-        "missile",
-        "premiere",
-        "ukrainien"
-      ],
-      "delta_hours": 1.7
-    },
-    {
-      "article_index": 142,
-      "matched_index": 117,
+      "article_index": 157,
+      "matched_index": 137,
       "score": 0.305,
       "title_jaccard": 0.2143,
       "title_overlap": 0.5,
       "description_jaccard": 0.0278,
       "shared_terms": [
-        "panne",
-        "jouer",
         "xbox",
-        "normale",
+        "jouer",
+        "panne",
         "connecter",
         "joueurs",
+        "normale",
         "jeux",
         "apres",
         "ete"
@@ -1736,22 +1444,22 @@
       "delta_hours": 2.2
     },
     {
-      "article_index": 163,
-      "matched_index": 150,
-      "score": 0.6685,
+      "article_index": 177,
+      "matched_index": 164,
+      "score": 0.6687,
       "title_jaccard": 1.0,
       "title_overlap": 1.0,
       "description_jaccard": 0.0851,
       "shared_terms": [
         "pretendument",
-        "parents",
-        "ftc",
         "trompe",
-        "poursuit",
-        "roblox",
         "utah",
-        "enfants",
-        "securite"
+        "ftc",
+        "roblox",
+        "parents",
+        "poursuit",
+        "securite",
+        "enfants"
       ],
       "shared_title_terms": [
         "enfants",
@@ -1776,102 +1484,19 @@
       "delta_hours": 1.3
     },
     {
-      "article_index": 165,
-      "matched_index": 84,
-      "score": 0.3274,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.1591,
-      "shared_terms": [
-        "rejoindre",
-        "glucksmann",
-        "ecologistes",
-        "marseille",
-        "candidat",
-        "kessaci",
-        "raphael",
-        "amine",
-        "militant",
-        "campagne",
-        "contre"
-      ],
-      "shared_title_terms": [
-        "amine",
-        "glucksmann",
-        "kessaci",
-        "raphael"
-      ],
-      "anchor_terms": [
-        "amine",
-        "campagne",
-        "candidat",
-        "contre",
-        "ecologistes",
-        "glucksmann",
-        "kessaci",
-        "marseille",
-        "militant",
-        "raphael",
-        "rejoindre"
-      ],
-      "delta_hours": 5.9
-    },
-    {
-      "article_index": 165,
-      "matched_index": 109,
-      "score": 0.3173,
-      "title_jaccard": 0.2353,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.1429,
-      "shared_terms": [
-        "quartiers",
-        "glucksmann",
-        "ecologistes",
-        "marseille",
-        "candidat",
-        "raphael",
-        "kessaci",
-        "amine",
-        "militant",
-        "deplacement",
-        "campagne",
-        "nord"
-      ],
-      "shared_title_terms": [
-        "amine",
-        "glucksmann",
-        "kessaci",
-        "raphael"
-      ],
-      "anchor_terms": [
-        "amine",
-        "campagne",
-        "candidat",
-        "deplacement",
-        "ecologistes",
-        "glucksmann",
-        "kessaci",
-        "militant",
-        "nord",
-        "quartiers",
-        "raphael"
-      ],
-      "delta_hours": 4.9
-    },
-    {
-      "article_index": 191,
-      "matched_index": 163,
+      "article_index": 202,
+      "matched_index": 177,
       "score": 0.3839,
       "title_jaccard": 0.4167,
       "title_overlap": 0.625,
       "description_jaccard": 0.0488,
       "shared_terms": [
         "ftc",
-        "poursuit",
         "roblox",
+        "poursuit",
         "pdg",
-        "enfants",
-        "securite"
+        "securite",
+        "enfants"
       ],
       "shared_title_terms": [
         "enfants",
@@ -1889,18 +1514,18 @@
       "delta_hours": 3.4
     },
     {
-      "article_index": 191,
-      "matched_index": 150,
+      "article_index": 202,
+      "matched_index": 164,
       "score": 0.3824,
       "title_jaccard": 0.4167,
       "title_overlap": 0.625,
       "description_jaccard": 0.0345,
       "shared_terms": [
         "ftc",
-        "poursuit",
         "roblox",
-        "enfants",
-        "securite"
+        "poursuit",
+        "securite",
+        "enfants"
       ],
       "shared_title_terms": [
         "enfants",
@@ -1916,149 +1541,6 @@
         "securite"
       ],
       "delta_hours": 4.7
-    },
-    {
-      "article_index": 212,
-      "matched_index": 0,
-      "score": 0.6037,
-      "title_jaccard": 0.75,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.3103,
-      "shared_terms": [
-        "immediat",
-        "militaire",
-        "action",
-        "israelien",
-        "gadi",
-        "plan",
-        "iran",
-        "nouvelles",
-        "eisenkot",
-        "nouvelle",
-        "ministre",
-        "dit"
-      ],
-      "shared_title_terms": [
-        "action",
-        "contre",
-        "dit",
-        "immediat",
-        "iran",
-        "militaire",
-        "nouvelle",
-        "plan",
-        "trump"
-      ],
-      "anchor_terms": [
-        "action",
-        "contre",
-        "eisenkot",
-        "gadi",
-        "immediat",
-        "iran",
-        "israelien",
-        "militaire",
-        "ministre",
-        "nouvelle",
-        "nouvelles",
-        "plan",
-        "premier",
-        "trump"
-      ],
-      "delta_hours": 18.6
-    },
-    {
-      "article_index": 212,
-      "matched_index": 24,
-      "score": 0.5053,
-      "title_jaccard": 0.5714,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.1538,
-      "shared_terms": [
-        "reunion",
-        "immediat",
-        "action",
-        "israelien",
-        "gadi",
-        "donald",
-        "plan",
-        "iran",
-        "eisenkot",
-        "ministre",
-        "dit",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "action",
-        "apres",
-        "dit",
-        "eisenkot",
-        "immediat",
-        "iran",
-        "plan",
-        "trump"
-      ],
-      "anchor_terms": [
-        "action",
-        "apres",
-        "donald",
-        "eisenkot",
-        "gadi",
-        "immediat",
-        "iran",
-        "israelien",
-        "ministre",
-        "plan",
-        "premier",
-        "trump"
-      ],
-      "delta_hours": 16.7
-    },
-    {
-      "article_index": 212,
-      "matched_index": 27,
-      "score": 0.4839,
-      "title_jaccard": 0.5714,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.1429,
-      "shared_terms": [
-        "entreprendre",
-        "immediat",
-        "militaire",
-        "action",
-        "gadi",
-        "plan",
-        "iran",
-        "eisenkot",
-        "nouvelle",
-        "ministre",
-        "dit",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "action",
-        "dit",
-        "immediat",
-        "iran",
-        "militaire",
-        "nouvelle",
-        "plan",
-        "trump"
-      ],
-      "anchor_terms": [
-        "action",
-        "eisenkot",
-        "gadi",
-        "immediat",
-        "iran",
-        "militaire",
-        "ministre",
-        "nouvelle",
-        "plan",
-        "premier",
-        "trump"
-      ],
-      "delta_hours": 16.5
     }
   ],
   "notes": [
