@@ -1,26 +1,25 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-24T20:30:29.312395+00:00",
-  "input_article_count": 260,
-  "valid_unique_article_count": 260,
+  "generated_at": "2026-12-24T21:18:56.134542+00:00",
+  "input_article_count": 272,
+  "valid_unique_article_count": 272,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 15,
-  "grouped_article_count": 46,
-  "unmatched_article_count": 214,
-  "source_count": 37,
+  "grouped_article_count": 44,
+  "unmatched_article_count": 228,
+  "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "9f5ed1140098",
-      "title": "Guerre en Ukraine : un Noël particulier sur le front",
-      "article_count": 12,
-      "source_count": 10,
+      "id": "c84e70b3d860",
+      "title": "Ukraine : Zelenskyy, Poutine dit que le cessez-le-feu de Noël tient",
+      "article_count": 11,
+      "source_count": 9,
       "sources": [
         "BBC News",
         "Deutsche Welle",
         "Financial Times",
-        "franceinfo",
         "Le Monde",
         "Libération",
         "NPR",
@@ -33,8 +32,8 @@
         "russie",
         "ukraine"
       ],
-      "match_score": 0.2874,
-      "match_floor": 0.2408,
+      "match_score": 0.2896,
+      "match_floor": 0.2409,
       "match_label": "À vérifier"
     },
     {
@@ -59,26 +58,6 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "4badf9be0dc1",
-      "title": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
-      "article_count": 3,
-      "source_count": 3,
-      "sources": [
-        "franceinfo",
-        "Le Figaro",
-        "Le Monde"
-      ],
-      "keywords": [
-        "definitivement",
-        "bhv",
-        "porte",
-        "decembre"
-      ],
-      "match_score": 0.4296,
-      "match_floor": 0.3149,
-      "match_label": "Signal textuel modéré"
-    },
-    {
       "id": "fa1c20e5baf1",
       "title": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
       "article_count": 3,
@@ -95,11 +74,11 @@
         "prochaine",
         "semaine",
         "donald",
-        "militaire",
-        "trump"
+        "trump",
+        "militaire"
       ],
       "match_score": 0.5552,
-      "match_floor": 0.528,
+      "match_floor": 0.5281,
       "match_label": "Signal textuel fort"
     },
     {
@@ -115,15 +94,38 @@
       "keywords": [
         "pakistan",
         "tue",
-        "ouest",
         "nord",
+        "ouest",
         "attaque",
         "personne",
         "pays"
       ],
-      "match_score": 0.5282,
+      "match_score": 0.5281,
       "match_floor": 0.3905,
       "match_label": "Signal textuel fort"
+    },
+    {
+      "id": "347d90776bc3",
+      "title": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Le Figaro",
+        "Le Monde"
+      ],
+      "keywords": [
+        "bhv",
+        "apprete",
+        "definitivement",
+        "liquidation",
+        "judiciaire",
+        "porte",
+        "place",
+        "decembre"
+      ],
+      "match_score": 0.4544,
+      "match_floor": 0.4544,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "5b38ab05be09",
@@ -139,8 +141,8 @@
         "veille",
         "noel"
       ],
-      "match_score": 0.3057,
-      "match_floor": 0.3057,
+      "match_score": 0.3055,
+      "match_floor": 0.3055,
       "match_label": "À vérifier"
     },
     {
@@ -155,16 +157,39 @@
       "keywords": [
         "hong",
         "lai",
-        "prison",
-        "hospitalise",
         "jimmy",
+        "hospitalise",
         "kong",
+        "prison",
         "liberation",
         "ans"
       ],
       "match_score": 0.2936,
       "match_floor": 0.2936,
       "match_label": "À vérifier"
+    },
+    {
+      "id": "dbce328c793b",
+      "title": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "France 24",
+        "franceinfo"
+      ],
+      "keywords": [
+        "rasonque",
+        "pancrea",
+        "accelere",
+        "acce",
+        "traitement",
+        "cancer",
+        "emmanuel",
+        "macron"
+      ],
+      "match_score": 0.3943,
+      "match_floor": 0.3943,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "92ce4ae2eb5f",
@@ -183,31 +208,8 @@
         "militaire",
         "contre"
       ],
-      "match_score": 0.3376,
-      "match_floor": 0.3376,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "6eeadd1fe009",
-      "title": "Les astronautes sur la veille de Noël spacewalk commencent à fixer le système de refroidissement ISS mais sont déjoués par la ligne de fluide coincée",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "Space.com"
-      ],
-      "keywords": [
-        "pompe",
-        "remplacer",
-        "refroidissement",
-        "internationale",
-        "astronaute",
-        "station",
-        "spatiale",
-        "systeme"
-      ],
-      "match_score": 0.3109,
-      "match_floor": 0.3109,
+      "match_score": 0.3375,
+      "match_floor": 0.3375,
       "match_label": "À vérifier"
     },
     {
@@ -222,16 +224,39 @@
       "keywords": [
         "administratif",
         "dgsi",
-        "interieur",
         "pari",
         "parquet",
-        "ministere",
         "saisie",
+        "interieur",
+        "ministere",
         "agent"
       ],
-      "match_score": 0.2796,
-      "match_floor": 0.2796,
+      "match_score": 0.2794,
+      "match_floor": 0.2794,
       "match_label": "À vérifier"
+    },
+    {
+      "id": "4b22b10e556c",
+      "title": "Emmanuel Macron demande au président iranien de cesser les «actions hostiles» contre la France",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "France 24",
+        "RFI"
+      ],
+      "keywords": [
+        "hostile",
+        "pezeshkian",
+        "massoud",
+        "cesser",
+        "encontre",
+        "homologue",
+        "emmanuel",
+        "macron"
+      ],
+      "match_score": 0.6416,
+      "match_floor": 0.6416,
+      "match_label": "Signal textuel fort"
     },
     {
       "id": "e508bc59da2d",
@@ -243,8 +268,8 @@
         "Space.com"
       ],
       "keywords": [
-        "internationale",
         "astronaute",
+        "internationale",
         "station",
         "spatiale",
         "terre",
@@ -291,29 +316,8 @@
         "etoile",
         "noel"
       ],
-      "match_score": 0.3044,
-      "match_floor": 0.3044,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "7e63460a60ca",
-      "title": "Superbe supermoon illumine le ciel de la veille de Noël",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "The Guardian"
-      ],
-      "keywords": [
-        "supermoon",
-        "superlune",
-        "ciel",
-        "grande",
-        "decembre",
-        "noel"
-      ],
-      "match_score": 0.3148,
-      "match_floor": 0.3148,
+      "match_score": 0.3045,
+      "match_floor": 0.3045,
       "match_label": "À vérifier"
     },
     {
@@ -327,30 +331,30 @@
       ],
       "keywords": [
         "autorisee",
-        "non",
         "drone",
+        "non",
         "ukraine",
         "dit"
       ],
-      "match_score": 0.2815,
-      "match_floor": 0.2815,
+      "match_score": 0.2816,
+      "match_floor": 0.2816,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 5,
-      "matched_index": 0,
-      "score": 0.4541,
+      "article_index": 14,
+      "matched_index": 9,
+      "score": 0.4544,
       "title_jaccard": 0.4,
       "title_overlap": 0.8,
       "description_jaccard": 0.1786,
       "shared_terms": [
-        "judiciaire",
-        "liquidation",
+        "bhv",
         "apprete",
         "definitivement",
-        "bhv",
+        "liquidation",
+        "judiciaire",
         "porte",
         "place",
         "decembre",
@@ -375,24 +379,24 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 12,
-      "matched_index": 10,
+      "article_index": 21,
+      "matched_index": 19,
       "score": 0.5684,
       "title_jaccard": 0.7143,
       "title_overlap": 0.9091,
       "description_jaccard": 0.0625,
       "shared_terms": [
         "havane",
-        "eventuelle",
         "decidera",
+        "eventuelle",
         "intervention",
         "cuba",
         "prochaine",
         "semaine",
-        "president",
         "donald",
-        "militaire",
+        "president",
         "trump",
+        "militaire",
         "contre"
       ],
       "shared_title_terms": [
@@ -424,9 +428,9 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 13,
-      "matched_index": 12,
-      "score": 0.5692,
+      "article_index": 22,
+      "matched_index": 21,
+      "score": 0.5691,
       "title_jaccard": 0.75,
       "title_overlap": 0.9,
       "description_jaccard": 0.0,
@@ -437,8 +441,8 @@
         "prochaine",
         "semaine",
         "donald",
-        "militaire",
         "trump",
+        "militaire",
         "contre"
       ],
       "shared_title_terms": [
@@ -466,9 +470,9 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 13,
-      "matched_index": 10,
-      "score": 0.528,
+      "article_index": 22,
+      "matched_index": 19,
+      "score": 0.5281,
       "title_jaccard": 0.6429,
       "title_overlap": 0.9,
       "description_jaccard": 0.0303,
@@ -479,8 +483,8 @@
         "prochaine",
         "semaine",
         "donald",
-        "militaire",
         "trump",
+        "militaire",
         "contre",
         "annee"
       ],
@@ -509,141 +513,20 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 18,
-      "matched_index": 5,
-      "score": 0.5199,
-      "title_jaccard": 0.5556,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.0952,
-      "shared_terms": [
-        "fermera",
-        "definitivement",
-        "bhv",
-        "porte",
-        "annonce",
-        "decembre"
-      ],
-      "shared_title_terms": [
-        "bhv",
-        "decembre",
-        "definitivement",
-        "fermera",
-        "porte"
-      ],
-      "anchor_terms": [
-        "annonce",
-        "decembre",
-        "definitivement",
-        "fermera",
-        "porte"
-      ],
-      "delta_hours": 0.5
-    },
-    {
-      "article_index": 18,
-      "matched_index": 0,
-      "score": 0.3149,
-      "title_jaccard": 0.2857,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "parly",
-        "definitivement",
-        "bhv",
-        "magasin",
-        "porte",
-        "grand",
-        "decembre"
-      ],
-      "shared_title_terms": [
-        "bhv",
-        "decembre",
-        "definitivement",
-        "porte"
-      ],
-      "anchor_terms": [
-        "decembre",
-        "definitivement",
-        "porte"
-      ],
-      "delta_hours": 0.9
-    },
-    {
-      "article_index": 30,
-      "matched_index": 21,
-      "score": 0.3109,
-      "title_jaccard": 0.2353,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.1379,
-      "shared_terms": [
-        "spacewalk",
-        "pump",
-        "fix",
-        "cooling",
-        "canadian",
-        "astronaut",
-        "international",
-        "station",
-        "system",
-        "space"
-      ],
-      "shared_title_terms": [
-        "astronaut",
-        "cooling",
-        "fix",
-        "spacewalk"
-      ],
-      "anchor_terms": [
-        "astronaut",
-        "canadian",
-        "cooling",
-        "pump",
-        "spacewalk"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 34,
-      "matched_index": 16,
-      "score": 0.3329,
-      "title_jaccard": 0.2727,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.0938,
-      "shared_terms": [
-        "guerre",
-        "treve",
-        "russie",
-        "ukraine",
-        "noel"
-      ],
-      "shared_title_terms": [
-        "guerre",
-        "noel",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "guerre",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 0.9
-    },
-    {
-      "article_index": 41,
-      "matched_index": 26,
-      "score": 0.2796,
+      "article_index": 45,
+      "matched_index": 32,
+      "score": 0.2794,
       "title_jaccard": 0.1429,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1892,
       "shared_terms": [
         "administratif",
         "dgsi",
-        "interieur",
         "pari",
         "parquet",
-        "ministere",
         "saisie",
+        "interieur",
+        "ministere",
         "agent",
         "systeme",
         "ete"
@@ -665,63 +548,9 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 42,
-      "matched_index": 16,
-      "score": 0.2665,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.1034,
-      "shared_terms": [
-        "guerre",
-        "treve",
-        "russie",
-        "ukraine",
-        "noel"
-      ],
-      "shared_title_terms": [
-        "noel",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 1.3
-    },
-    {
-      "article_index": 42,
-      "matched_index": 34,
-      "score": 0.2435,
-      "title_jaccard": 0.1667,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.119,
-      "shared_terms": [
-        "violation",
-        "president",
-        "guerre",
-        "treve",
-        "russie",
-        "ukraine",
-        "noel"
-      ],
-      "shared_title_terms": [
-        "noel",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "president",
-        "russie",
-        "treve",
-        "ukraine",
-        "violation"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 42,
-      "matched_index": 25,
-      "score": 0.4433,
+      "article_index": 46,
+      "matched_index": 31,
+      "score": 0.4434,
       "title_jaccard": 0.5,
       "title_overlap": 0.8,
       "description_jaccard": 0.075,
@@ -747,9 +576,49 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 58,
-      "matched_index": 25,
-      "score": 0.3688,
+      "article_index": 60,
+      "matched_index": 16,
+      "score": 0.3943,
+      "title_jaccard": 0.3571,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.1538,
+      "shared_terms": [
+        "rasonque",
+        "pancrea",
+        "accelere",
+        "acce",
+        "traitement",
+        "cancer",
+        "emmanuel",
+        "macron",
+        "laboratoire",
+        "france"
+      ],
+      "shared_title_terms": [
+        "acce",
+        "accelere",
+        "cancer",
+        "pancrea",
+        "rasonque"
+      ],
+      "anchor_terms": [
+        "acce",
+        "accelere",
+        "cancer",
+        "emmanuel",
+        "france",
+        "laboratoire",
+        "macron",
+        "pancrea",
+        "rasonque",
+        "traitement"
+      ],
+      "delta_hours": 2.4
+    },
+    {
+      "article_index": 62,
+      "matched_index": 31,
+      "score": 0.3691,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5714,
       "description_jaccard": 0.1562,
@@ -782,9 +651,9 @@
       "delta_hours": 1.7
     },
     {
-      "article_index": 58,
-      "matched_index": 42,
-      "score": 0.3238,
+      "article_index": 62,
+      "matched_index": 46,
+      "score": 0.3239,
       "title_jaccard": 0.25,
       "title_overlap": 0.6,
       "description_jaccard": 0.0857,
@@ -810,68 +679,9 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 64,
-      "matched_index": 34,
-      "score": 0.28,
-      "title_jaccard": 0.1875,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.125,
-      "shared_terms": [
-        "malgre",
-        "calme",
-        "moscou",
-        "part",
-        "situation",
-        "violation",
-        "treve",
-        "russie",
-        "ukraine",
-        "noel"
-      ],
-      "shared_title_terms": [
-        "noel",
-        "russie",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "calme",
-        "malgre",
-        "moscou",
-        "russie",
-        "situation",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 1.8
-    },
-    {
-      "article_index": 64,
-      "matched_index": 16,
-      "score": 0.2489,
-      "title_jaccard": 0.1538,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.0345,
-      "shared_terms": [
-        "fragile",
-        "treve",
-        "russie",
-        "ukraine",
-        "noel"
-      ],
-      "shared_title_terms": [
-        "noel",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 2.7
-    },
-    {
-      "article_index": 64,
-      "matched_index": 42,
-      "score": 0.2864,
+      "article_index": 68,
+      "matched_index": 46,
+      "score": 0.2865,
       "title_jaccard": 0.25,
       "title_overlap": 0.6,
       "description_jaccard": 0.05,
@@ -896,9 +706,9 @@
       "delta_hours": 1.4
     },
     {
-      "article_index": 64,
-      "matched_index": 25,
-      "score": 0.2589,
+      "article_index": 68,
+      "matched_index": 31,
+      "score": 0.259,
       "title_jaccard": 0.2143,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0789,
@@ -925,9 +735,9 @@
       "delta_hours": 2.2
     },
     {
-      "article_index": 69,
-      "matched_index": 14,
-      "score": 0.3376,
+      "article_index": 73,
+      "matched_index": 23,
+      "score": 0.3375,
       "title_jaccard": 0.3636,
       "title_overlap": 0.5714,
       "description_jaccard": 0.087,
@@ -956,9 +766,32 @@
       "delta_hours": 2.9
     },
     {
-      "article_index": 84,
-      "matched_index": 4,
-      "score": 0.3057,
+      "article_index": 89,
+      "matched_index": 6,
+      "score": 0.3048,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1,
+      "shared_terms": [
+        "mark",
+        "eve",
+        "christma"
+      ],
+      "shared_title_terms": [
+        "christma",
+        "eve",
+        "mark"
+      ],
+      "anchor_terms": [
+        "christma",
+        "mark"
+      ],
+      "delta_hours": 5.3
+    },
+    {
+      "article_index": 89,
+      "matched_index": 13,
+      "score": 0.3055,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
       "description_jaccard": 0.125,
@@ -979,18 +812,18 @@
       "delta_hours": 4.7
     },
     {
-      "article_index": 86,
-      "matched_index": 66,
+      "article_index": 91,
+      "matched_index": 70,
       "score": 0.4542,
       "title_jaccard": 0.5,
       "title_overlap": 0.7143,
       "description_jaccard": 0.1071,
       "shared_terms": [
-        "intelligente",
-        "privee",
         "lunette",
-        "bas",
+        "privee",
+        "intelligente",
         "meta",
+        "bas",
         "vie",
         "pays",
         "dit"
@@ -1011,15 +844,15 @@
       "delta_hours": 1.6
     },
     {
-      "article_index": 95,
-      "matched_index": 42,
-      "score": 0.3692,
+      "article_index": 100,
+      "matched_index": 46,
+      "score": 0.3693,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6,
       "description_jaccard": 0.1429,
       "shared_terms": [
-        "vacance",
         "troi",
+        "vacance",
         "treve",
         "russie",
         "ukraine",
@@ -1040,8 +873,8 @@
       "delta_hours": 3.5
     },
     {
-      "article_index": 95,
-      "matched_index": 25,
+      "article_index": 100,
+      "matched_index": 31,
       "score": 0.3677,
       "title_jaccard": 0.2727,
       "title_overlap": 0.4286,
@@ -1052,9 +885,9 @@
         "tandi",
         "treve",
         "russie",
-        "deux",
         "autre",
         "ukraine",
+        "deux",
         "noel"
       ],
       "shared_title_terms": [
@@ -1075,16 +908,16 @@
       "delta_hours": 4.3
     },
     {
-      "article_index": 95,
-      "matched_index": 64,
-      "score": 0.3341,
+      "article_index": 100,
+      "matched_index": 68,
+      "score": 0.3344,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5714,
       "description_jaccard": 0.1176,
       "shared_terms": [
-        "mutuellement",
-        "orthodoxe",
         "accusent",
+        "orthodoxe",
+        "mutuellement",
         "heure",
         "troi",
         "treve",
@@ -1110,9 +943,60 @@
       "delta_hours": 2.1
     },
     {
-      "article_index": 101,
-      "matched_index": 25,
-      "score": 0.3468,
+      "article_index": 105,
+      "matched_index": 33,
+      "score": 0.6416,
+      "title_jaccard": 0.8182,
+      "title_overlap": 0.9,
+      "description_jaccard": 0.2273,
+      "shared_terms": [
+        "hostile",
+        "pezeshkian",
+        "massoud",
+        "cesser",
+        "encontre",
+        "homologue",
+        "emmanuel",
+        "macron",
+        "iran",
+        "telephone",
+        "france",
+        "francai"
+      ],
+      "shared_title_terms": [
+        "action",
+        "cesser",
+        "contre",
+        "emmanuel",
+        "france",
+        "hostile",
+        "iran",
+        "macron",
+        "president"
+      ],
+      "anchor_terms": [
+        "action",
+        "cesser",
+        "contre",
+        "emmanuel",
+        "encontre",
+        "francai",
+        "france",
+        "homologue",
+        "hostile",
+        "iran",
+        "macron",
+        "massoud",
+        "pezeshkian",
+        "president",
+        "telephone"
+      ],
+      "delta_hours": 4.6
+    },
+    {
+      "article_index": 108,
+      "matched_index": 31,
+      "score": 0.3466,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5714,
       "description_jaccard": 0.1373,
@@ -1122,8 +1006,8 @@
         "partie",
         "treve",
         "russie",
-        "deux",
         "ukraine",
+        "deux",
         "dit",
         "noel"
       ],
@@ -1144,8 +1028,8 @@
       "delta_hours": 4.9
     },
     {
-      "article_index": 101,
-      "matched_index": 95,
+      "article_index": 108,
+      "matched_index": 100,
       "score": 0.281,
       "title_jaccard": 0.2,
       "title_overlap": 0.4286,
@@ -1154,8 +1038,8 @@
         "tandi",
         "treve",
         "russie",
-        "deux",
         "ukraine",
+        "deux",
         "noel"
       ],
       "shared_title_terms": [
@@ -1173,9 +1057,9 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 101,
-      "matched_index": 42,
-      "score": 0.2428,
+      "article_index": 108,
+      "matched_index": 46,
+      "score": 0.2429,
       "title_jaccard": 0.1429,
       "title_overlap": 0.4,
       "description_jaccard": 0.0727,
@@ -1199,17 +1083,17 @@
       "delta_hours": 4.1
     },
     {
-      "article_index": 102,
-      "matched_index": 95,
-      "score": 0.2912,
+      "article_index": 109,
+      "matched_index": 100,
+      "score": 0.2911,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
       "description_jaccard": 0.0741,
       "shared_terms": [
         "treve",
         "russie",
-        "deux",
-        "ukraine"
+        "ukraine",
+        "deux"
       ],
       "shared_title_terms": [
         "russie",
@@ -1225,8 +1109,8 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 102,
-      "matched_index": 42,
+      "article_index": 109,
+      "matched_index": 46,
       "score": 0.2696,
       "title_jaccard": 0.2222,
       "title_overlap": 0.4,
@@ -1253,9 +1137,9 @@
       "delta_hours": 4.1
     },
     {
-      "article_index": 102,
-      "matched_index": 58,
-      "score": 0.2668,
+      "article_index": 109,
+      "matched_index": 62,
+      "score": 0.267,
       "title_jaccard": 0.2308,
       "title_overlap": 0.5,
       "description_jaccard": 0.0385,
@@ -1280,8 +1164,8 @@
       "delta_hours": 3.2
     },
     {
-      "article_index": 103,
-      "matched_index": 66,
+      "article_index": 110,
+      "matched_index": 70,
       "score": 0.3697,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6667,
@@ -1293,8 +1177,8 @@
         "glasse",
         "sale",
         "netherland",
-        "smart",
         "meta",
+        "smart",
         "said"
       ],
       "shared_title_terms": [
@@ -1316,19 +1200,19 @@
       "delta_hours": 2.7
     },
     {
-      "article_index": 103,
-      "matched_index": 86,
+      "article_index": 110,
+      "matched_index": 91,
       "score": 0.3098,
       "title_jaccard": 0.2143,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1452,
       "shared_terms": [
+        "ordered",
         "powered",
         "dutch",
-        "ordered",
-        "camera",
         "appeal",
         "privacy",
+        "camera",
         "glasse",
         "court",
         "netherland",
@@ -1357,22 +1241,22 @@
       "delta_hours": 1.1
     },
     {
-      "article_index": 111,
-      "matched_index": 95,
-      "score": 0.3301,
+      "article_index": 118,
+      "matched_index": 100,
+      "score": 0.3302,
       "title_jaccard": 0.25,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1778,
       "shared_terms": [
+        "accusent",
         "mutuellement",
         "violer",
-        "accusent",
         "heure",
         "troi",
         "treve",
         "russie",
-        "deux",
         "ukraine",
+        "deux",
         "noel"
       ],
       "shared_title_terms": [
@@ -1392,9 +1276,9 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 111,
-      "matched_index": 25,
-      "score": 0.3126,
+      "article_index": 118,
+      "matched_index": 31,
+      "score": 0.3123,
       "title_jaccard": 0.25,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1525,
@@ -1404,8 +1288,8 @@
         "truce",
         "russia",
         "two",
-        "other",
         "treve",
+        "other",
         "ukraine",
         "christma"
       ],
@@ -1427,16 +1311,16 @@
       "delta_hours": 5.1
     },
     {
-      "article_index": 111,
-      "matched_index": 42,
+      "article_index": 118,
+      "matched_index": 46,
       "score": 0.2808,
       "title_jaccard": 0.1818,
       "title_overlap": 0.4,
       "description_jaccard": 0.14,
       "shared_terms": [
         "negocie",
-        "president",
         "troi",
+        "president",
         "treve",
         "russie",
         "ukraine",
@@ -1458,8 +1342,8 @@
       "delta_hours": 4.3
     },
     {
-      "article_index": 113,
-      "matched_index": 103,
+      "article_index": 120,
+      "matched_index": 110,
       "score": 0.3777,
       "title_jaccard": 0.5,
       "title_overlap": 0.7,
@@ -1469,8 +1353,8 @@
         "dutch",
         "privacy",
         "glasse",
-        "court",
         "sale",
+        "court",
         "meta",
         "people"
       ],
@@ -1496,16 +1380,16 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 113,
-      "matched_index": 66,
+      "article_index": 120,
+      "matched_index": 70,
       "score": 0.2616,
       "title_jaccard": 0.2143,
       "title_overlap": 0.5,
       "description_jaccard": 0.0476,
       "shared_terms": [
         "privacy",
-        "glasse",
         "sale",
+        "glasse",
         "meta"
       ],
       "shared_title_terms": [
@@ -1522,8 +1406,8 @@
       "delta_hours": 2.9
     },
     {
-      "article_index": 128,
-      "matched_index": 52,
+      "article_index": 134,
+      "matched_index": 55,
       "score": 0.6423,
       "title_jaccard": 0.8333,
       "title_overlap": 1.0,
@@ -1531,10 +1415,10 @@
       "shared_terms": [
         "funeraille",
         "suicide",
-        "tue",
         "pakistan",
-        "ouest",
+        "tue",
         "nord",
+        "ouest",
         "attaque",
         "personne",
         "pays"
@@ -1558,21 +1442,21 @@
       "delta_hours": 4.9
     },
     {
-      "article_index": 129,
-      "matched_index": 86,
-      "score": 0.6404,
+      "article_index": 135,
+      "matched_index": 91,
+      "score": 0.6403,
       "title_jaccard": 1.0,
       "title_overlap": 1.0,
       "description_jaccard": 0.1795,
       "shared_terms": [
         "selling",
         "violate",
-        "dutch",
         "ordered",
-        "camera",
+        "dutch",
         "privacy",
-        "stop",
+        "camera",
         "glasse",
+        "stop",
         "court",
         "netherland",
         "meta",
@@ -1605,20 +1489,20 @@
       "delta_hours": 2.5
     },
     {
-      "article_index": 129,
-      "matched_index": 66,
+      "article_index": 135,
+      "matched_index": 70,
       "score": 0.406,
       "title_jaccard": 0.5,
       "title_overlap": 0.7143,
       "description_jaccard": 0.0976,
       "shared_terms": [
         "protection",
-        "intelligente",
-        "privee",
         "lunette",
-        "vente",
-        "bas",
+        "privee",
+        "intelligente",
         "meta",
+        "bas",
+        "vente",
         "vie",
         "pays"
       ],
@@ -1639,20 +1523,20 @@
       "delta_hours": 4.1
     },
     {
-      "article_index": 129,
-      "matched_index": 103,
+      "article_index": 135,
+      "matched_index": 110,
       "score": 0.2662,
       "title_jaccard": 0.2143,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1299,
       "shared_terms": [
-        "dutch",
         "ordered",
-        "camera",
+        "dutch",
         "privacy",
+        "camera",
         "glasse",
-        "court",
         "sale",
+        "court",
         "netherland",
         "meta",
         "smart",
@@ -1678,46 +1562,15 @@
       "delta_hours": 1.4
     },
     {
-      "article_index": 137,
-      "matched_index": 112,
-      "score": 0.3148,
-      "title_jaccard": 0.2222,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.1875,
-      "shared_terms": [
-        "cold",
-        "supermoon",
-        "largest",
-        "moon",
-        "december",
-        "since",
-        "christma"
-      ],
-      "shared_title_terms": [
-        "christma",
-        "supermoon"
-      ],
-      "anchor_terms": [
-        "christma",
-        "cold",
-        "december",
-        "largest",
-        "moon",
-        "since",
-        "supermoon"
-      ],
-      "delta_hours": 2.2
-    },
-    {
-      "article_index": 138,
-      "matched_index": 102,
-      "score": 0.3117,
+      "article_index": 143,
+      "matched_index": 109,
+      "score": 0.3118,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "holiday",
         "russia",
+        "holiday",
         "treve",
         "ukraine"
       ],
@@ -1736,9 +1589,9 @@
       "delta_hours": 2.5
     },
     {
-      "article_index": 138,
-      "matched_index": 111,
-      "score": 0.2583,
+      "article_index": 143,
+      "matched_index": 118,
+      "score": 0.2584,
       "title_jaccard": 0.1875,
       "title_overlap": 0.375,
       "description_jaccard": 0.08,
@@ -1763,9 +1616,9 @@
       "delta_hours": 2.4
     },
     {
-      "article_index": 138,
-      "matched_index": 42,
-      "score": 0.2459,
+      "article_index": 143,
+      "matched_index": 46,
+      "score": 0.246,
       "title_jaccard": 0.1429,
       "title_overlap": 0.4,
       "description_jaccard": 0.0789,
@@ -1787,25 +1640,25 @@
       "delta_hours": 6.7
     },
     {
-      "article_index": 141,
-      "matched_index": 128,
-      "score": 0.5517,
+      "article_index": 146,
+      "matched_index": 134,
+      "score": 0.5516,
       "title_jaccard": 0.4545,
       "title_overlap": 0.7143,
       "description_jaccard": 0.4815,
       "shared_terms": [
-        "bomber",
-        "deadliest",
         "mourner",
+        "deadliest",
         "northwestern",
-        "funeral",
-        "suicide",
+        "bomber",
         "kill",
+        "suicide",
+        "funeral",
         "pakistan",
         "among",
         "recent",
-        "country",
-        "attack"
+        "attack",
+        "country"
       ],
       "shared_title_terms": [
         "funeral",
@@ -1833,19 +1686,19 @@
       "delta_hours": 1.6
     },
     {
-      "article_index": 141,
-      "matched_index": 52,
+      "article_index": 146,
+      "matched_index": 55,
       "score": 0.3905,
       "title_jaccard": 0.3636,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1,
       "shared_terms": [
-        "funeral",
-        "suicide",
         "kill",
+        "suicide",
+        "funeral",
         "pakistan",
-        "country",
-        "attack"
+        "attack",
+        "country"
       ],
       "shared_title_terms": [
         "funeral",
@@ -1864,20 +1717,20 @@
       "delta_hours": 6.5
     },
     {
-      "article_index": 161,
-      "matched_index": 96,
+      "article_index": 168,
+      "matched_index": 102,
       "score": 0.6088,
       "title_jaccard": 0.8571,
       "title_overlap": 1.0,
       "description_jaccard": 0.0294,
       "shared_terms": [
         "agree",
-        "trade",
         "extend",
+        "trade",
         "restriction",
-        "china",
+        "truce",
         "month",
-        "truce"
+        "china"
       ],
       "shared_title_terms": [
         "agree",
@@ -1899,9 +1752,9 @@
       "delta_hours": 7.9
     },
     {
-      "article_index": 163,
-      "matched_index": 98,
-      "score": 0.3044,
+      "article_index": 170,
+      "matched_index": 104,
+      "score": 0.3045,
       "title_jaccard": 0.3636,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0,
@@ -1926,8 +1779,8 @@
       "delta_hours": 9.3
     },
     {
-      "article_index": 170,
-      "matched_index": 95,
+      "article_index": 177,
+      "matched_index": 100,
       "score": 0.3254,
       "title_jaccard": 0.2143,
       "title_overlap": 0.4286,
@@ -1936,9 +1789,9 @@
         "jour",
         "treve",
         "russie",
-        "deux",
         "autre",
-        "ukraine"
+        "ukraine",
+        "deux"
       ],
       "shared_title_terms": [
         "russie",
@@ -1955,9 +1808,9 @@
       "delta_hours": 15.7
     },
     {
-      "article_index": 170,
-      "matched_index": 138,
-      "score": 0.3095,
+      "article_index": 177,
+      "matched_index": 143,
+      "score": 0.3098,
       "title_jaccard": 0.2353,
       "title_overlap": 0.4,
       "description_jaccard": 0.1724,
@@ -1985,9 +1838,9 @@
       "delta_hours": 12.6
     },
     {
-      "article_index": 170,
-      "matched_index": 102,
-      "score": 0.2992,
+      "article_index": 177,
+      "matched_index": 109,
+      "score": 0.2993,
       "title_jaccard": 0.2308,
       "title_overlap": 0.5,
       "description_jaccard": 0.15,
@@ -1996,8 +1849,8 @@
         "partie",
         "treve",
         "russie",
-        "deux",
-        "ukraine"
+        "ukraine",
+        "deux"
       ],
       "shared_title_terms": [
         "russie",
@@ -2014,15 +1867,15 @@
       "delta_hours": 15.1
     },
     {
-      "article_index": 186,
-      "matched_index": 127,
-      "score": 0.2815,
+      "article_index": 193,
+      "matched_index": 133,
+      "score": 0.2816,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1,
       "shared_terms": [
-        "drone",
         "spacex",
+        "drone",
         "ukraine",
         "says"
       ],
@@ -2041,15 +1894,15 @@
       "delta_hours": 17.7
     },
     {
-      "article_index": 199,
-      "matched_index": 81,
+      "article_index": 206,
+      "matched_index": 86,
       "score": 0.3161,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.122,
       "shared_terms": [
-        "internationale",
         "astronaute",
+        "internationale",
         "station",
         "spatiale",
         "terre",
@@ -2071,8 +1924,8 @@
       "delta_hours": 23.5
     },
     {
-      "article_index": 220,
-      "matched_index": 6,
+      "article_index": 232,
+      "matched_index": 15,
       "score": 0.2936,
       "title_jaccard": 0.2105,
       "title_overlap": 0.5,
@@ -2080,10 +1933,10 @@
       "shared_terms": [
         "hong",
         "lai",
-        "prison",
-        "hospitalise",
         "jimmy",
+        "hospitalise",
         "kong",
+        "prison",
         "liberation",
         "ans"
       ],
