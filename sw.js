@@ -1,5 +1,5 @@
 /* NEXUS V5.9 — cache versionné, données réseau prioritaires et mode hors ligne. */
-const CACHE_NAME = 'nexus-v8-4';
+const CACHE_NAME = 'nexus-v8-5';
 const APP_BASE = new URL('./', self.location.href);
 const CORE_FILES = [
   new URL('./', APP_BASE).href,

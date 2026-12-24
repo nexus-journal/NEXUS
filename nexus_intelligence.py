@@ -21,8 +21,10 @@ from typing import Any
 
 SCHEMA_VERSION = 3
 DEFAULT_WINDOW_HOURS = 96
-DEFAULT_THRESHOLD = 0.30
+DEFAULT_THRESHOLD = 0.265
 MAX_CANDIDATE_PAIRS = 500
+MERGE_SLACK = 0.025
+MERGE_DENSITY = 0.20
 
 STOPWORDS = set((
     "a an and are as at be been being but by can could did do does for from had has have he her hers him his how i if in into is it its may might more most must my no not of on or our out over she should so than that the their theirs them then there these they this those through to too under up us was we were what when where which who will with would you your"
@@ -51,9 +53,31 @@ def fold_text(value: Any) -> str:
     return "".join(ch for ch in text if not unicodedata.combining(ch))
 
 
+# Variantes d'un même nom ramenées à une forme unique (après suppression des accents).
+ALIASES = {
+    **dict.fromkeys("ukrainien ukrainienne ukrainiens ukrainiennes ukrainian".split(), "ukraine"),
+    **dict.fromkeys("russe russes russian".split(), "russie"),
+    **dict.fromkeys("pakistanais pakistanaise pakistani".split(), "pakistan"),
+    **dict.fromkeys("iranien iranienne iraniens iranian".split(), "iran"),
+    **dict.fromkeys("syrien syrienne syriens syrian".split(), "syrie"),
+    **dict.fromkeys("chinois chinoise chinese".split(), "chine"),
+    "ceasefire": "treve",
+}
+# Mots trop généraux pour prouver à eux seuls que deux articles parlent du même fait.
+WEAK_ANCHORS = set("noel christmas annee annees monde pays jour jours nouveau nouvelle nouveaux etats unis premier premiere apres avant".split())
+
+
+def normalize_term(term: str) -> str:
+    term = ALIASES.get(term, term)
+    if len(term) > 4 and term.endswith("s") and not term.endswith("ss"):
+        term = term[:-1]
+    return ALIASES.get(term, term)
+
+
 def tokens(value: Any) -> set[str]:
+    text = fold_text(value).replace("cessez-le-feu", "treve").replace("cease-fire", "treve")
     return {
-        term for term in TOKEN_RE.findall(fold_text(value))
+        normalize_term(term) for term in TOKEN_RE.findall(text)
         if term not in STOPWORDS and len(term) > 2 and not YEAR_RE.fullmatch(term)
     }
 
@@ -130,6 +154,8 @@ def prepare_articles(raw_articles: list[dict[str, Any]]) -> list[dict[str, Any]]
             "date": date,
             "title_tokens": tokens(title),
             "description_tokens": tokens(description),
+            "original_title_tokens": tokens(article.get("originalTitle")),
+            "original_description_tokens": tokens(article.get("originalDescription")),
         })
     prepared.sort(key=lambda x: x["date"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
     return prepared
@@ -154,7 +180,8 @@ def overlap_coefficient(a: set[str], b: set[str]) -> float:
 def build_idf(articles: list[dict[str, Any]]) -> dict[str, float]:
     df: Counter[str] = Counter()
     for item in articles:
-        df.update(item["title_tokens"] | item["description_tokens"])
+        df.update(item["title_tokens"] | item["description_tokens"]
+                  | item.get("original_title_tokens", set()) | item.get("original_description_tokens", set()))
     total = max(1, len(articles))
     return {term: math.log(1 + (total + 1) / (count + 1)) + 1.0 for term, count in df.items()}
 
@@ -162,11 +189,28 @@ def build_idf(articles: list[dict[str, Any]]) -> dict[str, float]:
 def _anchor_terms(terms: set[str]) -> set[str]:
     # Years and broad media-format terms have already been removed by tokens().
     # Three-letter acronyms such as AfD and ESA remain useful identifiers.
-    return {term for term in terms if len(term) >= 4 or term in {"afd", "esa", "om", "onu", "uefa"}}
+    return {term for term in terms
+            if term not in WEAK_ANCHORS and (len(term) >= 4 or term in {"afd", "esa", "om", "onu", "uefa", "dji"})}
 
 
 def score_pair(a: dict[str, Any], b: dict[str, Any], idf: dict[str, float],
                window_hours: int = DEFAULT_WINDOW_HOURS) -> dict[str, Any] | None:
+    """Best of two readings: translated text, and the feeds' original wording.
+
+    Two English articles often match better before translation than after it.
+    """
+    best = _score_texts(a, b, idf, window_hours)
+    if a.get("original_title_tokens") and b.get("original_title_tokens"):
+        original = [{**item, "title_tokens": item["original_title_tokens"],
+                     "description_tokens": item["original_description_tokens"]} for item in (a, b)]
+        other = _score_texts(original[0], original[1], idf, window_hours)
+        if other and (not best or other["score"] > best["score"]):
+            best = other
+    return best
+
+
+def _score_texts(a: dict[str, Any], b: dict[str, Any], idf: dict[str, float],
+                 window_hours: int) -> dict[str, Any] | None:
     if a["identity"] and a["identity"] == b["identity"]:
         return None
     if a["source"].casefold() == b["source"].casefold():
@@ -272,12 +316,49 @@ def cluster_articles(articles: list[dict[str, Any]], threshold: float = DEFAULT_
         else:
             clusters.append([idx])
 
+    clusters = merge_clusters(clusters, articles, idf, window_hours, threshold)
     result = [cluster for cluster in clusters if len(cluster) >= 2]
     result.sort(key=lambda group: (
         len({articles[i]["source"] for i in group}), len(group),
         articles[group[0]]["date"] or datetime.min.replace(tzinfo=timezone.utc)
     ), reverse=True)
     return result, pair_rows
+
+
+def merge_clusters(clusters: list[list[int]], articles: list[dict[str, Any]], idf: dict[str, float],
+                   window_hours: int, threshold: float) -> list[list[int]]:
+    """Join groups that describe the same event but were opened separately.
+
+    A merge needs several links between the two groups, never a single bridge.
+    """
+    cache: dict[tuple[int, int], float] = {}
+
+    def link(i: int, j: int) -> float:
+        key = (min(i, j), max(i, j))
+        if key not in cache:
+            pair = score_pair(articles[i], articles[j], idf, window_hours)
+            cache[key] = pair["score"] if pair else 0.0
+        return cache[key]
+
+    groups = [list(group) for group in clusters]
+    merged = True
+    while merged:
+        merged = False
+        for x in range(len(groups)):
+            for y in range(x + 1, len(groups)):
+                first, second = groups[x], groups[y]
+                if len(first) < 2 and len(second) < 2:
+                    continue
+                scores = [link(i, j) for i in first for j in second]
+                strong = sum(1 for value in scores if value >= threshold - MERGE_SLACK)
+                if strong >= 2 and strong / len(scores) >= MERGE_DENSITY:
+                    groups[x] = first + second
+                    del groups[y]
+                    merged = True
+                    break
+            if merged:
+                break
+    return groups
 
 
 def make_event(group: list[int], articles: list[dict[str, Any]], idf: dict[str, float]) -> dict[str, Any]:
