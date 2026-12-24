@@ -113,7 +113,7 @@ class IntelligenceTests(unittest.TestCase):
                 link="https://liberation.example/mobilisation-19-decembre",
             ),
         ]}
-        self.assertEqual(DEFAULT_THRESHOLD, 0.30)
+        self.assertEqual(DEFAULT_THRESHOLD, 0.265)
         events, report = analyze_payload(payload)
         self.assertEqual(report["event_count"], 1)
         self.assertEqual(report["grouped_article_count"], 2)
@@ -194,3 +194,38 @@ class IntelligenceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+# Cas tirés de vrais flux : le regroupement doit survivre aux variantes de mots
+# et aux traductions automatiques divergentes.
+from nexus_intelligence import merge_clusters, prepare_articles, build_idf, tokens
+
+
+def test_word_variants_share_one_form():
+    assert tokens("cessez-le-feu") == tokens("trêve") == tokens("ceasefire")
+    assert tokens("Ukrainiens russes drones") == tokens("Ukraine Russie drone")
+
+
+def test_original_wording_rescues_divergent_translations():
+    first = article("Meta commande d'arrêter de vendre des lunettes intelligentes aux Pays-Bas", "Alpha",
+                    "2026-12-24T10:00:00Z", "Décision rendue à Amsterdam.", link="https://a.example/1")
+    second = article("Le tribunal néerlandais interdit la vente de Meta smart lunches", "Beta",
+                     "2026-12-24T11:00:00Z", "Préoccupation sur la confidentialité.", link="https://b.example/1")
+    first.update(originalTitle="Meta ordered to stop selling smart glasses in the Netherlands",
+                 originalDescription="A Dutch court ruled the glasses breach privacy law.")
+    second.update(originalTitle="Dutch court bans sale of Meta smart glasses over privacy concerns",
+                  originalDescription="The Netherlands ruling orders Meta to stop selling the glasses.")
+    events, _ = analyze_payload({"articles": [first, second]})
+    assert len(events["events"]) == 1
+    assert events["events"][0]["articles"][0]["title"]
+
+
+def test_two_groups_are_not_merged_through_a_single_bridge():
+    titles = ["Roblox versera 75 millions pour la sécurité des enfants",
+              "Roblox paiera 75 millions pour la sécurité des enfants",
+              "Lisieux : un homme en détention après une agression raciste",
+              "Agression raciste à Lisieux : un homme placé en détention"]
+    items = prepare_articles([article(t, f"S{i}", "2026-12-24T10:00:00Z", link=f"https://s{i}.example/x")
+                              for i, t in enumerate(titles)])
+    merged = merge_clusters([[0, 1], [2, 3]], items, build_idf(items), 96, 0.265)
+    assert sorted(map(sorted, merged)) == [[0, 1], [2, 3]]
