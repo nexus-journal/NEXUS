@@ -1,169 +1,236 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-24T16:11:15.746367+00:00",
-  "input_article_count": 273,
-  "valid_unique_article_count": 273,
+  "generated_at": "2026-12-24T20:30:29.312395+00:00",
+  "input_article_count": 260,
+  "valid_unique_article_count": 260,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 14,
-  "grouped_article_count": 33,
-  "unmatched_article_count": 240,
-  "source_count": 39,
-  "threshold": 0.3,
+  "event_count": 15,
+  "grouped_article_count": 46,
+  "unmatched_article_count": 214,
+  "source_count": 37,
+  "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "1df06f349111",
-      "title": "Au moins 19 personnes tuées dans un attentat suicide à l'enterrement au Pakistan",
-      "article_count": 4,
-      "source_count": 4,
+      "id": "9f5ed1140098",
+      "title": "Guerre en Ukraine : un Noël particulier sur le front",
+      "article_count": 12,
+      "source_count": 10,
       "sources": [
         "BBC News",
+        "Deutsche Welle",
+        "Financial Times",
+        "franceinfo",
+        "Le Monde",
+        "Libération",
+        "NPR",
+        "Sky News",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "keywords": [
+        "treve",
+        "russie",
+        "ukraine"
+      ],
+      "match_score": 0.2874,
+      "match_floor": 0.2408,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "848e4a4893be",
+      "title": "Vente de lunettes intelligentes Meta interdites aux Pays-Bas",
+      "article_count": 5,
+      "source_count": 5,
+      "sources": [
+        "BBC News",
+        "Deutsche Welle",
+        "TechCrunch",
+        "The Guardian",
+        "The Verge"
+      ],
+      "keywords": [
+        "privee",
+        "meta",
+        "vie"
+      ],
+      "match_score": 0.3857,
+      "match_floor": 0.2616,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "4badf9be0dc1",
+      "title": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "franceinfo",
+        "Le Figaro",
+        "Le Monde"
+      ],
+      "keywords": [
+        "definitivement",
+        "bhv",
+        "porte",
+        "decembre"
+      ],
+      "match_score": 0.4296,
+      "match_floor": 0.3149,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "fa1c20e5baf1",
+      "title": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "franceinfo",
+        "Le Figaro",
+        "Le Monde"
+      ],
+      "keywords": [
+        "decidera",
+        "intervention",
+        "cuba",
+        "prochaine",
+        "semaine",
+        "donald",
+        "militaire",
+        "trump"
+      ],
+      "match_score": 0.5552,
+      "match_floor": 0.528,
+      "match_label": "Signal textuel fort"
+    },
+    {
+      "id": "12d8947972e2",
+      "title": "Le suicide tue au moins 21 personnes à des funérailles au Pakistan",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
         "Deutsche Welle",
         "NPR",
         "The New York Times"
       ],
       "keywords": [
         "pakistan",
-        "personnes"
-      ],
-      "match_score": 0.4153,
-      "match_floor": 0.2568,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "32f31f45ad5a",
-      "title": "Meta commande d'arrêter de vendre des lunettes intelligentes aux Pays-Bas",
-      "article_count": 4,
-      "source_count": 4,
-      "sources": [
-        "BBC News",
-        "Deutsche Welle",
-        "Engadget",
-        "The Verge"
-      ],
-      "keywords": [
-        "intelligentes",
-        "lunettes",
-        "privee",
-        "meta",
-        "bas",
-        "vie",
+        "tue",
+        "ouest",
+        "nord",
+        "attaque",
+        "personne",
         "pays"
       ],
-      "match_score": 0.4665,
-      "match_floor": 0.387,
-      "match_label": "Signal textuel modéré"
+      "match_score": 0.5282,
+      "match_floor": 0.3905,
+      "match_label": "Signal textuel fort"
     },
     {
-      "id": "ea455fdb09e7",
-      "title": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
-      "article_count": 3,
-      "source_count": 3,
-      "sources": [
-        "France 24",
-        "Le Figaro",
-        "Le Monde"
-      ],
-      "keywords": [
-        "iranien",
-        "massoud",
-        "emmanuel",
-        "hostiles",
-        "pezeshkian",
-        "actions",
-        "cesser",
-        "macron"
-      ],
-      "match_score": 0.5123,
-      "match_floor": 0.4717,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "3d7c006bbf53",
-      "title": "Syrie : trois morts dans l'explosion d'une voiture à Damas, selon les autorités",
+      "id": "5b38ab05be09",
+      "title": "Al Jazeera reporter partage la veille de Noël dans sa ville natale Bethléem",
       "article_count": 2,
       "source_count": 2,
       "sources": [
         "Al Jazeera",
-        "Le Figaro"
+        "Sky News"
       ],
       "keywords": [
-        "syrie",
-        "sept",
-        "explosion",
-        "voiture",
-        "trois"
+        "bethleem",
+        "veille",
+        "noel"
       ],
-      "match_score": 0.3274,
-      "match_floor": 0.3274,
+      "match_score": 0.3057,
+      "match_floor": 0.3057,
       "match_label": "À vérifier"
     },
     {
-      "id": "03dad695f3e7",
-      "title": "Roblox versera 75 millions de dollars pour régler un procès pour la sécurité des enfants au Texas",
+      "id": "21676c8e58fd",
+      "title": "Hong Kong: la préoccupante situation de l'ex-patron de presse Jimmy Lai",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "Engadget",
-        "TechCrunch"
+        "RFI",
+        "Sky News"
       ],
       "keywords": [
-        "regler",
-        "versera",
-        "roblox",
-        "texas",
-        "proces",
-        "dollars",
-        "millions"
+        "hong",
+        "lai",
+        "prison",
+        "hospitalise",
+        "jimmy",
+        "kong",
+        "liberation",
+        "ans"
       ],
-      "match_score": 0.506,
-      "match_floor": 0.506,
-      "match_label": "Signal textuel modéré"
+      "match_score": 0.2936,
+      "match_floor": 0.2936,
+      "match_label": "À vérifier"
     },
     {
-      "id": "506fae2d0490",
-      "title": "Cancer du pancréas : après la plainte de Valérie Paecht, l’exécutif accentue sa pression sur le laboratoire du Rasonque",
+      "id": "92ce4ae2eb5f",
+      "title": "Pourquoi parler de l'action militaire américaine contre Cuba se développe",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "franceinfo",
+        "BBC News",
+        "Financial Times"
+      ],
+      "keywords": [
+        "intensifie",
+        "cuba",
+        "action",
+        "americaine",
+        "militaire",
+        "contre"
+      ],
+      "match_score": 0.3376,
+      "match_floor": 0.3376,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "6eeadd1fe009",
+      "title": "Les astronautes sur la veille de Noël spacewalk commencent à fixer le système de refroidissement ISS mais sont déjoués par la ligne de fluide coincée",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "Space.com"
+      ],
+      "keywords": [
+        "pompe",
+        "remplacer",
+        "refroidissement",
+        "internationale",
+        "astronaute",
+        "station",
+        "spatiale",
+        "systeme"
+      ],
+      "match_score": 0.3109,
+      "match_floor": 0.3109,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "17bc0453dadb",
+      "title": "Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Le Monde",
         "Libération"
       ],
       "keywords": [
-        "rasonque",
-        "accentue",
-        "precoce",
-        "pancreas",
-        "acces",
-        "pression",
-        "cancer",
-        "traitement"
+        "administratif",
+        "dgsi",
+        "interieur",
+        "pari",
+        "parquet",
+        "ministere",
+        "saisie",
+        "agent"
       ],
-      "match_score": 0.3563,
-      "match_floor": 0.3563,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "b47f4b66dff2",
-      "title": "EN DIRECT - Présidentielle 2027 : après le changement des dates de l’élection, une députée LFI reproche à Macron de «retirer le droit de vote à 30.000 jeunes»",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "France 24",
-        "Le Figaro"
-      ],
-      "keywords": [
-        "initialement",
-        "avance",
-        "lfi",
-        "prevues",
-        "prochains",
-        "scrutin",
-        "elysee",
-        "aura"
-      ],
-      "match_score": 0.3026,
-      "match_floor": 0.3026,
+      "match_score": 0.2796,
+      "match_floor": 0.2796,
       "match_label": "À vérifier"
     },
     {
@@ -176,42 +243,20 @@
         "Space.com"
       ],
       "keywords": [
-        "astronaute",
         "internationale",
+        "astronaute",
         "station",
         "spatiale",
         "terre",
         "nasa",
         "noel"
       ],
-      "match_score": 0.3172,
-      "match_floor": 0.3172,
+      "match_score": 0.3161,
+      "match_floor": 0.3161,
       "match_label": "À vérifier"
     },
     {
-      "id": "53ab8190b4e4",
-      "title": "La Russie et l'Ukraine s'accusent mutuellement de violer le cessez-le-feu de Noël",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "NPR",
-        "The Guardian"
-      ],
-      "keywords": [
-        "tandis",
-        "cessez",
-        "russie",
-        "feu",
-        "deux",
-        "ukraine",
-        "noel"
-      ],
-      "match_score": 0.3156,
-      "match_floor": 0.3156,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "b73b4aee4f48",
+      "id": "810e3024fa7e",
       "title": "Les États-Unis et la Chine acceptent de prolonger la trêve commerciale de six mois",
       "article_count": 2,
       "source_count": 2,
@@ -222,1045 +267,1789 @@
       "keywords": [
         "commerciale",
         "prolonger",
-        "restrictions",
+        "restriction",
         "chine",
-        "treve",
         "mois",
+        "treve",
         "unis",
-        "etats"
+        "etat"
       ],
-      "match_score": 0.4789,
-      "match_floor": 0.4789,
-      "match_label": "Signal textuel modéré"
+      "match_score": 0.6088,
+      "match_floor": 0.6088,
+      "match_label": "Signal textuel fort"
     },
     {
-      "id": "133f727d7aad",
-      "title": "Le tribunal néerlandais interdit la vente de Meta smart lunches sur les préoccupations personnelles",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "TechCrunch",
-        "The Guardian"
-      ],
-      "keywords": [
-        "interdit",
-        "neerlandais",
-        "privee",
-        "tribunal",
-        "meta",
-        "vente",
-        "gens",
-        "vie"
-      ],
-      "match_score": 0.3087,
-      "match_floor": 0.3087,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "220c316446ad",
-      "title": "Zelensky appelle à deux semaines de cessez-le-feu de Noël alors que l'Ukraine et la Russie s'accusent mutuellement de violations",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Sky News",
-        "The Guardian"
-      ],
-      "keywords": [
-        "violations",
-        "partie",
-        "autre",
-        "commence",
-        "cessez",
-        "russie",
-        "feu",
-        "deux"
-      ],
-      "match_score": 0.3704,
-      "match_floor": 0.3704,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "dcc256fc8557",
-      "title": "La plus grande super lune de 2026 éblouit les skywatchers comme la pleine Lune froide de décembre illumine la nuit (photos)",
+      "id": "0572a1c119cf",
+      "title": "Nasa partage l'image du groupe d'étoiles 'Noël Tree' à la veille des fêtes",
       "article_count": 2,
       "source_count": 2,
       "sources": [
         "BBC News",
-        "Space.com"
+        "NASA"
       ],
       "keywords": [
-        "illumine",
-        "pleine",
-        "super",
-        "lune",
-        "grande",
-        "decembre"
+        "etoile",
+        "noel"
       ],
-      "match_score": 0.3731,
-      "match_floor": 0.3731,
+      "match_score": 0.3044,
+      "match_floor": 0.3044,
       "match_label": "À vérifier"
     },
     {
-      "id": "3ffb3960e98f",
-      "title": "L'Ukraine sort la première cible russe avec un missile balistique local",
+      "id": "7e63460a60ca",
+      "title": "Superbe supermoon illumine le ciel de la veille de Noël",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "Defense News",
-        "The War Zone"
+        "BBC News",
+        "The Guardian"
       ],
       "keywords": [
-        "balistique",
-        "missile",
-        "trois",
-        "annonce",
-        "premiere",
-        "ukraine",
-        "premier"
+        "supermoon",
+        "superlune",
+        "ciel",
+        "grande",
+        "decembre",
+        "noel"
       ],
-      "match_score": 0.3086,
-      "match_floor": 0.3086,
+      "match_score": 0.3148,
+      "match_floor": 0.3148,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "8dd837ae6117",
+      "title": "L'espaceX de Musk dit qu'il a limité la vitesse des satellites en Ukraine sur la guerre des drones",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "BBC News",
+        "Defense News"
+      ],
+      "keywords": [
+        "autorisee",
+        "non",
+        "drone",
+        "ukraine",
+        "dit"
+      ],
+      "match_score": 0.2815,
+      "match_floor": 0.2815,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 28,
-      "matched_index": 15,
-      "score": 0.3563,
-      "title_jaccard": 0.3,
-      "title_overlap": 0.5455,
-      "description_jaccard": 0.0667,
-      "shared_terms": [
-        "rasonque",
-        "accentue",
-        "precoce",
-        "pancreas",
-        "acces",
-        "pression",
-        "cancer",
-        "traitement",
-        "laboratoire",
-        "ministre",
-        "sante"
-      ],
-      "shared_title_terms": [
-        "accentue",
-        "cancer",
-        "laboratoire",
-        "pancreas",
-        "pression",
-        "rasonque"
-      ],
-      "anchor_terms": [
-        "accentue",
-        "cancer",
-        "laboratoire",
-        "ministre",
-        "pancreas",
-        "pression",
-        "rasonque",
-        "sante"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 32,
-      "matched_index": 17,
-      "score": 0.325,
-      "title_jaccard": 0.375,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "suicide",
-        "pakistan",
-        "personnes"
-      ],
-      "shared_title_terms": [
-        "pakistan",
-        "personnes",
-        "suicide"
-      ],
-      "anchor_terms": [
-        "pakistan",
-        "personnes",
-        "suicide"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 36,
-      "matched_index": 5,
-      "score": 0.3274,
+      "article_index": 5,
+      "matched_index": 0,
+      "score": 0.4541,
       "title_jaccard": 0.4,
-      "title_overlap": 0.5714,
-      "description_jaccard": 0.0,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.1786,
       "shared_terms": [
-        "syrie",
-        "sept",
-        "explosion",
-        "voiture",
-        "trois"
+        "judiciaire",
+        "liquidation",
+        "apprete",
+        "definitivement",
+        "bhv",
+        "porte",
+        "place",
+        "decembre",
+        "etre"
       ],
       "shared_title_terms": [
-        "explosion",
-        "syrie",
-        "trois",
-        "voiture"
+        "bhv",
+        "decembre",
+        "definitivement",
+        "porte"
       ],
       "anchor_terms": [
-        "explosion",
-        "syrie",
-        "trois",
-        "voiture"
+        "apprete",
+        "decembre",
+        "definitivement",
+        "etre",
+        "judiciaire",
+        "liquidation",
+        "place",
+        "porte"
       ],
-      "delta_hours": 1.0
+      "delta_hours": 0.3
     },
     {
-      "article_index": 56,
-      "matched_index": 46,
-      "score": 0.547,
-      "title_jaccard": 0.7333,
-      "title_overlap": 0.8462,
-      "description_jaccard": 0.0,
+      "article_index": 12,
+      "matched_index": 10,
+      "score": 0.5684,
+      "title_jaccard": 0.7143,
+      "title_overlap": 0.9091,
+      "description_jaccard": 0.0625,
       "shared_terms": [
-        "iranien",
-        "massoud",
-        "emmanuel",
-        "hostiles",
-        "pezeshkian",
-        "actions",
-        "cesser",
-        "macron",
-        "demande",
-        "france",
+        "havane",
+        "eventuelle",
+        "decidera",
+        "intervention",
+        "cuba",
+        "prochaine",
+        "semaine",
         "president",
-        "dit"
-      ],
-      "shared_title_terms": [
-        "actions",
-        "cesser",
-        "demande",
-        "emmanuel",
-        "france",
-        "hostiles",
-        "iranien",
-        "macron",
-        "massoud",
-        "pezeshkian",
-        "president"
-      ],
-      "anchor_terms": [
-        "actions",
-        "cesser",
-        "demande",
-        "emmanuel",
-        "france",
-        "hostiles",
-        "iranien",
-        "macron",
-        "massoud",
-        "pezeshkian",
-        "president"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 58,
-      "matched_index": 56,
-      "score": 0.5183,
-      "title_jaccard": 0.6429,
-      "title_overlap": 0.9,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "iranien",
-        "massoud",
-        "emmanuel",
-        "hostiles",
-        "pezeshkian",
-        "actions",
-        "cesser",
-        "macron",
-        "france",
-        "president",
+        "donald",
+        "militaire",
+        "trump",
         "contre"
       ],
       "shared_title_terms": [
-        "actions",
-        "cesser",
         "contre",
-        "emmanuel",
-        "france",
-        "hostiles",
-        "iranien",
-        "macron",
-        "president"
+        "cuba",
+        "decidera",
+        "donald",
+        "eventuelle",
+        "intervention",
+        "militaire",
+        "prochaine",
+        "semaine",
+        "trump"
       ],
       "anchor_terms": [
-        "actions",
-        "cesser",
         "contre",
-        "emmanuel",
-        "france",
-        "hostiles",
-        "iranien",
-        "macron",
-        "president"
+        "cuba",
+        "decidera",
+        "donald",
+        "eventuelle",
+        "havane",
+        "intervention",
+        "militaire",
+        "president",
+        "prochaine",
+        "semaine",
+        "trump"
       ],
       "delta_hours": 0.1
     },
     {
-      "article_index": 58,
-      "matched_index": 46,
-      "score": 0.4717,
-      "title_jaccard": 0.5333,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.0233,
+      "article_index": 13,
+      "matched_index": 12,
+      "score": 0.5692,
+      "title_jaccard": 0.75,
+      "title_overlap": 0.9,
+      "description_jaccard": 0.0,
       "shared_terms": [
-        "iranien",
-        "massoud",
-        "emmanuel",
-        "hostiles",
-        "pezeshkian",
-        "paris",
-        "actions",
-        "cesser",
-        "macron",
-        "france",
-        "president"
+        "decidera",
+        "intervention",
+        "cuba",
+        "prochaine",
+        "semaine",
+        "donald",
+        "militaire",
+        "trump",
+        "contre"
       ],
       "shared_title_terms": [
-        "actions",
-        "cesser",
-        "emmanuel",
-        "france",
-        "hostiles",
-        "iranien",
-        "macron",
-        "president"
+        "contre",
+        "cuba",
+        "decidera",
+        "donald",
+        "intervention",
+        "militaire",
+        "prochaine",
+        "semaine",
+        "trump"
       ],
       "anchor_terms": [
-        "actions",
-        "cesser",
-        "emmanuel",
-        "france",
-        "hostiles",
-        "iranien",
-        "macron",
-        "paris",
-        "president"
+        "contre",
+        "cuba",
+        "decidera",
+        "donald",
+        "intervention",
+        "militaire",
+        "prochaine",
+        "semaine",
+        "trump"
+      ],
+      "delta_hours": 0.0
+    },
+    {
+      "article_index": 13,
+      "matched_index": 10,
+      "score": 0.528,
+      "title_jaccard": 0.6429,
+      "title_overlap": 0.9,
+      "description_jaccard": 0.0303,
+      "shared_terms": [
+        "decidera",
+        "intervention",
+        "cuba",
+        "prochaine",
+        "semaine",
+        "donald",
+        "militaire",
+        "trump",
+        "contre",
+        "annee"
+      ],
+      "shared_title_terms": [
+        "contre",
+        "cuba",
+        "decidera",
+        "donald",
+        "intervention",
+        "militaire",
+        "prochaine",
+        "semaine",
+        "trump"
+      ],
+      "anchor_terms": [
+        "contre",
+        "cuba",
+        "decidera",
+        "donald",
+        "intervention",
+        "militaire",
+        "prochaine",
+        "semaine",
+        "trump"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 18,
+      "matched_index": 5,
+      "score": 0.5199,
+      "title_jaccard": 0.5556,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.0952,
+      "shared_terms": [
+        "fermera",
+        "definitivement",
+        "bhv",
+        "porte",
+        "annonce",
+        "decembre"
+      ],
+      "shared_title_terms": [
+        "bhv",
+        "decembre",
+        "definitivement",
+        "fermera",
+        "porte"
+      ],
+      "anchor_terms": [
+        "annonce",
+        "decembre",
+        "definitivement",
+        "fermera",
+        "porte"
+      ],
+      "delta_hours": 0.5
+    },
+    {
+      "article_index": 18,
+      "matched_index": 0,
+      "score": 0.3149,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "parly",
+        "definitivement",
+        "bhv",
+        "magasin",
+        "porte",
+        "grand",
+        "decembre"
+      ],
+      "shared_title_terms": [
+        "bhv",
+        "decembre",
+        "definitivement",
+        "porte"
+      ],
+      "anchor_terms": [
+        "decembre",
+        "definitivement",
+        "porte"
+      ],
+      "delta_hours": 0.9
+    },
+    {
+      "article_index": 30,
+      "matched_index": 21,
+      "score": 0.3109,
+      "title_jaccard": 0.2353,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1379,
+      "shared_terms": [
+        "spacewalk",
+        "pump",
+        "fix",
+        "cooling",
+        "canadian",
+        "astronaut",
+        "international",
+        "station",
+        "system",
+        "space"
+      ],
+      "shared_title_terms": [
+        "astronaut",
+        "cooling",
+        "fix",
+        "spacewalk"
+      ],
+      "anchor_terms": [
+        "astronaut",
+        "canadian",
+        "cooling",
+        "pump",
+        "spacewalk"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 34,
+      "matched_index": 16,
+      "score": 0.3329,
+      "title_jaccard": 0.2727,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0938,
+      "shared_terms": [
+        "guerre",
+        "treve",
+        "russie",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "guerre",
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "guerre",
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 0.9
+    },
+    {
+      "article_index": 41,
+      "matched_index": 26,
+      "score": 0.2796,
+      "title_jaccard": 0.1429,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.1892,
+      "shared_terms": [
+        "administratif",
+        "dgsi",
+        "interieur",
+        "pari",
+        "parquet",
+        "ministere",
+        "saisie",
+        "agent",
+        "systeme",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "interieur",
+        "ministere"
+      ],
+      "anchor_terms": [
+        "administratif",
+        "agent",
+        "dgsi",
+        "interieur",
+        "ministere",
+        "pari",
+        "parquet",
+        "saisie"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 42,
+      "matched_index": 16,
+      "score": 0.2665,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.1034,
+      "shared_terms": [
+        "guerre",
+        "treve",
+        "russie",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 1.3
+    },
+    {
+      "article_index": 42,
+      "matched_index": 34,
+      "score": 0.2435,
+      "title_jaccard": 0.1667,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.119,
+      "shared_terms": [
+        "violation",
+        "president",
+        "guerre",
+        "treve",
+        "russie",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "president",
+        "russie",
+        "treve",
+        "ukraine",
+        "violation"
       ],
       "delta_hours": 0.4
     },
     {
-      "article_index": 63,
-      "matched_index": 50,
-      "score": 0.3156,
+      "article_index": 42,
+      "matched_index": 25,
+      "score": 0.4433,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.075,
+      "shared_terms": [
+        "tient",
+        "treve",
+        "russie",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "tient",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "russie",
+        "tient",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 58,
+      "matched_index": 25,
+      "score": 0.3688,
+      "title_jaccard": 0.3077,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.1562,
+      "shared_terms": [
+        "poutine",
+        "tient",
+        "calme",
+        "tandi",
+        "declare",
+        "treve",
+        "russie",
+        "ukraine"
+      ],
+      "shared_title_terms": [
+        "poutine",
+        "tient",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "calme",
+        "declare",
+        "poutine",
+        "russie",
+        "tandi",
+        "tient",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 1.7
+    },
+    {
+      "article_index": 58,
+      "matched_index": 42,
+      "score": 0.3238,
       "title_jaccard": 0.25,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0857,
+      "shared_terms": [
+        "tient",
+        "violation",
+        "treve",
+        "russie",
+        "ukraine"
+      ],
+      "shared_title_terms": [
+        "tient",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "russie",
+        "tient",
+        "treve",
+        "ukraine",
+        "violation"
+      ],
+      "delta_hours": 0.9
+    },
+    {
+      "article_index": 64,
+      "matched_index": 34,
+      "score": 0.28,
+      "title_jaccard": 0.1875,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.125,
+      "shared_terms": [
+        "malgre",
+        "calme",
+        "moscou",
+        "part",
+        "situation",
+        "violation",
+        "treve",
+        "russie",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "russie",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "calme",
+        "malgre",
+        "moscou",
+        "russie",
+        "situation",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 1.8
+    },
+    {
+      "article_index": 64,
+      "matched_index": 16,
+      "score": 0.2489,
+      "title_jaccard": 0.1538,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.0345,
+      "shared_terms": [
+        "fragile",
+        "treve",
+        "russie",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 2.7
+    },
+    {
+      "article_index": 64,
+      "matched_index": 42,
+      "score": 0.2864,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.05,
+      "shared_terms": [
+        "violation",
+        "troi",
+        "treve",
+        "russie",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "treve",
+        "troi",
+        "ukraine"
+      ],
+      "delta_hours": 1.4
+    },
+    {
+      "article_index": 64,
+      "matched_index": 25,
+      "score": 0.2589,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.0789,
+      "shared_terms": [
+        "orthodoxe",
+        "calme",
+        "treve",
+        "russie",
+        "autre",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "calme",
+        "orthodoxe",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 2.2
+    },
+    {
+      "article_index": 69,
+      "matched_index": 14,
+      "score": 0.3376,
+      "title_jaccard": 0.3636,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.087,
+      "shared_terms": [
+        "intensifie",
+        "cuba",
+        "action",
+        "americaine",
+        "militaire",
+        "contre"
+      ],
+      "shared_title_terms": [
+        "action",
+        "americaine",
+        "cuba",
+        "militaire"
+      ],
+      "anchor_terms": [
+        "action",
+        "americaine",
+        "contre",
+        "cuba",
+        "intensifie",
+        "militaire"
+      ],
+      "delta_hours": 2.9
+    },
+    {
+      "article_index": 84,
+      "matched_index": 4,
+      "score": 0.3057,
+      "title_jaccard": 0.3,
       "title_overlap": 0.5,
+      "description_jaccard": 0.125,
+      "shared_terms": [
+        "bethlehem",
+        "eve",
+        "christma"
+      ],
+      "shared_title_terms": [
+        "bethlehem",
+        "christma",
+        "eve"
+      ],
+      "anchor_terms": [
+        "bethlehem",
+        "christma"
+      ],
+      "delta_hours": 4.7
+    },
+    {
+      "article_index": 86,
+      "matched_index": 66,
+      "score": 0.4542,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.7143,
+      "description_jaccard": 0.1071,
+      "shared_terms": [
+        "intelligente",
+        "privee",
+        "lunette",
+        "bas",
+        "meta",
+        "vie",
+        "pays",
+        "dit"
+      ],
+      "shared_title_terms": [
+        "bas",
+        "intelligente",
+        "lunette",
+        "meta",
+        "pays"
+      ],
+      "anchor_terms": [
+        "intelligente",
+        "lunette",
+        "meta",
+        "privee"
+      ],
+      "delta_hours": 1.6
+    },
+    {
+      "article_index": 95,
+      "matched_index": 42,
+      "score": 0.3692,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.1429,
+      "shared_terms": [
+        "vacance",
+        "troi",
+        "treve",
+        "russie",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "russie",
+        "treve",
+        "troi",
+        "ukraine",
+        "vacance"
+      ],
+      "delta_hours": 3.5
+    },
+    {
+      "article_index": 95,
+      "matched_index": 25,
+      "score": 0.3677,
+      "title_jaccard": 0.2727,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.3,
+      "shared_terms": [
+        "orthodoxe",
+        "nouvel",
+        "tandi",
+        "treve",
+        "russie",
+        "deux",
+        "autre",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "autre",
+        "deux",
+        "nouvel",
+        "orthodoxe",
+        "russie",
+        "tandi",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 4.3
+    },
+    {
+      "article_index": 95,
+      "matched_index": 64,
+      "score": 0.3341,
+      "title_jaccard": 0.3077,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.1176,
+      "shared_terms": [
+        "mutuellement",
+        "orthodoxe",
+        "accusent",
+        "heure",
+        "troi",
+        "treve",
+        "russie",
+        "autre",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "heure",
+        "orthodoxe",
+        "russie",
+        "treve",
+        "troi",
+        "ukraine"
+      ],
+      "delta_hours": 2.1
+    },
+    {
+      "article_index": 101,
+      "matched_index": 25,
+      "score": 0.3468,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5714,
       "description_jaccard": 0.1373,
       "shared_terms": [
-        "tandis",
-        "cessez",
+        "zelenskyy",
+        "tandi",
+        "partie",
+        "treve",
         "russie",
-        "feu",
+        "deux",
+        "ukraine",
+        "dit",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "dit",
+        "noel",
+        "treve",
+        "zelenskyy"
+      ],
+      "anchor_terms": [
+        "deux",
+        "russie",
+        "tandi",
+        "treve",
+        "ukraine",
+        "zelenskyy"
+      ],
+      "delta_hours": 4.9
+    },
+    {
+      "article_index": 101,
+      "matched_index": 95,
+      "score": 0.281,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.1224,
+      "shared_terms": [
+        "tandi",
+        "treve",
+        "russie",
         "deux",
         "ukraine",
         "noel"
       ],
       "shared_title_terms": [
-        "cessez",
-        "feu",
-        "noel",
-        "russie"
-      ],
-      "anchor_terms": [
-        "cessez",
-        "deux",
         "noel",
         "russie",
-        "tandis",
+        "treve"
+      ],
+      "anchor_terms": [
+        "deux",
+        "russie",
+        "tandi",
+        "treve",
         "ukraine"
       ],
       "delta_hours": 0.6
     },
     {
-      "article_index": 80,
-      "matched_index": 67,
-      "score": 0.3087,
+      "article_index": 101,
+      "matched_index": 42,
+      "score": 0.2428,
+      "title_jaccard": 0.1429,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.0727,
+      "shared_terms": [
+        "guerre",
+        "treve",
+        "russie",
+        "ukraine",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "noel",
+        "treve"
+      ],
+      "anchor_terms": [
+        "guerre",
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 4.1
+    },
+    {
+      "article_index": 102,
+      "matched_index": 95,
+      "score": 0.2912,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0741,
+      "shared_terms": [
+        "treve",
+        "russie",
+        "deux",
+        "ukraine"
+      ],
+      "shared_title_terms": [
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "deux",
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 102,
+      "matched_index": 42,
+      "score": 0.2696,
+      "title_jaccard": 0.2222,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.1379,
+      "shared_terms": [
+        "violation",
+        "president",
+        "trump",
+        "treve",
+        "russie",
+        "ukraine"
+      ],
+      "shared_title_terms": [
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "president",
+        "treve",
+        "trump",
+        "ukraine",
+        "violation"
+      ],
+      "delta_hours": 4.1
+    },
+    {
+      "article_index": 102,
+      "matched_index": 58,
+      "score": 0.2668,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0385,
+      "shared_terms": [
+        "largement",
+        "violation",
+        "treve",
+        "russie",
+        "ukraine"
+      ],
+      "shared_title_terms": [
+        "largement",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "largement",
+        "treve",
+        "ukraine",
+        "violation"
+      ],
+      "delta_hours": 3.2
+    },
+    {
+      "article_index": 103,
+      "matched_index": 66,
+      "score": 0.3697,
       "title_jaccard": 0.3333,
-      "title_overlap": 0.5556,
-      "description_jaccard": 0.0545,
-      "shared_terms": [
-        "interdit",
-        "neerlandais",
-        "privee",
-        "tribunal",
-        "meta",
-        "vente",
-        "gens",
-        "vie"
-      ],
-      "shared_title_terms": [
-        "interdit",
-        "meta",
-        "neerlandais",
-        "tribunal",
-        "vente"
-      ],
-      "anchor_terms": [
-        "gens",
-        "interdit",
-        "meta",
-        "neerlandais",
-        "privee",
-        "tribunal",
-        "vente"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 101,
-      "matched_index": 32,
-      "score": 0.6203,
-      "title_jaccard": 0.8333,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.0968,
-      "shared_terms": [
-        "funerailles",
-        "suicide",
-        "tue",
-        "pakistan",
-        "ouest",
-        "nord",
-        "personnes",
-        "pays"
-      ],
-      "shared_title_terms": [
-        "funerailles",
-        "pakistan",
-        "personnes",
-        "suicide",
-        "tue"
-      ],
-      "anchor_terms": [
-        "funerailles",
-        "nord",
-        "ouest",
-        "pakistan",
-        "pays",
-        "personnes",
-        "suicide"
-      ],
-      "delta_hours": 2.2
-    },
-    {
-      "article_index": 101,
-      "matched_index": 17,
-      "score": 0.4699,
-      "title_jaccard": 0.5,
       "title_overlap": 0.6667,
-      "description_jaccard": 0.1304,
+      "description_jaccard": 0.0806,
       "shared_terms": [
-        "attentat",
-        "pakhtunkhwa",
-        "khyber",
-        "enterrement",
-        "province",
-        "suicide",
-        "pakistan",
-        "personnes"
+        "saying",
+        "appeal",
+        "privacy",
+        "glasse",
+        "sale",
+        "netherland",
+        "smart",
+        "meta",
+        "said"
       ],
       "shared_title_terms": [
-        "attentat",
-        "pakistan",
-        "personnes",
-        "suicide"
+        "glasse",
+        "meta",
+        "sale",
+        "smart"
       ],
       "anchor_terms": [
-        "attentat",
-        "khyber",
-        "pakhtunkhwa",
-        "pakistan",
-        "personnes",
-        "province",
-        "suicide"
+        "appeal",
+        "glasse",
+        "meta",
+        "privacy",
+        "said",
+        "sale",
+        "saying",
+        "smart"
       ],
       "delta_hours": 2.7
     },
     {
       "article_index": 103,
-      "matched_index": 31,
-      "score": 0.387,
-      "title_jaccard": 0.4167,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.1613,
+      "matched_index": 86,
+      "score": 0.3098,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.1452,
       "shared_terms": [
-        "vendre",
-        "neerlandais",
-        "intelligentes",
-        "lunettes",
-        "privee",
-        "tribunal",
+        "powered",
+        "dutch",
+        "ordered",
+        "camera",
+        "appeal",
+        "privacy",
+        "glasse",
+        "court",
+        "netherland",
         "meta",
-        "bas",
-        "vie",
-        "pays"
+        "smart",
+        "tech"
       ],
       "shared_title_terms": [
-        "bas",
-        "intelligentes",
-        "lunettes",
+        "glasse",
         "meta",
-        "pays"
+        "smart"
       ],
       "anchor_terms": [
-        "intelligentes",
-        "lunettes",
+        "appeal",
+        "camera",
+        "court",
+        "dutch",
+        "glasse",
         "meta",
-        "neerlandais",
-        "pays",
-        "privee",
-        "tribunal"
+        "people",
+        "powered",
+        "privacy",
+        "smart",
+        "tech"
       ],
-      "delta_hours": 2.4
+      "delta_hours": 1.1
     },
     {
-      "article_index": 104,
-      "matched_index": 31,
-      "score": 0.6208,
-      "title_jaccard": 1.0,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.1163,
-      "shared_terms": [
-        "commande",
-        "vendre",
-        "arreter",
-        "neerlandais",
-        "intelligentes",
-        "lunettes",
-        "privee",
-        "tribunal",
-        "meta",
-        "bas",
-        "vie",
-        "pays"
-      ],
-      "shared_title_terms": [
-        "arreter",
-        "bas",
-        "commande",
-        "intelligentes",
-        "lunettes",
-        "meta",
-        "pays",
-        "vendre"
-      ],
-      "anchor_terms": [
-        "arreter",
-        "commande",
-        "intelligentes",
-        "lunettes",
-        "meta",
-        "neerlandais",
-        "pays",
-        "privee",
-        "tribunal",
-        "vendre"
-      ],
-      "delta_hours": 2.5
-    },
-    {
-      "article_index": 104,
-      "matched_index": 103,
-      "score": 0.4341,
-      "title_jaccard": 0.4167,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.2195,
-      "shared_terms": [
-        "vendre",
-        "neerlandais",
-        "intelligentes",
-        "lunettes",
-        "privee",
-        "tribunal",
-        "meta",
-        "bas",
-        "autres",
-        "vie",
-        "pays"
-      ],
-      "shared_title_terms": [
-        "bas",
-        "intelligentes",
-        "lunettes",
-        "meta",
-        "pays"
-      ],
-      "anchor_terms": [
-        "autres",
-        "intelligentes",
-        "lunettes",
-        "meta",
-        "neerlandais",
-        "pays",
-        "privee",
-        "tribunal"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 105,
-      "matched_index": 103,
-      "score": 0.5138,
-      "title_jaccard": 0.6,
-      "title_overlap": 0.8571,
-      "description_jaccard": 0.1,
-      "shared_terms": [
-        "intelligentes",
-        "lunettes",
-        "privee",
-        "meta",
-        "vente",
-        "bas",
-        "vie",
-        "pays"
-      ],
-      "shared_title_terms": [
-        "bas",
-        "intelligentes",
-        "lunettes",
-        "meta",
-        "pays",
-        "vente"
-      ],
-      "anchor_terms": [
-        "intelligentes",
-        "lunettes",
-        "meta",
-        "pays",
-        "privee",
-        "vente"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 105,
-      "matched_index": 104,
-      "score": 0.4354,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.0714,
-      "shared_terms": [
-        "intelligentes",
-        "lunettes",
-        "privee",
-        "meta",
-        "bas",
-        "vie",
-        "pays"
-      ],
-      "shared_title_terms": [
-        "bas",
-        "intelligentes",
-        "lunettes",
-        "meta",
-        "pays"
-      ],
-      "anchor_terms": [
-        "intelligentes",
-        "lunettes",
-        "meta",
-        "pays",
-        "privee"
-      ],
-      "delta_hours": 0.0
-    },
-    {
-      "article_index": 105,
-      "matched_index": 31,
-      "score": 0.4081,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.1071,
-      "shared_terms": [
-        "intelligentes",
-        "lunettes",
-        "privee",
-        "meta",
-        "bas",
-        "vie",
-        "pays",
-        "dit"
-      ],
-      "shared_title_terms": [
-        "bas",
-        "intelligentes",
-        "lunettes",
-        "meta",
-        "pays"
-      ],
-      "anchor_terms": [
-        "intelligentes",
-        "lunettes",
-        "meta",
-        "pays",
-        "privee"
-      ],
-      "delta_hours": 2.6
-    },
-    {
-      "article_index": 120,
-      "matched_index": 115,
-      "score": 0.3731,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.2,
-      "shared_terms": [
-        "illumine",
-        "pleine",
-        "super",
-        "lune",
-        "grande",
-        "decembre"
-      ],
-      "shared_title_terms": [
-        "grande",
-        "illumine",
-        "lune",
-        "super"
-      ],
-      "anchor_terms": [
-        "decembre",
-        "grande",
-        "illumine",
-        "lune",
-        "pleine",
-        "super"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 121,
-      "matched_index": 101,
-      "score": 0.4874,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.6522,
-      "shared_terms": [
-        "kamikaze",
-        "exploser",
-        "deuil",
-        "enterrement",
-        "meurtrieres",
-        "parmi",
-        "tue",
-        "lors",
-        "dernieres",
-        "pakistan",
-        "attaques",
-        "ouest"
-      ],
-      "shared_title_terms": [
-        "pakistan",
-        "personnes",
-        "tue"
-      ],
-      "anchor_terms": [
-        "annees",
-        "attaques",
-        "dernieres",
-        "deuil",
-        "enterrement",
-        "exploser",
-        "kamikaze",
-        "lors",
-        "meurtrieres",
-        "nord",
-        "ouest",
-        "pakistan",
-        "parmi",
-        "pays",
-        "personnes"
-      ],
-      "delta_hours": 1.6
-    },
-    {
-      "article_index": 121,
-      "matched_index": 32,
-      "score": 0.3327,
+      "article_index": 111,
+      "matched_index": 95,
+      "score": 0.3301,
       "title_jaccard": 0.25,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.0909,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.1778,
       "shared_terms": [
-        "tue",
-        "pakistan",
-        "ouest",
-        "nord",
-        "personnes",
-        "pays"
+        "mutuellement",
+        "violer",
+        "accusent",
+        "heure",
+        "troi",
+        "treve",
+        "russie",
+        "deux",
+        "ukraine",
+        "noel"
       ],
       "shared_title_terms": [
-        "pakistan",
-        "personnes",
-        "tue"
+        "russie",
+        "treve",
+        "ukraine"
       ],
       "anchor_terms": [
-        "nord",
-        "ouest",
-        "pakistan",
-        "pays",
-        "personnes"
+        "deux",
+        "heure",
+        "russie",
+        "treve",
+        "troi",
+        "ukraine",
+        "violer"
       ],
-      "delta_hours": 3.9
+      "delta_hours": 0.8
     },
     {
-      "article_index": 121,
-      "matched_index": 17,
-      "score": 0.2568,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0,
+      "article_index": 111,
+      "matched_index": 25,
+      "score": 0.3126,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.1525,
       "shared_terms": [
-        "enterrement",
-        "pakistan",
-        "personnes"
+        "volodymyr",
+        "zelenskyy",
+        "truce",
+        "russia",
+        "two",
+        "other",
+        "treve",
+        "ukraine",
+        "christma"
       ],
       "shared_title_terms": [
-        "enterrement",
-        "pakistan",
-        "personnes"
+        "treve",
+        "ukraine",
+        "zelenskyy"
       ],
       "anchor_terms": [
-        "enterrement",
-        "pakistan",
-        "personnes"
+        "christma",
+        "other",
+        "russia",
+        "treve",
+        "truce",
+        "ukraine",
+        "volodymyr",
+        "zelenskyy"
+      ],
+      "delta_hours": 5.1
+    },
+    {
+      "article_index": 111,
+      "matched_index": 42,
+      "score": 0.2808,
+      "title_jaccard": 0.1818,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.14,
+      "shared_terms": [
+        "negocie",
+        "president",
+        "troi",
+        "treve",
+        "russie",
+        "ukraine",
+        "premier",
+        "noel"
+      ],
+      "shared_title_terms": [
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "negocie",
+        "president",
+        "russie",
+        "treve",
+        "troi",
+        "ukraine"
       ],
       "delta_hours": 4.3
     },
     {
-      "article_index": 122,
-      "matched_index": 14,
-      "score": 0.506,
-      "title_jaccard": 0.6364,
-      "title_overlap": 0.7778,
-      "description_jaccard": 0.04,
+      "article_index": 113,
+      "matched_index": 103,
+      "score": 0.3777,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.7,
+      "description_jaccard": 0.0308,
       "shared_terms": [
-        "regler",
-        "versera",
-        "roblox",
-        "texas",
-        "proces",
-        "dollars",
-        "millions"
+        "bans",
+        "dutch",
+        "privacy",
+        "glasse",
+        "court",
+        "sale",
+        "meta",
+        "people"
       ],
       "shared_title_terms": [
-        "dollars",
-        "millions",
-        "proces",
-        "regler",
-        "roblox",
-        "texas",
-        "versera"
+        "bans",
+        "court",
+        "dutch",
+        "glasse",
+        "meta",
+        "privacy",
+        "sale"
       ],
       "anchor_terms": [
-        "dollars",
-        "millions",
-        "proces",
-        "regler",
-        "roblox",
-        "texas",
-        "versera"
+        "bans",
+        "court",
+        "dutch",
+        "glasse",
+        "meta",
+        "people",
+        "privacy",
+        "sale"
       ],
-      "delta_hours": 4.6
+      "delta_hours": 0.3
     },
     {
-      "article_index": 139,
-      "matched_index": 19,
-      "score": 0.3026,
-      "title_jaccard": 0.0526,
-      "title_overlap": 0.1667,
-      "description_jaccard": 0.4643,
+      "article_index": 113,
+      "matched_index": 66,
+      "score": 0.2616,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0476,
       "shared_terms": [
-        "initialement",
-        "avance",
-        "lfi",
-        "prevues",
-        "prochains",
-        "scrutin",
-        "elysee",
-        "aura",
-        "finalement",
-        "dates",
-        "election",
-        "lieu"
+        "privacy",
+        "glasse",
+        "sale",
+        "meta"
       ],
       "shared_title_terms": [
-        "lfi"
+        "glasse",
+        "meta",
+        "sale"
       ],
       "anchor_terms": [
-        "annonce",
-        "aura",
-        "avance",
-        "dates",
-        "election",
-        "elysee",
-        "finalement",
-        "initialement",
-        "lieu",
-        "presidentielle",
-        "prevues",
-        "prochains",
-        "scrutin"
+        "glasse",
+        "meta",
+        "privacy",
+        "sale"
       ],
-      "delta_hours": 6.1
+      "delta_hours": 2.9
     },
     {
-      "article_index": 149,
-      "matched_index": 55,
-      "score": 0.4789,
-      "title_jaccard": 0.7,
-      "title_overlap": 0.875,
-      "description_jaccard": 0.0303,
+      "article_index": 128,
+      "matched_index": 52,
+      "score": 0.6423,
+      "title_jaccard": 0.8333,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.1724,
       "shared_terms": [
-        "commerciale",
-        "prolonger",
-        "restrictions",
-        "chine",
-        "treve",
-        "mois",
-        "unis",
-        "etats"
+        "funeraille",
+        "suicide",
+        "tue",
+        "pakistan",
+        "ouest",
+        "nord",
+        "attaque",
+        "personne",
+        "pays"
       ],
       "shared_title_terms": [
-        "chine",
-        "commerciale",
-        "etats",
-        "mois",
-        "prolonger",
-        "treve",
-        "unis"
+        "funeraille",
+        "pakistan",
+        "personne",
+        "suicide",
+        "tue"
       ],
       "anchor_terms": [
-        "chine",
-        "commerciale",
-        "etats",
-        "mois",
-        "prolonger",
-        "restrictions",
+        "attaque",
+        "funeraille",
+        "nord",
+        "ouest",
+        "pakistan",
+        "personne",
+        "suicide"
+      ],
+      "delta_hours": 4.9
+    },
+    {
+      "article_index": 129,
+      "matched_index": 86,
+      "score": 0.6404,
+      "title_jaccard": 1.0,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.1795,
+      "shared_terms": [
+        "selling",
+        "violate",
+        "dutch",
+        "ordered",
+        "camera",
+        "privacy",
+        "stop",
+        "glasse",
+        "court",
+        "netherland",
+        "meta",
+        "smart"
+      ],
+      "shared_title_terms": [
+        "glasse",
+        "meta",
+        "netherland",
+        "ordered",
+        "selling",
+        "smart",
+        "stop"
+      ],
+      "anchor_terms": [
+        "camera",
+        "court",
+        "dutch",
+        "glasse",
+        "meta",
+        "netherland",
+        "ordered",
+        "people",
+        "privacy",
+        "selling",
+        "smart",
+        "stop",
+        "violate"
+      ],
+      "delta_hours": 2.5
+    },
+    {
+      "article_index": 129,
+      "matched_index": 66,
+      "score": 0.406,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.7143,
+      "description_jaccard": 0.0976,
+      "shared_terms": [
+        "protection",
+        "intelligente",
+        "privee",
+        "lunette",
+        "vente",
+        "bas",
+        "meta",
+        "vie",
+        "pays"
+      ],
+      "shared_title_terms": [
+        "bas",
+        "intelligente",
+        "lunette",
+        "meta",
+        "pays"
+      ],
+      "anchor_terms": [
+        "intelligente",
+        "lunette",
+        "meta",
+        "privee",
+        "protection"
+      ],
+      "delta_hours": 4.1
+    },
+    {
+      "article_index": 129,
+      "matched_index": 103,
+      "score": 0.2662,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.1299,
+      "shared_terms": [
+        "dutch",
+        "ordered",
+        "camera",
+        "privacy",
+        "glasse",
+        "court",
+        "sale",
+        "netherland",
+        "meta",
+        "smart",
+        "people"
+      ],
+      "shared_title_terms": [
+        "glasse",
+        "meta",
+        "smart"
+      ],
+      "anchor_terms": [
+        "camera",
+        "court",
+        "dutch",
+        "glasse",
+        "meta",
+        "ordered",
+        "people",
+        "privacy",
+        "sale",
+        "smart"
+      ],
+      "delta_hours": 1.4
+    },
+    {
+      "article_index": 137,
+      "matched_index": 112,
+      "score": 0.3148,
+      "title_jaccard": 0.2222,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.1875,
+      "shared_terms": [
+        "cold",
+        "supermoon",
+        "largest",
+        "moon",
+        "december",
+        "since",
+        "christma"
+      ],
+      "shared_title_terms": [
+        "christma",
+        "supermoon"
+      ],
+      "anchor_terms": [
+        "christma",
+        "cold",
+        "december",
+        "largest",
+        "moon",
+        "since",
+        "supermoon"
+      ],
+      "delta_hours": 2.2
+    },
+    {
+      "article_index": 138,
+      "matched_index": 102,
+      "score": 0.3117,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "holiday",
+        "russia",
         "treve",
-        "unis"
+        "ukraine"
+      ],
+      "shared_title_terms": [
+        "holiday",
+        "russia",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "holiday",
+        "russia",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 2.5
+    },
+    {
+      "article_index": 138,
+      "matched_index": 111,
+      "score": 0.2583,
+      "title_jaccard": 0.1875,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.08,
+      "shared_terms": [
+        "vient",
+        "commence",
+        "treve",
+        "russie",
+        "ukraine"
+      ],
+      "shared_title_terms": [
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "russie",
+        "treve",
+        "ukraine",
+        "vient"
+      ],
+      "delta_hours": 2.4
+    },
+    {
+      "article_index": 138,
+      "matched_index": 42,
+      "score": 0.2459,
+      "title_jaccard": 0.1429,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.0789,
+      "shared_terms": [
+        "vacance",
+        "treve",
+        "russie",
+        "ukraine"
+      ],
+      "shared_title_terms": [
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 6.7
+    },
+    {
+      "article_index": 141,
+      "matched_index": 128,
+      "score": 0.5517,
+      "title_jaccard": 0.4545,
+      "title_overlap": 0.7143,
+      "description_jaccard": 0.4815,
+      "shared_terms": [
+        "bomber",
+        "deadliest",
+        "mourner",
+        "northwestern",
+        "funeral",
+        "suicide",
+        "kill",
+        "pakistan",
+        "among",
+        "recent",
+        "country",
+        "attack"
+      ],
+      "shared_title_terms": [
+        "funeral",
+        "kill",
+        "pakistan",
+        "people",
+        "suicide"
+      ],
+      "anchor_terms": [
+        "among",
+        "attack",
+        "bomber",
+        "country",
+        "deadliest",
+        "funeral",
+        "kill",
+        "mourner",
+        "northwestern",
+        "pakistan",
+        "people",
+        "recent",
+        "suicide",
+        "year"
+      ],
+      "delta_hours": 1.6
+    },
+    {
+      "article_index": 141,
+      "matched_index": 52,
+      "score": 0.3905,
+      "title_jaccard": 0.3636,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.1,
+      "shared_terms": [
+        "funeral",
+        "suicide",
+        "kill",
+        "pakistan",
+        "country",
+        "attack"
+      ],
+      "shared_title_terms": [
+        "funeral",
+        "kill",
+        "pakistan",
+        "suicide"
+      ],
+      "anchor_terms": [
+        "attack",
+        "country",
+        "funeral",
+        "kill",
+        "pakistan",
+        "suicide"
+      ],
+      "delta_hours": 6.5
+    },
+    {
+      "article_index": 161,
+      "matched_index": 96,
+      "score": 0.6088,
+      "title_jaccard": 0.8571,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.0294,
+      "shared_terms": [
+        "agree",
+        "trade",
+        "extend",
+        "restriction",
+        "china",
+        "month",
+        "truce"
+      ],
+      "shared_title_terms": [
+        "agree",
+        "china",
+        "extend",
+        "month",
+        "trade",
+        "truce"
+      ],
+      "anchor_terms": [
+        "agree",
+        "china",
+        "extend",
+        "month",
+        "restriction",
+        "trade",
+        "truce"
       ],
       "delta_hours": 7.9
     },
     {
-      "article_index": 161,
-      "matched_index": 50,
-      "score": 0.3487,
-      "title_jaccard": 0.2667,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.2222,
+      "article_index": 163,
+      "matched_index": 98,
+      "score": 0.3044,
+      "title_jaccard": 0.3636,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.0,
       "shared_terms": [
-        "jours",
-        "cessez",
+        "cluster",
+        "tree",
+        "star",
+        "christma"
+      ],
+      "shared_title_terms": [
+        "christma",
+        "cluster",
+        "star",
+        "tree"
+      ],
+      "anchor_terms": [
+        "christma",
+        "cluster",
+        "star",
+        "tree"
+      ],
+      "delta_hours": 9.3
+    },
+    {
+      "article_index": 170,
+      "matched_index": 95,
+      "score": 0.3254,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.25,
+      "shared_terms": [
+        "jour",
+        "treve",
         "russie",
-        "feu",
         "deux",
+        "autre",
         "ukraine"
       ],
       "shared_title_terms": [
-        "cessez",
-        "feu",
         "russie",
+        "treve",
         "ukraine"
       ],
       "anchor_terms": [
-        "cessez",
+        "autre",
         "deux",
-        "jours",
         "russie",
+        "treve",
         "ukraine"
       ],
       "delta_hours": 15.7
     },
     {
-      "article_index": 161,
-      "matched_index": 63,
-      "score": 0.2714,
-      "title_jaccard": 0.2105,
-      "title_overlap": 0.3636,
-      "description_jaccard": 0.1042,
+      "article_index": 170,
+      "matched_index": 138,
+      "score": 0.3095,
+      "title_jaccard": 0.2353,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.1724,
       "shared_terms": [
-        "parties",
-        "cessez",
+        "begin",
+        "between",
+        "day",
+        "russia",
+        "treve",
+        "ukraine"
+      ],
+      "shared_title_terms": [
+        "begin",
+        "russia",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "begin",
+        "between",
+        "russia",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 12.6
+    },
+    {
+      "article_index": 170,
+      "matched_index": 102,
+      "score": 0.2992,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.15,
+      "shared_terms": [
+        "violation",
+        "partie",
+        "treve",
         "russie",
-        "feu",
         "deux",
         "ukraine"
       ],
       "shared_title_terms": [
-        "cessez",
-        "feu",
-        "parties",
-        "russie"
+        "russie",
+        "treve",
+        "ukraine"
       ],
       "anchor_terms": [
-        "cessez",
         "deux",
-        "parties",
+        "partie",
         "russie",
+        "treve",
         "ukraine"
       ],
-      "delta_hours": 15.2
+      "delta_hours": 15.1
     },
     {
-      "article_index": 161,
-      "matched_index": 77,
-      "score": 0.3704,
-      "title_jaccard": 0.3529,
-      "title_overlap": 0.5455,
-      "description_jaccard": 0.1458,
+      "article_index": 186,
+      "matched_index": 127,
+      "score": 0.2815,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.1,
       "shared_terms": [
-        "violations",
-        "partie",
-        "autre",
-        "commence",
-        "cessez",
-        "russie",
-        "feu",
-        "deux",
-        "ukraine"
+        "drone",
+        "spacex",
+        "ukraine",
+        "says"
       ],
       "shared_title_terms": [
-        "cessez",
-        "deux",
-        "feu",
-        "russie",
-        "ukraine",
-        "violations"
+        "drone",
+        "says",
+        "spacex",
+        "ukraine"
       ],
       "anchor_terms": [
-        "autre",
-        "cessez",
-        "commence",
-        "deux",
-        "partie",
-        "russie",
-        "ukraine",
-        "violations"
+        "drone",
+        "says",
+        "spacex",
+        "ukraine"
       ],
-      "delta_hours": 14.9
+      "delta_hours": 17.7
     },
     {
-      "article_index": 195,
-      "matched_index": 23,
-      "score": 0.3172,
+      "article_index": 199,
+      "matched_index": 81,
+      "score": 0.3161,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.122,
       "shared_terms": [
-        "astronaute",
         "internationale",
+        "astronaute",
         "station",
         "spatiale",
         "terre",
@@ -1275,7 +2064,6 @@
         "astronaute",
         "internationale",
         "nasa",
-        "noel",
         "spatiale",
         "station",
         "terre"
@@ -1283,33 +2071,36 @@
       "delta_hours": 23.5
     },
     {
-      "article_index": 238,
-      "matched_index": 162,
-      "score": 0.3086,
-      "title_jaccard": 0.2,
+      "article_index": 220,
+      "matched_index": 6,
+      "score": 0.2936,
+      "title_jaccard": 0.2105,
       "title_overlap": 0.5,
-      "description_jaccard": 0.1034,
+      "description_jaccard": 0.1842,
       "shared_terms": [
-        "balistique",
-        "missile",
-        "trois",
-        "annonce",
-        "premiere",
-        "ukraine",
-        "premier"
+        "hong",
+        "lai",
+        "prison",
+        "hospitalise",
+        "jimmy",
+        "kong",
+        "liberation",
+        "ans"
       ],
       "shared_title_terms": [
-        "balistique",
-        "missile"
+        "hong",
+        "jimmy",
+        "kong",
+        "lai"
       ],
       "anchor_terms": [
-        "annonce",
-        "balistique",
-        "missile",
-        "premier",
-        "trois"
+        "hong",
+        "hospitalise",
+        "jimmy",
+        "kong",
+        "prison"
       ],
-      "delta_hours": 28.6
+      "delta_hours": 36.6
     }
   ],
   "notes": [
