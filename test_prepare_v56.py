@@ -9,7 +9,7 @@ class PrepareV56Tests(unittest.TestCase):
     def test_engine_threshold_is_changed_once(self):
         source = "DEFAULT_THRESHOLD = 0.34\n"
         patched = patch_engine(source)
-        self.assertEqual(patched, "DEFAULT_THRESHOLD = 0.30\n")
+        self.assertEqual(patched, "DEFAULT_THRESHOLD = 0.265\n")
         self.assertEqual(patch_engine(patched), patched)
         self.assertIn(NEW_THRESHOLD, patched)
         self.assertNotIn(OLD_THRESHOLD, patched)

@@ -8,7 +8,7 @@ import sys
 ENGINE_PATH = Path("nexus_intelligence.py")
 TEST_PATH = Path("test_nexus_intelligence.py")
 OLD_THRESHOLD = "DEFAULT_THRESHOLD = 0.34"
-NEW_THRESHOLD = "DEFAULT_THRESHOLD = 0.30"
+NEW_THRESHOLD = "DEFAULT_THRESHOLD = 0.265"
 REGRESSION_NAME = "test_current_feed_level_paraphrases_group_at_calibrated_threshold"
 OLD_IMPORT = """from nexus_intelligence import (
     analyze_payload, parse_date, score_pair, prepare_articles, build_idf,
@@ -38,7 +38,7 @@ REGRESSION_TEST = '''    def test_current_feed_level_paraphrases_group_at_calibr
                 link="https://liberation.example/mobilisation-19-decembre",
             ),
         ]}
-        self.assertEqual(DEFAULT_THRESHOLD, 0.30)
+        self.assertEqual(DEFAULT_THRESHOLD, 0.265)
         events, report = analyze_payload(payload)
         self.assertEqual(report["event_count"], 1)
         self.assertEqual(report["grouped_article_count"], 2)
@@ -87,7 +87,7 @@ def main() -> int:
     except (OSError, ValueError) as error:
         print(f"ERREUR PREPARATION V5.6 : {error}", file=sys.stderr)
         return 1
-    print("NEXUS V5.6 : seuil de rapprochement calibre a 0.30.")
+    print("NEXUS V5.6 : seuil de rapprochement calibre a 0.265.")
     print("NEXUS V5.6 : test de regression des titres reformules present.")
     return 0
 
