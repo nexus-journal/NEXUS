@@ -382,7 +382,7 @@
     .briefing-item small { -webkit-line-clamp: 2; }
 
     /* Flux : une ouverture, puis des lignes faciles à parcourir */
-    #newsStories .story-desc, #homeStories .story-desc, #libraryStories .story-desc { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+    #newsStories .story-desc, #libraryStories .story-desc { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
     #newsStories > .story:first-child:not(.no-image) { display: flex; flex-direction: column-reverse; border-radius: 6px 24px 6px 24px; }
     #newsStories > .story:first-child .story-image { width: 100%; height: 180px; }
     #newsStories > .story:first-child .story-title { font-size: calc(20px * var(--type-scale)); }
@@ -545,6 +545,28 @@
     :root[data-motion="subtle"] .toast { filter: blur(2px); transform: translateY(16px) scale(.97); transition: opacity .25s cubic-bezier(.22,1,.36,1), transform .25s cubic-bezier(.22,1,.36,1), filter .25s; }
     :root[data-motion="subtle"] .toast.show { filter: blur(0); transform: none; transition-duration: .35s; }
     @media (prefers-reduced-motion: reduce) { .nav-slider, details::details-content, .switch input::after { transition: none !important; animation: none !important; } }
+    /* Calme et démarcation : un bloc par information */
+    :root { --card: color-mix(in srgb, var(--text) 6%, var(--bg)); --card-line: color-mix(in srgb, var(--text) 16%, var(--bg)); }
+    :root[data-mode="light"] { --card: var(--surface); }
+    .hero-meta, .briefing-item small + small { display: none; }
+    #newsStories.story-list, #libraryStories.story-list, .coverage-list, .briefing-list { display: grid; gap: 12px; }
+    :root[data-mode][data-mode][data-mode] :is(#newsStories, #libraryStories, .story-list) .story, :root[data-mode][data-mode][data-mode] .briefing-item, :root[data-mode][data-mode][data-mode] .briefing-lead, :root[data-mode][data-mode][data-mode] .coverage-card, :root[data-mode][data-mode][data-mode] .resume-card {
+      margin: 0; padding: 14px; border: 1px solid var(--card-line); border-radius: 12px; background: var(--card); box-shadow: none; }
+    :root[data-mode][data-mode][data-mode] .briefing-lead { border-left: 4px solid var(--accent); margin: 10px 0 12px; }
+    :root[data-mode][data-mode][data-mode][data-glow="on"] .briefing-lead { box-shadow: -10px 0 28px -14px rgba(var(--accent-rgb), .8); }
+    :root[data-mode][data-mode][data-mode] .briefing-item { grid-template-columns: 36px minmax(0,1fr); }
+    :root[data-mode][data-mode][data-mode] .briefing { border: 0; background: transparent; box-shadow: none; padding-left: 0; padding-right: 0; }
+    #newsStories .story-desc, #libraryStories .story-desc { -webkit-line-clamp: 1; }
+    :root[data-mode][data-mode][data-mode] .briefing-lead-summary { -webkit-line-clamp: 2; }
+    .why summary { min-height: 44px; display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: calc(13px * var(--type-scale)); cursor: pointer; list-style: none; }
+    .why summary::-webkit-details-marker { display: none; }
+    .why .notice { margin: 0 0 12px; }
+    .reader-more { flex: 1 1 100%; }
+    .reader-more summary { min-height: 44px; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: calc(13px * var(--type-scale)); font-weight: 700; cursor: pointer; list-style: none; }
+    .reader-more summary::-webkit-details-marker { display: none; }
+    .reader-more summary::after { content: ' ▾'; }
+    .reader-more[open] summary::after { content: ' ▴'; }
+    .reader-top { position: sticky; top: -19px; z-index: 3; margin: -19px 0 12px; padding: 12px 0 8px; background: var(--surface); }
   </style>
 </head>
 <body>
@@ -597,8 +619,6 @@
           <div class="home-side">
             <div id="resumeWrap" hidden></div>
             <div id="followedWrap" hidden></div>
-            <div class="section-head"><div><h2>Dernières publications</h2></div><button class="text-button" type="button" data-go="news">Tout voir →</button></div>
-            <div class="story-list" id="homeStories"><div class="surface empty">Les actualités apparaîtront ici.</div></div>
             <div class="surface caught-up" id="caughtUp" hidden><h2>✓ Vous êtes à jour</h2><p class="notice">Vous avez fait le tour de l’essentiel.</p><div class="backup-actions"><button class="quiet-button" type="button" data-go="dossiers">Voir les dossiers</button><button class="quiet-button" type="button" data-go="news">Tout le flux</button></div></div>
           </div>
         </div>
@@ -620,9 +640,9 @@
       </section>
 
       <section class="page" id="page-dossiers" aria-labelledby="dossiersTitle">
-        <div class="page-head"><h1 id="dossiersTitle">Dossiers</h1><p class="lede">Un même sujet, vu par plusieurs médias.</p></div>
+        <div class="page-head"><h1 id="dossiersTitle">Dossiers</h1></div>
         <div class="section-head"><h2>En ce moment</h2><span class="meta" id="coverageCount">—</span></div>
-        <p class="notice">Rapprochements automatiques : plusieurs médias peuvent reprendre une même source. Leur nombre ne prouve pas une confirmation indépendante. Ce n’est pas une vérification des faits.</p>
+        <details class="why"><summary>Rapprochements automatiques, à vérifier <span aria-hidden="true">ⓘ</span></summary><p class="notice">Plusieurs médias peuvent reprendre une même source. Leur nombre ne prouve pas une confirmation indépendante. Ce n’est pas une vérification des faits.</p></details>
         <div class="coverage-list" id="coverageGroups"><div class="surface empty">Pas encore assez de publications pour comparer les couvertures.</div></div>
         <details class="advanced-filters past-dossiers"><summary>Dossiers passés</summary>
           <p class="meta" id="memoryUpdated">—</p>
@@ -631,7 +651,7 @@
       </section>
 
       <section class="page" id="page-library" aria-labelledby="libraryTitle">
-        <div class="page-head"><p class="eyebrow">VOTRE SÉLECTION</p><h1 id="libraryTitle">Bibliothèque</h1><p class="lede">Les articles enregistrés, à lire plus tard ou déjà consultés. Les copies sauvegardées restent privées sur cet appareil. La sauvegarde se trouve dans Réglages.</p></div>
+        <div class="page-head"><h1 id="libraryTitle">Bibliothèque</h1></div>
         <div class="library-tabs" role="tablist" aria-label="Contenu de la bibliothèque">
           <button class="tab-button" type="button" id="library-tab-saved" data-library-tab="saved" role="tab" aria-selected="true" aria-controls="library-panel" tabindex="0">Enregistrés</button>
           <button class="tab-button" type="button" id="library-tab-later" data-library-tab="later" role="tab" aria-selected="false" aria-controls="library-panel" tabindex="-1">À lire</button>
@@ -642,7 +662,7 @@
       </section>
 
       <section class="page" id="page-studio" aria-labelledby="studioTitle">
-        <div class="page-head"><p class="eyebrow">NEXUS</p><h1 id="studioTitle">Réglages</h1><p class="lede">Tout ce qui se règle, rangé par rubrique.</p></div>
+        <div class="page-head"><h1 id="studioTitle">Réglages</h1></div>
         <div class="studio-stack">
           <details class="set-group surface" id="set-display" name="settings">
             <summary><span><strong>Affichage</strong><small>Thème, taille du texte, mouvements</small></span></summary>
@@ -762,14 +782,16 @@
       <div class="reader-actions">
         <a class="primary-button" id="originalLink" href="#" target="_blank" rel="noopener noreferrer">Lire à la source ↗</a>
         <button class="quiet-button" id="readerFavorite" type="button">☆ Enregistrer</button>
+        <details class="reader-more" id="readerMore"><summary>Plus d’options</summary><div class="reader-actions">
         <button class="quiet-button" id="readerLater" type="button">＋ À lire plus tard</button>
         <button class="quiet-button" id="readerReadState" type="button">Marquer comme lu</button>
         <button class="quiet-button" id="readerOriginal" type="button" hidden>Voir l'original</button>
         <button class="quiet-button" id="speakButton" type="button">Écouter le résumé</button>
         <button class="quiet-button" id="shareButton" type="button" hidden>Partager</button>
+        </div></details>
       </div>
       <section class="reader-related" id="readerRelated" hidden></section>
-      <p class="reader-note">NEXUS affiche le titre et le résumé transmis par le média. La lecture audio porte sur ce résumé, pas sur l'article intégral. Le texte complet reste accessible sur le site de la source.</p>
+      <p class="reader-note">Résumé transmis par le média. Article complet à la source.</p>
     </article>
   </div>
   <div class="read-progress" id="readProgress" aria-hidden="true"></div>
@@ -1029,12 +1051,17 @@
       else setStatus('En attente', 'normal');
     }
 
+    const shortDate = value => {
+      const date = parseDate(value);
+      if (!date) return formatDate(value);
+      return date.toDateString() === new Date().toDateString() ? formatTime(value) : date.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' });
+    };
     function storyCard(article) {
       const image = mediaURL(article.imageUrl);
       const saved = isSaved(article.id); const queued = isLater(article.id); const read = isRead(article.id);
       return `<article class="story surface ${image ? '' : 'no-image'}">
         <div class="story-main">
-          <div class="meta"><span class="tag">${escapeHTML(article.category || 'Autres')}</span><span>${escapeHTML(article.source || 'Source inconnue')}</span><span>· ${escapeHTML(formatDate(article.date))}</span>${isTranslated(article) ? `<button class="translated-link" type="button" data-toggle-original="${escapeHTML(article.id)}" aria-label="Traduction automatique : afficher le texte original">Traduit</button>` : ''}</div>
+          <div class="meta"><span class="tag">${escapeHTML(article.category || 'Autres')}</span><span>${escapeHTML(article.source || 'Source inconnue')} · ${escapeHTML(shortDate(article.date))}</span></div>
           <button class="story-title" type="button" data-open="${escapeHTML(article.id)}">${escapeHTML(article.title)}</button>
           <p class="story-desc">${escapeHTML(articleSummary(article))}</p>
           <div class="story-actions">
@@ -1054,8 +1081,8 @@
       $('#briefingSummary').textContent = articles.length ? 'Choisi selon vos préférences, les sujets repris par plusieurs médias, puis la fraîcheur.' : 'Les actualités apparaîtront ici dès que news.json sera disponible.';
       const lead = items[0];
       const leadSources = Number(lead ? eventByLink().get(lead.link)?.source_count || 0 : 0);
-      $('#briefingLead').innerHTML = lead ? `<div class="briefing-kicker">À LA UNE · ${escapeHTML(lead.category || 'Autres')}</div><div class="meta">${escapeHTML(lead.source)} · ${escapeHTML(formatDate(lead.date))}${isTranslated(lead) ? ' · Traduction auto' : ''}${leadSources > 1 ? ` · ${leadSources} médias sur un sujet proche (rapprochement automatique)` : ''}</div><button class="briefing-lead-title" type="button" data-open="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</button><p class="briefing-lead-summary">${escapeHTML(articleSummary(lead))}</p>${dossierButton(dossierForLink(lead.link), 'Suivre l’histoire')}` : '<div class="empty">Aucune publication disponible pour préparer le briefing.</div>';
-      $('#briefingList').innerHTML = items.slice(1).map((item, index) => `<div class="briefing-item"><span class="briefing-index">0${index + 2}</span><div><button type="button" data-open="${escapeHTML(item.id)}">${escapeHTML(item.title)}</button><small>${escapeHTML(item.source)} · ${escapeHTML(articleSummary(item))}</small></div></div>`).join('');
+      $('#briefingLead').innerHTML = lead ? `<div class="briefing-kicker">À LA UNE · ${escapeHTML(lead.category || 'Autres')}</div><div class="meta">${escapeHTML(lead.source)} · ${escapeHTML(shortDate(lead.date))}${leadSources > 1 ? ` · sujet proche dans ${leadSources} médias` : ''}${isTranslated(lead) ? ' · traduit' : ''}</div><button class="briefing-lead-title" type="button" data-open="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</button><p class="briefing-lead-summary">${escapeHTML(articleSummary(lead))}</p>${dossierButton(dossierForLink(lead.link), 'Suivre l’histoire')}` : '<div class="empty">Aucune publication disponible pour préparer le briefing.</div>';
+      $('#briefingList').innerHTML = items.slice(1).map((item, index) => `<div class="briefing-item"><span class="briefing-index">0${index + 2}</span><div><button type="button" data-open="${escapeHTML(item.id)}">${escapeHTML(item.title)}</button><small>${escapeHTML(item.source)}</small></div></div>`).join('');
       $('#briefingDuration').textContent = items.length ? `≈ ${estimateMinutes(items)} min` : '';
       $('#briefingPlay').disabled = !items.length || !('speechSynthesis' in window);
       if (!('speechSynthesis' in window)) $('#briefingStatus').textContent = 'Synthèse vocale non prise en charge par ce navigateur.';
@@ -1091,7 +1118,6 @@
       $('#todayLabel').textContent = new Date().toLocaleDateString('fr-FR', { weekday:'long', day:'numeric', month:'long' }).toUpperCase();
       $('#articleCountLabel').textContent = `${articles.length} publication${articles.length === 1 ? '' : 's'}`;
       const inBriefing = new Set(briefingArticles().map(item => item.id));
-      $('#homeStories').innerHTML = articles.length ? prioritizedArticles().filter(item => !inBriefing.has(item.id)).slice(0,3).map(storyCard).join('') : '<div class="surface empty">Aucune actualité disponible. Vérifiez que news.json est présent à côté de index.html.</div>';
       $('#caughtUp').hidden = !articles.length;
       renderResume(); renderBriefing(); renderFreshness();
     }
@@ -1136,7 +1162,7 @@
         return `<article class="media-card surface"><span class="media-avatar" aria-hidden="true">${escapeHTML(name.split(/\s+/).slice(0,2).map(part => part[0] || '').join('').toUpperCase())}</span><div class="media-copy"><h3>${escapeHTML(name)}</h3><p>${items.length} publications · ${escapeHTML(cats.join(' · ') || 'Rubrique non précisée')}<br>Dernière publication : ${latest ? escapeHTML(formatDate(latest)) : 'date inconnue'}</p><button class="text-button" type="button" data-open-source="${escapeHTML(name)}">Voir les articles →</button></div><span class="media-count">${items.filter(item => item.imageUrl).length} visuels</span></article>`;
       }).join('') : '<div class="surface empty">Aucune source disponible dans le flux actuel.</div>';
     }
-    const MATCH_WORDS = { 'Signal textuel fort':'Ressemblance forte', 'Signal textuel modéré':'Ressemblance moyenne', 'À vérifier':'Ressemblance faible : à vérifier' };
+    const MATCH_WORDS = { 'Signal textuel fort':'Textes très proches', 'Signal textuel modéré':'Textes proches', 'À vérifier':'À vérifier' };
     const openEvents = new Set();
     function renderCoverage() {
       const groups = Array.isArray(eventsData?.events) ? eventsData.events : [];
@@ -1352,7 +1378,7 @@
       const originalAvailable = (article.originalTitle && article.originalTitle !== article.title) || (article.originalDescription && article.originalDescription !== article.description);
       $('#readerOriginal').hidden = !originalAvailable; $('#readerOriginal').textContent = 'Voir l’original';
       $('#originalLink').href = safeURL(article.link) || '#'; $('#originalLink').hidden = !safeURL(article.link);
-      $('#readerBackdrop').classList.add('open'); document.body.style.overflow = 'hidden';
+      $('#readerMore').open = false; $('#readerBackdrop').classList.add('open'); document.body.style.overflow = 'hidden';
       renderRelated(article);
       updateReaderActions(); renderAll(); $('#readerPanel').focus(); $('#readerPanel').scrollTop = 0;
     }
@@ -1538,10 +1564,12 @@
       $('#modeChoices').querySelectorAll('[data-mode]').forEach(button => button.classList.toggle('active', button.dataset.mode === (settings.mode === 'auto' ? 'auto' : root.dataset.mode)));
       writeJSON(KEYS.settings, settings);
     }
+    let lastScrollY = 0;
     function updateScrollEffects() {
       const effects = fx(); const max = document.documentElement.scrollHeight - window.innerHeight;
       $('#readProgress').style.transform = `scaleX(${effects.progress && max > 0 ? Math.min(1, window.scrollY / max) : 0})`;
-      $('#toTop').hidden = !(effects.top && window.scrollY > 600);
+      $('#toTop').hidden = !(effects.top && window.scrollY > 600 && window.scrollY < lastScrollY);
+      lastScrollY = window.scrollY;
     }
     const stillness = () => settings.motion === 'off' || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const calendarTime = () => /^\d\d:\d\d$/.test($('#reminderTime').value) ? $('#reminderTime').value : '07:00';
