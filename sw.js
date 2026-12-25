@@ -1,5 +1,5 @@
 /* NEXUS V5.9 — cache versionné, données réseau prioritaires et mode hors ligne. */
-const CACHE_NAME = 'nexus-v8-6';
+const CACHE_NAME = 'nexus-v8-7';
 const APP_BASE = new URL('./', self.location.href);
 const CORE_FILES = [
   new URL('./', APP_BASE).href,
@@ -119,3 +119,28 @@ self.addEventListener('notificationclick', event => {
     await self.clients.openWindow(target.href);
   })());
 });
+
+// Alerte facultative, sans serveur : Android réveille l'application quand il le décide.
+self.addEventListener('periodicsync', event => {
+  if (event.tag === 'nexus-morning') event.waitUntil(announceNews());
+});
+
+async function announceNews() {
+  const now = new Date();
+  if (now.getHours() < 6) return;
+  // Nom hors du préfixe « nexus- » : le nettoyage des anciens caches ne l'efface pas.
+  const meta = await caches.open('meta-nexus');
+  const key = new URL('last-alert', APP_BASE).href;
+  const previous = await (await meta.match(key))?.json() || {};
+  const today = now.toDateString();
+  if (previous.day === today) return;
+  const response = await fetch(new URL('news.json', APP_BASE), { cache: 'no-store' });
+  if (!response.ok) return;
+  const news = await response.json();
+  const articles = Array.isArray(news.articles) ? news.articles : [];
+  if (!articles.length || previous.updated === news.updated_at) return;
+  await self.registration.showNotification('NEXUS', {
+    body: `À la une : ${articles[0].title}`, icon: './icon-192.png', badge: './icon-192.png', tag: 'nexus-morning', data: { url: './' }
+  });
+  await meta.put(key, new Response(JSON.stringify({ day: today, updated: news.updated_at })));
+}
