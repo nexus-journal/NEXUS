@@ -519,6 +519,32 @@
     .translated-link { min-width: 44px; min-height: 44px; margin: -14px 0; padding: 0 6px; border: 0; background: transparent; color: var(--accent-text); font-size: inherit; text-decoration: underline; cursor: pointer; }
     :root[data-mode] .story .action-button:not(.active) { border-color: transparent; background: transparent; }
     .story-actions { margin-top: 2px; margin-left: -12px; }
+    /* Mouvements repris de transitions.dev (indicateur glissant, interrupteur, accordéon, message) */
+    .ico { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; vertical-align: middle; }
+    .action-button.active[data-favorite] .ico { fill: currentColor; }
+    .nav-inner { position: relative; }
+    :root[data-mode] .nav-button[aria-current="page"] { border-top-color: transparent; }
+    .nav-slider { position: absolute; top: 0; left: 0; width: calc((100% - 12px) / 4); height: 3px; background: var(--accent); pointer-events: none; opacity: 0; transition: transform .25s cubic-bezier(.22,1,.36,1), opacity .15s; }
+    .nav-inner:has(.nav-button[aria-current]) .nav-slider { opacity: 1; }
+    .nav-inner:has(.nav-button[data-page="dossiers"][aria-current]) .nav-slider { transform: translateX(calc(100% + 4px)); }
+    .nav-inner:has(.nav-button[data-page="news"][aria-current]) .nav-slider { transform: translateX(calc(200% + 8px)); }
+    .nav-inner:has(.nav-button[data-page="library"][aria-current]) .nav-slider { transform: translateX(calc(300% + 12px)); }
+    .switch input { appearance: none; position: relative; width: 52px; height: 44px; margin: 0; background: transparent; cursor: pointer; }
+    .switch input::before { content: ''; position: absolute; top: 8px; left: 0; width: 52px; height: 28px; border-radius: 99px; background: var(--surface-3); border: 1px solid var(--line); box-sizing: border-box; transition: background .2s; }
+    .switch input::after { content: ''; position: absolute; top: 12px; left: 4px; width: 20px; height: 20px; border-radius: 50%; background: var(--muted); }
+    .switch input:checked::before { background: var(--accent); }
+    .switch input:checked::after { background: var(--accent-ink); translate: 24px 0; }
+    .switch input:disabled { opacity: .4; }
+    :root[data-motion="subtle"] .switch input:checked::after { animation: toggle-on .35s cubic-bezier(.34,1.35,.64,1); }
+    :root[data-motion="subtle"] .switch input:not(:checked):active::after { width: 24px; }
+    @keyframes toggle-on { 0% { translate: 0 0; } 60% { translate: 26px 0; } 100% { translate: 24px 0; } }
+    :root[data-motion="subtle"] { interpolate-size: allow-keywords; }
+    :root[data-motion="subtle"] details::details-content { block-size: 0; overflow: clip; opacity: 0; transition: block-size .25s cubic-bezier(.22,1,.36,1), opacity .25s, content-visibility .25s allow-discrete; }
+    :root[data-motion="subtle"] details[open]::details-content { block-size: auto; opacity: 1; }
+    :root[data-motion="off"] details::details-content, :root[data-motion="off"] .nav-slider { transition: none; }
+    :root[data-motion="subtle"] .toast { filter: blur(2px); transform: translateY(16px) scale(.97); transition: opacity .25s cubic-bezier(.22,1,.36,1), transform .25s cubic-bezier(.22,1,.36,1), filter .25s; }
+    :root[data-motion="subtle"] .toast.show { filter: blur(0); transform: none; transition-duration: .35s; }
+    @media (prefers-reduced-motion: reduce) { .nav-slider, details::details-content, .switch input::after { transition: none !important; animation: none !important; } }
   </style>
 </head>
 <body>
@@ -700,7 +726,7 @@
     </main>
   </div>
 
-  <nav class="bottom-nav" aria-label="Navigation principale"><div class="nav-inner">
+  <nav class="bottom-nav" aria-label="Navigation principale"><div class="nav-inner"><span class="nav-slider" aria-hidden="true"></span>
     <button class="nav-button" type="button" data-page="home" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/></svg><span>Accueil</span></button>
     <button class="nav-button" type="button" data-page="dossiers"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg><span>Dossiers</span></button>
     <button class="nav-button" type="button" data-page="news"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Actualités</span></button>
@@ -769,6 +795,7 @@
       mode: 'dark', intensity: 'balanced', density: 'comfortable', cards: 'mat', accent: '#c5d0c8',
       fontSize: 15, width: 'standard', motion: 'subtle', topics: [], sources: [], palette: 'monolithe', customAccent: '', fx: {}
     };
+    const ICONS = { star: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>', plus: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>', check: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>' };
     const PALETTES = {monolithe:['#c5d0c8','#43564a'],ambre:['#e8b45a','#7a5200'],ocean:['#6cc3e8','#0b5f86'],corail:['#ff8f7a','#a63522'],violet:['#b7a2ff','#5a3fb0'],emeraude:['#63d6a3','#106645']};
     const FX_DEFAULTS = { press: true, haptic: false, progress: true, top: true, glow: false };
     const fx = () => ({ ...FX_DEFAULTS, ...(settings.fx || {}) });
@@ -1011,8 +1038,8 @@
           <button class="story-title" type="button" data-open="${escapeHTML(article.id)}">${escapeHTML(article.title)}</button>
           <p class="story-desc">${escapeHTML(articleSummary(article))}</p>
           <div class="story-actions">
-            <button class="action-button ${saved ? 'active' : ''}" type="button" data-favorite="${escapeHTML(article.id)}" aria-label="${saved ? 'Retirer des enregistrés' : 'Enregistrer cet article'}" aria-pressed="${saved}">${saved ? '★' : '☆'}</button>
-            <button class="action-button ${queued ? 'active' : ''}" type="button" data-later="${escapeHTML(article.id)}" aria-label="${queued ? 'Retirer de la liste à lire' : 'Ajouter à lire plus tard'}" aria-pressed="${queued}">＋</button>
+            <button class="action-button ${saved ? 'active' : ''}" type="button" data-favorite="${escapeHTML(article.id)}" aria-label="${saved ? 'Retirer des enregistrés' : 'Enregistrer cet article'}" aria-pressed="${saved}">${ICONS.star}</button>
+            <button class="action-button ${queued ? 'active' : ''}" type="button" data-later="${escapeHTML(article.id)}" aria-label="${queued ? 'Retirer de la liste à lire' : 'Ajouter à lire plus tard'}" aria-pressed="${queued}">${queued ? ICONS.check : ICONS.plus}</button>
             ${read ? '<span class="meta">Lu</span>' : ''}
           </div>
         </div>
