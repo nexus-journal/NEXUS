@@ -40,5 +40,11 @@ class CollectorFreshnessTests(unittest.TestCase):
         self.assertGreater(len(update_news.translate_text(title, "France 24", None)), 450)
 
 
+class SourceStatusTests(unittest.TestCase):
+    def test_failed_feed_is_reported_without_error_details(self):
+        status = update_news.source_status(("France", "Alpha", "https://a.example/rss"), [], "HTTP 500")
+        self.assertEqual(status, {"source": "Alpha", "category": "France", "ok": False, "items": 0})
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

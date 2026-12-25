@@ -14,12 +14,11 @@ HTML_PATH = ROOT / "index.html"
 MANIFEST_PATH = ROOT / "manifest.json"
 SW_PATH = ROOT / "sw.js"
 REQUIRED_IDS = {
-    "page-home", "page-news", "page-analysis", "page-library", "page-studio",
+    "page-home", "page-dossiers", "page-news", "page-library", "page-studio",
     "collectionLabel", "verificationLabel", "newsStories", "briefingPlay",
-    "analysis-panel-overview", "analysis-panel-media", "analysis-panel-coverage",
-    "analysis-panel-memory", "memoryActive", "memoryDormant", "memoryEvents",
-    "libraryStories", "readerBackdrop", "readerMedia", "audioDock", "accentColor",
-    "fontSizeRange", "contentWidth", "topicPreferences", "sourcePreferences",
+    "coverageGroups", "memoryEvents", "caughtUp", "notifButton", "sourceStatus", "mediaCatalog",
+    "libraryStories", "readerBackdrop", "readerMedia", "audioDock",
+    "fontSizeRange", "topicPreferences", "sourcePreferences",
 }
 
 

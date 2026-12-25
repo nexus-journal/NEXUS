@@ -252,7 +252,7 @@
       background: color-mix(in srgb, var(--surface) 94%, transparent);
       backdrop-filter: blur(16px);
     }
-    .nav-inner { width: min(100%, 600px); display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; margin: 0 auto; }
+    .nav-inner { width: min(100%, 600px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin: 0 auto; }
     .nav-button { min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 5px 2px; border-radius: 10px; background: transparent; color: var(--muted); font-size: calc(12px * var(--type-scale)); font-weight: 680; }
     .nav-button svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
     .nav-button[aria-current="page"] { background: rgba(var(--accent-rgb), .1); color: var(--accent-text); }
@@ -388,7 +388,6 @@
     /* Onglets et Studio sur téléphone */
     .segmented button.active { background: var(--accent); color: var(--accent-ink); }
     @media (max-width: 759px) {
-      .studio-row:has(#contentWidth) { display: none; }
       .studio-row:has(.segmented) { flex-direction: column; align-items: stretch; }
       .segmented button { flex: 1; font-size: calc(12px * var(--type-scale)); }
       .analysis-tabs { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
@@ -460,6 +459,14 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
     }
+    .caught-up { margin-top: 20px; padding: 18px; text-align: center; }
+    .caught-up .backup-actions { justify-content: center; }
+    .wrong-link, .translated[data-toggle-original] { min-height: 44px; font-size: calc(12px * var(--type-scale)); }
+    .past-dossiers { margin-top: 22px; }
+    .memory-links a { display: flex; align-items: center; min-height: 44px; }
+    .notif-value { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 8px; overflow-wrap: anywhere; }
+    .dossier-changes ul { padding-left: 18px; }
+    .source-down { margin: 6px 0; }
   </style>
 </head>
 <body>
@@ -471,6 +478,7 @@
       </div>
       <div class="top-actions">
         <div class="status" id="connectionStatus" role="status" aria-live="polite"><span class="status-dot"></span><span id="statusText">Chargement</span></div>
+        <button class="icon-button" id="settingsButton" type="button" data-page="studio" aria-label="Réglages" title="Réglages"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M8 14v6"/></svg></button>
         <button class="icon-button" id="refreshButton" type="button" aria-label="Actualiser les données" title="Actualiser">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.5 9a7 7 0 0 1 11.6-2L20 12M4 12l2.9 5a7 7 0 0 0 11.6-2"/></svg>
         </button>
@@ -513,11 +521,7 @@
             <div id="followedWrap" hidden></div>
             <div class="section-head"><div><p class="eyebrow">À RETENIR</p><h2>Dernières publications</h2></div><button class="text-button" type="button" data-go="news">Tout voir →</button></div>
             <div class="story-list" id="homeStories"><div class="surface empty">Les actualités apparaîtront ici.</div></div>
-            <div class="section-head"><div><p class="eyebrow">VOTRE ESPACE</p><h2>Bibliothèque</h2></div><button class="text-button" type="button" data-go="library">Ouvrir →</button></div>
-            <div class="surface analysis-tile" style="display:flex;align-items:center;justify-content:space-between;gap:12px">
-              <div><div class="analysis-number" id="homeSavedCount">0</div><div class="analysis-label">Articles enregistrés</div></div>
-              <div class="analysis-label" id="homeLaterCount">0 à lire plus tard</div>
-            </div>
+            <div class="surface caught-up" id="caughtUp" hidden><h2>✓ Vous êtes à jour</h2><p class="notice">Vous avez fait le tour de l’essentiel.</p><div class="backup-actions"><button class="quiet-button" type="button" data-go="dossiers">Voir les dossiers</button><button class="quiet-button" type="button" data-go="news">Tout le flux</button></div></div>
           </div>
         </div>
       </section>
@@ -537,47 +541,15 @@
         <div class="load-more"><button class="quiet-button" id="loadMoreButton" type="button" hidden>Afficher plus</button></div>
       </section>
 
-      <section class="page" id="page-analysis" aria-labelledby="analysisTitle">
-        <div class="page-head"><p class="eyebrow">PRENDRE DU RECUL</p><h1 id="analysisTitle">Analyses</h1><p class="lede">Thèmes, médias et événements rapprochés. Une proximité textuelle n'est pas une confirmation indépendante.</p></div>
-        <div class="analysis-tabs" role="tablist" aria-label="Vues des analyses">
-          <button class="tab-button" type="button" id="analysis-tab-overview" data-analysis-tab="overview" role="tab" aria-selected="true" aria-controls="analysis-panel-overview" tabindex="0">Panorama</button>
-          <button class="tab-button" type="button" id="analysis-tab-media" data-analysis-tab="media" role="tab" aria-selected="false" aria-controls="analysis-panel-media" tabindex="-1">Médias</button>
-          <button class="tab-button" type="button" id="analysis-tab-coverage" data-analysis-tab="coverage" role="tab" aria-selected="false" aria-controls="analysis-panel-coverage" tabindex="-1">Couverture croisée</button>
-          <button class="tab-button" type="button" id="analysis-tab-memory" data-analysis-tab="memory" role="tab" aria-selected="false" aria-controls="analysis-panel-memory" tabindex="-1">Mémoire</button>
-        </div>
-        <div data-analysis-panel="overview" id="analysis-panel-overview" role="tabpanel" aria-labelledby="analysis-tab-overview" tabindex="0">
-          <div class="analysis-grid" style="margin-bottom:20px">
-            <div class="surface analysis-tile"><div class="eyebrow">PUBLICATIONS</div><div class="analysis-number" id="analysisArticles">0</div><div class="analysis-label">Articles chargés</div></div>
-            <div class="surface analysis-tile"><div class="eyebrow">MÉDIAS</div><div class="analysis-number" id="analysisSources">0</div><div class="analysis-label">Sources distinctes</div></div>
-          </div>
-          <div class="section-head"><div><p class="eyebrow">ÉVOLUTION</p><h2>Articles chargés, par jour</h2></div></div>
-          <div class="surface trend-panel" id="weeklyTrend"><div class="empty">En attente des dates.</div></div>
-          <p class="notice">Les flux ne gardent que les publications récentes : ce graphique ne mesure pas l'évolution de l'actualité.</p>
-          <div class="section-head"><div><p class="eyebrow">RÉPARTITION</p><h2>Thèmes couverts</h2></div></div>
-          <div class="surface topic-list" id="categoryStats"><div class="empty">En attente des données.</div></div>
-          <div class="section-head"><div><p class="eyebrow">ORIGINES</p><h2>Sources présentes</h2></div></div>
-          <div class="source-list" id="sourceList"></div>
-          <p class="notice">Ces chiffres décrivent uniquement les publications chargées. Ils ne mesurent ni la fiabilité d'un média ni l'importance réelle d'un événement.</p>
-        </div>
-        <div data-analysis-panel="media" id="analysis-panel-media" role="tabpanel" aria-labelledby="analysis-tab-media" tabindex="0" hidden>
-          <div class="section-head"><div><p class="eyebrow">CATALOGUE DES SOURCES</p><h2>Les médias de votre flux</h2></div><span class="meta" id="mediaCatalogCount">—</span></div>
-          <p class="notice">Les fiches reposent uniquement sur les articles réellement présents dans news.json. Le pays ou le type d'organisme ne sont pas déduits sans donnée explicite.</p>
-          <div class="story-list" id="mediaCatalog"><div class="surface empty">Le catalogue apparaîtra après le chargement des actualités.</div></div>
-        </div>
-        <div data-analysis-panel="coverage" id="analysis-panel-coverage" role="tabpanel" aria-labelledby="analysis-tab-coverage" tabindex="0" hidden>
-          <div class="section-head"><div><p class="eyebrow">PLUSIEURS REGARDS</p><h2>Un sujet, plusieurs médias</h2></div><span class="meta" id="coverageCount">—</span></div>
-          <p class="notice">Les rapprochements sont des pistes documentaires. Plusieurs médias peuvent reprendre une même dépêche ou une même source initiale : leur nombre ne prouve pas une confirmation indépendante.</p>
-          <div class="coverage-list" id="coverageGroups"><div class="surface empty">Pas encore assez de publications pour comparer les couvertures.</div></div>
-        </div>
-        <div data-analysis-panel="memory" id="analysis-panel-memory" role="tabpanel" aria-labelledby="analysis-tab-memory" tabindex="0" hidden>
-          <div class="section-head"><div><p class="eyebrow">MÉMOIRE DOCUMENTAIRE</p><h2>Les événements dans la durée</h2></div><span class="meta" id="memoryUpdated">—</span></div>
-          <div class="analysis-grid v59-memory-stats">
-            <div class="surface analysis-tile"><div class="eyebrow">EN SUIVI</div><div class="analysis-number" id="memoryActive">—</div><div class="analysis-label">Dossiers présents dans les flux</div></div>
-            <div class="surface analysis-tile"><div class="eyebrow">EN VEILLE</div><div class="analysis-number" id="memoryDormant">—</div><div class="analysis-label">Dossiers conservés</div></div>
-          </div>
-          <p class="notice">NEXUS conserve les évolutions observées, les médias et les liens publics. La durée de conservation des dossiers est de 365 jours ; la fréquence des observations dépend des changements constatés.</p>
+      <section class="page" id="page-dossiers" aria-labelledby="dossiersTitle">
+        <div class="page-head"><p class="eyebrow">PLUSIEURS REGARDS</p><h1 id="dossiersTitle">Dossiers</h1><p class="lede">Un même sujet, vu par plusieurs médias.</p></div>
+        <div class="section-head"><h2>En ce moment</h2><span class="meta" id="coverageCount">—</span></div>
+        <p class="notice">Rapprochements automatiques : plusieurs médias peuvent reprendre une même source. Leur nombre ne prouve pas une confirmation indépendante.</p>
+        <div class="coverage-list" id="coverageGroups"><div class="surface empty">Pas encore assez de publications pour comparer les couvertures.</div></div>
+        <details class="advanced-filters past-dossiers"><summary>Dossiers passés</summary>
+          <p class="meta" id="memoryUpdated">—</p>
           <div class="memory-list" id="memoryEvents" aria-live="polite"><div class="surface empty">Chargement de la mémoire documentaire…</div></div>
-        </div>
+        </details>
       </section>
 
       <section class="page" id="page-library" aria-labelledby="libraryTitle">
@@ -589,35 +561,37 @@
         </div>
         <div id="library-panel" role="tabpanel" aria-labelledby="library-tab-saved" tabindex="0"><div class="story-list" id="libraryStories"><div class="surface empty">Votre bibliothèque est vide.</div></div></div>
         <section class="studio-panel surface" style="margin-top:16px" aria-labelledby="backupTitle">
-          <div class="panel-head"><h2 id="backupTitle">Sauvegarde personnelle</h2><p>Exportez vos favoris, votre historique, vos articles à lire et vos compositions. La sauvegarde reste un fichier privé sur votre appareil.</p></div>
+          <div class="panel-head"><h2 id="backupTitle">Sauvegarde personnelle</h2><p>Exportez vos favoris, votre historique, vos articles à lire et vos réglages. La sauvegarde reste un fichier privé sur votre appareil.</p></div>
           <div class="backup-actions"><button class="quiet-button" id="exportDataButton" type="button">Exporter mes données</button><button class="quiet-button" id="importDataButton" type="button">Restaurer une sauvegarde</button><input id="importDataInput" type="file" accept="application/json,.json" hidden></div>
           <p class="notice" id="backupStatus" aria-live="polite">Aucun compte ni cloud : vos données restent locales.</p>
         </section>
       </section>
 
       <section class="page" id="page-studio" aria-labelledby="studioTitle">
-        <div class="page-head"><p class="eyebrow">VOTRE INTERFACE</p><h1 id="studioTitle">Studio</h1><p class="lede">Ajustez l'univers Noir architectural sans compliquer la lecture.</p></div>
+        <div class="page-head"><p class="eyebrow">NEXUS</p><h1 id="studioTitle">Réglages</h1><p class="lede">Lecture, préférences, sources et notifications.</p></div>
         <div class="studio-stack">
           <section class="studio-panel surface" aria-labelledby="appearanceTitle">
-            <div class="panel-head"><h2 id="appearanceTitle">Apparence</h2><p>Une seule identité visuelle, déclinée selon vos préférences.</p></div>
+            <div class="panel-head"><h2 id="appearanceTitle">Apparence</h2><p>Confort de lecture.</p></div>
             <div class="studio-row"><div class="field-copy"><strong>Mode d'affichage</strong><small>Adapter la lumière à votre environnement</small></div><div class="segmented" id="modeChoices"><button type="button" data-mode="dark" class="active">Sombre</button><button type="button" data-mode="light">Clair</button></div></div>
-            <div class="studio-row"><div class="field-copy"><strong>Intensité de l'univers</strong><small>Présence des matières et du relief</small></div><div class="segmented" id="intensityChoices"><button type="button" data-intensity="discreet">Discret</button><button type="button" data-intensity="balanced" class="active">Équilibré</button><button type="button" data-intensity="immersive">Immersif</button></div></div>
-            <div class="studio-row"><div class="field-copy"><strong>Densité</strong><small>Espacement des informations</small></div><div class="segmented" id="densityChoices"><button type="button" data-density="airy">Aérée</button><button type="button" data-density="comfortable" class="active">Équilibrée</button><button type="button" data-density="compact">Compacte</button></div></div>
-            <div class="studio-row"><div class="field-copy"><strong>Finition des cartes</strong><small>Matière des surfaces</small></div><div class="segmented" id="cardChoices"><button type="button" data-cards="mat" class="active">Mate</button><button type="button" data-cards="lift">Relief</button><button type="button" data-cards="glass">Verre</button></div></div>
-            <div class="studio-row"><div class="field-copy"><strong>Couleur d'accent</strong><small>Repères, liens et commandes</small></div><label><span class="visually-hidden">Choisir une couleur d'accent</span><input id="accentColor" type="color" value="#c5d0c8"></label></div>
             <div class="studio-row"><div class="field-copy"><strong>Taille du texte</strong><small><span id="fontSizeValue">15 px</span></small></div><input id="fontSizeRange" type="range" min="14" max="18" step="1" value="15" aria-label="Taille du texte"></div>
-            <div class="studio-row"><div class="field-copy"><strong>Largeur du contenu</strong><small>Confort de lecture sur grand écran</small></div><select class="filter-select" id="contentWidth" style="max-width:150px"><option value="narrow">Étroit</option><option value="standard" selected>Standard</option><option value="wide">Large</option></select></div>
             <div class="studio-row"><div class="field-copy"><strong>Mouvements</strong><small>Respecte aussi les préférences du téléphone</small></div><select class="filter-select" id="motionSelect" style="max-width:150px"><option value="off">Désactivés</option><option value="subtle" selected>Discrets</option></select></div>
-            <div class="profile-row" style="margin-top:13px"><input class="text-input" id="profileName" type="text" maxlength="32" placeholder="Nom de la composition" aria-label="Nom de la composition"><button class="primary-button" id="saveProfileButton" type="button">Enregistrer</button></div>
-            <div class="profile-row" style="margin-top:8px"><select class="filter-select" id="profileSelect" aria-label="Composition à appliquer"><option value="">Choisir une composition</option></select><button class="quiet-button" id="applyProfileButton" type="button">Appliquer</button></div>
-            <div class="backup-actions" style="margin-top:9px"><button class="quiet-button" id="deleteProfileButton" type="button">Supprimer la composition</button><button class="quiet-button" id="resetStudioButton" type="button">Réinitialiser l'apparence</button></div>
-            <p class="notice" id="profileStatus" aria-live="polite">Vos préférences et compositions sont conservées sur cet appareil.</p>
           </section>
           <section class="studio-panel surface" aria-labelledby="preferencesTitle">
             <div class="panel-head"><h2 id="preferencesTitle">Préférences éditoriales</h2><p>Vos choix mettent certains articles en avant sans masquer le reste du flux.</p></div>
             <div class="studio-label">Thèmes à privilégier</div><div class="pref-list" id="topicPreferences"><span class="notice">Les thèmes apparaîtront avec les premières actualités.</span></div>
             <div class="studio-label">Médias à privilégier</div><div class="pref-list" id="sourcePreferences"><span class="notice">Les médias apparaîtront avec les premières actualités.</span></div>
             <p class="notice">Les préférences éditoriales réordonnent la sélection de l'accueil et du briefing. Dans « Actualités », toutes les publications restent accessibles et filtrables.</p>
+          </section>
+          <section class="studio-panel surface" aria-labelledby="notifTitle">
+            <div class="panel-head"><h2 id="notifTitle">Notification du matin</h2><p>NEXUS n’a pas de serveur : l’envoi passe par GitHub et demande de copier trois valeurs une seule fois.</p></div>
+            <button class="primary-button" id="notifButton" type="button">Préparer la notification</button>
+            <p class="notice" id="notifStatus" aria-live="polite">L’heure d’envoi dépend de GitHub et peut avoir plusieurs heures de retard.</p>
+            <div id="notifSteps" hidden></div>
+          </section>
+          <section class="studio-panel surface" aria-labelledby="sourcesTitle">
+            <div class="panel-head"><h2 id="sourcesTitle">Sources</h2></div>
+            <div id="sourceStatus"></div>
+            <details class="advanced-filters"><summary>Liste des médias <span class="meta" id="mediaCatalogCount"></span></summary><div class="story-list" id="mediaCatalog"></div></details>
           </section>
         </div>
       </section>
@@ -626,10 +600,10 @@
 
   <nav class="bottom-nav" aria-label="Navigation principale"><div class="nav-inner">
     <button class="nav-button" type="button" data-page="home" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/></svg><span>Accueil</span></button>
+    <button class="nav-button" type="button" data-page="dossiers"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg><span>Dossiers</span></button>
     <button class="nav-button" type="button" data-page="news"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Actualités</span></button>
-    <button class="nav-button" type="button" data-page="analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h17M8 15l4-4 3 2 5-7"/></svg><span>Analyses</span></button>
+    
     <button class="nav-button" type="button" data-page="library"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Bibliothèque</span></button>
-    <button class="nav-button" type="button" data-page="studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M8 14v6"/></svg><span>Studio</span></button>
   </div></nav>
 
   <div class="audio-dock" id="audioDock" hidden aria-label="Lecteur audio NEXUS">
@@ -676,6 +650,8 @@
   (() => {
     'use strict';
 
+    const SEEN_KEY = 'nexusDossierSeenV1'; const HIDDEN_KEY = 'nexusHiddenLinksV1';
+    const STATUS_KEY = 'nexusSourcesStatusV1';
     const URLS = { news: './news.json', events: './events.json', memory: './event_history.json' };
     const KEYS = {
       articles: 'nexusCleanArticlesV1', favorites: 'nexusCleanFavoritesV1', later: 'nexusCleanLaterV2',
@@ -775,7 +751,6 @@
     let laterSnapshots = readJSON(KEYS.laterArticles, []); if (!Array.isArray(laterSnapshots)) laterSnapshots = [];
     let profiles = readJSON(KEYS.profiles, []); if (!Array.isArray(profiles)) profiles = [];
     let activePage = 'home';
-    let analysisTab = 'overview';
     let libraryTab = 'saved';
     let activeCategory = 'Tous';
     let searchQuery = '';
@@ -802,6 +777,8 @@
     const FOLLOW_KEY = 'nexusFollowedV1';
     let followed = readJSON(FOLLOW_KEY, []); if (!Array.isArray(followed)) followed = [];
     let currentDossier = null;
+    let dossierDelta = [];
+    let hiddenLinks = readJSON(HIDDEN_KEY, {}) || {};
     let previousVisit = Number(readJSON(VISIT_KEY, 0)) || 0;
     let lastCheckAt = 0;
     let memoryLoadedAt = 0;
@@ -922,7 +899,8 @@
       const saved = isSaved(article.id); const queued = isLater(article.id); const read = isRead(article.id);
       return `<article class="story surface ${image ? '' : 'no-image'}">
         <div class="story-main">
-          <div class="meta"><span class="tag">${escapeHTML(article.category || 'Autres')}</span><span>${escapeHTML(article.source || 'Source inconnue')}</span><span>· ${escapeHTML(formatDate(article.date))}</span>${isTranslated(article) ? '<span class="translated">Traduction auto</span>' : ''}</div>
+          <div class="meta"><span class="tag">${escapeHTML(article.category || 'Autres')}</span><span>${escapeHTML(article.source || 'Source inconnue')}</span><span>· ${escapeHTML(formatDate(article.date))}</span></div>
+          ${isTranslated(article) ? `<button class="text-button translated" type="button" data-toggle-original="${escapeHTML(article.id)}">Traduction auto · voir l’original</button>` : ''}
           <button class="story-title" type="button" data-open="${escapeHTML(article.id)}">${escapeHTML(article.title)}</button>
           <p class="story-desc">${escapeHTML(articleSummary(article))}</p>
           <div class="story-actions">
@@ -969,7 +947,7 @@
       const parts = [];
       if (fresh) parts.push(`${fresh} nouvelle${fresh > 1 ? 's' : ''} publication${fresh > 1 ? 's' : ''}`);
       if (updated) parts.push(`${updated} dossier${updated > 1 ? 's' : ''} mis à jour`);
-      button.dataset.since = updated ? 'memory' : 'news';
+      button.dataset.since = updated ? 'dossiers' : 'news';
       button.innerHTML = `<span><strong>Depuis votre dernière visite</strong><br>${escapeHTML(parts.join(' · '))}</span><span aria-hidden="true">→</span>`;
     }
     function renderHome() {
@@ -980,7 +958,7 @@
       $('#articleCountLabel').textContent = `${articles.length} publication${articles.length === 1 ? '' : 's'}`;
       const inBriefing = new Set(briefingArticles().map(item => item.id));
       $('#homeStories').innerHTML = articles.length ? prioritizedArticles().filter(item => !inBriefing.has(item.id)).slice(0,3).map(storyCard).join('') : '<div class="surface empty">Aucune actualité disponible. Vérifiez que news.json est présent à côté de index.html.</div>';
-      $('#homeSavedCount').textContent = favorites.length; $('#homeLaterCount').textContent = `${later.length} à lire plus tard`;
+      $('#caughtUp').hidden = !articles.length;
       renderResume(); renderBriefing(); renderFreshness();
     }
     function renderCategories() {
@@ -1013,17 +991,6 @@
       $('#newsStories').innerHTML = filtered.length ? filtered.slice(0,pageLimit).map(storyCard).join('') : '<div class="surface empty">Aucun article ne correspond à ces filtres.</div>';
       $('#loadMoreButton').hidden = filtered.length <= pageLimit;
     }
-    function renderWeeklyTrend() {
-      const days = []; const today = new Date(); today.setHours(0,0,0,0);
-      for (let offset = 6; offset >= 0; offset--) {
-        const day = new Date(today); day.setDate(today.getDate() - offset);
-        const start = day.getTime(); const end = start + 86400000;
-        const count = articles.filter(item => timestamp(item.date) >= start && timestamp(item.date) < end).length;
-        days.push({ label: day.toLocaleDateString('fr-FR',{weekday:'short'}).replace('.',''), count });
-      }
-      const max = Math.max(1, ...days.map(item => item.count));
-      $('#weeklyTrend').innerHTML = days.every(item => !item.count) ? '<div class="empty">Aucune publication datée sur les sept derniers jours.</div>' : days.map(item => `<div class="trend-day"><span class="trend-count">${item.count || ''}</span><span class="trend-track"><i class="trend-bar" style="height:${Math.max(3, item.count / max * 100)}%"></i></span><span class="trend-label">${escapeHTML(item.label)}</span></div>`).join('');
-    }
     function renderMediaDirectory() {
       const groups = new Map();
       articles.forEach(item => { const key = item.source || 'Source inconnue'; if (!groups.has(key)) groups.set(key, []); groups.get(key).push(item); });
@@ -1037,13 +1004,14 @@
     }
     function renderCoverage() {
       const groups = Array.isArray(eventsData?.events) ? eventsData.events : [];
+      const wide = count => count >= 8 ? '<p class="notice">Sujet large : ce dossier peut réunir plusieurs faits distincts.</p>' : '';
       $('#coverageCount').textContent = `${groups.length} dossier${groups.length === 1 ? '' : 's'}`;
       $('#coverageGroups').innerHTML = groups.length ? groups.slice(0,20).map(event => {
         const members = Array.isArray(event.articles) ? event.articles.slice(0,6) : [];
         const label = String(event.match_label || 'Rapprochement à examiner');
         const score = Number(event.match_score);
         const scoreText = Number.isFinite(score) ? `${Math.round(score * 100)}/100 · proximité textuelle` : 'Score non disponible';
-        return `<article class="coverage-card surface"><div class="coverage-top"><span class="tag">${escapeHTML(event.category || 'Autres')}</span><span class="coverage-score">${escapeHTML(label)}</span></div><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3>${dossierButton(memoryRecords().find(record => record.source_event_id === event.id))}<p class="notice">${Number(event.source_count || event.sources?.length || 0)} médias · ${Number(event.article_count || members.length)} articles · ${escapeHTML(scoreText)}</p>${members.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link || '')}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}<p class="notice">Ce regroupement signale une similarité documentaire ; il ne constitue pas une vérification des faits ni une mesure de fiabilité.</p></article>`;
+        return `<article class="coverage-card surface"><div class="coverage-top"><span class="tag">${escapeHTML(event.category || 'Autres')}</span><span class="coverage-score">${escapeHTML(label)}</span></div><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3>${dossierButton(memoryRecords().find(record => record.source_event_id === event.id))}${wide(Number(event.article_count || members.length))}<p class="notice">${Number(event.source_count || event.sources?.length || 0)} médias · ${Number(event.article_count || members.length)} articles · ${escapeHTML(scoreText)}</p>${members.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link || '')}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}<p class="notice">Ce regroupement signale une similarité documentaire ; il ne constitue pas une vérification des faits ni une mesure de fiabilité.</p></article>`;
       }).join('') : '<div class="surface empty">Aucun dossier événementiel n’est disponible pour le moment.</div>';
     }
     const memoryRecords = () => Array.isArray(memoryData?.events) ? memoryData.events : [];
@@ -1054,20 +1022,48 @@
     }
     const dossierButton = (record, label = 'Ouvrir le dossier') => record?.stable_id ? `<button class="quiet-button dossier-open" type="button" data-dossier="${escapeHTML(record.stable_id)}">${escapeHTML(label)}</button>` : '';
     const newSince = record => previousVisit ? (record.snapshots || []).filter(item => timestamp(item.observed_at) > previousVisit).reduce((sum, item) => sum + Number(item.new_article_count || 0), 0) : 0;
+    const dossierItems = record => (record.articles || []).filter(item => safeURL(item.link) && !(hiddenLinks[record.stable_id] || []).includes(safeURL(item.link)));
+    // Contexte : un extrait du premier article réuni, jamais un texte inventé.
+    function dossierContext(items, media) {
+      const oldest = [...items].sort((a, b) => timestamp(a.date) - timestamp(b.date));
+      for (const item of oldest) {
+        const article = articleById(safeURL(item.link));
+        if (!article || !article.description) continue;
+        const sentences = articleSummary(article).match(/[^.!?…]+[.!?…]+/g) || [articleSummary(article)];
+        return `<section class="dossier-section dossier-context"><h3>Le contexte en bref</h3><p>${escapeHTML(sentences.slice(0, 2).join(' ').trim().slice(0, 360))}</p><p class="meta">Extrait de ${escapeHTML(article.source)}${isTranslated(article) ? ' (traduction automatique)' : ''} · ${media} média${media > 1 ? 's' : ''} dans ce dossier</p><button class="text-button" type="button" data-open="${escapeHTML(article.id)}">Lire cet article →</button></section>`;
+      }
+      return '';
+    }
+    function setHidden(link) {
+      if (!currentDossier) return;
+      if (link) hiddenLinks[currentDossier] = [...new Set([...(hiddenLinks[currentDossier] || []), link])];
+      else delete hiddenLinks[currentDossier];
+      writeJSON(HIDDEN_KEY, hiddenLinks); renderDossier();
+    }
+    function trackDossier(id) {
+      const record = memoryRecords().find(item => item.stable_id === id); if (!record) return;
+      const seen = readJSON(SEEN_KEY, {}) || {}; const links = dossierItems(record).map(item => safeURL(item.link));
+      dossierDelta = seen[id] ? links.filter(link => !seen[id].includes(link)) : [];
+      seen[id] = [...new Set([...(seen[id] || []), ...links])].slice(-60);
+      writeJSON(SEEN_KEY, Object.fromEntries(Object.entries(seen).slice(-200)));
+    }
     function renderDossier() {
       const record = memoryRecords().find(item => item.stable_id === currentDossier); if (!record) return;
       const fresh = newSince(record); const following = followed.includes(record.stable_id);
       const media = Number(record.source_count || record.sources?.length || 0);
-      const items = [...(record.articles || [])].filter(item => safeURL(item.link)).sort((a, b) => timestamp(b.date) - timestamp(a.date));
+      const hidden = hiddenLinks[record.stable_id] || [];
+      const items = dossierItems(record).sort((a, b) => timestamp(b.date) - timestamp(a.date));
+      const changes = items.filter(item => dossierDelta.includes(safeURL(item.link)));
       const history = [...(record.snapshots || [])].reverse().slice(0, 10);
       $('#dossierCategory').textContent = `${record.category || 'Autres'} · ${record.status === 'active' ? 'en suivi' : 'en veille'}`;
       $('#dossierTitle').textContent = record.title || 'Événement sans titre';
       $('#dossierBody').innerHTML = `<button class="quiet-button follow-button" type="button" data-follow="${escapeHTML(record.stable_id)}" aria-pressed="${following}">${following ? '✓ Suivi' : '＋ Suivre ce dossier'}</button>
-        ${fresh ? `<p class="dossier-new">${fresh} nouvel${fresh > 1 ? 's' : ''} article${fresh > 1 ? 's' : ''} depuis votre dernière visite.</p>` : ''}
+        ${changes.length ? `<section class="dossier-section dossier-changes"><h3>Ce qui a changé</h3><p class="dossier-new">${changes.length} article${changes.length > 1 ? 's' : ''} de plus depuis votre dernière ouverture</p><ul>${changes.slice(0,5).map(item => `<li><strong>${escapeHTML(item.source || 'Source inconnue')}</strong> — ${escapeHTML(item.title || '')}</li>`).join('')}</ul></section>` : fresh ? `<p class="dossier-new">${fresh} nouvel${fresh > 1 ? 's' : ''} article${fresh > 1 ? 's' : ''} depuis votre dernière visite.</p>` : ''}
+        ${dossierContext(items, media)}
         <div class="signal" aria-hidden="true">${[1,2,3,4,5,6].map(n => `<i class="${n <= media ? 'on' : ''}"></i>`).join('')}</div>
         <p class="memory-meta">${media} média${media > 1 ? 's' : ''} · repéré le ${escapeHTML(formatDate(record.tracked_since || record.first_seen))}</p>
-        <section class="dossier-section"><h3>Les titres, média par média</h3><p class="notice">Rapprochement automatique : ce n’est pas une vérification des faits.</p>
-        ${items.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link)}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}</section>
+        <section class="dossier-section"><h3>Les titres, média par média</h3>${items.length >= 8 ? '<p class="notice">Sujet large : ce dossier peut réunir plusieurs faits distincts.</p>' : ''}<p class="notice">Rapprochement automatique : ce n’est pas une vérification des faits.</p>
+        ${items.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link)}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button><button class="text-button wrong-link" type="button" data-wrong="${escapeHTML(safeURL(item.link))}">Pas le même sujet ? Retirer</button>`).join('')}${hidden.length ? `<p class="notice">${hidden.length} article${hidden.length > 1 ? 's' : ''} retiré${hidden.length > 1 ? 's' : ''} par vous sur cet appareil.</p><button class="quiet-button" type="button" data-restore-links>Les remettre</button>` : ''}</section>
         <section class="dossier-section memory-history"><h3>Chronologie des observations</h3><ol>${history.map(item => { const added = Number(item.new_article_count || 0); const sources = Array.isArray(item.new_sources) ? item.new_sources : []; return `<li><strong>${escapeHTML(formatDate(item.observed_at))}</strong><br>${added ? `${added} nouvel${added > 1 ? 's' : ''} article${added > 1 ? 's' : ''}` : 'Point de suivi'}${sources.length ? ` · ${escapeHTML(sources.join(', '))}` : ''}</li>`; }).join('')}</ol></section>`;
     }
     function renderFollowed() {
@@ -1085,7 +1081,7 @@
       showDossier(id);
     }
     function showDossier(id) {
-      currentDossier = id; renderDossier();
+      currentDossier = id; trackDossier(id); renderDossier();
       $('#dossierBackdrop').classList.add('open'); document.body.style.overflow = 'hidden';
       $('#dossierPanel').scrollTop = 0; $('#dossierPanel').focus();
     }
@@ -1113,14 +1109,9 @@
     }
     function renderMemory(data = memoryData) {
       const records = Array.isArray(data?.events) ? data.events : [];
-      const active = records.filter(item => item.status === 'active'); const dormant = records.filter(item => item.status !== 'active');
-      $('#memoryActive').textContent = String(data?.active_count ?? active.length);
-      $('#memoryDormant').textContent = String(data?.dormant_count ?? dormant.length);
+      const dormant = records.filter(item => item.status !== 'active');
       $('#memoryUpdated').textContent = data?.updated_at ? `Mis à jour · ${formatDate(data.updated_at)}` : 'Date inconnue';
-      let html = '';
-      if (active.length) html += '<h3 class="memory-group">Événements suivis</h3>' + active.slice(0,12).map(memoryCard).join('');
-      if (dormant.length) html += '<h3 class="memory-group">Événements en veille</h3>' + dormant.slice(0,12).map(memoryCard).join('');
-      $('#memoryEvents').innerHTML = html || '<div class="surface empty">La mémoire se constitue à mesure que NEXUS observe des évolutions entre plusieurs médias.</div>';
+      $('#memoryEvents').innerHTML = dormant.length ? dormant.slice(0,20).map(memoryCard).join('') : '<div class="surface empty">Aucun dossier passé pour le moment.</div>';
     }
     async function loadMemory() {
       if (memoryRequest) return memoryRequest;
@@ -1136,22 +1127,31 @@
       }).finally(() => { memoryRequest = null; });
       return memoryRequest;
     }
-    function renderAnalysis() {
-      const sources = [...new Set(articles.map(item => item.source).filter(Boolean))].sort((a,b) => a.localeCompare(b,'fr'));
-      $('#analysisArticles').textContent = String(articles.length); $('#analysisSources').textContent = String(sources.length);
-      const counts = new Map(); articles.forEach(item => counts.set(item.category || 'Autres', (counts.get(item.category || 'Autres') || 0) + 1));
-      $('#categoryStats').innerHTML = [...counts.entries()].sort((a,b) => b[1] - a[1]).map(([name,count]) => `<div class="topic-row"><span>${escapeHTML(name)}</span><span class="topic-count">${count} publication${count === 1 ? '' : 's'}</span></div>`).join('') || '<div class="empty">Aucune donnée à analyser.</div>';
-      $('#sourceList').innerHTML = sources.map(source => `<button class="source-pill" type="button" data-open-source="${escapeHTML(source)}">${escapeHTML(source)}</button>`).join('') || '<span class="notice">Aucune source disponible.</span>';
-      $$('[data-analysis-tab]').forEach(button => {
-        const selected = button.dataset.analysisTab === analysisTab;
-        button.setAttribute('aria-selected', String(selected)); button.tabIndex = selected ? 0 : -1;
-      });
-      $$('[data-analysis-panel]').forEach(panel => { panel.hidden = panel.dataset.analysisPanel !== analysisTab; });
-      if (!$('#page-analysis').classList.contains('active')) return;
-      if (analysisTab === 'overview') renderWeeklyTrend();
-      if (analysisTab === 'media') renderMediaDirectory();
-      if (analysisTab === 'coverage') renderCoverage();
-      if (analysisTab === 'memory') { renderMemory(memoryData); loadMemory(); }
+    function renderDossiers() { renderCoverage(); renderMemory(memoryData); loadMemory(); }
+    function renderSettings() {
+      renderPreferences(); renderMediaDirectory();
+      const status = readJSON(STATUS_KEY, []);
+      const down = Array.isArray(status) ? status.filter(item => !item.ok) : [];
+      $('#sourceStatus').innerHTML = !Array.isArray(status) || !status.length ? '<p class="notice">L’état des sources apparaîtra après la prochaine collecte.</p>'
+        : `<p class="notice">${status.length - down.length} flux sur ${status.length} ont répondu à la dernière collecte.</p>` + down.map(item => `<p class="source-down">⚠ ${escapeHTML(item.source)} · ${escapeHTML(item.category)} : pas de réponse</p>`).join('');
+    }
+    // Clés créées sur ce téléphone et jamais envoyées : l'utilisateur les copie dans ses secrets GitHub.
+    async function prepareNotifications() {
+      const status = $('#notifStatus');
+      if (!('serviceWorker' in navigator) || !('PushManager' in window) || !window.crypto?.subtle) { status.textContent = 'Ce navigateur ne prend pas en charge les notifications.'; return; }
+      try {
+        if (await Notification.requestPermission() !== 'granted') { status.textContent = 'Autorisation refusée. Vous pouvez la modifier dans les réglages du téléphone.'; return; }
+        const registration = await navigator.serviceWorker.ready;
+        const pair = await crypto.subtle.generateKey({ name:'ECDSA', namedCurve:'P-256' }, true, ['sign','verify']);
+        const publicKey = new Uint8Array(await crypto.subtle.exportKey('raw', pair.publicKey));
+        const privateKey = (await crypto.subtle.exportKey('jwk', pair.privateKey)).d;
+        const previous = await registration.pushManager.getSubscription(); if (previous) await previous.unsubscribe();
+        const subscription = await registration.pushManager.subscribe({ userVisibleOnly:true, applicationServerKey:publicKey });
+        const values = [['VAPID_PUBLIC_KEY', btoa(String.fromCharCode(...publicKey)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')], ['VAPID_PRIVATE_KEY', privateKey], ['PUSH_SUBSCRIPTION', JSON.stringify(subscription)]];
+        const box = $('#notifSteps');
+        box.innerHTML = '<p class="notice">Ouvrez les secrets GitHub, puis remplacez chacune des trois valeurs. Ne les partagez avec personne.</p><a class="quiet-button" href="https://github.com/nexus-journal/NEXUS/settings/secrets/actions" target="_blank" rel="noopener noreferrer">Ouvrir les secrets GitHub ↗</a>' + values.map(([name, value]) => `<div class="notif-value"><strong>${name}</strong><button class="quiet-button" type="button" data-copy="${escapeHTML(value)}">Copier</button></div>`).join('');
+        box.hidden = false; status.textContent = 'Il reste à copier les trois valeurs : sans cela, aucune notification ne partira.';
+      } catch (error) { status.textContent = `Impossible de préparer la notification : ${error.message}`; }
     }
     function renderLibrary() {
       $$('[data-library-tab]').forEach(button => {
@@ -1170,15 +1170,16 @@
     }
     function renderAll() {
       renderHome(); renderNews(); renderPreferences();
-      if (activePage === 'analysis') renderAnalysis();
+      if (activePage === 'dossiers') renderDossiers();
       if (activePage === 'library') renderLibrary();
+      if (activePage === 'studio') renderSettings();
     }
     function transition(update) {
       const still = settings.motion === 'off' || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (!still && document.startViewTransition) document.startViewTransition(update); else update();
     }
     function navigate(page, record = true) {
-      if (!['home','news','analysis','library','studio'].includes(page)) page = 'home';
+      if (!['home','dossiers','news','library','studio'].includes(page)) page = 'home';
       if (record && page !== activePage) history.pushState({ page }, '');
       const changed = page !== activePage;
       activePage = page;
@@ -1188,9 +1189,9 @@
           const selected = button.dataset.page === page;
           if (selected) button.setAttribute('aria-current','page'); else button.removeAttribute('aria-current');
         });
-        if (page === 'analysis') renderAnalysis();
+        if (page === 'dossiers') renderDossiers();
         if (page === 'library') renderLibrary();
-        if (page === 'studio') renderPreferences();
+        if (page === 'studio') renderSettings();
         window.scrollTo({ top:0, behavior:'instant' });
       };
       if (changed) transition(show); else show();
@@ -1375,15 +1376,13 @@
     function applySettings() {
       const root = document.documentElement;
       root.dataset.mode = settings.mode === 'light' ? 'light' : 'dark';
-      root.dataset.intensity = ['discreet','immersive'].includes(settings.intensity) ? settings.intensity : 'balanced';
-      root.dataset.density = ['airy','compact'].includes(settings.density) ? settings.density : 'comfortable';
-      root.dataset.cards = ['lift','glass'].includes(settings.cards) ? settings.cards : 'mat';
+      root.dataset.intensity = 'balanced'; root.dataset.density = 'comfortable'; root.dataset.cards = 'mat';
       root.dataset.motion = settings.motion === 'off' ? 'off' : 'subtle';
       const fontSize = Math.max(14, Math.min(18, Number(settings.fontSize) || 15));
       root.style.setProperty('--type-scale', String(fontSize / 15));
       root.style.setProperty('--page-gutter', '16px');
-      root.style.setProperty('--shell-width', settings.width === 'narrow' ? '820px' : settings.width === 'wide' ? '1160px' : '980px');
-      const accent = /^#[0-9a-f]{6}$/i.test(settings.accent) ? settings.accent : DEFAULT_SETTINGS.accent;
+      root.style.setProperty('--shell-width', '980px');
+      const accent = DEFAULT_SETTINGS.accent;
       root.style.setProperty('--accent', accent);
       const rgb = accent.match(/[0-9a-f]{2}/gi).map(value => parseInt(value,16));
       root.style.setProperty('--accent-rgb', rgb.join(','));
@@ -1391,17 +1390,10 @@
       const perceived = .2126 * luminance[0] + .7152 * luminance[1] + .0722 * luminance[2];
       root.style.setProperty('--accent-ink', perceived > .48 ? '#101513' : '#ffffff');
       root.style.setProperty('--accent-text', readableAccent(rgb, root.dataset.mode));
-      $('#accentColor').value = accent; $('#fontSizeRange').value = String(fontSize); $('#fontSizeValue').textContent = `${fontSize} px`;
-      $('#contentWidth').value = settings.width || 'standard'; $('#motionSelect').value = settings.motion || 'subtle';
+      $('#fontSizeRange').value = String(fontSize); $('#fontSizeValue').textContent = `${fontSize} px`;
+      $('#motionSelect').value = settings.motion || 'subtle';
       $('#modeChoices').querySelectorAll('[data-mode]').forEach(button => button.classList.toggle('active', button.dataset.mode === root.dataset.mode));
-      $('#intensityChoices').querySelectorAll('[data-intensity]').forEach(button => button.classList.toggle('active', button.dataset.intensity === root.dataset.intensity));
-      $('#densityChoices').querySelectorAll('[data-density]').forEach(button => button.classList.toggle('active', button.dataset.density === root.dataset.density));
-      $('#cardChoices').querySelectorAll('[data-cards]').forEach(button => button.classList.toggle('active', button.dataset.cards === root.dataset.cards));
       writeJSON(KEYS.settings, settings);
-    }
-    function renderProfiles() {
-      profiles = Array.isArray(profiles) ? profiles : [];
-      $('#profileSelect').innerHTML = '<option value="">Choisir une composition</option>' + profiles.map((profile,index) => `<option value="${index}">${escapeHTML(profile.name || `Composition ${index + 1}`)}</option>`).join('');
     }
     function setPreference(kind, value) {
       const key = kind === 'topic' ? 'topics' : 'sources';
@@ -1409,7 +1401,7 @@
       writeJSON(KEYS.settings, settings); renderPreferences(); renderHome();
     }
     function exportData() {
-      const data = { version:1, exportedAt:new Date().toISOString(), favorites, later, readIds, readHistory, savedSnapshots, laterSnapshots, settings, profiles, followed };
+      const data = { version:1, exportedAt:new Date().toISOString(), favorites, later, readIds, readHistory, savedSnapshots, laterSnapshots, settings, profiles, followed, hiddenLinks };
       const blob = new Blob([JSON.stringify(data,null,2)], { type:'application/json' });
       const url = URL.createObjectURL(blob); const link = document.createElement('a'); link.href = url; link.download = `nexus-sauvegarde-${new Date().toISOString().slice(0,10)}.json`;
       document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url); $('#backupStatus').textContent = 'Sauvegarde exportée sur cet appareil.';
@@ -1429,8 +1421,9 @@
         settings.sources = Array.isArray(settings.sources) ? settings.sources : [];
         profiles = Array.isArray(data.profiles) ? data.profiles : [];
         if (Array.isArray(data.followed)) { followed = data.followed; writeJSON(FOLLOW_KEY, followed); }
+        if (data.hiddenLinks && typeof data.hiddenLinks === 'object') { hiddenLinks = data.hiddenLinks; writeJSON(HIDDEN_KEY, hiddenLinks); }
         persistLibrary(); writeJSON(KEYS.settings,settings); writeJSON(KEYS.profiles,profiles);
-        applySettings(); renderProfiles(); renderAll(); $('#backupStatus').textContent = 'Sauvegarde restaurée.';
+        applySettings(); renderAll(); $('#backupStatus').textContent = 'Sauvegarde restaurée.';
       } catch (error) { $('#backupStatus').textContent = `Impossible de restaurer cette sauvegarde : ${error.message}`; }
     }
 
@@ -1454,6 +1447,7 @@
         articles = nextArticles; eventsData = events || { events:[] }; memoryData = memory || { events:[] };
         writeJSON(KEYS.articles, articles); writeJSON(KEYS.events, eventsData); writeJSON(KEYS.memory, memoryData);
         if (news.updated_at) writeJSON(KEYS.sourceUpdate, news.updated_at);
+        if (Array.isArray(news.sources_status)) writeJSON(STATUS_KEY, news.sources_status);
         if (!offline) writeJSON(KEYS.lastUpdate, new Date().toISOString());
         lastCheckAt = Date.now();
       } catch (error) {
@@ -1471,8 +1465,19 @@
       const target = event.target.closest('button, a'); if (!target) return;
       if (target.dataset.dossier) { openDossier(target.dataset.dossier); return; }
       if (target.dataset.follow) { toggleFollow(target.dataset.follow); return; }
-      if (target.dataset.since) {
-        if (target.dataset.since === 'memory') { analysisTab = 'memory'; navigate('analysis'); } else navigate('news');
+      if (target.dataset.since) { navigate(target.dataset.since); return; }
+      if (target.dataset.wrong) { setHidden(target.dataset.wrong); return; }
+      if (target.hasAttribute('data-restore-links')) { setHidden(null); return; }
+      if (target.dataset.copy) {
+        navigator.clipboard.writeText(target.dataset.copy).then(() => { target.textContent = 'Copié ✓'; }).catch(() => toast('Copie impossible sur ce navigateur.'));
+        return;
+      }
+      if (target.dataset.toggleOriginal) {
+        const article = articleById(target.dataset.toggleOriginal); const card = target.closest('.story'); if (!article || !card) return;
+        const original = target.dataset.shown !== 'original'; target.dataset.shown = original ? 'original' : '';
+        card.querySelector('.story-title').textContent = original ? article.originalTitle : article.title;
+        card.querySelector('.story-desc').textContent = original && article.originalDescription ? article.originalDescription.slice(0, 600) : articleSummary(article);
+        target.textContent = original ? 'Texte original · voir la traduction' : 'Traduction auto · voir l’original';
         return;
       }
       if (target.dataset.page) { navigate(target.dataset.page); return; }
@@ -1489,10 +1494,6 @@
       if (target.dataset.favorite) { toggleFavorite(target.dataset.favorite); return; }
       if (target.dataset.later) { toggleLater(target.dataset.later); return; }
       if (target.dataset.category) { activeCategory = target.dataset.category; pageLimit = 14; renderNews(); return; }
-      if (target.dataset.analysisTab) {
-        analysisTab = target.dataset.analysisTab; renderAnalysis();
-        $(`#analysis-tab-${analysisTab}`).focus(); return;
-      }
       if (target.dataset.libraryTab) { libraryTab = target.dataset.libraryTab; renderLibrary(); target.focus(); return; }
       if (target.dataset.topicPreference) { setPreference('topic', target.dataset.topicPreference); return; }
       if (target.dataset.sourcePreference) { setPreference('source', target.dataset.sourcePreference); return; }
@@ -1543,28 +1544,10 @@
     $('#exportDataButton').addEventListener('click', exportData);
     $('#importDataButton').addEventListener('click', () => $('#importDataInput').click());
     $('#importDataInput').addEventListener('change', event => { const file = event.target.files?.[0]; if (file) importData(file); event.target.value = ''; });
-    $('#accentColor').addEventListener('input', event => { settings.accent = event.target.value; applySettings(); });
     $('#fontSizeRange').addEventListener('input', event => { settings.fontSize = Number(event.target.value); applySettings(); });
-    $('#contentWidth').addEventListener('change', event => { settings.width = event.target.value; applySettings(); });
     $('#motionSelect').addEventListener('change', event => { settings.motion = event.target.value; applySettings(); });
     $('#modeChoices').addEventListener('click', event => { const button = event.target.closest('[data-mode]'); if (!button) return; settings.mode = button.dataset.mode; applySettings(); });
-    $('#intensityChoices').addEventListener('click', event => { const button = event.target.closest('[data-intensity]'); if (!button) return; settings.intensity = button.dataset.intensity; applySettings(); });
-    $('#densityChoices').addEventListener('click', event => { const button = event.target.closest('[data-density]'); if (!button) return; settings.density = button.dataset.density; applySettings(); });
-    $('#cardChoices').addEventListener('click', event => { const button = event.target.closest('[data-cards]'); if (!button) return; settings.cards = button.dataset.cards; applySettings(); });
-    $('#resetStudioButton').addEventListener('click', () => { settings = { ...DEFAULT_SETTINGS, topics:[...settings.topics], sources:[...settings.sources] }; applySettings(); toast('Apparence réinitialisée.'); });
-    $('#saveProfileButton').addEventListener('click', () => {
-      const name = $('#profileName').value.trim(); if (!name) { $('#profileStatus').textContent = 'Donnez un nom à cette composition.'; return; }
-      profiles.push({ name, settings: { ...settings, topics:[...settings.topics], sources:[...settings.sources] } }); writeJSON(KEYS.profiles,profiles); renderProfiles(); $('#profileName').value = ''; $('#profileStatus').textContent = 'Composition enregistrée sur cet appareil.';
-    });
-    $('#applyProfileButton').addEventListener('click', () => {
-      const index = Number($('#profileSelect').value); if (!Number.isInteger(index) || !profiles[index]) { $('#profileStatus').textContent = 'Choisissez une composition.'; return; }
-      settings = { ...DEFAULT_SETTINGS, ...profiles[index].settings }; applySettings(); renderPreferences(); $('#profileStatus').textContent = `Composition « ${profiles[index].name} » appliquée.`;
-    });
-    $('#deleteProfileButton').addEventListener('click', () => {
-      const index = Number($('#profileSelect').value); if (!Number.isInteger(index) || !profiles[index]) { $('#profileStatus').textContent = 'Choisissez une composition à supprimer.'; return; }
-      profiles.splice(index,1); writeJSON(KEYS.profiles,profiles); renderProfiles(); $('#profileStatus').textContent = 'Composition supprimée.';
-    });
-
+    $('#notifButton').addEventListener('click', prepareNotifications);
     // Image indisponible : on retire le cadre vide.
     document.addEventListener('error', event => {
       const image = event.target;
@@ -1572,6 +1555,7 @@
       if (image.classList.contains('story-image')) { image.closest('.story')?.classList.add('no-image'); image.remove(); }
       else if (image.id === 'readerImage') image.hidden = true;
     }, true);
+
     window.addEventListener('popstate', event => {
       if ($('#readerBackdrop').classList.contains('open') && !event.state?.reader) hideReader();
       const dossier = event.state?.dossier;
@@ -1627,15 +1611,8 @@
     }, true);
 
     function init() {
-      try {
-        if (!localStorage.getItem('nexusMonolitheV1')) {
-          settings.cards = 'mat'; settings.intensity = 'balanced';
-          localStorage.setItem(KEYS.settings, JSON.stringify(settings));
-          localStorage.setItem('nexusMonolitheV1', '1');
-        }
-      } catch (error) {}
       history.replaceState({ page: activePage }, '');
-      applySettings(); renderProfiles(); renderAll(); setStatus(articles.length ? 'Données en cache' : 'Connexion', articles.length ? 'warning' : 'normal');
+      applySettings(); renderAll(); setStatus(articles.length ? 'Données en cache' : 'Connexion', articles.length ? 'warning' : 'normal');
       refreshNews();
       if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(error => console.warn('Service worker indisponible', error));
     }

@@ -347,6 +347,12 @@ def fetch_feed(feed):
         return feed, [], str(error)
 
 
+def source_status(feed, results, error):
+    """État d'un flux à la dernière collecte, affiché dans l'application."""
+    category, source, _ = feed
+    return {"source": source, "category": category, "ok": not error, "items": len(results)}
+
+
 def save_translation_cache():
     global CACHE_TRADUCTIONS
     if len(CACHE_TRADUCTIONS) > MAX_CACHE_SIZE:
@@ -365,6 +371,7 @@ def main():
     seen = set()
     translated_titles = translated_descriptions = 0
     rejected_old = rejected_date = rejected_future = 0
+    statuses = []
     print(f"Démarrage NEXUS V5.0 — fenêtre de fraîcheur : {MAX_ARTICLE_AGE_DAYS} jours.")
 
     with ThreadPoolExecutor(max_workers=12) as executor:
@@ -372,6 +379,7 @@ def main():
         for future in as_completed(futures):
             feed, results, error = future.result()
             category, source, _ = feed
+            statuses.append(source_status(feed, results, error))
             if error:
                 print(f"Flux indisponible : {source} — {error}")
                 continue
@@ -421,6 +429,7 @@ def main():
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "count": len(articles),
         "collection_window_days": MAX_ARTICLE_AGE_DAYS,
+        "sources_status": sorted(statuses, key=lambda item: (item["source"], item["category"])),
         "articles": articles
     }
     output_temp = OUTPUT_FILE + ".tmp"
