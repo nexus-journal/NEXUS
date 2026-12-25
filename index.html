@@ -586,7 +586,7 @@
     :root[data-motion="subtle"] .ambient i { animation: drift 18s ease-in-out infinite alternate; }
     :root[data-motion="subtle"] .ambient i + i { animation-duration: 23s; animation-direction: alternate-reverse; }
     @keyframes drift { to { translate: 22vmax 14vmax; scale: 1.15; } }
-    :root[data-mode][data-mode][data-mode] .story-list .story, :root[data-mode][data-mode][data-mode] .briefing-item, :root[data-mode][data-mode][data-mode] .coverage-card, :root[data-mode][data-mode][data-mode] .resume-card { border-radius: 24px 24px 24px 8px; transition: scale .25s cubic-bezier(.22,1.4,.36,1), border-color .25s; }
+    :root[data-mode][data-mode][data-mode] :is(#newsStories, #libraryStories, .story-list) .story, :root[data-mode][data-mode][data-mode] .briefing-item, :root[data-mode][data-mode][data-mode] .coverage-card, :root[data-mode][data-mode][data-mode] .resume-card { border-radius: 24px 24px 24px 8px; transition: scale .25s cubic-bezier(.22,1.4,.36,1), border-color .25s; }
     :root[data-mode][data-mode][data-mode] .briefing-lead { border: 1.5px solid transparent; border-radius: 30px 30px 30px 10px; padding: 18px;
       background: linear-gradient(var(--card), var(--card)) padding-box, linear-gradient(140deg, var(--accent), var(--card-line) 45%, var(--accent-2)) border-box; }
     :root[data-mode] .story-list .story:active, :root[data-mode] .briefing-item:active { scale: .98; border-color: var(--accent); }
@@ -642,7 +642,7 @@
     .bubbles i:first-child { margin-left: 0; }
     #newsStories .story, #libraryStories .story { touch-action: pan-y; position: relative; }
     :root[data-mode][data-mode][data-mode] .story-list .story[data-swipe="save"], :root[data-mode][data-mode][data-mode] .story-list .story[data-swipe="later"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--card)); }
-    .story[data-swipe]:not([data-swipe=""])::after { position: absolute; top: 10px; right: 14px; padding: 4px 12px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font-size: 13px; font-weight: 800; }
+    .story[data-swipe]:not([data-swipe=""])::after { position: absolute; top: 10px; right: 14px; padding: 4px 12px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font-size: 13px; font-weight: 800; width: max-content; height: auto; }
     .story[data-swipe="save"]::after { content: '★ Enregistrer'; right: auto; left: 14px; }
     .story[data-swipe="later"]::after { content: '＋ À lire'; }
     .reader-top { touch-action: none; }
