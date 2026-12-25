@@ -16,7 +16,7 @@ SW_PATH = ROOT / "sw.js"
 REQUIRED_IDS = {
     "page-home", "page-dossiers", "page-news", "page-library", "page-studio",
     "collectionLabel", "verificationLabel", "newsStories", "briefingPlay",
-    "coverageGroups", "memoryEvents", "caughtUp", "notifButton", "sourceStatus", "mediaCatalog",
+    "coverageGroups", "memoryEvents", "caughtUp", "reminderTime", "paletteChoices", "accentColor", "voiceSelect", "wipeData", "paletteChoices", "accentColor", "sourceStatus", "mediaCatalog",
     "libraryStories", "readerBackdrop", "readerMedia", "audioDock",
     "fontSizeRange", "topicPreferences", "sourcePreferences",
 }

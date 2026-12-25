@@ -122,6 +122,9 @@
     .freshness { color: var(--success); }
     .freshness.warning { color: var(--warning); }
     .freshness.danger { color: var(--danger); }
+    :root[data-mode="light"] .freshness { color: #24603f; }
+    :root[data-mode="light"] .freshness.warning { color: #7a5200; }
+    :root[data-mode="light"] .freshness.danger { color: #9c2f28; }
     .home-grid { display: grid; gap: 13px; }
     .resume-card { display: flex; align-items: center; gap: 10px; margin: 0 0 13px; padding: 11px 13px; }
     .resume-mark { width: 32px; height: 32px; flex: none; display: grid; place-items: center; border: 1px solid rgba(var(--accent-rgb), .3); border-radius: 9px; color: var(--accent-text); }
@@ -456,6 +459,32 @@
     :root[data-mode="dark"][data-cards="mat"] .nav-button[aria-current="page"] {background:transparent;border-top-color:var(--accent);color:var(--text);}
     :root[data-mode="dark"][data-cards="mat"] .section-head {border-top:2px solid var(--text);padding-top:12px;}
 
+    :root[data-mode="dark"][data-cards="mat"][data-palette="ambre"] {--bg:#0d0b08;--surface:#14110c;--surface-2:#1b1710;--surface-3:#2a2417;--line:#302a1d;}
+    :root[data-mode="light"][data-palette="ambre"] {--bg:#f3eee4;--surface:#fcf9f3;--surface-2:#f3eee3;--surface-3:#e8e0d0;}
+    :root[data-mode="dark"][data-cards="mat"][data-palette="ocean"] {--bg:#070b10;--surface:#0d131a;--surface-2:#121b24;--surface-3:#1d2a37;--line:#22303d;}
+    :root[data-mode="light"][data-palette="ocean"] {--bg:#e8eef3;--surface:#f6f9fc;--surface-2:#ebf1f6;--surface-3:#dce6ee;}
+    :root[data-mode="dark"][data-cards="mat"][data-palette="corail"] {--bg:#0f0a0a;--surface:#171010;--surface-2:#1e1515;--surface-3:#2e1f1f;--line:#342525;}
+    :root[data-mode="light"][data-palette="corail"] {--bg:#f5ecea;--surface:#fdf8f7;--surface-2:#f5ebe9;--surface-3:#ebdcd9;}
+    :root[data-mode="dark"][data-cards="mat"][data-palette="violet"] {--bg:#0b0a10;--surface:#121019;--surface-2:#181522;--surface-3:#262134;--line:#2c263a;}
+    :root[data-mode="light"][data-palette="violet"] {--bg:#eeecf5;--surface:#f9f8fd;--surface-2:#efedf7;--surface-3:#e2deef;}
+    :root[data-mode="dark"][data-cards="mat"][data-palette="emeraude"] {--bg:#070d0a;--surface:#0d1511;--surface-2:#121d18;--surface-3:#1d2e26;--line:#22342b;}
+    :root[data-mode="light"][data-palette="emeraude"] {--bg:#e8f1ec;--surface:#f6fbf8;--surface-2:#ebf4ef;--surface-3:#dbeae2;}
+    .swatches { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; margin: 6px 0 4px; }
+    .swatch { display: flex; flex-direction: column; align-items: center; gap: 6px; min-height: 72px; padding: 10px 4px; border: 1px solid var(--line); background: var(--surface-2); color: var(--text); font-size: calc(12px * var(--type-scale)); cursor: pointer; }
+    .swatch i { width: 26px; height: 26px; border-radius: 50%; }
+    .swatch[aria-pressed="true"] { border: 2px solid var(--accent); font-weight: 700; }
+    #accentColor { width: 56px; height: 44px; padding: 2px; border: 1px solid var(--line); background: var(--surface-2); }
+    .switch { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 56px; border-top: 1px solid var(--line); cursor: pointer; }
+    .switch small { display: block; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
+    .switch input { width: 44px; height: 44px; accent-color: var(--accent); flex: none; }
+    :root[data-glow="on"] body { background: radial-gradient(130% 50% at 80% 0%, rgba(var(--accent-rgb), .16), transparent 70%) fixed, var(--bg); }
+    :root[data-glow="on"] .briefing-lead { box-shadow: -10px 0 28px -14px rgba(var(--accent-rgb), .8); }
+    :root[data-motion="subtle"][data-press="on"] button:active, :root[data-motion="subtle"][data-press="on"] a.quiet-button:active { transform: scale(.97); }
+    .ripple { position: fixed; z-index: 90; width: 18px; height: 18px; margin: -9px; border-radius: 50%; background: rgba(var(--accent-rgb), .45); pointer-events: none; animation: ripple .45s ease-out forwards; }
+    @keyframes ripple { to { transform: scale(6); opacity: 0; } }
+    .read-progress { position: fixed; top: 0; left: 0; z-index: 80; height: 3px; width: 100%; transform: scaleX(0); transform-origin: left; background: var(--accent); pointer-events: none; }
+    .to-top { position: fixed; right: 14px; bottom: calc(92px + env(safe-area-inset-bottom)); z-index: 30; width: 48px; height: 48px; border: 1px solid var(--line); background: var(--accent); color: var(--accent-ink); font-size: 20px; cursor: pointer; }
+    .to-top[hidden] { display: none; }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
     }
@@ -467,6 +496,18 @@
     .notif-value { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 8px; overflow-wrap: anywhere; }
     .dossier-changes ul { padding-left: 18px; }
     .source-down { margin: 6px 0; }
+    .set-group { padding: 0; }
+    .set-group > summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 64px; padding: 12px 16px; cursor: pointer; list-style: none; }
+    .set-group > summary::-webkit-details-marker { display: none; }
+    .set-group > summary strong { display: block; font-size: calc(16px * var(--type-scale)); }
+    .set-group > summary small { display: block; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
+    .set-group > summary::after { content: '›'; font-size: 22px; color: var(--muted); transition: transform .15s; }
+    .set-group[open] > summary::after { transform: rotate(90deg); }
+    .set-body { padding: 0 16px 16px; }
+    .set-body .backup-actions { margin-top: 10px; flex-wrap: wrap; }
+    .set-body a.primary-button, .set-body a.quiet-button { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+    .set-steps { padding-left: 20px; } .set-steps a { display: inline-block; min-height: 44px; line-height: 44px; color: var(--accent-text); }
+    .danger-button { border-color: #a5524b; }
   </style>
 </head>
 <body>
@@ -553,46 +594,96 @@
       </section>
 
       <section class="page" id="page-library" aria-labelledby="libraryTitle">
-        <div class="page-head"><p class="eyebrow">VOTRE SÉLECTION</p><h1 id="libraryTitle">Bibliothèque</h1><p class="lede">Les articles enregistrés, à lire plus tard ou déjà consultés. Les copies sauvegardées restent privées sur cet appareil.</p></div>
+        <div class="page-head"><p class="eyebrow">VOTRE SÉLECTION</p><h1 id="libraryTitle">Bibliothèque</h1><p class="lede">Les articles enregistrés, à lire plus tard ou déjà consultés. Les copies sauvegardées restent privées sur cet appareil. La sauvegarde se trouve dans Réglages.</p></div>
         <div class="library-tabs" role="tablist" aria-label="Contenu de la bibliothèque">
           <button class="tab-button" type="button" id="library-tab-saved" data-library-tab="saved" role="tab" aria-selected="true" aria-controls="library-panel" tabindex="0">Enregistrés</button>
           <button class="tab-button" type="button" id="library-tab-later" data-library-tab="later" role="tab" aria-selected="false" aria-controls="library-panel" tabindex="-1">À lire</button>
           <button class="tab-button" type="button" id="library-tab-history" data-library-tab="history" role="tab" aria-selected="false" aria-controls="library-panel" tabindex="-1">Historique</button>
         </div>
         <div id="library-panel" role="tabpanel" aria-labelledby="library-tab-saved" tabindex="0"><div class="story-list" id="libraryStories"><div class="surface empty">Votre bibliothèque est vide.</div></div></div>
-        <section class="studio-panel surface" style="margin-top:16px" aria-labelledby="backupTitle">
-          <div class="panel-head"><h2 id="backupTitle">Sauvegarde personnelle</h2><p>Exportez vos favoris, votre historique, vos articles à lire et vos réglages. La sauvegarde reste un fichier privé sur votre appareil.</p></div>
-          <div class="backup-actions"><button class="quiet-button" id="exportDataButton" type="button">Exporter mes données</button><button class="quiet-button" id="importDataButton" type="button">Restaurer une sauvegarde</button><input id="importDataInput" type="file" accept="application/json,.json" hidden></div>
-          <p class="notice" id="backupStatus" aria-live="polite">Aucun compte ni cloud : vos données restent locales.</p>
-        </section>
+        
       </section>
 
       <section class="page" id="page-studio" aria-labelledby="studioTitle">
-        <div class="page-head"><p class="eyebrow">NEXUS</p><h1 id="studioTitle">Réglages</h1><p class="lede">Lecture, préférences, sources et notifications.</p></div>
+        <div class="page-head"><p class="eyebrow">NEXUS</p><h1 id="studioTitle">Réglages</h1><p class="lede">Tout ce qui se règle, rangé par rubrique.</p></div>
         <div class="studio-stack">
-          <section class="studio-panel surface" aria-labelledby="appearanceTitle">
-            <div class="panel-head"><h2 id="appearanceTitle">Apparence</h2><p>Confort de lecture.</p></div>
-            <div class="studio-row"><div class="field-copy"><strong>Mode d'affichage</strong><small>Adapter la lumière à votre environnement</small></div><div class="segmented" id="modeChoices"><button type="button" data-mode="dark" class="active">Sombre</button><button type="button" data-mode="light">Clair</button></div></div>
+          <details class="set-group surface" id="set-display" name="settings">
+            <summary><span><strong>Affichage</strong><small>Thème, taille du texte, mouvements</small></span></summary>
+            <div class="set-body">
+            <div class="studio-row"><div class="field-copy"><strong>Mode d'affichage</strong><small>Auto suit le réglage du téléphone</small></div><div class="segmented" id="modeChoices"><button type="button" data-mode="dark" class="active">Sombre</button><button type="button" data-mode="light">Clair</button><button type="button" data-mode="auto">Auto</button></div></div>
             <div class="studio-row"><div class="field-copy"><strong>Taille du texte</strong><small><span id="fontSizeValue">15 px</span></small></div><input id="fontSizeRange" type="range" min="14" max="18" step="1" value="15" aria-label="Taille du texte"></div>
             <div class="studio-row"><div class="field-copy"><strong>Mouvements</strong><small>Respecte aussi les préférences du téléphone</small></div><select class="filter-select" id="motionSelect" style="max-width:150px"><option value="off">Désactivés</option><option value="subtle" selected>Discrets</option></select></div>
-          </section>
-          <section class="studio-panel surface" aria-labelledby="preferencesTitle">
-            <div class="panel-head"><h2 id="preferencesTitle">Préférences éditoriales</h2><p>Vos choix mettent certains articles en avant sans masquer le reste du flux.</p></div>
-            <div class="studio-label">Thèmes à privilégier</div><div class="pref-list" id="topicPreferences"><span class="notice">Les thèmes apparaîtront avec les premières actualités.</span></div>
+            </div>
+          </details>
+          <details class="set-group surface" id="set-colors" name="settings">
+            <summary><span><strong>Couleurs</strong><small>Palette et couleur d’accent</small></span></summary>
+            <div class="set-body">
+              <div class="swatches" id="paletteChoices"><button type="button" class="swatch" data-palette-choice="monolithe" aria-pressed="false"><i style="background:#c5d0c8"></i>Monolithe</button><button type="button" class="swatch" data-palette-choice="ambre" aria-pressed="false"><i style="background:#e8b45a"></i>Ambre</button><button type="button" class="swatch" data-palette-choice="ocean" aria-pressed="false"><i style="background:#6cc3e8"></i>Océan</button><button type="button" class="swatch" data-palette-choice="corail" aria-pressed="false"><i style="background:#ff8f7a"></i>Corail</button><button type="button" class="swatch" data-palette-choice="violet" aria-pressed="false"><i style="background:#b7a2ff"></i>Violet</button><button type="button" class="swatch" data-palette-choice="emeraude" aria-pressed="false"><i style="background:#63d6a3"></i>Émeraude</button></div>
+              <div class="studio-row"><div class="field-copy"><strong>Couleur d’accent</strong><small>Choisissez la vôtre</small></div><input id="accentColor" type="color" aria-label="Couleur d’accent"></div>
+              <button class="quiet-button" id="accentReset" type="button">Reprendre celle de la palette</button>
+            </div>
+          </details>
+          <details class="set-group surface" id="set-fx" name="settings">
+            <summary><span><strong>Effets</strong><small>Toucher, lumière et repères</small></span></summary>
+            <div class="set-body">
+              <label class="switch"><span><strong>Effet au toucher</strong><small>Onde et léger enfoncement</small></span><input type="checkbox" data-fx="press"></label>
+              <label class="switch"><span><strong>Vibration</strong><small>Petit retour sur les boutons</small></span><input type="checkbox" data-fx="haptic"></label>
+              <label class="switch"><span><strong>Barre de lecture</strong><small>Montre où vous en êtes dans la page</small></span><input type="checkbox" data-fx="progress"></label>
+              <label class="switch"><span><strong>Retour en haut</strong><small>Bouton après avoir défilé</small></span><input type="checkbox" data-fx="top"></label>
+              <label class="switch"><span><strong>Halo coloré</strong><small>Lumière douce de votre couleur</small></span><input type="checkbox" data-fx="glow"></label>
+            </div>
+          </details>
+          <details class="set-group surface" id="set-audio" name="settings">
+            <summary><span><strong>Lecture audio</strong><small>Voix et vitesse du briefing</small></span></summary>
+            <div class="set-body">
+              <div class="studio-row"><div class="field-copy"><strong>Voix</strong><small>Voix françaises de ce téléphone</small></div><select class="filter-select" id="voiceSelect" aria-label="Voix de lecture"></select></div>
+              <div class="studio-row"><div class="field-copy"><strong>Vitesse</strong><small>Appliquée aux prochaines phrases</small></div><select class="filter-select" id="speedSetting" aria-label="Vitesse de lecture"><option value="0.85">0,85×</option><option value="1">1×</option><option value="1.15">1,15×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select></div>
+              <button class="quiet-button" id="voiceTest" type="button">▶ Tester la voix</button>
+            </div>
+          </details>
+          <details class="set-group surface" id="set-prefs" name="settings">
+            <summary><span><strong>Mes préférences</strong><small>Thèmes et médias mis en avant</small></span></summary>
+            <div class="set-body">
+              <div class="studio-label">Thèmes à privilégier</div><div class="pref-list" id="topicPreferences"><span class="notice">Les thèmes apparaîtront avec les premières actualités.</span></div>
             <div class="studio-label">Médias à privilégier</div><div class="pref-list" id="sourcePreferences"><span class="notice">Les médias apparaîtront avec les premières actualités.</span></div>
             <p class="notice">Les préférences éditoriales réordonnent la sélection de l'accueil et du briefing. Dans « Actualités », toutes les publications restent accessibles et filtrables.</p>
-          </section>
-          <section class="studio-panel surface" aria-labelledby="notifTitle">
-            <div class="panel-head"><h2 id="notifTitle">Notification du matin</h2><p>NEXUS n’a pas de serveur : l’envoi passe par GitHub et demande de copier trois valeurs une seule fois.</p></div>
-            <button class="primary-button" id="notifButton" type="button">Préparer la notification</button>
-            <p class="notice" id="notifStatus" aria-live="polite">L’heure d’envoi dépend de GitHub et peut avoir plusieurs heures de retard.</p>
-            <div id="notifSteps" hidden></div>
-          </section>
-          <section class="studio-panel surface" aria-labelledby="sourcesTitle">
-            <div class="panel-head"><h2 id="sourcesTitle">Sources</h2></div>
-            <div id="sourceStatus"></div>
-            <details class="advanced-filters"><summary>Liste des médias <span class="meta" id="mediaCatalogCount"></span></summary><div class="story-list" id="mediaCatalog"></div></details>
-          </section>
+              <button class="quiet-button" id="clearPrefs" type="button">Tout désélectionner</button>
+            </div>
+          </details>
+          <details class="set-group surface" id="set-notif" name="settings">
+            <summary><span><strong>Notification du matin</strong><small>Avec votre téléphone seulement</small></span></summary>
+            <div class="set-body">
+              <h3>Rappel à heure fixe</h3><p class="notice">Votre agenda vous prévient chaque jour, même hors ligne.</p>
+              <label class="studio-row"><span class="field-copy"><strong>Heure</strong></span><input class="text-input" id="reminderTime" type="time" value="07:00"></label>
+              <div class="backup-actions"><a class="primary-button" id="reminderGoogle" href="#" target="_blank" rel="noopener noreferrer">Ajouter à Google Agenda</a><button class="quiet-button" id="reminderFile" type="button">Autre agenda (fichier)</button></div>
+              <h3>Alerte automatique de NEXUS</h3><p class="notice">Annonce les nouveaux articles, au plus une fois par jour. Android choisit le moment : l’heure n’est pas garantie. Demande NEXUS installé sur l’écran d’accueil avec Chrome.</p>
+              <div class="backup-actions"><button class="quiet-button" id="autoAlert" type="button">Activer l’alerte</button><button class="quiet-button" id="testAlert" type="button">Tester une notification</button></div>
+              <p class="notice" id="notifStatus" aria-live="polite"></p>
+            </div>
+          </details>
+          <details class="set-group surface" id="set-sources" name="settings">
+            <summary><span><strong>Sources</strong><small>État des flux et liste des médias</small></span></summary>
+            <div class="set-body">
+              <div id="sourceStatus"></div>
+              <details class="advanced-filters"><summary>Liste des médias <span class="meta" id="mediaCatalogCount"></span></summary><div class="story-list" id="mediaCatalog"></div></details>
+            </div>
+          </details>
+          <details class="set-group surface" id="set-data" name="settings">
+            <summary><span><strong>Mes données</strong><small>Sauvegarde, historique, effacement</small></span></summary>
+            <div class="set-body">
+              <div class="backup-actions"><button class="quiet-button" id="exportDataButton" type="button">Exporter mes données</button><button class="quiet-button" id="importDataButton" type="button">Restaurer une sauvegarde</button><input id="importDataInput" type="file" accept="application/json,.json" hidden></div>
+              <p class="notice" id="backupStatus" aria-live="polite">Aucun compte ni cloud : vos données restent locales.</p>
+              <div class="backup-actions"><button class="quiet-button" id="clearHistory" type="button">Effacer l’historique de lecture</button><button class="quiet-button danger-button" id="wipeData" type="button">Tout effacer sur ce téléphone</button></div>
+            </div>
+          </details>
+          <details class="set-group surface" id="set-app" name="settings">
+            <summary><span><strong>Application</strong><small>Mise à jour, partage, confidentialité</small></span></summary>
+            <div class="set-body">
+              <div class="backup-actions"><button class="quiet-button" id="updateApp" type="button">Chercher une mise à jour</button><button class="quiet-button" id="shareApp" type="button">Partager NEXUS</button></div>
+              <h3>Comment les dossiers sont formés</h3><p class="notice">Un programme compare les mots des titres et résumés. C’est un rapprochement automatique, pas une vérification des faits.</p>
+              <h3>Vie privée</h3><p class="notice">Aucun compte. Vos favoris, votre historique et vos réglages restent sur ce téléphone.</p>
+            </div>
+          </details>
         </div>
       </section>
     </main>
@@ -644,6 +735,8 @@
       <p class="reader-note">NEXUS affiche le titre et le résumé transmis par le média. La lecture audio porte sur ce résumé, pas sur l'article intégral. Le texte complet reste accessible sur le site de la source.</p>
     </article>
   </div>
+  <div class="read-progress" id="readProgress" aria-hidden="true"></div>
+  <button class="to-top" id="toTop" type="button" aria-label="Revenir en haut" hidden>↑</button>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
@@ -663,8 +756,11 @@
     const CATEGORIES = ['France', 'Monde', 'Technologie', 'Sciences', 'Économie', 'Environnement', 'Défense', 'Exploration', 'Autres'];
     const DEFAULT_SETTINGS = {
       mode: 'dark', intensity: 'balanced', density: 'comfortable', cards: 'mat', accent: '#c5d0c8',
-      fontSize: 15, width: 'standard', motion: 'subtle', topics: [], sources: []
+      fontSize: 15, width: 'standard', motion: 'subtle', topics: [], sources: [], palette: 'monolithe', customAccent: '', fx: {}
     };
+    const PALETTES = {monolithe:['#c5d0c8','#43564a'],ambre:['#e8b45a','#7a5200'],ocean:['#6cc3e8','#0b5f86'],corail:['#ff8f7a','#a63522'],violet:['#b7a2ff','#5a3fb0'],emeraude:['#63d6a3','#106645']};
+    const FX_DEFAULTS = { press: true, haptic: false, progress: true, top: true, glow: false };
+    const fx = () => ({ ...FX_DEFAULTS, ...(settings.fx || {}) });
     const $ = (selector, root = document) => root.querySelector(selector);
     const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
     const readJSON = (key, fallback) => {
@@ -1129,30 +1225,28 @@
     }
     function renderDossiers() { renderCoverage(); renderMemory(memoryData); loadMemory(); }
     function renderSettings() {
-      renderPreferences(); renderMediaDirectory();
+      renderPreferences(); renderMediaDirectory(); renderVoices(); updateReminderLink(); renderAlertState();
       const status = readJSON(STATUS_KEY, []);
       const down = Array.isArray(status) ? status.filter(item => !item.ok) : [];
       $('#sourceStatus').innerHTML = !Array.isArray(status) || !status.length ? '<p class="notice">L’état des sources apparaîtra après la prochaine collecte.</p>'
         : `<p class="notice">${status.length - down.length} flux sur ${status.length} ont répondu à la dernière collecte.</p>` + down.map(item => `<p class="source-down">⚠ ${escapeHTML(item.source)} · ${escapeHTML(item.category)} : pas de réponse</p>`).join('');
     }
-    // Clés créées sur ce téléphone et jamais envoyées : l'utilisateur les copie dans ses secrets GitHub.
-    async function prepareNotifications() {
-      const status = $('#notifStatus');
-      if (!('serviceWorker' in navigator) || !('PushManager' in window) || !window.crypto?.subtle) { status.textContent = 'Ce navigateur ne prend pas en charge les notifications.'; return; }
-      try {
-        if (await Notification.requestPermission() !== 'granted') { status.textContent = 'Autorisation refusée. Vous pouvez la modifier dans les réglages du téléphone.'; return; }
-        const registration = await navigator.serviceWorker.ready;
-        const pair = await crypto.subtle.generateKey({ name:'ECDSA', namedCurve:'P-256' }, true, ['sign','verify']);
-        const publicKey = new Uint8Array(await crypto.subtle.exportKey('raw', pair.publicKey));
-        const privateKey = (await crypto.subtle.exportKey('jwk', pair.privateKey)).d;
-        const previous = await registration.pushManager.getSubscription(); if (previous) await previous.unsubscribe();
-        const subscription = await registration.pushManager.subscribe({ userVisibleOnly:true, applicationServerKey:publicKey });
-        const values = [['VAPID_PUBLIC_KEY', btoa(String.fromCharCode(...publicKey)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')], ['VAPID_PRIVATE_KEY', privateKey], ['PUSH_SUBSCRIPTION', JSON.stringify(subscription)]];
-        const box = $('#notifSteps');
-        box.innerHTML = '<p class="notice">Ouvrez les secrets GitHub, puis remplacez chacune des trois valeurs. Ne les partagez avec personne.</p><a class="quiet-button" href="https://github.com/nexus-journal/NEXUS/settings/secrets/actions" target="_blank" rel="noopener noreferrer">Ouvrir les secrets GitHub ↗</a>' + values.map(([name, value]) => `<div class="notif-value"><strong>${name}</strong><button class="quiet-button" type="button" data-copy="${escapeHTML(value)}">Copier</button></div>`).join('');
-        box.hidden = false; status.textContent = 'Il reste à copier les trois valeurs : sans cela, aucune notification ne partira.';
-      } catch (error) { status.textContent = `Impossible de préparer la notification : ${error.message}`; }
+    const VOICE_KEY = 'nexusVoiceV1';
+    const frenchVoices = () => ('speechSynthesis' in window ? speechSynthesis.getVoices() : []).filter(voice => /^fr/i.test(voice.lang));
+    function renderVoices() {
+      const chosen = readJSON(VOICE_KEY, ''); const voices = frenchVoices();
+      $('#voiceSelect').innerHTML = '<option value="">Voix du téléphone</option>' + voices.map(voice => `<option value="${escapeHTML(voice.voiceURI)}">${escapeHTML(voice.name)}</option>`).join('');
+      $('#voiceSelect').value = voices.some(voice => voice.voiceURI === chosen) ? chosen : '';
+      $('#speedSetting').value = String(audioRate);
+      $('#voiceTest').disabled = !('speechSynthesis' in window);
     }
+    function setSpeed(value) {
+      const next = Number(value); if (!Number.isFinite(next) || next < .7 || next > 1.6) return;
+      audioRate = next; writeJSON('nexusCleanAudioSpeedV2', audioRate);
+      $('#audioSpeed').value = $('#speedSetting').value = String(next);
+      if (audioMode && !audioPaused) restartSpeech();
+    }
+    const chosenVoice = () => frenchVoices().find(voice => voice.voiceURI === readJSON(VOICE_KEY, '')) || null;
     function renderLibrary() {
       $$('[data-library-tab]').forEach(button => {
         const selected = button.dataset.libraryTab === libraryTab;
@@ -1312,7 +1406,7 @@
       }
       const item = audioQueue[audioIndex]; const utterance = new SpeechSynthesisUtterance(item.chunks[audioChunk]);
       currentUtterance = utterance;
-      utterance.lang = 'fr-FR'; utterance.rate = audioRate;
+      utterance.lang = 'fr-FR'; utterance.rate = audioRate; const voice = chosenVoice(); if (voice) utterance.voice = voice;
       utterance.onstart = () => { if (token === audioToken) { setAudioUI('playing', `Lecture · ${audioIndex + 1}/${audioQueue.length} — ${item.source}`); updateMediaSession(); } };
       utterance.onend = () => {
         if (token !== audioToken || audioPaused) return;
@@ -1375,25 +1469,84 @@
     }
     function applySettings() {
       const root = document.documentElement;
-      root.dataset.mode = settings.mode === 'light' ? 'light' : 'dark';
+      const mode = settings.mode === 'auto' ? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark') : settings.mode;
+      root.dataset.mode = mode === 'light' ? 'light' : 'dark';
       root.dataset.intensity = 'balanced'; root.dataset.density = 'comfortable'; root.dataset.cards = 'mat';
       root.dataset.motion = settings.motion === 'off' ? 'off' : 'subtle';
       const fontSize = Math.max(14, Math.min(18, Number(settings.fontSize) || 15));
       root.style.setProperty('--type-scale', String(fontSize / 15));
       root.style.setProperty('--page-gutter', '16px');
       root.style.setProperty('--shell-width', '980px');
-      const accent = DEFAULT_SETTINGS.accent;
+      const palette = PALETTES[settings.palette] ? settings.palette : 'monolithe';
+      root.dataset.palette = palette;
+      const custom = /^#[0-9a-f]{6}$/i.test(settings.customAccent) ? settings.customAccent : '';
+      const accent = custom || PALETTES[palette][root.dataset.mode === 'light' ? 1 : 0];
+      const effects = fx(); root.dataset.press = effects.press ? 'on' : 'off'; root.dataset.glow = effects.glow ? 'on' : 'off';
       root.style.setProperty('--accent', accent);
       const rgb = accent.match(/[0-9a-f]{2}/gi).map(value => parseInt(value,16));
       root.style.setProperty('--accent-rgb', rgb.join(','));
       const luminance = rgb.map(value => { const channel = value / 255; return channel <= .04045 ? channel / 12.92 : ((channel + .055) / 1.055) ** 2.4; });
       const perceived = .2126 * luminance[0] + .7152 * luminance[1] + .0722 * luminance[2];
-      root.style.setProperty('--accent-ink', perceived > .48 ? '#101513' : '#ffffff');
+      root.style.setProperty('--accent-ink', perceived > .2 ? '#101513' : '#ffffff');
       root.style.setProperty('--accent-text', readableAccent(rgb, root.dataset.mode));
       $('#fontSizeRange').value = String(fontSize); $('#fontSizeValue').textContent = `${fontSize} px`;
       $('#motionSelect').value = settings.motion || 'subtle';
-      $('#modeChoices').querySelectorAll('[data-mode]').forEach(button => button.classList.toggle('active', button.dataset.mode === root.dataset.mode));
+      $('#accentColor').value = accent;
+      $$('[data-palette-choice]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.paletteChoice === palette)));
+      $$('[data-fx]').forEach(input => { input.checked = Boolean(effects[input.dataset.fx]); });
+      $('[data-fx="haptic"]').disabled = !navigator.vibrate;
+      updateScrollEffects();
+      $('#modeChoices').querySelectorAll('[data-mode]').forEach(button => button.classList.toggle('active', button.dataset.mode === (settings.mode === 'auto' ? 'auto' : root.dataset.mode)));
       writeJSON(KEYS.settings, settings);
+    }
+    function updateScrollEffects() {
+      const effects = fx(); const max = document.documentElement.scrollHeight - window.innerHeight;
+      $('#readProgress').style.transform = `scaleX(${effects.progress && max > 0 ? Math.min(1, window.scrollY / max) : 0})`;
+      $('#toTop').hidden = !(effects.top && window.scrollY > 600);
+    }
+    const stillness = () => settings.motion === 'off' || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const calendarTime = () => /^\d\d:\d\d$/.test($('#reminderTime').value) ? $('#reminderTime').value : '07:00';
+    function reminderStart() {
+      const [hour, minute] = calendarTime().split(':').map(Number);
+      const start = new Date(); start.setHours(hour, minute, 0, 0); if (start <= new Date()) start.setDate(start.getDate() + 1);
+      const end = new Date(start.getTime() + 600000);
+      const stamp = date => [date.getFullYear(), date.getMonth() + 1, date.getDate()].map(n => String(n).padStart(2, '0')).join('') + 'T' + [date.getHours(), date.getMinutes(), 0].map(n => String(n).padStart(2, '0')).join('');
+      return [stamp(start), stamp(end)];
+    }
+    const appAddress = () => location.href.split(/[?#]/)[0];
+    function updateReminderLink() {
+      const query = new URLSearchParams({ action:'TEMPLATE', text:'Lire NEXUS', details:`Votre journal : ${appAddress()}`, dates:reminderStart().join('/'), recur:'RRULE:FREQ=DAILY', ctz:Intl.DateTimeFormat().resolvedOptions().timeZone });
+      $('#reminderGoogle').href = 'https://calendar.google.com/calendar/render?' + query;
+    }
+    function downloadReminder() {
+      const [start, end] = reminderStart();
+      const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//NEXUS//FR','BEGIN:VEVENT',`UID:nexus-rappel-${Date.now()}`,`DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d{3}/g,'')}`,`DTSTART:${start}`,`DTEND:${end}`,'RRULE:FREQ=DAILY','SUMMARY:Lire NEXUS',`DESCRIPTION:${appAddress()}`,'BEGIN:VALARM','TRIGGER:PT0M','ACTION:DISPLAY','DESCRIPTION:Lire NEXUS','END:VALARM','END:VEVENT','END:VCALENDAR'];
+      const url = URL.createObjectURL(new Blob([lines.join('\r\n')], { type:'text/calendar' }));
+      const link = document.createElement('a'); link.href = url; link.download = 'nexus-rappel.ics'; document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url);
+    }
+    async function allowNotifications() {
+      if (!('serviceWorker' in navigator) || !('Notification' in window)) { $('#notifStatus').textContent = 'Ce navigateur ne prend pas en charge les notifications.'; return null; }
+      if (await Notification.requestPermission() !== 'granted') { $('#notifStatus').textContent = 'Autorisation refusée. Modifiez-la dans les réglages du téléphone.'; return null; }
+      return navigator.serviceWorker.ready;
+    }
+    async function toggleAutoAlert() {
+      try {
+        const registration = await allowNotifications(); if (!registration) return;
+        if (!registration.periodicSync) { $('#notifStatus').textContent = 'Alerte automatique impossible ici. Utilisez le rappel à heure fixe.'; return; }
+        const active = (await registration.periodicSync.getTags()).includes('nexus-morning');
+        if (active) await registration.periodicSync.unregister('nexus-morning');
+        else await registration.periodicSync.register('nexus-morning', { minInterval: 12 * 3600000 });
+        await renderAlertState();
+      } catch (_) { $('#notifStatus').textContent = 'Android refuse pour l’instant : installez NEXUS sur l’écran d’accueil avec Chrome, ou utilisez le rappel à heure fixe.'; }
+    }
+    async function renderAlertState() {
+      try {
+        const registration = await navigator.serviceWorker?.getRegistration();
+        const active = Boolean(registration?.periodicSync) && (await registration.periodicSync.getTags()).includes('nexus-morning');
+        $('#autoAlert').textContent = active ? 'Désactiver l’alerte' : 'Activer l’alerte';
+        if (active) $('#notifStatus').textContent = 'Alerte automatique activée.';
+        else if ($('#notifStatus').textContent === 'Alerte automatique activée.') $('#notifStatus').textContent = '';
+      } catch (_) { /* L'état reste inconnu : le bouton propose l'activation. */ }
     }
     function setPreference(kind, value) {
       const key = kind === 'topic' ? 'topics' : 'sources';
@@ -1532,11 +1685,44 @@
     $('#briefingPause').addEventListener('click', pauseAudio);
     $('#briefingStop').addEventListener('click', stopAudio);
     $('#audioToggle').addEventListener('click', pauseAudio);
-    $('#audioSpeed').addEventListener('change', event => {
-      const nextRate = Number(event.target.value);
-      if (!Number.isFinite(nextRate) || nextRate < .7 || nextRate > 1.6) return;
-      audioRate = nextRate; writeJSON('nexusCleanAudioSpeedV2', audioRate);
-      if (audioMode && !audioPaused) restartSpeech();
+    $('#audioSpeed').addEventListener('change', event => setSpeed(event.target.value));
+    $('#speedSetting').addEventListener('change', event => setSpeed(event.target.value));
+    $('#voiceSelect').addEventListener('change', event => writeJSON(VOICE_KEY, event.target.value));
+    if ('speechSynthesis' in window) speechSynthesis.addEventListener?.('voiceschanged', renderVoices);
+    $('#voiceTest').addEventListener('click', () => {
+      stopAudio(); speechSynthesis.cancel();
+      const sample = new SpeechSynthesisUtterance('Bonjour, voici la voix de votre briefing NEXUS.');
+      sample.lang = 'fr-FR'; sample.rate = audioRate; const voice = chosenVoice(); if (voice) sample.voice = voice;
+      speechSynthesis.speak(sample);
+    });
+    window.matchMedia('(prefers-color-scheme: light)').addEventListener?.('change', () => { if (settings.mode === 'auto') applySettings(); });
+    $('#reminderTime').addEventListener('change', updateReminderLink);
+    $('#reminderFile').addEventListener('click', downloadReminder);
+    $('#autoAlert').addEventListener('click', toggleAutoAlert);
+    $('#testAlert').addEventListener('click', async () => {
+      const registration = await allowNotifications(); if (!registration) return;
+      await registration.showNotification('NEXUS', { body:'Voici à quoi ressemblera l’alerte.', icon:'./icon-192.png', badge:'./icon-192.png', data:{ url:'./' } });
+      $('#notifStatus').textContent = 'Notification d’essai envoyée.';
+    });
+    $('#clearPrefs').addEventListener('click', () => { settings.topics = []; settings.sources = []; writeJSON(KEYS.settings, settings); renderPreferences(); renderHome(); toast('Préférences effacées.'); });
+    $('#clearHistory').addEventListener('click', () => {
+      if (!confirm('Effacer l’historique de lecture ? Vos articles enregistrés sont conservés.')) return;
+      readHistory = []; readIds = []; localStorage.removeItem('nexusCleanLastOpenedV1'); persistLibrary(); renderAll(); toast('Historique effacé.');
+    });
+    $('#wipeData').addEventListener('click', () => {
+      if (!confirm('Tout effacer sur ce téléphone : favoris, historique, réglages et dossiers suivis ? Cette action est définitive.')) return;
+      Object.keys(localStorage).filter(key => key.startsWith('nexus')).forEach(key => localStorage.removeItem(key));
+      location.reload();
+    });
+    $('#updateApp').addEventListener('click', async () => {
+      if (!navigator.onLine) { toast('Connexion indisponible.'); return; }
+      try { await (await navigator.serviceWorker?.getRegistration())?.update(); } catch (_) {}
+      location.reload();
+    });
+    $('#shareApp').addEventListener('click', () => {
+      const url = location.href.split(/[?#]/)[0];
+      if (navigator.share) navigator.share({ title:'NEXUS', url }).catch(() => {});
+      else navigator.clipboard?.writeText(url).then(() => toast('Lien copié.'));
     });
     $('#audioPrevious').addEventListener('click', () => skipAudio(-1));
     $('#audioNext').addEventListener('click', () => skipAudio(1));
@@ -1547,7 +1733,21 @@
     $('#fontSizeRange').addEventListener('input', event => { settings.fontSize = Number(event.target.value); applySettings(); });
     $('#motionSelect').addEventListener('change', event => { settings.motion = event.target.value; applySettings(); });
     $('#modeChoices').addEventListener('click', event => { const button = event.target.closest('[data-mode]'); if (!button) return; settings.mode = button.dataset.mode; applySettings(); });
-    $('#notifButton').addEventListener('click', prepareNotifications);
+    $('#paletteChoices').addEventListener('click', event => { const button = event.target.closest('[data-palette-choice]'); if (!button) return; settings.palette = button.dataset.paletteChoice; settings.customAccent = ''; applySettings(); });
+    $('#accentColor').addEventListener('input', event => { settings.customAccent = event.target.value; applySettings(); });
+    $('#accentReset').addEventListener('click', () => { settings.customAccent = ''; applySettings(); });
+    $$('[data-fx]').forEach(input => input.addEventListener('change', () => { settings.fx = { ...fx(), [input.dataset.fx]: input.checked }; applySettings(); if (input.dataset.fx === 'haptic' && input.checked) navigator.vibrate?.(30); }));
+    window.addEventListener('scroll', updateScrollEffects, { passive: true });
+    $('#toTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: stillness() ? 'instant' : 'smooth' }));
+    document.addEventListener('pointerup', event => {
+      const target = event.target.closest?.('button, a.primary-button, a.quiet-button'); if (!target || target.disabled) return;
+      const effects = fx();
+      if (effects.haptic) navigator.vibrate?.(8);
+      if (!effects.press || stillness()) return;
+      const dot = document.createElement('span'); dot.className = 'ripple'; dot.style.left = `${event.clientX}px`; dot.style.top = `${event.clientY}px`;
+      document.body.appendChild(dot); window.setTimeout(() => dot.remove(), 500);
+    }, { passive: true });
+
     // Image indisponible : on retire le cadre vide.
     document.addEventListener('error', event => {
       const image = event.target;
