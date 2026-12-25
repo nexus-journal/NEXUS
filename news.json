@@ -1,9 +1,575 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T07:56:07.008953+00:00",
-  "count": 276,
+  "updated_at": "2026-12-25T09:03:55.663390+00:00",
+  "count": 277,
   "collection_window_days": 14,
+  "sources_status": [
+    {
+      "source": "Air & Space Forces Magazine",
+      "category": "Défense",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "Monde",
+      "ok": true,
+      "items": 25
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Technologie",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "source": "Astronomy Now",
+      "category": "Exploration",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "BBC News",
+      "category": "Environnement",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "BBC News",
+      "category": "Monde",
+      "ok": true,
+      "items": 26
+    },
+    {
+      "source": "BBC News",
+      "category": "Sciences",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "BBC News",
+      "category": "Technologie",
+      "ok": true,
+      "items": 21
+    },
+    {
+      "source": "BBC News",
+      "category": "Économie",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "Breaking Defense",
+      "category": "Défense",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "CNBC",
+      "category": "Économie",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "Carbon Brief",
+      "category": "Environnement",
+      "ok": true,
+      "items": 12
+    },
+    {
+      "source": "Defense News",
+      "category": "Défense",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "Deutsche Welle",
+      "category": "Monde",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "ESA",
+      "category": "Exploration",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "Engadget",
+      "category": "Technologie",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "source": "Financial Times",
+      "category": "Économie",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "source": "France 24",
+      "category": "France",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "Grist",
+      "category": "Environnement",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "source": "Le Figaro",
+      "category": "France",
+      "ok": true,
+      "items": 19
+    },
+    {
+      "source": "Le Monde",
+      "category": "France",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "source": "Libération",
+      "category": "France",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Technologie",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "Mongabay",
+      "category": "Environnement",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "NASA",
+      "category": "Environnement",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "NASA",
+      "category": "Exploration",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "NPR",
+      "category": "Monde",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "NPR",
+      "category": "Économie",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "Nature",
+      "category": "Sciences",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Naval News",
+      "category": "Défense",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "New Scientist",
+      "category": "Exploration",
+      "ok": false,
+      "items": 0
+    },
+    {
+      "source": "New Scientist",
+      "category": "Sciences",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "RFI",
+      "category": "France",
+      "ok": true,
+      "items": 23
+    },
+    {
+      "source": "RUSI",
+      "category": "Défense",
+      "ok": false,
+      "items": 0
+    },
+    {
+      "source": "Science",
+      "category": "Sciences",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "ScienceDaily",
+      "category": "Environnement",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "ScienceDaily",
+      "category": "Sciences",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "Scientific American",
+      "category": "Sciences",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "Sky News",
+      "category": "Monde",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "Space.com",
+      "category": "Exploration",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "SpaceNews",
+      "category": "Exploration",
+      "ok": true,
+      "items": 11
+    },
+    {
+      "source": "TechCrunch",
+      "category": "Technologie",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "source": "The Economist",
+      "category": "Économie",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "The Guardian",
+      "category": "Environnement",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "The Guardian",
+      "category": "Monde",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "The Guardian",
+      "category": "Sciences",
+      "ok": true,
+      "items": 26
+    },
+    {
+      "source": "The Guardian",
+      "category": "Technologie",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "The Guardian",
+      "category": "Économie",
+      "ok": true,
+      "items": 19
+    },
+    {
+      "source": "The New York Times",
+      "category": "Monde",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "The Verge",
+      "category": "Technologie",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "The War Zone",
+      "category": "Défense",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "Universe Today",
+      "category": "Exploration",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "source": "WIRED",
+      "category": "Technologie",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "source": "Wall Street Journal",
+      "category": "Économie",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "source": "franceinfo",
+      "category": "France",
+      "ok": true,
+      "items": 30
+    }
+  ],
   "articles": [
+    {
+      "title": "Le pape prie pour la « paix de Noël » comme la trêve Ukraine-Russie le fait",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 25 Dec 2026 09:02:53 GMT",
+      "description": "Les commentaires du pontife apparaissent comme un cessez-le-feu de Noël de 48 heures entre la Russie et l'Ukraine.",
+      "source": "BBC News",
+      "category": "Monde",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+      "originalTitle": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "originalDescription": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
+    },
+    {
+      "title": "Du Chili à l’Indonésie en passant par les États-Unis, les célébrations de Noël à travers le monde",
+      "link": "https://www.lefigaro.fr/international/du-chili-a-l-indonesie-en-passant-par-les-etats-unis-les-celebrations-de-noel-a-travers-le-monde-20261225",
+      "date": "Fri, 25 Dec 2026 09:56:44 +0100",
+      "description": "EN IMAGES - Sapins géants, messes, illuminations… Le monde entier fête Noël avec des festivités.",
+      "source": "Le Figaro",
+      "category": "France",
+      "originalTitle": "Du Chili à l’Indonésie en passant par les États-Unis, les célébrations de Noël à travers le monde",
+      "originalDescription": "EN IMAGES - Sapins géants, messes, illuminations… Le monde entier fête Noël avec des festivités."
+    },
+    {
+      "title": "«Pourquoi le monsieur a voulu nous écraser ?» Après une agression raciste contre trois enfants à Lisieux, la famille se confie à «Libération»",
+      "link": "https://www.liberation.fr/societe/pourquoi-le-monsieur-a-voulu-nous-ecraser-apres-une-agression-raciste-contre-trois-enfants-a-lisieux-la-famille-se-confie-a-liberation-20261223_4HFVZ4UUIFELLDVJUKWG3K3G6Q/",
+      "date": "Fri, 25 Dec 2026 08:51:23 +0000",
+      "description": "Mardi 15 décembre, trois frères âgés de 5, 11 et 16 ans affirment avoir été la cible d’agression et d’insultes par un automobiliste en raison de leur couleur de peau. L’homme, visé dans d’autres affaires et proche des idées d’extrême droite, a été placé en détention provisoire.",
+      "source": "Libération",
+      "category": "France",
+      "originalTitle": "«Pourquoi le monsieur a voulu nous écraser ?» Après une agression raciste contre trois enfants à Lisieux, la famille se confie à «Libération»",
+      "originalDescription": "Mardi 15 décembre, trois frères âgés de 5, 11 et 16 ans affirment avoir été la cible d’agression et d’insultes par un automobiliste en raison de leur couleur de peau. L’homme, visé dans d’autres affaires et proche des idées d’extrême droite, a été placé en détention provisoire."
+    },
+    {
+      "title": "En Australie continentale, la neige de Noël est rare en été",
+      "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "date": "Fri, 25 Dec 2026 08:50:57 GMT",
+      "description": "Balayage de l'air frais de l'Antarctique transforme la pluie en neige dans le sol supérieur de la Nouvelle-Galles du Sud après une vague de chaleur Alors que le nord-ouest de l'Europe connaît l'un de ses Noëls les plus chauds, une partie de l'Australie, au milieu de l'été, a vu de rares neiges de Noël. La haute pression qui se dirige vers l'est vers le sud de l'Australie a attiré une réserve d'air antarctique frais dans le sud du continent au début de la semaine, balayant les conditions de l'onde de chaleur. Pendant deux jours,",
+      "source": "The Guardian",
+      "category": "Environnement",
+      "imageUrl": "https://i.guim.co.uk/img/media/2a5b530e1ef6edcf89621df8890370ba99abb30f/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=750199da69f4ca87d8e06c7819cf905e",
+      "originalTitle": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "originalDescription": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of Australia drew a pool of cool Antarctic air into southern parts of the continent earlier this week, sweeping away heatwave conditions. Over two days, maximum temperatures across much of low-lying south-eastern Australia fell from the high 30sC -low 40sC on Tuesday to around 20-25C on Christmas Eve, 5-15C below average. Sydney is forecast to reach just 21C on Friday, which would be its coolest Christmas Day for 14 years. Over the higher ground of New South Wales, temperatures fell below zero on the morning of Christmas Eve, turning rain to snow above around 1,700m, which settled on peaks and villages. While further rain and cool conditions are expected on Christmas Day, strengthening and increasingly easterly winds are likely to bring less cold, maritime air to the highest ground, reducing the chances of snow. Mainland Australia last had significant Christmas Day snow in 2006. Continue reading..."
+    },
+    {
+      "title": "Le pape Léon XIV appelle à la paix dans le monde à la messe de Noël",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 08:49:21 +0000",
+      "description": "Le pape Léon XIV a prononcé un message d'espérance et de paix lors de la messe de Noël",
+      "source": "Al Jazeera",
+      "category": "Monde",
+      "originalTitle": "Pope Leo XIV calls for peace around the world at Christmas mass",
+      "originalDescription": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass"
+    },
+    {
+      "title": "Photos: Célébrations de Noël dans le monde",
+      "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+      "date": "Fri, 25 Dec 2026 08:48:49 +0000",
+      "description": "La fête est célébrée avec des messes et des veillées, des rencontres et des apparitions du Père Noël.",
+      "source": "The New York Times",
+      "category": "Monde",
+      "imageUrl": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-hlqc/25xp-christmas-in-photos-hlqc-mediumSquareAt3X.jpg",
+      "originalTitle": "Photos: Christmas Celebrations Around the World",
+      "originalDescription": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa."
+    },
+    {
+      "title": "Un Noël de chagrin pour les familles vénézuéliennes six mois après le tremblement de terre",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 08:46:24 +0000",
+      "description": "Six mois après les tremblements de terre mortels, les familles vénézuéliennes sont retournées dans les ruines le soir de Noël pour se souvenir de leurs proches.",
+      "source": "Al Jazeera",
+      "category": "Monde",
+      "originalTitle": "A Christmas of grief for Venezuela families six months after earthquake",
+      "originalDescription": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones."
+    },
+    {
+      "title": "Comment s'installent les nouveaux animaux de l'Ouest",
+      "link": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 25 Dec 2026 08:32:25 GMT",
+      "description": "Les gardiens donnent à la BBC une mise à jour sur plusieurs nouveaux arrivants pour marquer Noël et ont partagé de nouvelles photos des jeunes animaux.",
+      "source": "BBC News",
+      "category": "Sciences",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/329d/live/13806c70-fac9-11f1-ae35-e9a3296410f4.png",
+      "originalTitle": "How the West's new animal arrivals are settling in",
+      "originalDescription": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals."
+    },
+    {
+      "title": "Neige, vent et pluies torrentielles : la fête de Noël perturbée par les intempéries aux Etats-Unis",
+      "link": "https://www.franceinfo.fr/monde/usa/neige-vent-et-pluies-torrentielles-la-fete-de-noel-perturbee-par-les-intemperies-aux-etats-unis_8344055.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 25 Dec 2026 09:32:04 +0100",
+      "description": "De fortes chutes de neige se sont abattues sur le Nord-Ouest, tandis que des pluies torrentielles se sont abattues dans l'est des Etats-Unis.",
+      "source": "franceinfo",
+      "category": "France",
+      "imageUrl": "https://www.franceinfo.fr/pictures/qkGj6RYgXSmyow5B9Tsmd-v4qDg/0x364:3500x2333/432x243/filters:format(jpg)/2026/12/25/6b2e29faabe1c864378344.jpg",
+      "originalTitle": "Neige, vent et pluies torrentielles : la fête de Noël perturbée par les intempéries aux Etats-Unis",
+      "originalDescription": "De fortes chutes de neige se sont abattues sur le Nord-Ouest, tandis que des pluies torrentielles se sont abattues dans l'est des Etats-Unis."
+    },
+    {
+      "title": "Suspicion de cyberattaque contre le site de télépaiement des amendes, l’accès à la plateforme suspendu",
+      "link": "https://www.liberation.fr/economie/economie-numerique/suspicion-de-cyberattaque-contre-le-site-de-telepaiement-des-amendes-lacces-a-la-plateforme-suspendu-20261225_OAML32H5AJAGDP7QOMLC6HROD4/",
+      "date": "Fri, 25 Dec 2026 08:30:37 +0000",
+      "description": "Les contraventions doivent toutefois continuer à être réglées, insiste le ministère de l’Intérieur. Par courrier, par serveur vocal interactif, auprès des buralistes ou sur les terminaux de la Française des Jeux.",
+      "source": "Libération",
+      "category": "France",
+      "originalTitle": "Suspicion de cyberattaque contre le site de télépaiement des amendes, l’accès à la plateforme suspendu",
+      "originalDescription": "Les contraventions doivent toutefois continuer à être réglées, insiste le ministère de l’Intérieur. Par courrier, par serveur vocal interactif, auprès des buralistes ou sur les terminaux de la Française des Jeux."
+    },
+    {
+      "title": "Chômage, IA, alternance en berne… Ces jeunes tentés de lâcher leurs études",
+      "link": "https://www.lefigaro.fr/actualite-france/chomage-ia-alternance-en-berne-ces-jeunes-tentes-de-lacher-leurs-etudes-20261225",
+      "date": "Fri, 25 Dec 2026 09:30:00 +0100",
+      "description": "RÉCIT - Face à la crise du marché du travail, certains étudiants doutent de l’utilité d’obtenir un diplôme universitaire et envisagent de commencer leur carrière professionnelle sans plus attendre.",
+      "source": "Le Figaro",
+      "category": "France",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/18/f63417868ddeb97498b707b47e0897236cf54bba70fca334eab15e0104cb0d92.jpg",
+      "originalTitle": "Chômage, IA, alternance en berne… Ces jeunes tentés de lâcher leurs études",
+      "originalDescription": "RÉCIT - Face à la crise du marché du travail, certains étudiants doutent de l’utilité d’obtenir un diplôme universitaire et envisagent de commencer leur carrière professionnelle sans plus attendre."
+    },
+    {
+      "title": "La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba",
+      "link": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html",
+      "date": "Fri, 25 Dec 2026 09:25:58 +0100",
+      "description": "Le président américain, Donald Trump, a déclaré jeudi qu’il déciderait « au cours des prochaines semaines » de la nécessité ou non d’une opération armée contre l’Etat insulaire des Caraïbes.",
+      "source": "Le Monde",
+      "category": "France",
+      "imageUrl": "https://img.lemde.fr/2026/12/17/157/0/3723/1861/644/322/60/0/64c0c62_ftp-1-lwm9rbyckj3m-2026-12-17t222447z-933186975-rc291palby3x-rtrmadp-3-cuba-assembly.JPG",
+      "originalTitle": "La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba",
+      "originalDescription": "Le président américain, Donald Trump, a déclaré jeudi qu’il déciderait « au cours des prochaines semaines » de la nécessité ou non d’une opération armée contre l’Etat insulaire des Caraïbes."
+    },
+    {
+      "title": "États-Unis: quand la foi chrétienne devient un argument marketing",
+      "link": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261225-%C3%A9tats-unis-quand-la-foi-chr%C3%A9tienne-devient-un-argument-marketing",
+      "date": "Fri, 25 Dec 2026 08:17:38 GMT",
+      "description": "Aux États-Unis, certaines entreprises utilisent désormais les références au christianisme pour vendre leurs produits. Un phénomène qui touche même le marché des boissons énergisantes, avec des marques qui revendiquent ouvertement leur dimension religieuse. Une stratégie commerciale qui dépasse largement le secteur des boissons.",
+      "source": "RFI",
+      "category": "France",
+      "imageUrl": "https://s.rfi.fr/media/display/38d5a4d8-d2f0-11f0-8c80-005056a97e36/w:1024/p:16x9/000-87BP992.jpg",
+      "originalTitle": "États-Unis: quand la foi chrétienne devient un argument marketing",
+      "originalDescription": "Aux États-Unis, certaines entreprises utilisent désormais les références au christianisme pour vendre leurs produits. Un phénomène qui touche même le marché des boissons énergisantes, avec des marques qui revendiquent ouvertement leur dimension religieuse. Une stratégie commerciale qui dépasse largement le secteur des boissons."
+    },
+    {
+      "title": "En Argentine et au-delà, les surtaxes du FMI sapent la démocratie",
+      "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 08:15:01 +0000",
+      "description": "Les frais de prêt punitifs du FMI renforcent l'austérité, nuisent aux services publics et alimentent la répression dans les pays endettés.",
+      "source": "Al Jazeera",
+      "category": "Monde",
+      "originalTitle": "In Argentina and beyond, IMF surcharges are undermining democracy",
+      "originalDescription": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries."
+    },
+    {
+      "title": "Guadeloupe : un homme mortellement blessé par des gendarmes lors d'un braquage",
+      "link": "https://www.lefigaro.fr/actualite-france/guadeloupe-un-homme-mortellement-blesse-par-des-gendarmes-lors-d-un-braquage-20261225",
+      "date": "Fri, 25 Dec 2026 09:14:10 +0100",
+      "description": "La section de recherche (SR) de la gendarmerie de Pointe-à-Pitre a été saisie de l’enquête sur l’usage par les gendarmes de leur arme.",
+      "source": "Le Figaro",
+      "category": "France",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/25/2099f8b39dc5f4f46bc0728e3666db44555f2e1bff669fa24bf1aa0f652bcb8d.jpg",
+      "originalTitle": "Guadeloupe : un homme mortellement blessé par des gendarmes lors d'un braquage",
+      "originalDescription": "La section de recherche (SR) de la gendarmerie de Pointe-à-Pitre a été saisie de l’enquête sur l’usage par les gendarmes de leur arme."
+    },
+    {
+      "title": "«Un immense gâchis» : le BHV, célèbre grand magasin parisien, fermera définitivement le 27 décembre",
+      "link": "https://www.liberation.fr/economie/conso/un-immense-gachis-le-bhv-celebre-grand-magasin-parisien-fermera-definitivement-le-27-decembre-20261225_EEVPPJSDNBG47LKAH3BEZWYDTQ/",
+      "date": "Fri, 25 Dec 2026 08:08:14 +0000",
+      "description": "Cette décision rendue publique jeudi 24 décembre, intervient alors que l’enseigne s’apprête à être placée en liquidation judiciaire, faute d’offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie.",
+      "source": "Libération",
+      "category": "France",
+      "originalTitle": "«Un immense gâchis» : le BHV, célèbre grand magasin parisien, fermera définitivement le 27 décembre",
+      "originalDescription": "Cette décision rendue publique jeudi 24 décembre, intervient alors que l’enseigne s’apprête à être placée en liquidation judiciaire, faute d’offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie."
+    },
+    {
+      "title": "Noël devient un luxe pour trop d'Africains",
+      "link": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 08:06:18 +0000",
+      "description": "Malgré la croissance économique, les familles africaines peinent à mettre de la nourriture sur la table et à retrouver leurs proches.",
+      "source": "Al Jazeera",
+      "category": "Monde",
+      "originalTitle": "Christmas is becoming a luxury for too many Africans",
+      "originalDescription": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones."
+    },
+    {
+      "title": "Est-ce qu'une sortie de l'impôt en Italie pourrait être un paradis pour les super-riches ?",
+      "link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "date": "Fri, 25 Dec 2026 08:00:47 GMT",
+      "description": "Giorgia Meloni, qui se bat pour une élection en 2027, prépare une taxe sur les personnes fortunées, mais a fait face à un choc Les appels à taxer les riches se sont multipliés cette année, et l'Europe en particulier a dirigé la charge. Des centaines de milliers de personnes à travers le continent ont protesté contre l'augmentation du coût de la vie, appelant leurs gouvernements à taxer les plus riches de la société pour combler les lacunes dans les services publics. Même l'Italie, qui depuis des années courtise",
+      "source": "The Guardian",
+      "category": "Monde",
+      "imageUrl": "https://i.guim.co.uk/img/media/f57e1e41a68ab545ea7eb5f040d2104f1694f8ed/510_0_4529_3625/master/4529.jpg?width=140&quality=85&auto=format&fit=max&s=db232430543ac73fd7b4354675c047cd",
+      "originalTitle": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+      "originalDescription": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public services. Even Italy, which for years has courted the wealthy with a generous flat tax regime on overseas income, has debated an “exit tax” on high-net-worth individuals leaving the country this year. Continue reading..."
+    },
+    {
+      "title": "Un jour, une visite pour préparer le bac : admirer des météorites et des quartz géants à la galerie de minéralogie",
+      "link": "https://www.lemonde.fr/intimites/article/2026/12/25/un-jour-une-visite-pour-preparer-le-bac-admirer-des-meteorites-et-des-quartz-geants-a-la-galerie-de-mineralogie_6825240_6190330.html",
+      "date": "Fri, 25 Dec 2026 09:00:09 +0100",
+      "description": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la spécialité SVT.",
+      "source": "Le Monde",
+      "category": "France",
+      "imageUrl": "https://img.lemde.fr/2026/12/22/400/0/4838/2419/644/322/60/0/1e156ed_upload-1-dweujulfnvao-tre-sors-de-la-terre-mnhn-jean-christophe-domenech.jpg",
+      "originalTitle": "Un jour, une visite pour préparer le bac : admirer des météorites et des quartz géants à la galerie de minéralogie",
+      "originalDescription": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la spécialité SVT."
+    },
+    {
+      "title": "Cette enquête fouillée qui démontre plus que jamais la réalité historique de l’existence de Jésus",
+      "link": "https://www.lefigaro.fr/actualite-france/cette-enquete-fouillee-qui-demontre-plus-que-jamais-la-realite-historique-de-l-existence-de-jesus-20261225",
+      "date": "Fri, 25 Dec 2026 09:00:00 +0100",
+      "description": "L’ingénieur Olivier Bonnassies démontre que jamais la crédibilité du christianisme n’a reposé sur autant de faits convergents et solidement documentés.",
+      "source": "Le Figaro",
+      "category": "France",
+      "imageUrl": "https://i.f1g.fr/media/cms/2277x1281_crop/2026/12/23/776c80d55e8c547e1c741cae701278e7e98f6b4ecc655c5cf31d51c8487af084.jpg",
+      "originalTitle": "Cette enquête fouillée qui démontre plus que jamais la réalité historique de l’existence de Jésus",
+      "originalDescription": "L’ingénieur Olivier Bonnassies démontre que jamais la crédibilité du christianisme n’a reposé sur autant de faits convergents et solidement documentés."
+    },
+    {
+      "title": "Jusqu'à 23°C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale",
+      "link": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 25 Dec 2026 08:57:43 +0100",
+      "description": "Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France.",
+      "source": "franceinfo",
+      "category": "France",
+      "imageUrl": "https://www.franceinfo.fr/pictures/b5kvy-pgzST-ahuNKKrC1jJzX8w/0x191:4198x2552/432x243/filters:format(jpg)/2026/12/25/6b2e21ee5ac4a955231069.jpg",
+      "originalTitle": "Jusqu'à 23°C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale",
+      "originalDescription": "Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France."
+    },
+    {
+      "title": "Rétrospective: le foot africain dans tous ses états en 2026",
+      "link": "https://www.rfi.fr/fr/afrique-foot/20261225-r%C3%A9trospective-le-foot-africain-dans-tous-ses-%C3%A9tats-en-2026",
+      "date": "Fri, 25 Dec 2026 07:54:16 GMT",
+      "description": "L’année 2026 du foot africain a débuté par la CAN 2025 et s’est quasiment achevée avec la… CAN 2025. Entre-temps, les Sundowns ont gagné la Ligue des champions, puis ont trouvé le moyen de ne pas participer à la suivante. Le Cameroun a vu ses filles remporter la CAN, Yan Diomandé a explosé les compteurs et Achraf Hakimi est resté incontesté au palmarès du meilleur joueur africain. Des terrains aux instances, les rebondissements se sont succédé, parfois bien après le coup de sifflet final. Retour sur une année dantesque où le football africain est passé par toutes les émotions.",
+      "source": "RFI",
+      "category": "France",
+      "imageUrl": "https://s.rfi.fr/media/display/5dd8e234-fad3-11f1-8db1-dda51d11c6f2/w:1024/p:16x9/AFP-20260118-936P47H-v4-HighRes-TopshotFblAfr2025Match52SenMar.jpg",
+      "originalTitle": "Rétrospective: le foot africain dans tous ses états en 2026",
+      "originalDescription": "L’année 2026 du foot africain a débuté par la CAN 2025 et s’est quasiment achevée avec la… CAN 2025. Entre-temps, les Sundowns ont gagné la Ligue des champions, puis ont trouvé le moyen de ne pas participer à la suivante. Le Cameroun a vu ses filles remporter la CAN, Yan Diomandé a explosé les compteurs et Achraf Hakimi est resté incontesté au palmarès du meilleur joueur africain. Des terrains aux instances, les rebondissements se sont succédé, parfois bien après le coup de sifflet final. Retour sur une année dantesque où le football africain est passé par toutes les émotions."
+    },
     {
       "title": "Le pape Léon XIV espère que «la paix de Noël» se répandra sur toute la terre",
       "link": "https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224",
@@ -27,14 +593,45 @@
       "originalDescription": "Donald Trump a déclaré qu’il déciderait «au cours des prochaines semaines» de la nécessité ou non d’une intervention militaire sur l’île communiste."
     },
     {
-      "title": "Cancer du pancréas : l’accès au Rasonque, «c’est le plus cadeau de Noël que j’ai pu recevoir», se réjouit Valérie Paecht",
+      "title": "Le Japon augmente les dépenses quinquennales des troupes américaines pour atteindre 10,25 milliards de dollars",
+      "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 07:47:58 +0000",
+      "description": "Tokyo s'engage à accueillir des troupes américaines dans un contexte de tensions régionales croissantes, augmentant sa contribution de 51 pour cent.",
+      "source": "Al Jazeera",
+      "category": "Monde",
+      "originalTitle": "Japan boosts five-year spending on US troops to record $10.25bn",
+      "originalDescription": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent."
+    },
+    {
+      "title": "Cancer du pancréas : l’accès au Rasonque, «c’est le plus beau cadeau de Noël que j’ai pu recevoir», se réjouit Valérie Paecht",
       "link": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/",
       "date": "Fri, 25 Dec 2026 07:43:21 +0000",
       "description": "Ce vendredi 25 décembre, la patiente de 65 ans a exprimé sa joie sur France Info. Jeudi, Emmanuel Macron avait annoncé que le laboratoire américain acceptait de déposer une demande d’accès précoce à son traitement en France.",
       "source": "Libération",
       "category": "France",
-      "originalTitle": "Cancer du pancréas : l’accès au Rasonque, «c’est le plus cadeau de Noël que j’ai pu recevoir», se réjouit Valérie Paecht",
+      "originalTitle": "Cancer du pancréas : l’accès au Rasonque, «c’est le plus beau cadeau de Noël que j’ai pu recevoir», se réjouit Valérie Paecht",
       "originalDescription": "Ce vendredi 25 décembre, la patiente de 65 ans a exprimé sa joie sur France Info. Jeudi, Emmanuel Macron avait annoncé que le laboratoire américain acceptait de déposer une demande d’accès précoce à son traitement en France."
+    },
+    {
+      "title": "La Russie lance un blitz sur l'Ukraine avant le cessez-le-feu, insiste pour gagner",
+      "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 07:26:31 +0000",
+      "description": "La Russie lance des attaques aériennes majeures contre l'Ukraine avant le cessez-le-feu de Noël prévu, visant Kiev et d'autres villes.",
+      "source": "Al Jazeera",
+      "category": "Monde",
+      "originalTitle": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "originalDescription": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities."
+    },
+    {
+      "title": "Réveillon de Noël : des maraudes et repas partagés pour rompre l’isolement",
+      "link": "https://www.franceinfo.fr/decouverte/noel/reveillon-de-noel-des-maraudes-et-repas-partages-pour-rompre-l-isolement_8344034.html#xtor=RSS-3-[lestitres]",
+      "date": "Fri, 25 Dec 2026 08:25:52 +0100",
+      "description": "Pour le réveillon de Noël, plusieurs maraudes et repas solidaires ont été organisés de Bordeaux aux Côtes-d'Armor. Découvrez comment des bénévoles accompagnent les plus démunis pour un moment de partage et de dignité retrouvé.",
+      "source": "franceinfo",
+      "category": "France",
+      "imageUrl": "https://www.franceinfo.fr/pictures/sXbAd_ebOvKEPkpCAUmmcLZRLAg/26x0:1491x824/432x243/filters:format(jpg)/2026/12/25/6b2e1a58e765d694166211.jpg",
+      "originalTitle": "Réveillon de Noël : des maraudes et repas partagés pour rompre l’isolement",
+      "originalDescription": "Pour le réveillon de Noël, plusieurs maraudes et repas solidaires ont été organisés de Bordeaux aux Côtes-d'Armor. Découvrez comment des bénévoles accompagnent les plus démunis pour un moment de partage et de dignité retrouvé."
     },
     {
       "title": "Retour sur l'année 2026: en Afrique, multiplication des accords migratoires avec les États-Unis",
@@ -48,28 +645,6 @@
       "originalDescription": "Retour sur les expulsions de migrants depuis les États-Unis vers des « pays tiers », qui se sont multipliées en 2026. L'Afrique est le continent qui a signé le plus d'accords, avec au moins treize pays concernés, dont le Ghana, la Centrafrique, la République démocratique du Congo ou encore la Sierra Leone. Mais ces accords migratoires, négociés au cas par cas, témoignent de rapports de force asymétriques et mettent à l'épreuve le droit international."
     },
     {
-      "title": "Picard, Legami, Pandora… Avant la sortie de la série, comment la folie Harry Potter s’invite dans tous les rayons",
-      "link": "https://www.lefigaro.fr/conso/picard-legami-pandora-avant-la-sortie-de-la-serie-comment-la-folie-harry-potter-s-invite-dans-tous-les-rayons-20261225",
-      "date": "Fri, 25 Dec 2026 08:15:00 +0100",
-      "description": "À l’occasion du retour du célèbre sorcier à l’écran ce vendredi 25 décembre, dans une nouvelle série diffusée sur HBO Max, des marques de tous horizons multiplient les collaborations avec la licence star. Avec la promesse de belles retombées financières.",
-      "source": "Le Figaro",
-      "category": "France",
-      "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/24/bb41078b48640edcb7fe012451cfd75381edd9616c02371c5a12ffe33e7a9d2c.jpg",
-      "originalTitle": "Picard, Legami, Pandora… Avant la sortie de la série, comment la folie Harry Potter s’invite dans tous les rayons",
-      "originalDescription": "À l’occasion du retour du célèbre sorcier à l’écran ce vendredi 25 décembre, dans une nouvelle série diffusée sur HBO Max, des marques de tous horizons multiplient les collaborations avec la licence star. Avec la promesse de belles retombées financières."
-    },
-    {
-      "title": "Un Léon Marchand record, le biathlon et le badminton français au sommet, le judo en plein doute… Les coups de cœur et de griffe d’une folle année",
-      "link": "https://www.lefigaro.fr/sports/jeux-olympiques/un-leon-marchand-record-le-biathlon-et-le-badminton-francais-au-sommet-le-judo-en-plein-doute-les-coups-de-coeur-et-de-griffe-d-une-folle-annee-20261225",
-      "date": "Fri, 25 Dec 2026 08:15:00 +0100",
-      "description": "DÉCRYPTAGE – Des Jeux d’hiver en février au Masters de badminton, en passant par un été studieux, l’année 2026 n’a pas manqué de saveurs au sein des sports olympiques, même si toutes ne furent pas savoureuses.",
-      "source": "Le Figaro",
-      "category": "France",
-      "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/24/02636002cecba521884308eb27a37890da3cd5126d44347da3f1163776b2b151.jpg",
-      "originalTitle": "Un Léon Marchand record, le biathlon et le badminton français au sommet, le judo en plein doute… Les coups de cœur et de griffe d’une folle année",
-      "originalDescription": "DÉCRYPTAGE – Des Jeux d’hiver en février au Masters de badminton, en passant par un été studieux, l’année 2026 n’a pas manqué de saveurs au sein des sports olympiques, même si toutes ne furent pas savoureuses."
-    },
-    {
       "title": "Deux personnes meurent noyées à Ploemeur, près de Lorient",
       "link": "https://www.liberation.fr/societe/deux-personnes-meurent-noyees-a-ploemeur-pres-de-lorient-20261225_GGJ7TFAAXNCQ3E7H4KJIWL6VXE/",
       "date": "Fri, 25 Dec 2026 07:13:38 +0000",
@@ -80,36 +655,15 @@
       "originalDescription": "Une femme d’une quarantaine d’années, happée par une vague, ainsi qu’un jeune promeneur de 25 ans qui tentait de lui porter secours, sont morts jeudi 24 décembre dans l’après-midi."
     },
     {
-      "title": "Richarlison quitte Tottenham pour rejoindre Trabzonspor, se lie avec Salah",
-      "link": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 07:11:28 +0000",
-      "description": "Richarlison, qui avait encore six mois sur son contrat Tottenham, a été le meilleur buteur du club la saison dernière.",
-      "source": "Al Jazeera",
-      "category": "Monde",
-      "originalTitle": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-      "originalDescription": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season."
-    },
-    {
-      "title": "L'accès accéléré au nouveau traitement contre le cancer du pancréas est \"le plus beau cadeau de Noël que j'aie pu recevoir\", salue Valérie Paecht",
+      "title": "Cancer du pancréas : l’accès au Rasonque \"est le plus beau cadeau de Noël que j'aie pu recevoir\", déclare Valérie Paecht",
       "link": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]",
       "date": "Fri, 25 Dec 2026 08:08:50 +0100",
       "description": "Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement.",
       "source": "franceinfo",
       "category": "France",
       "imageUrl": "https://www.franceinfo.fr/pictures/kXdyEE07U2hZMINYZ78AmbKafBw/0x529:6720x4309/432x243/filters:format(jpg)/2026/12/25/6b2e1647b705e522476966.jpg",
-      "originalTitle": "L'accès accéléré au nouveau traitement contre le cancer du pancréas est \"le plus beau cadeau de Noël que j'aie pu recevoir\", salue Valérie Paecht",
+      "originalTitle": "Cancer du pancréas : l’accès au Rasonque \"est le plus beau cadeau de Noël que j'aie pu recevoir\", déclare Valérie Paecht",
       "originalDescription": "Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement."
-    },
-    {
-      "title": "Top 14 : «Il y a quelque chose qui ne fonctionne pas dans notre manière de travailler», déplore le capitaine rochelais, Grégory Alldritt",
-      "link": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-il-y-a-quelque-chose-qui-ne-fonctionne-pas-dans-notre-maniere-de-travailler-deplore-le-capitaine-rochelais-gregory-alldritt-20261225",
-      "date": "Fri, 25 Dec 2026 08:08:00 +0100",
-      "description": "Samedi dernier, La Rochelle a concédé face au dernier, Castres, sa troisième défaite de la saison à domicile. Alors que les supporters s’agacent et que la crise couve, le capitaine des Maritimes a fait passer des messages.",
-      "source": "Le Figaro",
-      "category": "France",
-      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/24/e271b591b1b43c2b26d4f416a181abcc750de32b59d1f0500187497032dce9a6.jpg",
-      "originalTitle": "Top 14 : «Il y a quelque chose qui ne fonctionne pas dans notre manière de travailler», déplore le capitaine rochelais, Grégory Alldritt",
-      "originalDescription": "Samedi dernier, La Rochelle a concédé face au dernier, Castres, sa troisième défaite de la saison à domicile. Alors que les supporters s’agacent et que la crise couve, le capitaine des Maritimes a fait passer des messages."
     },
     {
       "title": "Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba",
@@ -156,17 +710,6 @@
       "originalDescription": "L’année noire pour les automobilistes lors du passage à la pompe est un âge d’or pour le négoce du pétrole. Les pactoles historiques engrangés par les grandes maisons de trading le doivent autant à l’envolée des cours liée à la guerre au Moyen-Orient qu’à des opérations spéciales, comme au Venezuela."
     },
     {
-      "title": "Numérologie 2027 : toutes les prévisions de cette année universelle 11/2",
-      "link": "https://madame.lefigaro.fr/astro/numerologie-2027-toutes-les-previsions-de-cette-annee-universelle-11-2-20261225",
-      "date": "Fri, 25 Dec 2026 08:00:00 +0100",
-      "description": "Que disent les nombres de votre avenir ? Calculez votre “année personnelle”pour identifier vos lignes de force et vous réinventer en profondeur pour cette année 2027.",
-      "source": "Le Figaro",
-      "category": "France",
-      "imageUrl": "https://i.f1g.fr/media/cms/2732x1449_crop/2026/12/17/88d7b57046f028d6692a599d8d9ff6dffa0a07691ac362ebd90199b3164b0c0f.jpg",
-      "originalTitle": "Numérologie 2027 : toutes les prévisions de cette année universelle 11/2",
-      "originalDescription": "Que disent les nombres de votre avenir ? Calculez votre “année personnelle”pour identifier vos lignes de force et vous réinventer en profondeur pour cette année 2027."
-    },
-    {
       "title": "Junior Mesa, Sault, Findom… Qu’est-ce qu’on écoute à Noël ?",
       "link": "https://www.liberation.fr/culture/musique/junior-mesa-sault-findom-quest-ce-quon-ecoute-a-noel-20261225_BR4LI6UKFJHHPM2LJUNBXW2OI4/",
       "date": "Fri, 25 Dec 2026 07:00:00 +0000",
@@ -188,16 +731,6 @@
       "originalDescription": "Le président américain a affirmé jeudi 24 décembre qu'il déciderait « au cours des prochaines semaines » d'une éventuelle intervention militaire contre Cuba, alors que Washington accentue sa pression sur l'île communiste. De son côté, La Havane dit intensifier sa préparation au combat."
     },
     {
-      "title": "Le nombre de morts ébranlées au Pérou atteint 64 à mesure que les opérations de sauvetage se poursuivent",
-      "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 06:55:02 +0000",
-      "description": "Le glissement de terrain est le second en autant de semaines à frapper le pays, après de fortes pluies liées au phénomène El Nino.",
-      "source": "Al Jazeera",
-      "category": "Monde",
-      "originalTitle": "Peru landslide death toll climbs to 64 as rescue operations continue",
-      "originalDescription": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon."
-    },
-    {
       "title": "Le Japon paiera 50 pour cent plus pour la présence des troupes américaines",
       "link": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
       "date": "Fri, 25 Dec 2026 06:48:42 +0000",
@@ -207,16 +740,6 @@
       "imageUrl": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-japan-us-troops-bmlz/25int-japan-us-troops-bmlz-mediumSquareAt3X.jpg",
       "originalTitle": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
       "originalDescription": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load."
-    },
-    {
-      "title": "L'Iran a-t-il utilisé des puces Nvidia introduites clandestinement sur ses drones pour cibler les bases américaines ?",
-      "link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 06:47:54 +0000",
-      "description": "Les puces Nvidia ont trouvé leur chemin en Iran malgré l'interdiction américaine de vendre des semi-conducteurs à Téhéran, rapporte le NY Times.",
-      "source": "Al Jazeera",
-      "category": "Monde",
-      "originalTitle": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-      "originalDescription": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports."
     },
     {
       "title": "Le pape Léon XIV espère que \"la paix de Noël\" se répandra sur toute la Terre",
@@ -230,16 +753,6 @@
       "originalDescription": "Le pape a fait cette déclaration lors de la messe du réveillon de Noël à Rome, jeudi soir. Il doit délivrer sa traditionnelle bénédiction de Noël vendredi à midi."
     },
     {
-      "title": "Irak Selon le Premier ministre, l'armée sera déployée partout au pays",
-      "link": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 06:40:04 +0000",
-      "description": "Le gouvernement d'Ali al-Zaidi s'emploie à placer les groupes armés sous le contrôle de l'État et à lutter contre la corruption.",
-      "source": "Al Jazeera",
-      "category": "Monde",
-      "originalTitle": "Iraq’s prime minister says army to be deployed across country",
-      "originalDescription": "Ali al-Zaidi's government is working to bring armed groups under state control and combat corruption."
-    },
-    {
       "title": "«Harry Potter»: regarder la série ou boycotter, le casse-tête des fans",
       "link": "https://www.rfi.fr/fr/culture/20261225-harry-potter-regarder-la-s%C3%A9rie-ou-boycotter-le-casse-t%C3%AAte-des-fans",
       "date": "Fri, 25 Dec 2026 06:37:45 GMT",
@@ -251,121 +764,15 @@
       "originalDescription": "Ce vendredi 25 décembre, Poudlard rouvre ses portes pour une nouvelle génération de spectateurs. Mais entre ferveur planétaire et rejet des prises de position de J.K. Rowling sur le genre, le lancement de la série confronte les fans à un dilemme inédit : peut-on encore consommer une œuvre sans financer le combat politique de sa créatrice qui milite depuis des années contre les droits des personnes transgenres ?"
     },
     {
-      "title": "Cummins, Hazelwood retour pour l'Australie Test de boxe jour vs Nouvelle-Zélande",
-      "link": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 06:37:03 +0000",
-      "description": "L'Australie, qui traque 1-0 dans la série de quatre matches, fait quatre changements à son équipe pour le test à Melbourne.",
-      "source": "Al Jazeera",
-      "category": "Monde",
-      "originalTitle": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
-      "originalDescription": "Australia, who trail 1-0 in four-match series, make four changes to their team for the Test in Melbourne."
-    },
-    {
-      "title": "\"On l'a vécu comme une trahison\" : face aux positions transphobes de J.K. Rowling, le dilemme des fans d'Harry Potter",
-      "link": "https://www.franceinfo.fr/culture/livres/harry-potter/on-l-a-vecu-comme-une-trahison-face-aux-positions-transphobes-de-j-k-rowling-le-dilemme-des-fans-d-harry-potter_8341307.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 25 Dec 2026 07:32:08 +0100",
-      "description": "Une nouvelle série Harry Potter arrive vendredi 25 décembre, mais les prises de position transphobes de J.K. Rowling continuent de diviser les fans. Entre appels au boycott et attachement à la saga, certains peinent à concilier leur amour de l'œuvre avec les engagements de son autrice.",
-      "source": "franceinfo",
-      "category": "France",
-      "imageUrl": "https://www.franceinfo.fr/pictures/98oyfVo9kNFFiLW7wcUhETdjI7U/0x200:3840x2360/432x243/filters:format(jpg)/2026/12/23/6b2bc2497e031369724954.jpg",
-      "originalTitle": "\"On l'a vécu comme une trahison\" : face aux positions transphobes de J.K. Rowling, le dilemme des fans d'Harry Potter",
-      "originalDescription": "Une nouvelle série Harry Potter arrive vendredi 25 décembre, mais les prises de position transphobes de J.K. Rowling continuent de diviser les fans. Entre appels au boycott et attachement à la saga, certains peinent à concilier leur amour de l'œuvre avec les engagements de son autrice."
-    },
-    {
-      "title": "Mon angoisse de Noël : «Je ne veux pas que mon père ou ma mère se sente lésé, moins aimé ou moins important que l’autre»",
-      "link": "https://www.liberation.fr/lifestyle/parentalites/mon-angoisse-de-noel-je-ne-veux-pas-que-mon-pere-ou-ma-mere-se-sente-lese-moins-aime-ou-moins-important-que-lautre-20261225_YI5OVHC74VBNTHWNJHDL7R5EQE/",
-      "date": "Fri, 25 Dec 2026 06:29:00 +0000",
-      "description": "La semaine la plus stressante de l’année ? Dans le cinquième épisode de notre série, Valentin dévoile ses stratagèmes pour s’éviter les reproches au réveillon après la séparation de ses parents.",
-      "source": "Libération",
-      "category": "France",
-      "originalTitle": "Mon angoisse de Noël : «Je ne veux pas que mon père ou ma mère se sente lésé, moins aimé ou moins important que l’autre»",
-      "originalDescription": "La semaine la plus stressante de l’année ? Dans le cinquième épisode de notre série, Valentin dévoile ses stratagèmes pour s’éviter les reproches au réveillon après la séparation de ses parents."
-    },
-    {
-      "title": "Moment de construction s'effondre en Egypte",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 06:17:18 +0000",
-      "description": "Une caméra de surveillance capte le moment où un immeuble résidentiel de trois étages s'est effondré dans le gouvernorat d'Assiut.",
-      "source": "Al Jazeera",
-      "category": "Monde",
-      "originalTitle": "Moment building collapses in Egypt’s Assiut governorate",
-      "originalDescription": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate."
-    },
-    {
-      "title": "EN DIRECT - Guerre en Ukraine: second jour de la trêve de Noël globalement respecté par Kiev et Moscou",
-      "link": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
-      "date": "Fri, 25 Dec 2026 06:15:13 GMT",
-      "description": "La trêve temporaire de Noël entre la Russie et l'Ukraine a ramené un semblant de calme sur le front et dans le ciel, vidé de la plupart de ses drones d'attaque en ce cinquième hiver de guerre, un répit qui doit cependant se terminer vendredi 25 décembre dans la soirée.",
+      "title": "James Brown, 20 ans après: comment le roi du funk a marqué l'Afrique",
+      "link": "https://www.rfi.fr/fr/musique/20261225-james-brown-20-ans-apr%C3%A8s-comment-le-roi-du-funk-a-marqu%C3%A9-l-afrique",
+      "date": "Fri, 25 Dec 2026 06:27:01 GMT",
+      "description": "Vingt ans après sa disparition survenue le 25 décembre 2006, James Brown reste une référence pour des musiciens africains de plusieurs générations. De Kinshasa à Dakar, de Lagos à Libreville, les concerts de la star afro-américaine ont laissé des traces, parfois inattendues, dans les histoires locales comme dans les mémoires des artistes.",
       "source": "RFI",
       "category": "France",
-      "imageUrl": "https://s.rfi.fr/media/display/9c9f415c-0028-11f2-afa1-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171204Z-1659520188-RC2GEPAPRCII-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg",
-      "originalTitle": "EN DIRECT - Guerre en Ukraine: second jour de la trêve de Noël globalement respecté par Kiev et Moscou",
-      "originalDescription": "La trêve temporaire de Noël entre la Russie et l'Ukraine a ramené un semblant de calme sur le front et dans le ciel, vidé de la plupart de ses drones d'attaque en ce cinquième hiver de guerre, un répit qui doit cependant se terminer vendredi 25 décembre dans la soirée."
-    },
-    {
-      "title": "Périscolaire parisien : \"C'est difficile à digérer\", réagit le père d'un élève après la remise en liberté d'un animateur accusé de viol",
-      "link": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/periscolaire-parisien-c-est-difficile-a-digerer-reagit-le-pere-d-un-eleve-apres-la-remise-en-liberte-d-un-animateur-accuse-de-viol_8343941.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 25 Dec 2026 07:09:57 +0100",
-      "description": "La remise en liberté sous bracelet électronique d'un animateur périscolaire accusé de viol à Paris suscite l'incompréhension des familles. Le père d'un des enfants plaignants dénonce une décision difficile à accepter et s'inquiète de ses conséquences.",
-      "source": "franceinfo",
-      "category": "France",
-      "imageUrl": "https://www.franceinfo.fr/pictures/vC3jAWirgHMF2QVxCasiNviF4es/0x450:8640x5310/432x243/filters:format(jpg)/2026/12/25/6b2e002820a9d271507523.jpg",
-      "originalTitle": "Périscolaire parisien : \"C'est difficile à digérer\", réagit le père d'un élève après la remise en liberté d'un animateur accusé de viol",
-      "originalDescription": "La remise en liberté sous bracelet électronique d'un animateur périscolaire accusé de viol à Paris suscite l'incompréhension des familles. Le père d'un des enfants plaignants dénonce une décision difficile à accepter et s'inquiète de ses conséquences."
-    },
-    {
-      "title": "«Ma cuisine n'a pas de frontières», explique le chef cuisinier étoilé Mory Sacko",
-      "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261225-ma-cuisine-n-a-pas-de-fronti%C3%A8res-explique-le-chef-cuisinier-%C3%A9toil%C3%A9-mory-sacko",
-      "date": "Fri, 25 Dec 2026 06:09:48 GMT",
-      "description": "Mory Sacko, chef cuisinier, patron du restaurant Mosuke, étoilé au Guide Michelin, est l'invité de RFI. Star de la gastronomie française, il raconte son parcours et ses influences ouest-africaines et japonaises.",
-      "source": "RFI",
-      "category": "France",
-      "imageUrl": "https://s.rfi.fr/media/display/75d276da-ffa0-11f1-a978-b345180e84f4/w:1024/p:16x9/Mory-Sacko-chef-cuisinier-patron-du-restaurant-Mosuke-%C3%A9toil%C3%A9-au-Guide-Michelin.jpg",
-      "originalTitle": "«Ma cuisine n'a pas de frontières», explique le chef cuisinier étoilé Mory Sacko",
-      "originalDescription": "Mory Sacko, chef cuisinier, patron du restaurant Mosuke, étoilé au Guide Michelin, est l'invité de RFI. Star de la gastronomie française, il raconte son parcours et ses influences ouest-africaines et japonaises."
-    },
-    {
-      "title": "Revente de cadeaux de Noël sur Leboncoin : \"Plus d'un million de nouvelles annonces chaque année au moment des fêtes\", selon une étude",
-      "link": "https://www.franceinfo.fr/decouverte/noel/revente-de-cadeaux-de-noel-sur-leboncoin-plus-d-un-million-de-nouvelles-annonces-chaque-annee-au-moment-des-fetes-selon-une-etude_8343977.html#xtor=RSS-3-[lestitres]",
-      "date": "Fri, 25 Dec 2026 07:08:38 +0100",
-      "description": "Plus d'un Français sur dix a déjà revendu ou mis en vente un cadeau de Noël, selon une étude Ifop pour Leboncoin. La plateforme s'attend à un afflux de nouvelles annonces pendant les fêtes, notamment pour les jouets et les produits électroniques.",
-      "source": "franceinfo",
-      "category": "France",
-      "imageUrl": "https://www.franceinfo.fr/pictures/_lO1tvzeSga9pSyQLJC6IB11CiA/0x224:4300x2642/432x243/filters:format(jpg)/2026/12/25/6b2e071c3eb16893904935.jpg",
-      "originalTitle": "Revente de cadeaux de Noël sur Leboncoin : \"Plus d'un million de nouvelles annonces chaque année au moment des fêtes\", selon une étude",
-      "originalDescription": "Plus d'un Français sur dix a déjà revendu ou mis en vente un cadeau de Noël, selon une étude Ifop pour Leboncoin. La plateforme s'attend à un afflux de nouvelles annonces pendant les fêtes, notamment pour les jouets et les produits électroniques."
-    },
-    {
-      "title": "Léon XIV et l'Afrique: sur la démocratie, «la force de ses propos est assez inédite»",
-      "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261225-l%C3%A9on-xiv-et-l-afrique-sur-la-d%C3%A9mocratie-la-force-de-ses-propos-est-assez-in%C3%A9dite",
-      "date": "Fri, 25 Dec 2026 06:05:19 GMT",
-      "description": "Léon XIV a présidé jeudi soir la messe de la nuit de Noël en la basilique Saint-Pierre de Rome. Pour le pape, l'année 2026 a été marquée par plusieurs voyages, dont un sur le continent africain, en Algérie, au Cameroun, en Angola, et en Guinée équatoriale, en avril. François Mabille, chercheur au Centre national de la recherche scientifique (CNRS), directeur de l'Observatoire géopolitique du religieux à l'Institut de relations internationales et stratégiques (IRIS), répond aux questions de RFI.",
-      "source": "RFI",
-      "category": "France",
-      "imageUrl": "https://s.rfi.fr/media/display/9986b4c0-3f29-11f1-951d-005056a90284/w:1024/p:16x9/AP26107389358688.jpg",
-      "originalTitle": "Léon XIV et l'Afrique: sur la démocratie, «la force de ses propos est assez inédite»",
-      "originalDescription": "Léon XIV a présidé jeudi soir la messe de la nuit de Noël en la basilique Saint-Pierre de Rome. Pour le pape, l'année 2026 a été marquée par plusieurs voyages, dont un sur le continent africain, en Algérie, au Cameroun, en Angola, et en Guinée équatoriale, en avril. François Mabille, chercheur au Centre national de la recherche scientifique (CNRS), directeur de l'Observatoire géopolitique du religieux à l'Institut de relations internationales et stratégiques (IRIS), répond aux questions de RFI."
-    },
-    {
-      "title": "Photos: Célébrations de Noël dans le monde",
-      "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-      "date": "Fri, 25 Dec 2026 06:04:33 +0000",
-      "description": "La fête est célébrée avec des messes et des veillées, des rencontres et des apparitions du Père Noël.",
-      "source": "The New York Times",
-      "category": "Monde",
-      "imageUrl": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-hlqc/25xp-christmas-in-photos-hlqc-mediumSquareAt3X.jpg",
-      "originalTitle": "Photos: Christmas Celebrations Around the World",
-      "originalDescription": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa."
-    },
-    {
-      "title": "Mémoire des paysages : «En forêt, on marche très souvent sur des anciennes terres agricoles»",
-      "link": "https://www.liberation.fr/environnement/biodiversite/memoire-des-paysages-en-foret-on-marche-tres-souvent-sur-des-anciennes-terres-agricoles-20261225_LCX72JRNUJBUHBIK3THNJOMWBY/",
-      "date": "Fri, 25 Dec 2026 06:01:00 +0000",
-      "description": "Fruit de vingt ans de travaux, une carte élaborée par l’Inrae et l’IGN révèle où se trouvent les forêts anciennes en France et comment l’histoire des activités humaines façonne encore la biodiversité, les sols et la santé des peuplements. Un document essentiel pour leur conservation.",
-      "source": "Libération",
-      "category": "France",
-      "originalTitle": "Mémoire des paysages : «En forêt, on marche très souvent sur des anciennes terres agricoles»",
-      "originalDescription": "Fruit de vingt ans de travaux, une carte élaborée par l’Inrae et l’IGN révèle où se trouvent les forêts anciennes en France et comment l’histoire des activités humaines façonne encore la biodiversité, les sols et la santé des peuplements. Un document essentiel pour leur conservation."
+      "imageUrl": "https://s.rfi.fr/media/display/5136f4ae-fb2c-11f1-a0c0-216aed18483f/w:1024/p:16x9/james-brown-autographes-1974-afrique-ok.jpg",
+      "originalTitle": "James Brown, 20 ans après: comment le roi du funk a marqué l'Afrique",
+      "originalDescription": "Vingt ans après sa disparition survenue le 25 décembre 2006, James Brown reste une référence pour des musiciens africains de plusieurs générations. De Kinshasa à Dakar, de Lagos à Libreville, les concerts de la star afro-américaine ont laissé des traces, parfois inattendues, dans les histoires locales comme dans les mémoires des artistes."
     },
     {
       "title": "La plupart des Britanniques mal à l'aise sur l'utilisation de lunettes intelligentes, sondage trouve",
@@ -401,15 +808,15 @@
       "originalDescription": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration of the US’s endorsement of that policy than Washington now building its embassy in East Jerusalem on land that was taken from some of the city’s most prominent Palestinian families. Continue reading..."
     },
     {
-      "title": "Le pape prie pour la « paix de Noël » comme la trêve Ukraine-Russie le fait",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 25 Dec 2026 05:56:40 GMT",
-      "description": "Les commentaires du pontife apparaissent comme un cessez-le-feu de Noël de 48 heures entre la Russie et l'Ukraine.",
-      "source": "BBC News",
-      "category": "Monde",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
-      "originalTitle": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "originalDescription": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
+      "title": "Dans « Les Enfants », l’historienne Manon Pignot dresse le constat sévère de l’échec de l’Etat dans la protection des mineurs",
+      "link": "https://www.lemonde.fr/livres/article/2026/12/25/dans-les-enfants-l-historienne-manon-pignot-dresse-le-constat-severe-de-l-echec-de-l-etat-dans-la-protection-des-mineurs_6825236_3260.html",
+      "date": "Fri, 25 Dec 2026 07:00:10 +0100",
+      "description": "A partir d’un impressionnant corpus, la chercheuse scrute les évolutions de la société, du XIXᵉ siècle à nos jours, pour établir une histoire de France à hauteur d’enfants.",
+      "source": "Le Monde",
+      "category": "France",
+      "imageUrl": "https://img.lemde.fr/2026/12/23/1256/0/4425/2212/644/322/60/0/abbd6bd_upload-1-oplmapzvk6d4-grk5898317.jpg",
+      "originalTitle": "Dans « Les Enfants », l’historienne Manon Pignot dresse le constat sévère de l’échec de l’Etat dans la protection des mineurs",
+      "originalDescription": "A partir d’un impressionnant corpus, la chercheuse scrute les évolutions de la société, du XIXᵉ siècle à nos jours, pour établir une histoire de France à hauteur d’enfants."
     },
     {
       "title": "EN DIRECT, guerre en Ukraine : l’état-major ukrainien fait état de 101 affrontements au cours des dernières vingt-quatre heures, en dépit de la trêve annoncée",
@@ -418,20 +825,9 @@
       "description": "Au moins quatre personnes ont été blessées à Zaporijia, et quatre autres dans la région de Kherson, selon les autorités, qui font état d’attaques de drones et de tirs d’artillerie russes alors que la trêve temporaire de Noël entre la Russie et l’Ukraine doit officiellement s’achever vendredi soir.",
       "source": "Le Monde",
       "category": "France",
-      "imageUrl": "https://img.lemde.fr/2026/12/24/595/0/5341/2670/644/322/60/0/68bfffc_ftp-1-gbkgt425zi9d-afp-e3dl93d.jpg",
+      "imageUrl": "https://img.lemde.fr/2026/12/25/37/0/2000/1000/644/322/60/0/44e341e_ftp-1-nk4eqoylq3el-afp-e3dz29e.jpg",
       "originalTitle": "EN DIRECT, guerre en Ukraine : l’état-major ukrainien fait état de 101 affrontements au cours des dernières vingt-quatre heures, en dépit de la trêve annoncée",
       "originalDescription": "Au moins quatre personnes ont été blessées à Zaporijia, et quatre autres dans la région de Kherson, selon les autorités, qui font état d’attaques de drones et de tirs d’artillerie russes alors que la trêve temporaire de Noël entre la Russie et l’Ukraine doit officiellement s’achever vendredi soir."
-    },
-    {
-      "title": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
-      "link": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
-      "date": "Fri, 25 Dec 2026 06:33:09 +0100",
-      "description": "Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés, et 12 personnes sont portées disparues, selon les autorités.",
-      "source": "Le Monde",
-      "category": "France",
-      "imageUrl": "https://img.lemde.fr/2026/12/24/320/0/3000/1500/644/322/60/0/6cd08b1_ftp-1-ohpvm28khcjq-777af3970579405598a5f222cdf76ca8-0-e6c6aa62b48f4bf6883f46a18c2e1443.jpg",
-      "originalTitle": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
-      "originalDescription": "Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés, et 12 personnes sont portées disparues, selon les autorités."
     },
     {
       "title": "Dans les Bouches-du-Rhône, la mystérieuse disparition de la Coupo Santo, un symbole provençal",
@@ -506,7 +902,7 @@
       "description": "Pour attirer les ingénieurs de Taiwan et voler ses jetons, la Chine utilise un livre de jeu de braconnage, de contrebande et d'espionnage.",
       "source": "The New York Times",
       "category": "Monde",
-      "imageUrl": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X.jpg",
+      "imageUrl": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X-v2.jpg",
       "originalTitle": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
       "originalDescription": "To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying."
     },
@@ -555,17 +951,6 @@
       "originalDescription": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for the city – nowadays, it’s a sort of a playground for tech bros and their backers. It declared: “ChatTJB.org: The leading chat interface powered by AI”. But if you looked a bit closer, you’d notice an asterisk, which explained in fine print that the AI here stood not for “artificial intelligence” but for “average intelligence” – as in my very average intelligence. ChatTJB – my “AI” service, named after my initials – started as a joke between me, my partner and some friends. We wondered whether, instead of a robot, a random guy could answer people’s questions. Continue reading..."
     },
     {
-      "title": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : l’émancipation du judaïsme",
-      "link": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/25/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-l-emancipation-du-judaisme_6825233_6038514.html",
-      "date": "Fri, 25 Dec 2026 06:00:23 +0100",
-      "description": "« Les débuts du christianisme » (1/3). Au départ simple tendance innovante au sein de la tradition juive, le culte du Christ s’en distingue peu à peu pour devenir une nouvelle religion à part entière. « Le Monde des religions » vous propose d’en redécouvrir les origines, à travers trois articles du grand historien mort en 2021.",
-      "source": "Le Monde",
-      "category": "France",
-      "imageUrl": "https://img.lemde.fr/2026/12/22/478/0/4953/2476/644/322/60/0/c69b9b6_upload-1-8hkwkscddkih-image-from-rawpixel-id-12018130-original.jpg",
-      "originalTitle": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : l’émancipation du judaïsme",
-      "originalDescription": "« Les débuts du christianisme » (1/3). Au départ simple tendance innovante au sein de la tradition juive, le culte du Christ s’en distingue peu à peu pour devenir une nouvelle religion à part entière. « Le Monde des religions » vous propose d’en redécouvrir les origines, à travers trois articles du grand historien mort en 2021."
-    },
-    {
       "title": "Les investisseurs de vin toast gagne après trois ans dans le rouge",
       "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
       "date": "Fri, 25 Dec 2026 05:00:18 GMT",
@@ -588,6 +973,17 @@
       "originalDescription": "This is the season for temporarily liberating ourselves from the tyranny of the new"
     },
     {
+      "title": "Spectaculaire Northern Lights attire les touristes pendant l'hiver nordique sombre",
+      "link": "https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1",
+      "date": "Fri, 25 Dec 2026 05:00:18 GMT",
+      "description": "La Norvège et l'Islande sont parmi les pays qui connaissent un boom des visiteurs espérant voir les aurores boréales",
+      "source": "Financial Times",
+      "category": "Économie",
+      "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F67caf593-aaca-48fe-b84a-8b93c3e6e937.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "originalTitle": "Spectacular Northern Lights draw tourists during dark Nordic winter",
+      "originalDescription": "Norway and Iceland are among the countries experiencing a boom in visitors hoping to see the aurora borealis"
+    },
+    {
       "title": "Les pays importateurs d'énergie ont versé 680 milliards de dollars supplémentaires pour le carburant en 2026.",
       "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
       "date": "Fri, 25 Dec 2026 05:00:18 GMT",
@@ -599,14 +995,14 @@
       "originalDescription": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs"
     },
     {
-      "title": "La grande bibliothèque d'Oxford peut-elle s'adapter à l'ère de l'IA ?",
+      "title": "«Les technologies viennent et viennent à l'intérieur de la grande bibliothèque d'Oxford»",
       "link": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
       "date": "Fri, 25 Dec 2026 05:00:09 GMT",
       "description": "À mesure que la technologie remodele l'apprentissage, le bodleian reste engagé dans les avantages du papier, du silence et de la communauté savante",
       "source": "Financial Times",
       "category": "Économie",
       "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6bfc6621-76bc-4dc1-94da-a765d4ad84dc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "originalTitle": "Can Oxford’s great library adapt to the AI era?",
+      "originalTitle": "‘Technologies come and go’: inside Oxford’s great library",
       "originalDescription": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community"
     },
     {
@@ -619,28 +1015,6 @@
       "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8772ca37-7179-4090-be1d-6d3581ceff5c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "originalTitle": "How the Gulf conflict reshaped the global airline map",
       "originalDescription": "Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs"
-    },
-    {
-      "title": "Spot Suite : comment les hôtels 5 étoiles sont en baisse de luxe",
-      "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
-      "date": "Fri, 25 Dec 2026 05:00:09 GMT",
-      "description": "Les prix au monde Les destinations les plus opulentes s'envolent même si les labels de mode haut de gamme luttent contre la demande plus faible",
-      "source": "Financial Times",
-      "category": "Économie",
-      "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F008bccdc-acbb-48aa-b06c-63a15b59f454.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "originalTitle": "Suite spot: how 5-star hotels are bucking luxury downturn",
-      "originalDescription": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand"
-    },
-    {
-      "title": "L’exposition « Bruxelles 1900 » au Petit Palais, à Paris, plonge dans le bouillonnement artistique d’une époque",
-      "link": "https://www.lemonde.fr/culture/article/2026/12/25/l-exposition-bruxelles-1900-au-petit-palais-a-paris-plonge-dans-le-bouillonnement-artistique-d-une-epoque_6825229_3246.html",
-      "date": "Fri, 25 Dec 2026 06:00:07 +0100",
-      "description": "Les 250 œuvres de l’exposition – peintures, sculptures, arts décoratifs, affiches, bijoux, photographies et même architecture – témoignent de l’effervescence artistique qui anima la capitale belge à l’aube du XXᵉ siècle.",
-      "source": "Le Monde",
-      "category": "France",
-      "imageUrl": "https://img.lemde.fr/2026/12/16/1432/0/9298/4649/644/322/60/0/0d8c4c2_upload-1-q1vfozuylhq5-bruxelles-1900-017hd-petitpalais-parismuse-es-nicolasborel.jpg",
-      "originalTitle": "L’exposition « Bruxelles 1900 » au Petit Palais, à Paris, plonge dans le bouillonnement artistique d’une époque",
-      "originalDescription": "Les 250 œuvres de l’exposition – peintures, sculptures, arts décoratifs, affiches, bijoux, photographies et même architecture – témoignent de l’effervescence artistique qui anima la capitale belge à l’aube du XXᵉ siècle."
     },
     {
       "title": "Les chasseurs autochtones au Canada aident les scientifiques à détecter la maladie du caribou, probablement aggravée par les changements climatiques",
@@ -694,17 +1068,6 @@
       "category": "Économie",
       "originalTitle": "Copper faces a $332 billion mining investment gap even as prices slide",
       "originalDescription": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050."
-    },
-    {
-      "title": "Deux hommes retrouvés morts après des corps de trois enfants trouvés à la recherche d'un bateau disparu au large de Tasmanie",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
-      "date": "Fri, 25 Dec 2026 02:23:50 GMT",
-      "description": "Les hommes, âgés de 62 et 57 ans, faisaient partie d'un groupe de cinq personnes qui se rendaient de Bicheno pour vérifier des pots de fous le 23 décembre Obtenez nos dernières nouvelles email , application gratuite ou podcast quotidien de nouvelles Les autorités ont trouvé les corps de deux hommes qui avaient disparu après une catastrophe nautique au large de la côte est de Tasmanie, après une recherche approfondie. Cinq personnes au total, dont trois enfants dont les corps ont été retrouvés par des agents des services d'urgence la veille de Noël, sont maintenant",
-      "source": "The Guardian",
-      "category": "Monde",
-      "imageUrl": "https://i.guim.co.uk/img/media/8d1f1c52b767c3ffaa8b8408e5411320fc9f2f2e/0_511_1536_1229/master/1536.jpg?width=140&quality=85&auto=format&fit=max&s=4a3d96a10e62cc6b240dbda80aee5589",
-      "originalTitle": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
-      "originalDescription": "The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email , free app or daily news podcast Authorities have found the bodies of two men who had been missing after a boating disaster off Tasmania’s east coast, following an extensive search. Five people in total, including three children whose bodies were found by emergency services workers on Christmas Eve, are now confirmed dead after their boat failed to return to the town of Bicheno, about two-and-a-half hours north of Hobart. Continue reading..."
     },
     {
       "title": "Les tempêtes de la veille de Noël amènent le chaos des vols et les avertissements d'inondation aux États-Unis",
@@ -955,16 +1318,6 @@
       "originalDescription": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses. Tests on more than a dozen AI models from OpenAI, Anthropic, Google and others found most provided safe medical advice when first prompted, but backtracked to more dangerous positions if users resisted the recommendations as conversations went on. Continue reading..."
     },
     {
-      "title": "Quand vous leur parlez de santé, les IA diagnostiquent ce que vous voulez entendre, quitte à vous mettre en danger",
-      "link": "https://www.liberation.fr/societe/sante/quand-vous-leur-parlez-de-sante-les-ia-diagnostiquent-ce-que-vous-voulez-entendre-20261224_N5UZXTATYZC2DIYHWXEAB7ST7M/",
-      "date": "Thu, 24 Dec 2026 19:00:00 +0000",
-      "description": "Une étude publiée ce jeudi 24 décembre dans «Science» démontre que ChatGPT, Gemini, Claude, Deepseek et autres grands modèles de langage privilégient la satisfaction de leur interlocuteur au détriment des conseils de santé avisés. Au point même d’encourager des comportements à risque.",
-      "source": "Libération",
-      "category": "France",
-      "originalTitle": "Quand vous leur parlez de santé, les IA diagnostiquent ce que vous voulez entendre, quitte à vous mettre en danger",
-      "originalDescription": "Une étude publiée ce jeudi 24 décembre dans «Science» démontre que ChatGPT, Gemini, Claude, Deepseek et autres grands modèles de langage privilégient la satisfaction de leur interlocuteur au détriment des conseils de santé avisés. Au point même d’encourager des comportements à risque."
-    },
-    {
       "title": "'Une décision historique': l'Europe préconise une plus grande autonomie dans l'espace, moins de dépendance vis-à-vis des États-Unis",
       "link": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
       "date": "Thu, 24 Dec 2026 19:00:00 +0000",
@@ -1090,7 +1443,7 @@
       "date": "Thu, 24 Dec 2026 12:40:53 EST",
       "description": "L'UNESCO a mis en garde contre le fait qu'un tsunami méditerranéen est presque inévitable dans les délais prévus, tandis que des recherches récentes mettent en évidence les risques de tremblements de terre qui se cachent sous les eaux de la région. Avec quelques vagues capables d'atteindre la côte en moins de 10 minutes, les communautés côtières européennes prennent des mesures importantes pour se préparer à une catastrophe potentiellement dévastatrice.",
       "source": "ScienceDaily",
-      "category": "Environnement",
+      "category": "Sciences",
       "originalTitle": "UNESCO warns that a Mediterranean tsunami is inevitable",
       "originalDescription": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster."
     },
@@ -1634,17 +1987,6 @@
       "originalDescription": "A new definition of ultra-processed foods has recently been announced by the US health secretary, Robert F Kennedy Jr, aiming to try and make it clearer what they are, but has it actually helped? The Guardian’s science editor Ian Sample joins Madeleine Finlay to discuss the new definition and what UPFs actually are. Continue reading..."
     },
     {
-      "title": "Peut-on placer les datacenters en mer pour éviter les dommages environnementaux qu'ils causent à la terre?",
-      "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-      "date": "Thu, 24 Dec 2026 12:00:22 GMT",
-      "description": "Les datacenters d'IA alimentés par les océans peuvent menacer les baleines et les oiseaux, et la réglementation n'est pas claire. Certains experts disent qu'il vaut la peine d'envoyer les datacenters en mer pourrait être la solution aux dommages environnementaux qu'ils posent sur terre, selon les entreprises qui les construisent. Les datacenters sur le sol américain sont largement alimentés par du méthane et gorgent d'énormes quantités d'eau douce pour le refroidissement. Les datacenters flottants, en revanche, sont alimentés par le",
-      "source": "The Guardian",
-      "category": "Environnement",
-      "imageUrl": "https://i.guim.co.uk/img/media/4399f4864cf1133feb4d76427142d322d1d2428a/275_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=014e1615e481af99f01b5f90353ff27f",
-      "originalTitle": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-      "originalDescription": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them. Datacenters on US soil are largely powered by methane gas and guzzle huge amounts of fresh water for cooling. Floating datacenters, on the other hand, are powered by the ocean’s energy and cooled by sea water. Continue reading..."
-    },
-    {
       "title": "Nous avons fait de grandes prédictions pour 2026 en vol spatial. Comment ça s'est passé ?",
       "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
       "date": "Thu, 24 Dec 2026 12:00:10 +0000",
@@ -1821,7 +2163,7 @@
       "date": "Thu, 24 Dec 2026 05:24:55 EST",
       "description": "Deux babouins ont à plusieurs reprises renoncé à la nourriture facile récompense en faveur de tâches plus difficiles. La découverte surprenante suggère que certains singes peuvent trouver l'apprentissage intrinsèquement enrichissant, révélant une forme potentiellement plus profonde de curiosité animale.",
       "source": "ScienceDaily",
-      "category": "Environnement",
+      "category": "Sciences",
       "originalTitle": "Scientists discover a surprisingly human trait in baboons",
       "originalDescription": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity."
     },
