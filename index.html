@@ -548,7 +548,7 @@
     /* Calme et démarcation : un bloc par information */
     :root { --card: color-mix(in srgb, var(--text) 6%, var(--bg)); --card-line: color-mix(in srgb, var(--text) 16%, var(--bg)); }
     :root[data-mode="light"] { --card: var(--surface); }
-    .hero-meta, .briefing-item small + small { display: none; }
+    .hero-meta { display: none; }
     #newsStories.story-list, #libraryStories.story-list, .coverage-list, .briefing-list { display: grid; gap: 12px; }
     :root[data-mode][data-mode][data-mode] :is(#newsStories, #libraryStories, .story-list) .story, :root[data-mode][data-mode][data-mode] .briefing-item, :root[data-mode][data-mode][data-mode] .briefing-lead, :root[data-mode][data-mode][data-mode] .coverage-card, :root[data-mode][data-mode][data-mode] .resume-card {
       margin: 0; padding: 14px; border: 1px solid var(--card-line); border-radius: 12px; background: var(--card); box-shadow: none; }
@@ -556,8 +556,6 @@
     :root[data-mode][data-mode][data-mode][data-glow="on"] .briefing-lead { box-shadow: -10px 0 28px -14px rgba(var(--accent-rgb), .8); }
     :root[data-mode][data-mode][data-mode] .briefing-item { grid-template-columns: 36px minmax(0,1fr); }
     :root[data-mode][data-mode][data-mode] .briefing { border: 0; background: transparent; box-shadow: none; padding-left: 0; padding-right: 0; }
-    #newsStories .story-desc, #libraryStories .story-desc { -webkit-line-clamp: 1; }
-    :root[data-mode][data-mode][data-mode] .briefing-lead-summary { -webkit-line-clamp: 2; }
     .why summary { min-height: 44px; display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: calc(13px * var(--type-scale)); cursor: pointer; list-style: none; }
     .why summary::-webkit-details-marker { display: none; }
     .why .notice { margin: 0 0 12px; }
@@ -567,9 +565,53 @@
     .reader-more summary::after { content: ' ▾'; }
     .reader-more[open] summary::after { content: ' ▴'; }
     .reader-top { position: sticky; top: -19px; z-index: 3; margin: -19px 0 12px; padding: 12px 0 8px; background: var(--surface); }
+    :root[data-mode="dark"][data-cards="mat"][data-palette="aurore"] {--bg:#0b0b12;--surface:#12121c;--surface-2:#191927;--surface-3:#27273a;--line:#2b2b40;}
+    :root[data-mode="light"][data-palette="aurore"] {--bg:#efeef8;--surface:#faf9ff;--surface-2:#f0eefb;--surface-3:#e3e0f4;}
+    :root[data-mode="dark"][data-cards="mat"][data-palette="argile"] {--bg:#100c0a;--surface:#181210;--surface-2:#201815;--surface-3:#31241f;--line:#382a24;}
+    :root[data-mode="light"][data-palette="argile"] {--bg:#f4ece6;--surface:#fdf9f6;--surface-2:#f4ebe4;--surface-3:#e9dbd1;}
+    :root[data-mode="dark"][data-cards="mat"][data-palette="lagon"] {--bg:#071011;--surface:#0c1719;--surface-2:#112022;--surface-3:#1c3235;--line:#20393c;}
+    :root[data-mode="light"][data-palette="lagon"] {--bg:#e7f2f1;--surface:#f6fcfb;--surface-2:#e9f5f4;--surface-3:#d8ebea;}
+    :root[data-mode="dark"][data-cards="mat"][data-palette="pivoine"] {--bg:#100a0d;--surface:#181015;--surface-2:#21161d;--surface-3:#33222c;--line:#3a2732;}
+    :root[data-mode="light"][data-palette="pivoine"] {--bg:#f6ecf0;--surface:#fef8fa;--surface-2:#f6ebf0;--surface-3:#ecdae2;}
+    :root[data-mode="dark"][data-cards="mat"][data-palette="sauge"] {--bg:#0b0e0a;--surface:#121710;--surface-2:#181f15;--surface-3:#263021;--line:#2c3826;}
+    :root[data-mode="light"][data-palette="sauge"] {--bg:#edf1e8;--surface:#f9fbf6;--surface-2:#eef3e9;--surface-3:#dfe7d7;}
+
+    /* Organique : formes douces, deux teintes, mouvements lents */
+    :root { --accent-2: var(--accent); }
+    body { isolation: isolate; }
+    .ambient { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+    .ambient i { position: absolute; width: 120vmax; height: 120vmax; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 17%, transparent), transparent); top: -70vmax; left: -50vmax; }
+    .ambient i + i { top: auto; left: auto; bottom: -75vmax; right: -60vmax; background: radial-gradient(closest-side, color-mix(in srgb, var(--accent-2) 13%, transparent), transparent); }
+    :root[data-ambient="off"] .ambient { display: none; }
+    :root[data-motion="subtle"] .ambient i { animation: drift 18s ease-in-out infinite alternate; }
+    :root[data-motion="subtle"] .ambient i + i { animation-duration: 23s; animation-direction: alternate-reverse; }
+    @keyframes drift { to { translate: 22vmax 14vmax; scale: 1.15; } }
+    :root[data-mode][data-mode][data-mode] .story-list .story, :root[data-mode][data-mode][data-mode] .briefing-item, :root[data-mode][data-mode][data-mode] .coverage-card, :root[data-mode][data-mode][data-mode] .resume-card { border-radius: 24px 24px 24px 8px; transition: scale .25s cubic-bezier(.22,1.4,.36,1), border-color .25s; }
+    :root[data-mode][data-mode][data-mode] .briefing-lead { border: 1.5px solid transparent; border-radius: 30px 30px 30px 10px; padding: 18px;
+      background: linear-gradient(var(--card), var(--card)) padding-box, linear-gradient(140deg, var(--accent), var(--card-line) 45%, var(--accent-2)) border-box; }
+    :root[data-mode] .story-list .story:active, :root[data-mode] .briefing-item:active { scale: .98; border-color: var(--accent); }
+    :root[data-mode][data-mode][data-mode] :is(.primary-button, .quiet-button, .chip, .tab-button, .search, .filter-select) { border-radius: 999px; }
+    :root[data-mode][data-mode][data-mode] .primary-button { background-color: var(--accent); background-image: linear-gradient(120deg, var(--accent), var(--accent-2)); border-color: transparent; }
+    :root[data-mode][data-mode][data-mode] :is(.icon-button, .profile-button, .to-top) { border-radius: 50%; }
+    :root[data-mode][data-mode][data-mode] .reader { border-radius: 30px 30px 14px 14px; }
+    :root[data-mode] .story-image, :root[data-mode] .reader-image { border-radius: 18px; }
+    .briefing-index { color: var(--accent-2); }
+    .nav-slider { height: 4px; border-radius: 0 0 99px 99px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transition: transform .5s cubic-bezier(.34,1.45,.5,1), opacity .15s; }
+    #homeTitle::after { content: ''; display: block; width: 120px; height: 12px; margin-top: 10px; background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='12'%3E%3Cpath d='M2 8q14-8 29 0t29 0t29 0t29 0' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat;
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='12'%3E%3Cpath d='M2 8q14-8 29 0t29 0t29 0t29 0' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat; }
+    :root[data-motion="subtle"] #homeTitle::after { animation: draw 1.1s .2s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes draw { from { clip-path: inset(0 100% 0 0); } }
+    .ripple { background: radial-gradient(circle, rgba(var(--accent-rgb), .6), transparent 70%); animation-duration: .65s; }
+    .swatch { border-radius: 22px 22px 22px 8px; }
+    .swatch i { width: 34px; height: 34px; border-radius: 58% 42% 55% 45% / 48% 58% 42% 52%; }
+    :root[data-motion="subtle"] .swatch[aria-pressed="true"] i { animation: blob 6s ease-in-out infinite alternate; }
+    @keyframes blob { to { border-radius: 42% 58% 40% 60% / 60% 42% 58% 40%; rotate: 25deg; } }
+    @media (prefers-reduced-motion: reduce) { .ambient i, .swatch i, #homeTitle::after { animation: none !important; } .nav-slider { transition: none !important; } }
   </style>
 </head>
 <body>
+  <div class="ambient" aria-hidden="true"><i></i><i></i></div>
   <header class="topbar">
     <div class="shell topbar-inner">
       <div class="brand" aria-label="NEXUS, journal d'information">
@@ -675,7 +717,7 @@
           <details class="set-group surface" id="set-colors" name="settings">
             <summary><span><strong>Couleurs</strong><small>Palette et couleur d’accent</small></span></summary>
             <div class="set-body">
-              <div class="swatches" id="paletteChoices"><button type="button" class="swatch" data-palette-choice="monolithe" aria-pressed="false"><i style="background:#c5d0c8"></i>Monolithe</button><button type="button" class="swatch" data-palette-choice="ambre" aria-pressed="false"><i style="background:#e8b45a"></i>Ambre</button><button type="button" class="swatch" data-palette-choice="ocean" aria-pressed="false"><i style="background:#6cc3e8"></i>Océan</button><button type="button" class="swatch" data-palette-choice="corail" aria-pressed="false"><i style="background:#ff8f7a"></i>Corail</button><button type="button" class="swatch" data-palette-choice="violet" aria-pressed="false"><i style="background:#b7a2ff"></i>Violet</button><button type="button" class="swatch" data-palette-choice="emeraude" aria-pressed="false"><i style="background:#63d6a3"></i>Émeraude</button></div>
+              <div class="swatches" id="paletteChoices"><button type="button" class="swatch" data-palette-choice="monolithe" aria-pressed="false"><i style="background:linear-gradient(135deg,#c5d0c8,#aeb9c4)"></i>Monolithe</button><button type="button" class="swatch" data-palette-choice="ambre" aria-pressed="false"><i style="background:linear-gradient(135deg,#e8b45a,#f08e6a)"></i>Ambre</button><button type="button" class="swatch" data-palette-choice="ocean" aria-pressed="false"><i style="background:linear-gradient(135deg,#6cc3e8,#9aa8ff)"></i>Océan</button><button type="button" class="swatch" data-palette-choice="corail" aria-pressed="false"><i style="background:linear-gradient(135deg,#ff8f7a,#ffc27a)"></i>Corail</button><button type="button" class="swatch" data-palette-choice="violet" aria-pressed="false"><i style="background:linear-gradient(135deg,#b7a2ff,#f0a0e0)"></i>Violet</button><button type="button" class="swatch" data-palette-choice="emeraude" aria-pressed="false"><i style="background:linear-gradient(135deg,#63d6a3,#a9e07a)"></i>Émeraude</button><button type="button" class="swatch" data-palette-choice="aurore" aria-pressed="false"><i style="background:linear-gradient(135deg,#b9a8ff,#86e3ce)"></i>Aurore</button><button type="button" class="swatch" data-palette-choice="argile" aria-pressed="false"><i style="background:linear-gradient(135deg,#f0a077,#f2d19b)"></i>Argile</button><button type="button" class="swatch" data-palette-choice="lagon" aria-pressed="false"><i style="background:linear-gradient(135deg,#5fd8d0,#8db8ff)"></i>Lagon</button><button type="button" class="swatch" data-palette-choice="pivoine" aria-pressed="false"><i style="background:linear-gradient(135deg,#ff9ec0,#ffc59a)"></i>Pivoine</button><button type="button" class="swatch" data-palette-choice="sauge" aria-pressed="false"><i style="background:linear-gradient(135deg,#b5d3a4,#e6d9a8)"></i>Sauge</button></div>
               <div class="studio-row"><div class="field-copy"><strong>Couleur d’accent</strong><small>Choisissez la vôtre</small></div><input id="accentColor" type="color" aria-label="Couleur d’accent"></div>
               <button class="quiet-button" id="accentReset" type="button">Reprendre celle de la palette</button>
             </div>
@@ -687,6 +729,7 @@
               <label class="switch"><span><strong>Vibration</strong><small>Petit retour sur les boutons</small></span><input type="checkbox" data-fx="haptic"></label>
               <label class="switch"><span><strong>Barre de lecture</strong><small>Montre où vous en êtes dans la page</small></span><input type="checkbox" data-fx="progress"></label>
               <label class="switch"><span><strong>Retour en haut</strong><small>Bouton après avoir défilé</small></span><input type="checkbox" data-fx="top"></label>
+              <label class="switch"><span><strong>Fond vivant</strong><small>Deux lueurs qui dérivent lentement</small></span><input type="checkbox" data-fx="ambient"></label>
               <label class="switch"><span><strong>Halo coloré</strong><small>Lumière douce de votre couleur</small></span><input type="checkbox" data-fx="glow"></label>
             </div>
           </details>
@@ -818,8 +861,9 @@
       fontSize: 15, width: 'standard', motion: 'subtle', topics: [], sources: [], palette: 'monolithe', customAccent: '', fx: {}
     };
     const ICONS = { star: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>', plus: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>', check: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>' };
-    const PALETTES = {monolithe:['#c5d0c8','#43564a'],ambre:['#e8b45a','#7a5200'],ocean:['#6cc3e8','#0b5f86'],corail:['#ff8f7a','#a63522'],violet:['#b7a2ff','#5a3fb0'],emeraude:['#63d6a3','#106645']};
-    const FX_DEFAULTS = { press: true, haptic: false, progress: true, top: true, glow: false };
+    const PALETTES = {monolithe:['#c5d0c8','#43564a'],ambre:['#e8b45a','#7a5200'],ocean:['#6cc3e8','#0b5f86'],corail:['#ff8f7a','#a63522'],violet:['#b7a2ff','#5a3fb0'],emeraude:['#63d6a3','#106645'],aurore:['#b9a8ff','#4c3aa6'],argile:['#f0a077','#8f3f1f'],lagon:['#5fd8d0','#0a6660'],pivoine:['#ff9ec0','#9d2355'],sauge:['#b5d3a4','#3d6130']};
+    const SECOND = {monolithe:['#aeb9c4','#3d4a59'],ambre:['#f08e6a','#8f3a1c'],ocean:['#9aa8ff','#3a449c'],corail:['#ffc27a','#8a4a08'],violet:['#f0a0e0','#8c2f7d'],emeraude:['#a9e07a','#3f6212'],aurore:['#86e3ce','#0d665a'],argile:['#f2d19b','#735012'],lagon:['#8db8ff','#2b50a8'],pivoine:['#ffc59a','#8a4413'],sauge:['#e6d9a8','#655516']};
+    const FX_DEFAULTS = { press: true, haptic: false, progress: true, top: true, glow: false, ambient: true };
     const fx = () => ({ ...FX_DEFAULTS, ...(settings.fx || {}) });
     const $ = (selector, root = document) => root.querySelector(selector);
     const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -1082,7 +1126,7 @@
       const lead = items[0];
       const leadSources = Number(lead ? eventByLink().get(lead.link)?.source_count || 0 : 0);
       $('#briefingLead').innerHTML = lead ? `<div class="briefing-kicker">À LA UNE · ${escapeHTML(lead.category || 'Autres')}</div><div class="meta">${escapeHTML(lead.source)} · ${escapeHTML(shortDate(lead.date))}${leadSources > 1 ? ` · sujet proche dans ${leadSources} médias` : ''}${isTranslated(lead) ? ' · traduit' : ''}</div><button class="briefing-lead-title" type="button" data-open="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</button><p class="briefing-lead-summary">${escapeHTML(articleSummary(lead))}</p>${dossierButton(dossierForLink(lead.link), 'Suivre l’histoire')}` : '<div class="empty">Aucune publication disponible pour préparer le briefing.</div>';
-      $('#briefingList').innerHTML = items.slice(1).map((item, index) => `<div class="briefing-item"><span class="briefing-index">0${index + 2}</span><div><button type="button" data-open="${escapeHTML(item.id)}">${escapeHTML(item.title)}</button><small>${escapeHTML(item.source)}</small></div></div>`).join('');
+      $('#briefingList').innerHTML = items.slice(1).map((item, index) => `<div class="briefing-item"><span class="briefing-index">0${index + 2}</span><div><button type="button" data-open="${escapeHTML(item.id)}">${escapeHTML(item.title)}</button><small>${escapeHTML(item.source)} · ${escapeHTML(articleSummary(item))}</small></div></div>`).join('');
       $('#briefingDuration').textContent = items.length ? `≈ ${estimateMinutes(items)} min` : '';
       $('#briefingPlay').disabled = !items.length || !('speechSynthesis' in window);
       if (!('speechSynthesis' in window)) $('#briefingStatus').textContent = 'Synthèse vocale non prise en charge par ce navigateur.';
@@ -1550,6 +1594,8 @@
       root.style.setProperty('--accent', accent);
       const rgb = accent.match(/[0-9a-f]{2}/gi).map(value => parseInt(value,16));
       root.style.setProperty('--accent-rgb', rgb.join(','));
+      root.style.setProperty('--accent-2', custom ? `color-mix(in srgb, ${accent} 72%, ${root.dataset.mode === 'light' ? '#000' : '#fff'})` : SECOND[palette][root.dataset.mode === 'light' ? 1 : 0]);
+      root.dataset.ambient = effects.ambient ? 'on' : 'off';
       const luminance = rgb.map(value => { const channel = value / 255; return channel <= .04045 ? channel / 12.92 : ((channel + .055) / 1.055) ** 2.4; });
       const perceived = .2126 * luminance[0] + .7152 * luminance[1] + .0722 * luminance[2];
       root.style.setProperty('--accent-ink', perceived > .2 ? '#101513' : '#ffffff');
@@ -1853,7 +1899,7 @@
         revealObserver.unobserve(entry.target);
         revealed.add(revealKey(entry.target));
         if (!animation) return;
-        animation.effect.updateTiming({ delay: Math.min(index, 5) * 45 });
+        animation.effect.updateTiming({ delay: Math.min(index, 5) * 70 });
         animation.play();
       });
     }) : null;
@@ -1861,7 +1907,7 @@
       if (!revealObserver || !canAnimate()) return;
       $$(REVEAL).forEach(node => {
         if (waiting.has(node) || revealed.has(revealKey(node))) return;
-        const animation = node.animate([{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: 'cubic-bezier(.16,1,.3,1)', fill: 'backwards' });
+        const animation = node.animate([{ opacity: 0, transform: 'translateY(22px) scale(.96)' }, { opacity: 1, transform: 'none' }], { duration: 520, easing: 'cubic-bezier(.22,1.25,.36,1)', fill: 'backwards' });
         animation.pause();
         waiting.set(node, animation);
         revealObserver.observe(node);
