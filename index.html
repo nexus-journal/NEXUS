@@ -608,6 +608,53 @@
     :root[data-motion="subtle"] .swatch[aria-pressed="true"] i { animation: blob 6s ease-in-out infinite alternate; }
     @keyframes blob { to { border-radius: 42% 58% 40% 60% / 60% 42% 58% 40%; rotate: 25deg; } }
     @media (prefers-reduced-motion: reduce) { .ambient i, .swatch i, #homeTitle::after { animation: none !important; } .nav-slider { transition: none !important; } }
+
+    /* Photo, feuilletage, gestes, transitions */
+    .lead-image { display: block; width: calc(100% + 36px); height: 190px; margin: -18px -18px 14px; object-fit: cover; border-radius: 28px 28px 0 0; -webkit-mask: linear-gradient(#000 62%, transparent); mask: linear-gradient(#000 62%, transparent); }
+    .hero { position: relative; }
+    #page-home .hero::before { content: ''; position: absolute; z-index: 0; right: 6px; top: 26px; width: 66px; height: 66px; border-radius: 58% 42% 55% 45% / 48% 58% 42% 52%; background: linear-gradient(140deg, var(--accent), var(--accent-2)); opacity: .8; pointer-events: none; }
+    :root[data-motion="subtle"] #page-home .hero::before { animation: blob 9s ease-in-out infinite alternate; }
+    .flip-open { margin-top: 16px; position: relative; }
+    .flip-open[hidden] { display: none; }
+    .flip { width: 100%; max-width: 620px; height: 100%; max-height: 100%; margin: auto; padding: 0; border: 0; background: var(--bg); color: var(--text); overflow: hidden; }
+    .flip[open] { display: flex; flex-direction: column; }
+    .flip-top { display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
+    .flip-bars { display: flex; flex: 1; gap: 5px; }
+    .flip-bars i { flex: 1; height: 4px; border-radius: 9px; background: var(--line); transition: background .3s; }
+    .flip-bars i.on { background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+    .flip-track { flex: 1; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; }
+    .flip-slide { flex: 0 0 100%; scroll-snap-align: center; scroll-snap-stop: always; overflow-y: auto; display: flex; flex-direction: column; padding: 4px 16px 28px; }
+    .flip-slide > :first-child { margin-top: auto; }
+    .flip-slide > :last-child { margin-bottom: auto; }
+    .flip-image { width: 100%; height: 30vh; flex: none; object-fit: cover; border-radius: 34px 34px 34px 10px; margin-bottom: 18px; }
+    .flip-copy h2 { margin: 12px 0; font-size: calc(27px * var(--type-scale)); line-height: 1.16; letter-spacing: -.025em; }
+    .flip-copy p { color: var(--muted); line-height: 1.6; display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 7; }
+    .flip-copy .primary-button { width: 100%; margin-top: 8px; }
+    .flip-end { text-align: center; }
+    .flip-end .quiet-button { margin-top: 12px; }
+    .flip-check { background-color: var(--accent); display: inline-grid; place-items: center; width: 92px; height: 92px; font-size: 40px; color: var(--accent-ink); background-image: linear-gradient(135deg, var(--accent), var(--accent-2)); border-radius: 58% 42% 55% 45% / 48% 58% 42% 52%; }
+    :root[data-motion="subtle"] .flip[open] { animation: sheet-in .35s cubic-bezier(.22,1.2,.36,1); }
+    :root[data-motion="subtle"] .flip-slide > * { transition: opacity .35s, translate .45s cubic-bezier(.22,1.25,.36,1); opacity: .25; translate: 0 18px; }
+    :root[data-motion="subtle"] .flip-slide.current > * { opacity: 1; translate: 0; }
+    :root[data-motion="subtle"] .flip-slide.current .flip-check { animation: blob 3s ease-in-out infinite alternate; }
+    .bubbles { display: inline-flex; margin-right: 8px; vertical-align: middle; }
+    .bubbles i { display: grid; place-items: center; width: 31px; height: 31px; margin-left: -4px; border-radius: 50%; border: 2px solid var(--card); background: color-mix(in srgb, var(--accent) calc(34% - var(--i) * 5%), var(--card)); color: var(--text); font-style: normal; font-size: 12px; font-weight: 800; }
+    .bubbles i:first-child { margin-left: 0; }
+    #newsStories .story, #libraryStories .story { touch-action: pan-y; position: relative; }
+    :root[data-mode][data-mode][data-mode] .story-list .story[data-swipe="save"], :root[data-mode][data-mode][data-mode] .story-list .story[data-swipe="later"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--card)); }
+    .story[data-swipe]:not([data-swipe=""])::after { position: absolute; top: 10px; right: 14px; padding: 4px 12px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font-size: 13px; font-weight: 800; }
+    .story[data-swipe="save"]::after { content: '★ Enregistrer'; right: auto; left: 14px; }
+    .story[data-swipe="later"]::after { content: '＋ À lire'; }
+    .reader-top { touch-action: none; }
+    .reader-top::before { content: ''; position: absolute; top: 4px; left: 50%; width: 42px; height: 4px; margin-left: -21px; border-radius: 9px; background: var(--line); }
+    :root[data-dir="next"] ::view-transition-new(root) { animation: from-right .36s cubic-bezier(.22,1,.36,1); }
+    :root[data-dir="back"] ::view-transition-new(root) { animation: from-left .36s cubic-bezier(.22,1,.36,1); }
+    @keyframes from-right { from { opacity: 0; transform: translateX(34px); } }
+    @keyframes from-left { from { opacity: 0; transform: translateX(-34px); } }
+    :root[data-paint="on"]::view-transition-new(root) { animation: paint .65s ease-out; }
+    :root[data-paint="on"]::view-transition-old(root) { animation: none; }
+    @keyframes paint { from { clip-path: circle(0 at var(--px) var(--py)); } to { clip-path: circle(150% at var(--px) var(--py)); } }
+    @media (prefers-reduced-motion: reduce) { .hero::before, .flip[open], .flip-check { animation: none !important; } .flip-slide > * { transition: none !important; opacity: 1 !important; translate: 0 !important; } }
   </style>
 </head>
 <body>
@@ -635,6 +682,7 @@
           <p class="eyebrow" id="todayLabel">ÉDITION DU JOUR</p>
           <h1 id="homeTitle">L'essentiel</h1>
           <button class="since" type="button" id="sinceLast" hidden></button>
+          <button class="primary-button flip-open" id="flipOpen" type="button" hidden>Feuilleter l’essentiel <span aria-hidden="true">→</span></button>
           <div class="hero-meta">
             <span id="collectionLabel">Collecte NEXUS : en attente</span>
             <span id="verificationLabel">Vérification locale : —</span>
@@ -837,6 +885,10 @@
       <p class="reader-note">Résumé transmis par le média. Article complet à la source.</p>
     </article>
   </div>
+  <dialog class="flip" id="flip" aria-label="L’essentiel, une actualité par écran">
+    <div class="flip-top"><div class="flip-bars" id="flipBars" aria-hidden="true"></div><span class="meta" id="flipCount" aria-live="polite"></span><button class="icon-button" id="flipClose" type="button" aria-label="Fermer">×</button></div>
+    <div class="flip-track" id="flipTrack"></div>
+  </dialog>
   <div class="read-progress" id="readProgress" aria-hidden="true"></div>
   <button class="to-top" id="toTop" type="button" aria-label="Revenir en haut" hidden>↑</button>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -1125,8 +1177,9 @@
       $('#briefingSummary').textContent = articles.length ? 'Choisi selon vos préférences, les sujets repris par plusieurs médias, puis la fraîcheur.' : 'Les actualités apparaîtront ici dès que news.json sera disponible.';
       const lead = items[0];
       const leadSources = Number(lead ? eventByLink().get(lead.link)?.source_count || 0 : 0);
-      $('#briefingLead').innerHTML = lead ? `<div class="briefing-kicker">À LA UNE · ${escapeHTML(lead.category || 'Autres')}</div><div class="meta">${escapeHTML(lead.source)} · ${escapeHTML(shortDate(lead.date))}${leadSources > 1 ? ` · sujet proche dans ${leadSources} médias` : ''}${isTranslated(lead) ? ' · traduit' : ''}</div><button class="briefing-lead-title" type="button" data-open="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</button><p class="briefing-lead-summary">${escapeHTML(articleSummary(lead))}</p>${dossierButton(dossierForLink(lead.link), 'Suivre l’histoire')}` : '<div class="empty">Aucune publication disponible pour préparer le briefing.</div>';
+      $('#briefingLead').innerHTML = lead ? `${mediaURL(lead.imageUrl) ? `<img class="lead-image" src="${escapeHTML(mediaURL(lead.imageUrl))}" alt="">` : ''}<div class="briefing-kicker">À LA UNE · ${escapeHTML(lead.category || 'Autres')}</div><div class="meta">${escapeHTML(lead.source)} · ${escapeHTML(shortDate(lead.date))}${leadSources > 1 ? ` · sujet proche dans ${leadSources} médias` : ''}${isTranslated(lead) ? ' · traduit' : ''}</div><button class="briefing-lead-title" type="button" data-open="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</button><p class="briefing-lead-summary">${escapeHTML(articleSummary(lead))}</p>${dossierButton(dossierForLink(lead.link), 'Suivre l’histoire')}` : '<div class="empty">Aucune publication disponible pour préparer le briefing.</div>';
       $('#briefingList').innerHTML = items.slice(1).map((item, index) => `<div class="briefing-item"><span class="briefing-index">0${index + 2}</span><div><button type="button" data-open="${escapeHTML(item.id)}">${escapeHTML(item.title)}</button><small>${escapeHTML(item.source)} · ${escapeHTML(articleSummary(item))}</small></div></div>`).join('');
+      $('#flipOpen').hidden = !items.length;
       $('#briefingDuration').textContent = items.length ? `≈ ${estimateMinutes(items)} min` : '';
       $('#briefingPlay').disabled = !items.length || !('speechSynthesis' in window);
       if (!('speechSynthesis' in window)) $('#briefingStatus').textContent = 'Synthèse vocale non prise en charge par ce navigateur.';
@@ -1208,6 +1261,8 @@
     }
     const MATCH_WORDS = { 'Signal textuel fort':'Textes très proches', 'Signal textuel modéré':'Textes proches', 'À vérifier':'À vérifier' };
     const openEvents = new Set();
+    const initials = name => String(name || '?').replace(/^(The|Le|La) /, '').split(/\s+/).slice(0, 2).map(part => part[0] || '').join('').toUpperCase();
+    const bubbles = names => `<span class="bubbles" aria-hidden="true">${[...new Set(names.filter(Boolean))].slice(0, 5).map((name, i) => `<i style="--i:${i}">${escapeHTML(initials(name))}</i>`).join('')}</span>`;
     function renderCoverage() {
       const groups = Array.isArray(eventsData?.events) ? eventsData.events : [];
       const wide = count => count >= 8 ? '<p class="notice">Sujet large : ce dossier peut réunir plusieurs faits distincts.</p>' : '';
@@ -1216,7 +1271,7 @@
         const members = Array.isArray(event.articles) ? event.articles.slice(0,6) : [];
         const label = String(event.match_label || 'Rapprochement à examiner');
         const count = Number(event.article_count || members.length); const media = Number(event.source_count || event.sources?.length || 0);
-        return `<details class="coverage-card surface" data-event="${escapeHTML(event.id || '')}" ${openEvents.has(event.id) ? 'open' : ''}><summary><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><span class="coverage-top"><span>${media} média${media > 1 ? 's' : ''} · ${count} article${count > 1 ? 's' : ''}</span><span class="coverage-score">${escapeHTML(MATCH_WORDS[label] || 'Ressemblance à vérifier')}</span></span></summary>${dossierButton(memoryRecords().find(record => record.source_event_id === event.id))}${wide(count)}${members.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link || '')}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}</details>`;
+        return `<details class="coverage-card surface" data-event="${escapeHTML(event.id || '')}" ${openEvents.has(event.id) ? 'open' : ''}><summary><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><span class="coverage-top">${bubbles(event.sources || members.map(item => item.source))}<span>${media} média${media > 1 ? 's' : ''} · ${count} article${count > 1 ? 's' : ''}</span><span class="coverage-score">${escapeHTML(MATCH_WORDS[label] || 'Ressemblance à vérifier')}</span></span></summary>${dossierButton(memoryRecords().find(record => record.source_event_id === event.id))}${wide(count)}${members.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link || '')}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}</details>`;
       }).join('') : '<div class="surface empty">Aucun dossier événementiel n’est disponible pour le moment.</div>';
     }
     const memoryRecords = () => Array.isArray(memoryData?.events) ? memoryData.events : [];
@@ -1385,6 +1440,8 @@
       if (!['home','dossiers','news','library','studio'].includes(page)) page = 'home';
       if (record && page !== activePage) history.pushState({ page }, '');
       const changed = page !== activePage;
+      const order = ['home','dossiers','news','library','studio'];
+      document.documentElement.dataset.dir = order.indexOf(page) < order.indexOf(activePage) ? 'back' : 'next';
       activePage = page;
       const show = () => {
         $$('.page').forEach(section => section.classList.toggle('active', section.id === `page-${page}`));
@@ -1847,7 +1904,7 @@
     $('#fontSizeRange').addEventListener('input', event => { settings.fontSize = Number(event.target.value); applySettings(); });
     $('#motionSelect').addEventListener('change', event => { settings.motion = event.target.value; applySettings(); });
     $('#modeChoices').addEventListener('click', event => { const button = event.target.closest('[data-mode]'); if (!button) return; settings.mode = button.dataset.mode; applySettings(); });
-    $('#paletteChoices').addEventListener('click', event => { const button = event.target.closest('[data-palette-choice]'); if (!button) return; settings.palette = button.dataset.paletteChoice; settings.customAccent = ''; applySettings(); });
+    $('#paletteChoices').addEventListener('click', event => { const button = event.target.closest('[data-palette-choice]'); if (!button) return; const root = document.documentElement; root.style.setProperty('--px', `${event.clientX}px`); root.style.setProperty('--py', `${event.clientY}px`); const update = () => { settings.palette = button.dataset.paletteChoice; settings.customAccent = ''; applySettings(); }; if (!stillness() && document.startViewTransition) { root.dataset.paint = 'on'; document.startViewTransition(update).finished.finally(() => delete root.dataset.paint); } else update(); });
     $('#accentColor').addEventListener('input', event => { settings.customAccent = event.target.value; applySettings(); });
     $('#accentReset').addEventListener('click', () => { settings.customAccent = ''; applySettings(); });
     $$('[data-fx]').forEach(input => input.addEventListener('change', () => { settings.fx = { ...fx(), [input.dataset.fx]: input.checked }; applySettings(); if (input.dataset.fx === 'haptic' && input.checked) navigator.vibrate?.(30); }));
@@ -1868,6 +1925,7 @@
       if (!(image instanceof HTMLImageElement)) return;
       if (image.classList.contains('story-image')) { image.closest('.story')?.classList.add('no-image'); image.remove(); }
       else if (image.id === 'readerImage') image.hidden = true;
+      else if (image.matches('.lead-image, .flip-image')) image.remove();
     }, true);
 
     window.addEventListener('popstate', event => {
@@ -1886,6 +1944,70 @@
     });
 
     window.addEventListener('pagehide', rememberVisit);
+
+    /* Feuilleter l'essentiel : défilement horizontal natif, fin explicite. */
+    const flip = $('#flip'), track = $('#flipTrack');
+    function flipUpdate() {
+      const total = track.children.length - 1; const at = Math.round(track.scrollLeft / (track.clientWidth || 1));
+      $$('#flipBars i').forEach((bar, i) => bar.classList.toggle('on', i <= at));
+      $('#flipCount').textContent = at < total ? `${at + 1} / ${total}` : 'Terminé';
+      [...track.children].forEach((slide, i) => slide.classList.toggle('current', i === at));
+    }
+    function openFlip() {
+      const items = briefingArticles(); if (!items.length) return;
+      track.innerHTML = items.map(item => `<section class="flip-slide">${mediaURL(item.imageUrl) ? `<img class="flip-image" src="${escapeHTML(mediaURL(item.imageUrl))}" alt="">` : ''}<div class="flip-copy"><div class="meta"><span class="tag">${escapeHTML(item.category || 'Autres')}</span><span>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(shortDate(item.date))}${isTranslated(item) ? ' · traduit' : ''}</span></div><h2>${escapeHTML(item.title)}</h2><p>${escapeHTML(articleSummary(item))}</p><button class="primary-button" type="button" data-flip-read="${escapeHTML(item.id)}">Lire</button></div></section>`).join('')
+        + '<section class="flip-slide flip-end"><div class="flip-copy"><span class="flip-check" aria-hidden="true">✓</span><h2>Vous êtes à jour</h2><p>Vous avez fait le tour de l’essentiel.</p><button class="quiet-button" type="button" data-flip-close>Revenir à l’accueil</button></div></section>';
+      $('#flipBars').innerHTML = items.map(() => '<i></i>').join('');
+      flip.showModal(); track.scrollLeft = 0; flipUpdate();
+    }
+    $('#flipOpen').addEventListener('click', openFlip);
+    $('#flipClose').addEventListener('click', () => flip.close());
+    track.addEventListener('scroll', flipUpdate, { passive: true });
+    track.addEventListener('click', event => {
+      const read = event.target.closest('[data-flip-read]');
+      if (read) { flip.close(); openReader(read.dataset.flipRead); return; }
+      if (event.target.closest('[data-flip-close]')) flip.close();
+    });
+
+    /* Glisser une carte : à droite enregistre, à gauche met de côté. Les boutons restent disponibles. */
+    let swipe = null, swiped = false;
+    document.addEventListener('pointerdown', event => {
+      swiped = false;
+      const card = event.target.closest('#newsStories .story, #libraryStories .story');
+      swipe = card && event.isPrimary && !event.target.closest('.story-actions') ? { card, x: event.clientX, y: event.clientY, dx: 0, on: false } : null;
+    });
+    document.addEventListener('pointermove', event => {
+      if (!swipe) return;
+      const dx = event.clientX - swipe.x, dy = event.clientY - swipe.y;
+      if (!swipe.on) { if (Math.abs(dy) > 12) { swipe = null; return; } if (Math.abs(dx) < 14) return; swipe.on = true; }
+      swipe.dx = Math.max(-130, Math.min(130, dx));
+      swipe.card.style.translate = `${swipe.dx}px 0`;
+      swipe.card.dataset.swipe = swipe.dx > 80 ? 'save' : swipe.dx < -80 ? 'later' : '';
+    });
+    const endSwipe = event => {
+      if (!swipe) return;
+      const { card, dx, on } = swipe; swipe = null;
+      card.style.translate = ''; delete card.dataset.swipe;
+      if (!on) return;
+      swiped = true;
+      if (event.type === 'pointercancel' || Math.abs(dx) <= 80) return;
+      const button = card.querySelector(dx > 0 ? '[data-favorite]' : '[data-later]');
+      const was = button?.getAttribute('aria-pressed') === 'true';
+      if (!button) return;
+      setTimeout(() => { swiped = false; button.click(); toast(dx > 0 ? (was ? 'Retiré des enregistrés' : 'Enregistré') : (was ? 'Retiré de « À lire »' : 'Ajouté à « À lire »')); }, 0);
+    };
+    document.addEventListener('pointerup', endSwipe);
+    document.addEventListener('pointercancel', endSwipe);
+    document.addEventListener('click', event => { if (swiped) { swiped = false; event.stopPropagation(); event.preventDefault(); } }, true);
+
+    /* Tirer l'en-tête d'un article vers le bas pour le fermer. */
+    (() => {
+      const top = $('#readerPanel .reader-top'), panel = $('#readerPanel'); let start = null, pull = 0;
+      top.addEventListener('pointerdown', event => { if (event.target.closest('button')) return; start = event.clientY; pull = 0; top.setPointerCapture(event.pointerId); });
+      top.addEventListener('pointermove', event => { if (start === null) return; pull = Math.max(0, event.clientY - start); panel.style.translate = `0 ${pull}px`; });
+      const end = () => { if (start === null) return; start = null; panel.style.translate = ''; if (pull > 110) closeReader(); };
+      top.addEventListener('pointerup', end); top.addEventListener('pointercancel', end);
+    })();
 
     /* Animations : apparition en cascade au défilement, rebond sur les actions. Sans bibliothèque. */
     const REVEAL = '.story, .briefing-item, .followed-row, .media-card, .coverage-card';
