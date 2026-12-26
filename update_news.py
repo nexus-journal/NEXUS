@@ -21,6 +21,8 @@ try:
 except ImportError:
     argos_translate = None
 
+from opus_translator import load_opus
+
 CACHE_FILE = "translations_cache.json"
 OUTPUT_FILE = "news.json"
 MAX_ARTICLES_PER_FEED = 6
@@ -32,6 +34,7 @@ MAX_DESCRIPTION_LENGTH = 450
 MAX_CACHE_SIZE = 5000
 REQUEST_TIMEOUT = 12
 CACHE_TRADUCTIONS = {}
+ENGINE_KEY = "__moteur__"
 TRACKING_KEYS = {"fbclid", "gclid", "mc_cid", "mc_eid", "ref", "source"}
 
 SOURCES_ANGLAISES = {
@@ -244,6 +247,14 @@ def load_translation_cache():
 
 
 def load_translator():
+    opus = load_opus()
+    if opus is not None:
+        # Les anciennes traductions Argos sont refaites une fois avec le nouveau modèle.
+        if CACHE_TRADUCTIONS.get(ENGINE_KEY) != "opus":
+            CACHE_TRADUCTIONS.clear()
+            CACHE_TRADUCTIONS[ENGINE_KEY] = "opus"
+        print("Traduction anglais-français : OPUS-MT.")
+        return opus
     if argos_translate is None:
         print("ATTENTION TRADUCTION : Argos Translate absent, collecte sans traduction.")
         return None
@@ -355,8 +366,11 @@ def source_status(feed, results, error):
 
 def save_translation_cache():
     global CACHE_TRADUCTIONS
+    engine = CACHE_TRADUCTIONS.pop(ENGINE_KEY, None)
     if len(CACHE_TRADUCTIONS) > MAX_CACHE_SIZE:
         CACHE_TRADUCTIONS = dict(list(CACHE_TRADUCTIONS.items())[-MAX_CACHE_SIZE:])
+    if engine:
+        CACHE_TRADUCTIONS[ENGINE_KEY] = engine
     with open(CACHE_FILE, "w", encoding="utf-8") as file:
         json.dump(CACHE_TRADUCTIONS, file, ensure_ascii=False)
     print(f"Cache enregistré : {len(CACHE_TRADUCTIONS)} traductions.")

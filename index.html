@@ -623,9 +623,10 @@
     .flip-bars i { flex: 1; height: 4px; border-radius: 9px; background: var(--line); transition: background .3s; }
     .flip-bars i.on { background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
     .flip-track { flex: 1; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; }
-    .flip-slide { flex: 0 0 100%; scroll-snap-align: center; scroll-snap-stop: always; overflow-y: auto; display: flex; flex-direction: column; padding: 4px 16px 28px; }
-    .flip-slide > :first-child { margin-top: auto; }
-    .flip-slide > :last-child { margin-bottom: auto; }
+    .flip-slide { position: relative; flex: 0 0 100%; scroll-snap-align: center; scroll-snap-stop: always; }
+    .leaf { position: absolute; inset: 0; overflow-y: auto; display: flex; flex-direction: column; padding: 4px 16px 28px; background: var(--bg); transform-origin: 0 50%; }
+    .leaf > :first-child { margin-top: auto; }
+    .leaf > :last-child { margin-bottom: auto; }
     .flip-image { width: 100%; height: 30vh; flex: none; object-fit: cover; border-radius: 34px 34px 34px 10px; margin-bottom: 18px; }
     .flip-copy h2 { margin: 12px 0; font-size: calc(27px * var(--type-scale)); line-height: 1.16; letter-spacing: -.025em; }
     .flip-copy p { color: var(--muted); line-height: 1.6; display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 7; }
@@ -634,8 +635,6 @@
     .flip-end .quiet-button { margin-top: 12px; }
     .flip-check { background-color: var(--accent); display: inline-grid; place-items: center; width: 92px; height: 92px; font-size: 40px; color: var(--accent-ink); background-image: linear-gradient(135deg, var(--accent), var(--accent-2)); border-radius: 58% 42% 55% 45% / 48% 58% 42% 52%; }
     :root[data-motion="subtle"] .flip[open] { animation: sheet-in .35s cubic-bezier(.22,1.2,.36,1); }
-    :root[data-motion="subtle"] .flip-slide > * { transition: opacity .35s, translate .45s cubic-bezier(.22,1.25,.36,1); opacity: .25; translate: 0 18px; }
-    :root[data-motion="subtle"] .flip-slide.current > * { opacity: 1; translate: 0; }
     :root[data-motion="subtle"] .flip-slide.current .flip-check { animation: blob 3s ease-in-out infinite alternate; }
     .bubbles { display: inline-flex; margin-right: 8px; vertical-align: middle; }
     .bubbles i { display: grid; place-items: center; width: 31px; height: 31px; margin-left: -4px; border-radius: 50%; border: 2px solid var(--card); background: color-mix(in srgb, var(--accent) calc(34% - var(--i) * 5%), var(--card)); color: var(--text); font-style: normal; font-size: 12px; font-weight: 800; }
@@ -647,14 +646,19 @@
     .story[data-swipe="later"]::after { content: '＋ À lire'; }
     .reader-top { touch-action: none; }
     .reader-top::before { content: ''; position: absolute; top: 4px; left: 50%; width: 42px; height: 4px; margin-left: -21px; border-radius: 9px; background: var(--line); }
-    :root[data-dir="next"] ::view-transition-new(root) { animation: from-right .36s cubic-bezier(.22,1,.36,1); }
-    :root[data-dir="back"] ::view-transition-new(root) { animation: from-left .36s cubic-bezier(.22,1,.36,1); }
-    @keyframes from-right { from { opacity: 0; transform: translateX(34px); } }
-    @keyframes from-left { from { opacity: 0; transform: translateX(-34px); } }
+    :root[data-motion="subtle"][data-turn="on"] main { view-transition-name: sheet; }
+    :root[data-turn="on"]::view-transition-old(root), :root[data-turn="on"]::view-transition-new(root) { animation: none; }
+    ::view-transition-old(sheet), ::view-transition-new(sheet) { height: auto; transform-origin: 0 0; mix-blend-mode: normal; }
+    ::view-transition-old(sheet) { background: var(--bg); }
+    :root[data-dir="next"]::view-transition-old(sheet) { z-index: 2; animation: leaf-away .55s cubic-bezier(.45,.05,.35,1) both; }
+    :root[data-dir="next"]::view-transition-new(sheet) { z-index: 1; animation: none; }
+    :root[data-dir="back"]::view-transition-old(sheet) { z-index: 1; animation: none; }
+    :root[data-dir="back"]::view-transition-new(sheet) { z-index: 2; background: var(--bg); animation: leaf-back .55s cubic-bezier(.45,.05,.35,1) both; }
+    @keyframes leaf-away { to { transform: perspective(1400px) rotateY(-96deg); filter: brightness(.55); } }
+    @keyframes leaf-back { from { transform: perspective(1400px) rotateY(-96deg); filter: brightness(.55); } }
     :root[data-paint="on"]::view-transition-new(root) { animation: paint .65s ease-out; }
     :root[data-paint="on"]::view-transition-old(root) { animation: none; }
     @keyframes paint { from { clip-path: circle(0 at var(--px) var(--py)); } to { clip-path: circle(150% at var(--px) var(--py)); } }
-    @media (prefers-reduced-motion: reduce) { .hero::before, .flip[open], .flip-check { animation: none !important; } .flip-slide > * { transition: none !important; opacity: 1 !important; translate: 0 !important; } }
 
     /* Rythme de Fibonacci : 3, 5, 8, 13, 21, 34 */
     :root { --page-gutter: 13px; }
@@ -677,7 +681,7 @@
     :root[data-mode] .lead-image { width: calc(100% + 42px); margin: -21px -21px 13px; }
     :root[data-mode] .reader { padding: 21px; }
     :root[data-mode] .reader-top { top: -21px; margin: -21px 0 13px; }
-    .flip-slide { padding: 5px 21px 34px; }
+    .leaf { padding: 5px 21px 34px; }
     .flip-image { margin-bottom: 21px; }
     .flip-copy h2 { margin: 13px 0; }
 
@@ -693,6 +697,14 @@
     :root[data-style="archi"] .bubbles i { border-radius: 0; }
     :root[data-style="archi"] .nav-slider { height: 3px; border-radius: 0; background: var(--accent); }
     :root[data-style="archi"] .flip-bars i { border-radius: 0; }
+    /* La une : bandeau de journal */
+    #page-home .hero::before, #homeTitle::after { display: none; }
+    :root[data-mode] #page-home .hero { text-align: center; }
+    #page-home #todayLabel { border-top: 4px solid var(--text); box-shadow: inset 0 3px 0 var(--bg), inset 0 4px 0 var(--text); padding: 13px 0 8px; margin: 0; border-bottom: 1px solid var(--line); }
+    :root[data-mode][data-mode] #homeTitle { font-family: Georgia, 'Noto Serif', 'Times New Roman', serif; text-transform: none; letter-spacing: -.02em; font-size: calc(36px * var(--type-scale)); line-height: 1.08; margin: 13px 0 8px; }
+    .edition-line { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px 13px; margin: 0; padding: 8px 0; border-top: 1px solid var(--line); border-bottom: 3px double var(--text); color: var(--muted); font-size: calc(12px * var(--type-scale)); }
+    :root[data-mode] .since { text-align: left; }
+    :root[data-mode][data-mode][data-mode] .briefing-lead-title, .briefing-item button, .flip-copy h2, .reader-title { font-family: Georgia, 'Noto Serif', 'Times New Roman', serif; letter-spacing: -.01em; }
   </style>
 </head>
 <body>
@@ -719,6 +731,7 @@
         <div class="hero">
           <p class="eyebrow" id="todayLabel">ÉDITION DU JOUR</p>
           <h1 id="homeTitle">L'essentiel</h1>
+          <p class="edition-line"><span id="editionLine">Édition en préparation</span><span id="offlineLine" hidden></span></p>
           <button class="since" type="button" id="sinceLast" hidden></button>
           <button class="primary-button flip-open" id="flipOpen" type="button" hidden>Feuilleter l’essentiel <span aria-hidden="true">→</span></button>
           <div class="hero-meta">
@@ -812,6 +825,7 @@
           <details class="set-group surface" id="set-fx" name="settings">
             <summary><span><strong>Effets</strong><small>Toucher, lumière et repères</small></span></summary>
             <div class="set-body">
+              <label class="switch"><span><strong>Bruits de papier</strong><small>Page tournée et tampon, au volume des médias</small></span><input type="checkbox" data-fx="sound"></label>
               <label class="switch"><span><strong>Effet au toucher</strong><small>Onde et léger enfoncement</small></span><input type="checkbox" data-fx="press"></label>
               <label class="switch"><span><strong>Vibration</strong><small>Petit retour sur les boutons</small></span><input type="checkbox" data-fx="haptic"></label>
               <label class="switch"><span><strong>Barre de lecture</strong><small>Montre où vous en êtes dans la page</small></span><input type="checkbox" data-fx="progress"></label>
@@ -954,7 +968,7 @@
     const ICONS = { star: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>', plus: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>', check: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>' };
     const PALETTES = {monolithe:['#c5d0c8','#43564a'],ambre:['#e8b45a','#7a5200'],ocean:['#6cc3e8','#0b5f86'],corail:['#ff8f7a','#a63522'],violet:['#b7a2ff','#5a3fb0'],emeraude:['#63d6a3','#106645'],aurore:['#b9a8ff','#4c3aa6'],argile:['#f0a077','#8f3f1f'],lagon:['#5fd8d0','#0a6660'],pivoine:['#ff9ec0','#9d2355'],sauge:['#b5d3a4','#3d6130']};
     const SECOND = {monolithe:['#aeb9c4','#3d4a59'],ambre:['#f08e6a','#8f3a1c'],ocean:['#9aa8ff','#3a449c'],corail:['#ffc27a','#8a4a08'],violet:['#f0a0e0','#8c2f7d'],emeraude:['#a9e07a','#3f6212'],aurore:['#86e3ce','#0d665a'],argile:['#f2d19b','#735012'],lagon:['#8db8ff','#2b50a8'],pivoine:['#ffc59a','#8a4413'],sauge:['#e6d9a8','#655516']};
-    const FX_DEFAULTS = { press: true, haptic: false, progress: true, top: true, glow: false, ambient: true };
+    const FX_DEFAULTS = { press: true, haptic: false, progress: true, top: true, glow: false, ambient: true, sound: true };
     const fx = () => ({ ...FX_DEFAULTS, ...(settings.fx || {}) });
     const $ = (selector, root = document) => root.querySelector(selector);
     const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -1219,11 +1233,38 @@
       $('#briefingLead').innerHTML = lead ? `${mediaURL(lead.imageUrl) ? `<img class="lead-image" src="${escapeHTML(mediaURL(lead.imageUrl))}" alt="">` : ''}<div class="briefing-kicker">À LA UNE · ${escapeHTML(lead.category || 'Autres')}</div><div class="meta">${escapeHTML(lead.source)} · ${escapeHTML(shortDate(lead.date))}${leadSources > 1 ? ` · sujet proche dans ${leadSources} médias` : ''}${isTranslated(lead) ? ' · traduit' : ''}</div><button class="briefing-lead-title" type="button" data-open="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</button><p class="briefing-lead-summary">${escapeHTML(articleSummary(lead))}</p>${dossierButton(dossierForLink(lead.link), 'Suivre l’histoire')}` : '<div class="empty">Aucune publication disponible pour préparer le briefing.</div>';
       $('#briefingList').innerHTML = items.slice(1).map((item, index) => `<div class="briefing-item"><span class="briefing-index">0${index + 2}</span><div><button type="button" data-open="${escapeHTML(item.id)}">${escapeHTML(item.title)}</button><small>${escapeHTML(item.source)} · ${escapeHTML(articleSummary(item))}</small></div></div>`).join('');
       $('#flipOpen').hidden = !items.length;
+      renderEdition(items);
       $('#briefingDuration').textContent = items.length ? `≈ ${estimateMinutes(items)} min` : '';
       $('#briefingPlay').disabled = !items.length || !('speechSynthesis' in window);
       if (!('speechSynthesis' in window)) $('#briefingStatus').textContent = 'Synthèse vocale non prise en charge par ce navigateur.';
       else if (!items.length) $('#briefingStatus').textContent = 'Le briefing sera disponible après le chargement des actualités.';
       else if (!audioMode) $('#briefingStatus').textContent = 'Lecture des titres et résumés transmis par les médias.';
+    }
+    /* Bandeau de l'édition : uniquement des faits vérifiables (heure de collecte, nombre de titres). */
+    let editionKey = '';
+    function renderEdition(items) {
+      const at = freshnessInfo().collected;
+      const collected = !at ? 'Collecte inconnue' : parseDate(at)?.toDateString() === new Date().toDateString() ? `Collecte de ${formatTime(at)}` : `Collecte du ${formatDate(at)}`;
+      $('#editionLine').textContent = items.length ? `${collected} · ${items.length} titres à la une` : 'Édition en préparation';
+      const images = items.map(item => mediaURL(item.imageUrl)).filter(Boolean);
+      const key = collected + images.join('|');
+      if (!items.length || key === editionKey) return;
+      editionKey = key; keepEdition(images);
+    }
+    async function keepEdition(images) {
+      const line = $('#offlineLine');
+      if (!('serviceWorker' in navigator) || !('caches' in window)) return;
+      try {
+        const registration = await navigator.serviceWorker.ready;
+        const kept = await new Promise(resolve => {
+          const channel = new MessageChannel();
+          channel.port1.onmessage = event => resolve(event.data);
+          window.setTimeout(() => resolve(null), 30000);
+          registration.active.postMessage({ type: 'keep-edition', images }, [channel.port2]);
+        });
+        line.hidden = !kept?.data;
+        if (kept?.data) line.textContent = navigator.onLine ? '✓ Gardée pour le hors ligne' : '✓ Hors ligne : édition gardée';
+      } catch (error) { line.hidden = true; }
     }
     function renderResume() {
       const wrap = $('#resumeWrap'); const recent = readJSON('nexusCleanLastOpenedV1', null);
@@ -1473,7 +1514,8 @@
     }
     function transition(update) {
       const still = settings.motion === 'off' || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (!still && document.startViewTransition) document.startViewTransition(update); else update();
+      if (!still && document.startViewTransition) return document.startViewTransition(update);
+      update(); return null;
     }
     function navigate(page, record = true) {
       if (!['home','dossiers','news','library','studio'].includes(page)) page = 'home';
@@ -1493,13 +1535,19 @@
         if (page === 'studio') renderSettings();
         window.scrollTo({ top:0, behavior:'instant' });
       };
-      if (changed) transition(show); else show();
+      if (!changed) { show(); return; }
+      playPaper('turn');
+      const root = document.documentElement; root.dataset.turn = 'on';
+      const turning = transition(show);
+      const done = () => delete root.dataset.turn;
+      if (turning) turning.finished.finally(done); else done();
     }
 
     function openReader(id) {
       const article = articleById(id); if (!article) return;
       if (!$('#readerBackdrop').classList.contains('open')) previousFocus = document.activeElement;
       currentArticle = article; showingOriginal = false;
+      playPaper('open');
       if (!history.state?.reader) history.pushState({ page: activePage, reader: true, dossier: currentDossier }, '');
       rememberArticle(article);
       $('#readerCategory').textContent = article.category || 'ARTICLE';
@@ -1715,6 +1763,43 @@
       $('#readProgress').style.transform = `scaleX(${effects.progress && max > 0 ? Math.min(1, window.scrollY / max) : 0})`;
       $('#toTop').hidden = !(effects.top && window.scrollY > 600 && window.scrollY < lastScrollY);
       lastScrollY = window.scrollY;
+    }
+    /* Bruits de journal : du souffle filtré, calculé sur place. */
+    let soundContext = null;
+    const soundBuffers = {};
+    function paperSamples(kind, rate) {
+      const length = Math.round(rate * ({ turn: .42, open: .22, stamp: .13 }[kind]));
+      const data = new Float32Array(length);
+      let low = 0, grain = 1;
+      for (let i = 0; i < length; i++) {
+        const t = i / length, white = Math.random() * 2 - 1;
+        if (kind === 'stamp') { low += (white - low) * .06; data[i] = low * 2.4 * Math.exp(-t * 7) * Math.min(1, t * 60); continue; }
+        if (i % Math.round(rate * .004) === 0) grain = .35 + Math.random() * .65;
+        low += (white - low) * (.12 + .3 * t);
+        const swell = Math.sin(Math.PI * Math.min(1, t * 1.08)) ** 1.6;
+        const snap = kind === 'turn' && t > .72 && t < .86 ? 1.7 : 1;
+        data[i] = (white - low) * .5 * swell * grain * snap;
+      }
+      return data;
+    }
+    function playPaper(kind) {
+      const Context = window.AudioContext || window.webkitAudioContext;
+      if (!fx().sound || !Context || audioMode || (navigator.userActivation && !navigator.userActivation.hasBeenActive)) return;
+      try {
+        soundContext ||= new Context();
+        if (soundContext.state === 'suspended') soundContext.resume();
+        if (!soundBuffers[kind]) {
+          const samples = paperSamples(kind, soundContext.sampleRate);
+          soundBuffers[kind] = soundContext.createBuffer(1, samples.length, soundContext.sampleRate);
+          soundBuffers[kind].getChannelData(0).set(samples);
+        }
+        const source = soundContext.createBufferSource(), gain = soundContext.createGain();
+        source.buffer = soundBuffers[kind];
+        source.playbackRate.value = .92 + Math.random() * .16;
+        gain.gain.value = kind === 'stamp' ? .5 : .32;
+        source.connect(gain).connect(soundContext.destination);
+        source.start();
+      } catch (error) { /* son indisponible : la page reste utilisable */ }
     }
     const stillness = () => settings.motion === 'off' || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const calendarTime = () => /^\d\d:\d\d$/.test($('#reminderTime').value) ? $('#reminderTime').value : '07:00';
@@ -1950,7 +2035,7 @@
     $('#paletteChoices').addEventListener('click', event => { const button = event.target.closest('[data-palette-choice]'); if (!button) return; const root = document.documentElement; root.style.setProperty('--px', `${event.clientX}px`); root.style.setProperty('--py', `${event.clientY}px`); const update = () => { settings.palette = button.dataset.paletteChoice; settings.customAccent = ''; applySettings(); }; if (!stillness() && document.startViewTransition) { root.dataset.paint = 'on'; document.startViewTransition(update).finished.finally(() => delete root.dataset.paint); } else update(); });
     $('#accentColor').addEventListener('input', event => { settings.customAccent = event.target.value; applySettings(); });
     $('#accentReset').addEventListener('click', () => { settings.customAccent = ''; applySettings(); });
-    $$('[data-fx]').forEach(input => input.addEventListener('change', () => { settings.fx = { ...fx(), [input.dataset.fx]: input.checked }; applySettings(); if (input.dataset.fx === 'haptic' && input.checked) navigator.vibrate?.(30); }));
+    $$('[data-fx]').forEach(input => input.addEventListener('change', () => { settings.fx = { ...fx(), [input.dataset.fx]: input.checked }; applySettings(); if (input.dataset.fx === 'haptic' && input.checked) navigator.vibrate?.(30); if (input.dataset.fx === 'sound' && input.checked) playPaper('turn'); }));
     window.addEventListener('scroll', updateScrollEffects, { passive: true });
     $('#toTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: stillness() ? 'instant' : 'smooth' }));
     document.addEventListener('pointerup', event => {
@@ -1990,18 +2075,32 @@
 
     /* Feuilleter l'essentiel : défilement horizontal natif, fin explicite. */
     const flip = $('#flip'), track = $('#flipTrack');
+    let flipPage = 0;
+    function turnLeaves() {
+      const width = track.clientWidth || 1, position = track.scrollLeft / width, move = !stillness();
+      [...track.children].forEach((slide, i) => {
+        const offset = i - position, leaf = slide.firstElementChild;
+        slide.style.zIndex = track.children.length - i;
+        // La feuille reste en place et pivote sur la reliure ; la suivante attend dessous.
+        leaf.style.transform = !move || Math.abs(offset) >= 1 || Math.abs(offset) < .001 ? ''
+          : offset < 0 ? `translateX(${-offset * width}px) perspective(1300px) rotateY(${offset * 95}deg)` : `translateX(${-offset * width}px)`;
+        leaf.style.filter = move && offset < -.001 && offset > -1 ? `brightness(${1 + offset * .45})` : '';
+      });
+    }
     function flipUpdate() {
+      turnLeaves();
       const total = track.children.length - 1; const at = Math.round(track.scrollLeft / (track.clientWidth || 1));
+      if (at !== flipPage) { flipPage = at; playPaper('turn'); }
       $$('#flipBars i').forEach((bar, i) => bar.classList.toggle('on', i <= at));
       $('#flipCount').textContent = at < total ? `${at + 1} / ${total}` : 'Terminé';
       [...track.children].forEach((slide, i) => slide.classList.toggle('current', i === at));
     }
     function openFlip() {
       const items = briefingArticles(); if (!items.length) return;
-      track.innerHTML = items.map(item => `<section class="flip-slide">${mediaURL(item.imageUrl) ? `<img class="flip-image" src="${escapeHTML(mediaURL(item.imageUrl))}" alt="">` : ''}<div class="flip-copy"><div class="meta"><span class="tag">${escapeHTML(item.category || 'Autres')}</span><span>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(shortDate(item.date))}${isTranslated(item) ? ' · traduit' : ''}</span></div><h2>${escapeHTML(item.title)}</h2><p>${escapeHTML(articleSummary(item))}</p><button class="primary-button" type="button" data-flip-read="${escapeHTML(item.id)}">Lire</button></div></section>`).join('')
-        + '<section class="flip-slide flip-end"><div class="flip-copy"><span class="flip-check" aria-hidden="true">✓</span><h2>Vous êtes à jour</h2><p>Vous avez fait le tour de l’essentiel.</p><button class="quiet-button" type="button" data-flip-close>Revenir à l’accueil</button></div></section>';
+      track.innerHTML = items.map(item => `<section class="flip-slide"><div class="leaf">${mediaURL(item.imageUrl) ? `<img class="flip-image" src="${escapeHTML(mediaURL(item.imageUrl))}" alt="">` : ''}<div class="flip-copy"><div class="meta"><span class="tag">${escapeHTML(item.category || 'Autres')}</span><span>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(shortDate(item.date))}${isTranslated(item) ? ' · traduit' : ''}</span></div><h2>${escapeHTML(item.title)}</h2><p>${escapeHTML(articleSummary(item))}</p><button class="primary-button" type="button" data-flip-read="${escapeHTML(item.id)}">Lire</button></div></div></section>`).join('')
+        + '<section class="flip-slide flip-end"><div class="leaf"><div class="flip-copy"><span class="flip-check" aria-hidden="true">✓</span><h2>Vous êtes à jour</h2><p>Vous avez fait le tour de l’essentiel.</p><button class="quiet-button" type="button" data-flip-close>Revenir à l’accueil</button></div></div></section>';
       $('#flipBars').innerHTML = items.map(() => '<i></i>').join('');
-      flip.showModal(); track.scrollLeft = 0; flipUpdate();
+      flipPage = 0; flip.showModal(); track.scrollLeft = 0; flipUpdate();
     }
     $('#flipOpen').addEventListener('click', openFlip);
     $('#flipClose').addEventListener('click', () => flip.close());
@@ -2079,6 +2178,7 @@
       });
     }
     new MutationObserver(prepareReveal).observe(document.querySelector('main'), { childList: true, subtree: true });
+    document.addEventListener('click', event => { if (event.target.closest('[data-favorite], [data-later], #readerFavorite, #readerLater, [data-follow]')) playPaper('stamp'); }, true);
     document.addEventListener('click', event => {
       const hit = event.target.closest('[data-follow], #readerFavorite, #readerLater');
       if (!hit) return;

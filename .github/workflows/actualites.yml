@@ -6,6 +6,10 @@ on:
       - v8-development
     paths:
       - "update_news.py"
+      - "opus_translator.py"
+      - "convert_opus.py"
+      - "test_opus_translator.py"
+      - ".github/workflows/actualites.yml"
       - "nexus_intelligence.py"
       - "event_memory.py"
       - "prepare_v56.py"
@@ -70,6 +74,7 @@ jobs:
           test_update_news
           test_event_memory
           test_prepare_v56
+          test_opus_translator
 
       - name: Restaurer le modele de traduction
         uses: actions/cache@v4
@@ -118,6 +123,25 @@ jobs:
           if not probe or "latest developments" in probe.lower():
               raise SystemExit("Le modele anglais-francais ne traduit pas correctement le texte de test.")
           PY
+
+      - name: Restaurer le modele OPUS-MT converti
+        id: opus
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/nexus-opus
+          key: opus-en-fr-int8-v1
+
+      - name: Convertir le modele OPUS-MT (une seule fois)
+        if: steps.opus.outputs.cache-hit != 'true'
+        continue-on-error: true
+        run: |
+          python -m venv /tmp/conv
+          /tmp/conv/bin/pip install --extra-index-url https://download.pytorch.org/whl/cpu "torch>=2.6" ctranslate2 transformers sentencepiece sacremoses
+          /tmp/conv/bin/python -u convert_opus.py
+
+      - name: Installer le moteur OPUS-MT
+        continue-on-error: true
+        run: python -m pip install "transformers==4.46.3" sentencepiece sacremoses
 
       - name: Recuperer les actualites recentes
         run: python -u update_news.py
