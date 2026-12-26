@@ -1,34 +1,35 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-26T22:46:14.417707+00:00",
+  "generated_at": "2026-12-26T23:16:24.221870+00:00",
   "input_article_count": 277,
   "valid_unique_article_count": 277,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 12,
-  "grouped_article_count": 28,
-  "unmatched_article_count": 249,
+  "event_count": 8,
+  "grouped_article_count": 22,
+  "unmatched_article_count": 255,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "1772e64bdbe0",
-      "title": "Israël cible un haut dirigeant du Hezbollah au Liban",
-      "article_count": 4,
-      "source_count": 4,
+      "id": "8907f03447d7",
+      "title": "Liban: frappe de l'armée israélienne à Dohat al-Hoss, un haut responsable du Hezbollah visé",
+      "article_count": 6,
+      "source_count": 6,
       "sources": [
         "Al Jazeera",
         "BBC News",
+        "Le Figaro",
+        "RFI",
         "The Guardian",
         "The New York Times"
       ],
       "keywords": [
-        "israel",
         "hezbollah"
       ],
-      "match_score": 0.3301,
+      "match_score": 0.3347,
       "match_floor": 0.2643,
-      "match_label": "À vérifier"
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "8edec7003fc2",
@@ -47,7 +48,7 @@
         "personne"
       ],
       "match_score": 0.3462,
-      "match_floor": 0.3036,
+      "match_floor": 0.3037,
       "match_label": "À vérifier"
     },
     {
@@ -66,76 +67,8 @@
         "inondation",
         "mort"
       ],
-      "match_score": 0.2683,
-      "match_floor": 0.2683,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "3cc8919fb149",
-      "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "franceinfo",
-        "RFI"
-      ],
-      "keywords": [
-        "antigouvernementale",
-        "mobilisation",
-        "tel",
-        "manifestant",
-        "aviv",
-        "millier",
-        "contre",
-        "nouvelle"
-      ],
-      "match_score": 0.4787,
-      "match_floor": 0.4787,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "84b0bef344be",
-      "title": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Monde",
-        "RFI"
-      ],
-      "keywords": [
-        "ravitailleur",
-        "repositionne",
-        "floride",
-        "cuba",
-        "avion",
-        "operation",
-        "americaine",
-        "armee"
-      ],
-      "match_score": 0.6646,
-      "match_floor": 0.6646,
-      "match_label": "Signal textuel fort"
-    },
-    {
-      "id": "91b24a3fd092",
-      "title": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "RFI",
-        "Sky News"
-      ],
-      "keywords": [
-        "ebola",
-        "epidemie",
-        "rdc",
-        "congo",
-        "000",
-        "donnee",
-        "mort"
-      ],
-      "match_score": 0.3712,
-      "match_floor": 0.3712,
+      "match_score": 0.2684,
+      "match_floor": 0.2684,
       "match_label": "À vérifier"
     },
     {
@@ -148,17 +81,17 @@
         "Defense News"
       ],
       "keywords": [
-        "passager",
         "repere",
-        "croisiere",
+        "passager",
         "crainte",
+        "croisiere",
         "cuba",
         "navire",
         "militaire",
         "large"
       ],
-      "match_score": 0.4911,
-      "match_floor": 0.4911,
+      "match_score": 0.4912,
+      "match_floor": 0.4912,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -172,37 +105,16 @@
       ],
       "keywords": [
         "adolescente",
-        "retrouve",
         "trottinette",
-        "moselle",
         "meurthe",
+        "retrouve",
+        "moselle",
         "joy",
         "disparition",
         "signale"
       ],
       "match_score": 0.3096,
       "match_floor": 0.3096,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "8d8743a4e33e",
-      "title": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "franceinfo"
-      ],
-      "keywords": [
-        "beyrouth",
-        "aeroport",
-        "hezbollah",
-        "gouvernement",
-        "noel",
-        "apre"
-      ],
-      "match_score": 0.2911,
-      "match_floor": 0.2911,
       "match_label": "À vérifier"
     },
     {
@@ -247,8 +159,8 @@
         "frappe",
         "ukraine"
       ],
-      "match_score": 0.3013,
-      "match_floor": 0.3013,
+      "match_score": 0.3014,
+      "match_floor": 0.3014,
       "match_label": "À vérifier"
     },
     {
@@ -262,59 +174,59 @@
       ],
       "keywords": [
         "spacex",
-        "drone",
         "dit",
         "non",
+        "drone",
         "ukraine"
       ],
-      "match_score": 0.2832,
-      "match_floor": 0.2832,
+      "match_score": 0.2834,
+      "match_floor": 0.2834,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 11,
-      "matched_index": 6,
-      "score": 0.2739,
-      "title_jaccard": 0.1538,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.1538,
+      "article_index": 12,
+      "matched_index": 0,
+      "score": 0.3154,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1892,
       "shared_terms": [
-        "liban",
         "israelienne",
+        "liban",
         "chef",
-        "mene",
+        "haut",
         "israel",
+        "major",
         "cible",
         "hezbollah",
         "armee",
-        "groupe",
-        "declare",
-        "frappe"
+        "frappe",
+        "etat"
       ],
       "shared_title_terms": [
-        "cible",
-        "israel"
+        "haut",
+        "hezbollah",
+        "liban"
       ],
       "anchor_terms": [
         "armee",
         "chef",
-        "cible",
-        "declare",
+        "etat",
         "frappe",
-        "groupe",
+        "haut",
         "hezbollah",
-        "israel",
         "israelienne",
-        "mene"
+        "liban",
+        "major"
       ],
-      "delta_hours": 0.6
+      "delta_hours": 0.7
     },
     {
-      "article_index": 15,
-      "matched_index": 6,
-      "score": 0.3306,
+      "article_index": 20,
+      "matched_index": 12,
+      "score": 0.3303,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
       "description_jaccard": 0.1111,
@@ -341,15 +253,16 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 15,
-      "matched_index": 11,
-      "score": 0.2643,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.037,
+      "article_index": 20,
+      "matched_index": 0,
+      "score": 0.294,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0526,
       "shared_terms": [
         "israelienne",
-        "aerienne",
+        "vise",
+        "haut",
         "israel",
         "militaire",
         "hezbollah",
@@ -357,22 +270,23 @@
       ],
       "shared_title_terms": [
         "frappe",
-        "israel",
-        "militaire"
+        "haut",
+        "hezbollah",
+        "vise"
       ],
       "anchor_terms": [
         "frappe",
+        "haut",
         "hezbollah",
-        "israel",
         "israelienne",
-        "militaire"
+        "vise"
       ],
-      "delta_hours": 0.2
+      "delta_hours": 1.5
     },
     {
-      "article_index": 16,
-      "matched_index": 6,
-      "score": 0.4269,
+      "article_index": 21,
+      "matched_index": 12,
+      "score": 0.4263,
       "title_jaccard": 0.3636,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1818,
@@ -380,9 +294,9 @@
         "liban",
         "chef",
         "israel",
+        "major",
         "cible",
         "hezbollah",
-        "major",
         "etat"
       ],
       "shared_title_terms": [
@@ -403,9 +317,9 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 16,
-      "matched_index": 15,
-      "score": 0.3547,
+      "article_index": 21,
+      "matched_index": 20,
+      "score": 0.3546,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0526,
@@ -430,92 +344,91 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 25,
-      "matched_index": 9,
-      "score": 0.4787,
-      "title_jaccard": 0.5833,
-      "title_overlap": 0.7778,
-      "description_jaccard": 0.0294,
+      "article_index": 24,
+      "matched_index": 0,
+      "score": 0.472,
+      "title_jaccard": 0.4286,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.2333,
       "shared_terms": [
-        "antigouvernementale",
-        "mobilisation",
-        "tel",
-        "manifestant",
-        "aviv",
-        "millier",
-        "contre",
-        "nouvelle"
+        "eliminer",
+        "immediate",
+        "indique",
+        "afin",
+        "communique",
+        "israelienne",
+        "vise",
+        "haut",
+        "menace",
+        "militaire",
+        "hezbollah",
+        "responsable"
       ],
       "shared_title_terms": [
-        "antigouvernementale",
-        "aviv",
-        "manifestant",
-        "millier",
-        "mobilisation",
-        "nouvelle",
-        "tel"
+        "armee",
+        "haut",
+        "hezbollah",
+        "israelienne",
+        "responsable",
+        "vise"
       ],
       "anchor_terms": [
-        "antigouvernementale",
-        "aviv",
-        "contre",
-        "manifestant",
-        "millier",
-        "mobilisation"
+        "afin",
+        "armee",
+        "communique",
+        "eliminer",
+        "haut",
+        "hezbollah",
+        "immediate",
+        "indique",
+        "israelienne",
+        "menace",
+        "responsable",
+        "vise"
       ],
-      "delta_hours": 0.9
+      "delta_hours": 1.7
     },
     {
-      "article_index": 31,
-      "matched_index": 12,
-      "score": 0.6646,
-      "title_jaccard": 1.0,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.0476,
+      "article_index": 24,
+      "matched_index": 20,
+      "score": 0.2822,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0,
       "shared_terms": [
-        "ravitailleur",
-        "repositionne",
-        "floride",
-        "cuba",
-        "avion",
-        "operation",
-        "americaine",
-        "armee"
+        "israelienne",
+        "vise",
+        "haut",
+        "militaire",
+        "hezbollah"
       ],
       "shared_title_terms": [
-        "americaine",
-        "armee",
-        "avion",
-        "cuba",
-        "floride",
-        "ravitailleur",
-        "repositionne"
+        "haut",
+        "hezbollah",
+        "militaire",
+        "vise"
       ],
       "anchor_terms": [
-        "americaine",
-        "armee",
-        "avion",
-        "cuba",
-        "floride",
-        "operation",
-        "ravitailleur",
-        "repositionne"
+        "haut",
+        "hezbollah",
+        "militaire",
+        "vise"
       ],
-      "delta_hours": 1.1
+      "delta_hours": 0.2
     },
     {
-      "article_index": 45,
-      "matched_index": 37,
+      "article_index": 47,
+      "matched_index": 39,
       "score": 0.3096,
       "title_jaccard": 0.2381,
       "title_overlap": 0.4167,
       "description_jaccard": 0.04,
       "shared_terms": [
         "adolescente",
-        "retrouve",
         "trottinette",
-        "moselle",
         "meurthe",
+        "retrouve",
+        "moselle",
         "joy",
         "disparition",
         "signale",
@@ -538,16 +451,16 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 49,
-      "matched_index": 32,
+      "article_index": 51,
+      "matched_index": 34,
       "score": 0.3655,
       "title_jaccard": 0.25,
       "title_overlap": 0.4286,
       "description_jaccard": 0.25,
       "shared_terms": [
         "nourriture",
-        "bousculade",
         "incident",
+        "bousculade",
         "nigeria",
         "mort",
         "jour",
@@ -571,9 +484,9 @@
       "delta_hours": 1.8
     },
     {
-      "article_index": 51,
-      "matched_index": 27,
-      "score": 0.4911,
+      "article_index": 53,
+      "matched_index": 30,
+      "score": 0.4912,
       "title_jaccard": 0.5455,
       "title_overlap": 0.75,
       "description_jaccard": 0.3043,
@@ -612,45 +525,15 @@
       "delta_hours": 2.1
     },
     {
-      "article_index": 53,
-      "matched_index": 41,
-      "score": 0.2911,
-      "title_jaccard": 0.2941,
-      "title_overlap": 0.5556,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "beyrouth",
-        "aeroport",
-        "hezbollah",
-        "gouvernement",
-        "noel",
-        "apre"
-      ],
-      "shared_title_terms": [
-        "aeroport",
-        "apre",
-        "beyrouth",
-        "hezbollah",
-        "noel"
-      ],
-      "anchor_terms": [
-        "aeroport",
-        "apre",
-        "beyrouth",
-        "hezbollah"
-      ],
-      "delta_hours": 1.2
-    },
-    {
-      "article_index": 63,
-      "matched_index": 32,
-      "score": 0.3185,
+      "article_index": 64,
+      "matched_index": 34,
+      "score": 0.3186,
       "title_jaccard": 0.2222,
       "title_overlap": 0.6667,
       "description_jaccard": 0.16,
       "shared_terms": [
-        "bousculade",
         "similaire",
+        "bousculade",
         "nigeria",
         "mort",
         "personne",
@@ -670,9 +553,9 @@
       "delta_hours": 3.0
     },
     {
-      "article_index": 63,
-      "matched_index": 49,
-      "score": 0.3036,
+      "article_index": 64,
+      "matched_index": 51,
+      "score": 0.3037,
       "title_jaccard": 0.25,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0789,
@@ -696,9 +579,9 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 68,
-      "matched_index": 49,
-      "score": 0.4221,
+      "article_index": 69,
+      "matched_index": 51,
+      "score": 0.422,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6,
       "description_jaccard": 0.2917,
@@ -726,8 +609,8 @@
       "delta_hours": 2.5
     },
     {
-      "article_index": 68,
-      "matched_index": 32,
+      "article_index": 69,
+      "matched_index": 34,
       "score": 0.3638,
       "title_jaccard": 0.3,
       "title_overlap": 0.6,
@@ -751,8 +634,8 @@
       "delta_hours": 4.2
     },
     {
-      "article_index": 68,
-      "matched_index": 63,
+      "article_index": 69,
+      "matched_index": 64,
       "score": 0.3037,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6667,
@@ -774,9 +657,9 @@
       "delta_hours": 1.3
     },
     {
-      "article_index": 87,
-      "matched_index": 82,
-      "score": 0.3013,
+      "article_index": 88,
+      "matched_index": 83,
+      "score": 0.3014,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
       "description_jaccard": 0.075,
@@ -808,40 +691,9 @@
       "delta_hours": 1.3
     },
     {
-      "article_index": 105,
-      "matched_index": 17,
-      "score": 0.3712,
-      "title_jaccard": 0.4,
-      "title_overlap": 0.5714,
-      "description_jaccard": 0.1667,
-      "shared_terms": [
-        "ebola",
-        "epidemie",
-        "rdc",
-        "congo",
-        "000",
-        "donnee",
-        "mort"
-      ],
-      "shared_title_terms": [
-        "ebola",
-        "epidemie",
-        "mort",
-        "rdc"
-      ],
-      "anchor_terms": [
-        "congo",
-        "donnee",
-        "ebola",
-        "epidemie",
-        "mort"
-      ],
-      "delta_hours": 10.9
-    },
-    {
-      "article_index": 170,
-      "matched_index": 1,
-      "score": 0.2683,
+      "article_index": 171,
+      "matched_index": 7,
+      "score": 0.2684,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -864,17 +716,17 @@
       "delta_hours": 47.5
     },
     {
-      "article_index": 173,
-      "matched_index": 54,
+      "article_index": 174,
+      "matched_index": 55,
       "score": 0.3087,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
       "description_jaccard": 0.1071,
       "shared_terms": [
         "abandon",
-        "user",
-        "advice",
         "medical",
+        "advice",
+        "user",
         "chatbot",
         "push",
         "safe",
@@ -901,9 +753,9 @@
       "delta_hours": 47.4
     },
     {
-      "article_index": 223,
-      "matched_index": 193,
-      "score": 0.2832,
+      "article_index": 224,
+      "matched_index": 194,
+      "score": 0.2834,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1,
