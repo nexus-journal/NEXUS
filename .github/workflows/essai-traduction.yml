@@ -14,8 +14,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.5.1+cpu" "ctranslate2==4.5.0" "transformers==4.46.3" sentencepiece sacremoses
-      - run: python -u convert_opus.py
+      - run: python -m pip install ctranslate2 "transformers==4.46.3" sentencepiece sacremoses
+      - name: Convertir le modele dans un environnement separe
+        run: |
+          python -m venv /tmp/conv
+          /tmp/conv/bin/pip install --extra-index-url https://download.pytorch.org/whl/cpu "torch>=2.6" ctranslate2 transformers sentencepiece sacremoses
+          /tmp/conv/bin/python -u convert_opus.py
       - run: python -u essai_traduction.py
       - run: |
           git config user.name "NEXUS Bot"
