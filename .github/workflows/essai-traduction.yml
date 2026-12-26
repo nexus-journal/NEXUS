@@ -1,0 +1,25 @@
+name: Essai traduction
+on:
+  push:
+    branches: [claude/translate]
+    paths: [essai_traduction.py, opus_translator.py, .github/workflows/essai-traduction.yml]
+permissions:
+  contents: write
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.5.1+cpu" ctranslate2 "transformers==4.46.3" sentencepiece sacremoses
+      - run: python -u convert_opus.py
+      - run: python -u essai_traduction.py
+      - run: |
+          git config user.name "NEXUS Bot"
+          git config user.email "nexus-bot@users.noreply.github.com"
+          git add essai_traduction.txt
+          git commit -m "Essai de traduction"
+          git push
