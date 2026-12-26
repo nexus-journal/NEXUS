@@ -57,6 +57,14 @@ def main() -> int:
     parser.feed(source)
     parser.close()
 
+    # Le code vit dans des fichiers à part : ils sont vérifiés comme le script principal.
+    for name in ("decouverte.js", "app.js"):
+        if f'src="./{name}"' not in source or not (ROOT / name).is_file():
+            raise SystemExit(f"Script absent : {name}.")
+        parser.scripts.append((ROOT / name).read_text(encoding="utf-8"))
+    if 'href="./styles.css"' not in source or not (ROOT / "styles.css").is_file():
+        raise SystemExit("Feuille de style absente.")
+
     duplicates = sorted({item for item in parser.ids if parser.ids.count(item) > 1})
     missing = sorted(REQUIRED_IDS - set(parser.ids))
     if duplicates:
@@ -74,7 +82,7 @@ def main() -> int:
         raise SystemExit("Manifest NEXUS incoherent avec le theme Noir architectural.")
 
     sw = SW_PATH.read_text(encoding="utf-8")
-    for key in ("nexus-v8", "news.json", "events.json", "event_history.json"):
+    for key in ("nexus-v8", "app.js", "styles.css", "decouverte.js", "news.json", "events.json", "event_history.json"):
         if key not in sw:
             raise SystemExit(f"Service worker incomplet : {key} absent.")
 

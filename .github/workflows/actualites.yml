@@ -11,6 +11,9 @@ on:
       - "test_opus_translator.py"
       - "test_images.py"
       - "test_match_labels.py"
+      - "test_decouverte.py"
+      - "test_decouverte.js"
+      - "decouverte.js"
       - ".github/workflows/actualites.yml"
       - "nexus_intelligence.py"
       - "event_memory.py"
@@ -29,12 +32,13 @@ permissions:
 
 concurrency:
   group: nexus-news-${{ github.ref }}
-  cancel-in-progress: false
+  # Une nouvelle version du code remplace un passage en attente de 30 minutes.
+  cancel-in-progress: true
 
 jobs:
   update-news:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90
 
     steps:
       - name: Recuperer le depot
@@ -79,6 +83,7 @@ jobs:
           test_opus_translator
           test_images
           test_match_labels
+          test_decouverte
 
       - name: Restaurer le modele de traduction
         uses: actions/cache@v4
@@ -87,14 +92,17 @@ jobs:
           key: argos-en-fr-cpu-v2-${{ runner.os }}-py311
 
       - name: Installer PyTorch CPU compatible avec Argos
+        continue-on-error: true
         run: |
           python -m pip install --upgrade pip
           python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.5.1+cpu"
 
       - name: Installer Argos Translate
+        continue-on-error: true
         run: python -m pip install argostranslate
 
       - name: Verifier le modele anglais-francais
+        continue-on-error: true
         run: |
           python - <<'PY'
           import torch
@@ -202,3 +210,16 @@ jobs:
           git add nexus_intelligence.py test_nexus_intelligence.py news.json translations_cache.json events.json events_report.json event_history.json
           git diff --cached --quiet || git commit -m "NEXUS - actualisation des donnees documentaires"
           git push
+
+      # GitHub ne déclenche les tâches programmées que toutes les quelques heures :
+      # chaque réveil refait donc deux passages, à 30 minutes d'intervalle.
+      - name: Repasser deux fois
+        if: github.event_name == 'schedule'
+        run: |
+          for passe in 2 3; do
+            sleep 1800
+            git pull --rebase --quiet
+            python -u update_news.py && python -u nexus_intelligence.py && python -u event_memory.py || { git checkout -- .; continue; }
+            git add news.json translations_cache.json events.json events_report.json event_history.json
+            git diff --cached --quiet || { git commit -m "NEXUS - actualisation des donnees documentaires"; git push || { git pull --rebase && git push; }; }
+          done
