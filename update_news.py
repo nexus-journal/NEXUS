@@ -303,6 +303,21 @@ def load_translator():
         return None
 
 
+def fix_translation(original, translated):
+    """Corrige des fautes connues du modèle, seulement quand le texte d'origine le prouve."""
+    if "£" in original and "€" not in original and "euro" not in original.lower():
+        translated = re.sub(r"d['’]euros\b", "de livres", translated)
+        translated = re.sub(r"\beuros\b", "livres", translated)
+    translated = re.sub(r"\bEl Nio\b", "El Niño", translated)
+    translated = re.sub(r"\bLa Nia\b", "La Niña", translated)
+    if re.search(r"\bcrush(es)?\b", original, re.IGNORECASE):
+        translated = re.sub(r"\bécrasements\b", "bousculades", translated)
+        for wrong, right in (("Le crush", "La bousculade"), ("le crush", "la bousculade"), ("Un crush", "Une bousculade"),
+                             ("un crush", "une bousculade"), ("du crush", "de la bousculade"), ("au crush", "à la bousculade")):
+            translated = re.sub(rf"\b{wrong}\b", right, translated)
+    return translated
+
+
 def translate_text(text, source, translator, max_length=None):
     text = clean_text(text)
     if not text or source not in SOURCES_ANGLAISES or translator is None:
@@ -312,13 +327,13 @@ def translate_text(text, source, translator, max_length=None):
         text = text[:max_length].rsplit(" ", 1)[0]
     cached = CACHE_TRADUCTIONS.get(text)
     if cached and clean_text(cached).casefold() != text.casefold():
-        return cached
+        return fix_translation(text, cached)
     try:
         translated = translator.translate(text)
         if translated:
             translated = clean_text(translated)
             CACHE_TRADUCTIONS[text] = translated
-            return translated
+            return fix_translation(text, translated)
     except Exception as error:
         print(f"ERREUR TRADUCTION ({source}) : {error}")
     return text
