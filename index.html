@@ -697,6 +697,14 @@
     :root[data-style="archi"] .bubbles i { border-radius: 0; }
     :root[data-style="archi"] .nav-slider { height: 3px; border-radius: 0; background: var(--accent); }
     :root[data-style="archi"] .flip-bars i { border-radius: 0; }
+    /* La une : bandeau de journal */
+    #page-home .hero::before, #homeTitle::after { display: none; }
+    :root[data-mode] #page-home .hero { text-align: center; }
+    #page-home #todayLabel { border-top: 4px solid var(--text); box-shadow: inset 0 3px 0 var(--bg), inset 0 4px 0 var(--text); padding: 13px 0 8px; margin: 0; border-bottom: 1px solid var(--line); }
+    :root[data-mode][data-mode] #homeTitle { font-family: Georgia, 'Noto Serif', 'Times New Roman', serif; text-transform: none; letter-spacing: -.02em; font-size: calc(36px * var(--type-scale)); line-height: 1.08; margin: 13px 0 8px; }
+    .edition-line { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px 13px; margin: 0; padding: 8px 0; border-top: 1px solid var(--line); border-bottom: 3px double var(--text); color: var(--muted); font-size: calc(12px * var(--type-scale)); }
+    :root[data-mode] .since { text-align: left; }
+    :root[data-mode][data-mode][data-mode] .briefing-lead-title, .briefing-item button, .flip-copy h2, .reader-title { font-family: Georgia, 'Noto Serif', 'Times New Roman', serif; letter-spacing: -.01em; }
   </style>
 </head>
 <body>
@@ -723,6 +731,7 @@
         <div class="hero">
           <p class="eyebrow" id="todayLabel">ÉDITION DU JOUR</p>
           <h1 id="homeTitle">L'essentiel</h1>
+          <p class="edition-line"><span id="editionLine">Édition en préparation</span><span id="offlineLine" hidden></span></p>
           <button class="since" type="button" id="sinceLast" hidden></button>
           <button class="primary-button flip-open" id="flipOpen" type="button" hidden>Feuilleter l’essentiel <span aria-hidden="true">→</span></button>
           <div class="hero-meta">
@@ -1224,11 +1233,38 @@
       $('#briefingLead').innerHTML = lead ? `${mediaURL(lead.imageUrl) ? `<img class="lead-image" src="${escapeHTML(mediaURL(lead.imageUrl))}" alt="">` : ''}<div class="briefing-kicker">À LA UNE · ${escapeHTML(lead.category || 'Autres')}</div><div class="meta">${escapeHTML(lead.source)} · ${escapeHTML(shortDate(lead.date))}${leadSources > 1 ? ` · sujet proche dans ${leadSources} médias` : ''}${isTranslated(lead) ? ' · traduit' : ''}</div><button class="briefing-lead-title" type="button" data-open="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</button><p class="briefing-lead-summary">${escapeHTML(articleSummary(lead))}</p>${dossierButton(dossierForLink(lead.link), 'Suivre l’histoire')}` : '<div class="empty">Aucune publication disponible pour préparer le briefing.</div>';
       $('#briefingList').innerHTML = items.slice(1).map((item, index) => `<div class="briefing-item"><span class="briefing-index">0${index + 2}</span><div><button type="button" data-open="${escapeHTML(item.id)}">${escapeHTML(item.title)}</button><small>${escapeHTML(item.source)} · ${escapeHTML(articleSummary(item))}</small></div></div>`).join('');
       $('#flipOpen').hidden = !items.length;
+      renderEdition(items);
       $('#briefingDuration').textContent = items.length ? `≈ ${estimateMinutes(items)} min` : '';
       $('#briefingPlay').disabled = !items.length || !('speechSynthesis' in window);
       if (!('speechSynthesis' in window)) $('#briefingStatus').textContent = 'Synthèse vocale non prise en charge par ce navigateur.';
       else if (!items.length) $('#briefingStatus').textContent = 'Le briefing sera disponible après le chargement des actualités.';
       else if (!audioMode) $('#briefingStatus').textContent = 'Lecture des titres et résumés transmis par les médias.';
+    }
+    /* Bandeau de l'édition : uniquement des faits vérifiables (heure de collecte, nombre de titres). */
+    let editionKey = '';
+    function renderEdition(items) {
+      const at = freshnessInfo().collected;
+      const collected = !at ? 'Collecte inconnue' : parseDate(at)?.toDateString() === new Date().toDateString() ? `Collecte de ${formatTime(at)}` : `Collecte du ${formatDate(at)}`;
+      $('#editionLine').textContent = items.length ? `${collected} · ${items.length} titres à la une` : 'Édition en préparation';
+      const images = items.map(item => mediaURL(item.imageUrl)).filter(Boolean);
+      const key = collected + images.join('|');
+      if (!items.length || key === editionKey) return;
+      editionKey = key; keepEdition(images);
+    }
+    async function keepEdition(images) {
+      const line = $('#offlineLine');
+      if (!('serviceWorker' in navigator) || !('caches' in window)) return;
+      try {
+        const registration = await navigator.serviceWorker.ready;
+        const kept = await new Promise(resolve => {
+          const channel = new MessageChannel();
+          channel.port1.onmessage = event => resolve(event.data);
+          window.setTimeout(() => resolve(null), 30000);
+          registration.active.postMessage({ type: 'keep-edition', images }, [channel.port2]);
+        });
+        line.hidden = !kept?.data;
+        if (kept?.data) line.textContent = navigator.onLine ? '✓ Gardée pour le hors ligne' : '✓ Hors ligne : édition gardée';
+      } catch (error) { line.hidden = true; }
     }
     function renderResume() {
       const wrap = $('#resumeWrap'); const recent = readJSON('nexusCleanLastOpenedV1', null);

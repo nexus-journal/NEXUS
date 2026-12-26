@@ -10,6 +10,9 @@ const CORE_FILES = [
 const DATA_FILES = ['news.json', 'events.json', 'event_history.json'];
 const DATA_KEYS = DATA_FILES.map(file => new URL(file, APP_BASE).href);
 const MAX_RUNTIME_ENTRIES = 80;
+// Nom hors du préfixe « nexus- » : conservé lors des mises à jour de l'application.
+const EDITION_CACHE = 'edition-nexus';
+const MAX_EDITION_IMAGES = 5;
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
@@ -73,11 +76,41 @@ async function trimCache(cache) {
   }
 }
 
+/* Garde l'édition du jour : données, puis photos de la une (les précédentes sont retirées). */
+async function keepEdition(images) {
+  const cache = await caches.open(CACHE_NAME);
+  const data = await Promise.all(DATA_KEYS.slice(0, 2).map(async url => {
+    try {
+      const response = await fetch(url, { cache: 'no-store' });
+      if (response.ok) await cache.put(url, response);
+    } catch (_) { /* Hors ligne : la copie existante reste valable. */ }
+    return Boolean(await cache.match(url));
+  }));
+  const edition = await caches.open(EDITION_CACHE);
+  const wanted = images.filter(url => /^https?:/.test(url)).slice(0, MAX_EDITION_IMAGES).map(url => new URL(url).href);
+  for (const url of wanted) {
+    if (await edition.match(url)) continue;
+    try { await edition.put(url, await fetch(url, { mode: 'no-cors' })); } catch (_) { /* La photo manquera, pas le texte. */ }
+  }
+  for (const request of await edition.keys()) if (!wanted.includes(request.url)) await edition.delete(request);
+  return { data: data.every(Boolean) };
+}
+
+self.addEventListener('message', event => {
+  if (event.data?.type !== 'keep-edition' || !Array.isArray(event.data.images)) return;
+  event.waitUntil(keepEdition(event.data.images).then(result => event.ports[0]?.postMessage(result)));
+});
+
 self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return;
+  if (url.origin !== self.location.origin) {
+    if (request.destination === 'image') {
+      event.respondWith(caches.open(EDITION_CACHE).then(cache => cache.match(url.href)).then(kept => kept || fetch(request)));
+    }
+    return;
+  }
   const canonical = url.href.split('?')[0];
   if (DATA_KEYS.includes(canonical)) {
     event.respondWith(networkFirst(request, new Request(canonical)));
