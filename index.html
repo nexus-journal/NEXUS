@@ -721,6 +721,9 @@
     :root[data-mode] .set-title { margin: 0 0 8px; font-size: calc(12px * var(--type-scale)); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
     .reader-bottom-close { width: 100%; margin-top: 13px; }
     .set-sub .backup-actions + h3 { margin-top: 21px; }
+    /* Une seule taille de photo dans les listes : grand format, au-dessus du titre */
+    #newsStories > .story:not(.no-image), #libraryStories > .story:not(.no-image) { display: flex; flex-direction: column-reverse; gap: 13px; }
+    #newsStories > .story.story .story-image, #libraryStories > .story.story .story-image { width: 100%; height: 190px; object-fit: cover; }
   </style>
 </head>
 <body>
