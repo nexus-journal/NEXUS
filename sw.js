@@ -1,5 +1,5 @@
 /* NEXUS V5.9 — cache versionné, données réseau prioritaires et mode hors ligne. */
-const CACHE_NAME = 'nexus-v8-15';
+const CACHE_NAME = 'nexus-v8-17';
 const APP_BASE = new URL('./', self.location.href);
 const CORE_FILES = [
   new URL('./', APP_BASE).href,
@@ -130,7 +130,7 @@ self.addEventListener('push', event => {
   const options = {
     body: data.body || 'Une nouvelle information est disponible.',
     icon: './icon-192.png',
-    badge: './icon-192.png',
+    badge: './badge-96.png',
     data: { url: data.url || './' }
   };
   event.waitUntil(self.registration.showNotification(title, options));
@@ -177,7 +177,7 @@ async function announceFollowed() {
     if (added) {
       await self.registration.showNotification('Dossier suivi', {
         body: `${added} nouvel${added > 1 ? 's' : ''} article${added > 1 ? 's' : ''} · ${record.title}`,
-        icon: './icon-192.png', badge: './icon-192.png', tag: `nexus-follow-${id}`, data: { url: `./?dossier=${encodeURIComponent(id)}` }
+        icon: './icon-192.png', badge: './badge-96.png', tag: `nexus-follow-${id}`, data: { url: `./?dossier=${encodeURIComponent(id)}` }
       });
     }
     known[id] = [...new Set([...(links || []), ...current])].slice(-200);
@@ -200,7 +200,7 @@ async function announceNews() {
   const articles = Array.isArray(news.articles) ? news.articles : [];
   if (!articles.length || previous.updated === news.updated_at) return;
   await self.registration.showNotification('NEXUS', {
-    body: `À la une : ${articles[0].title}`, icon: './icon-192.png', badge: './icon-192.png', tag: 'nexus-morning', data: { url: './' }
+    body: `À la une : ${articles[0].title}`, icon: './icon-192.png', badge: './badge-96.png', tag: 'nexus-morning', data: { url: './' }
   });
   await meta.put(key, new Response(JSON.stringify({ day: today, updated: news.updated_at })));
 }

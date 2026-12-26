@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#0b0d0e">
   <meta name="description" content="NEXUS — journal personnel d'information, veille documentaire, médias croisés et briefing audio.">
   <meta name="color-scheme" content="dark light">
+  <link rel="icon" type="image/png" href="./icon-192.png">
   <link rel="manifest" href="./manifest.json">
   <title>NEXUS — Journal d'information · V5.9</title>
   <style>
@@ -199,7 +200,6 @@
     .coverage-article strong { display: block; font-size: calc(12px * var(--type-scale)); line-height: 1.45; }
     .coverage-article small { display: block; margin-top: 4px; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .media-card { display: flex; align-items: center; gap: 11px; padding: 12px; }
-    .media-avatar { width: 36px; height: 36px; flex: none; display: grid; place-items: center; border: 1px solid rgba(var(--accent-rgb), .3); border-radius: 10px; background: rgba(var(--accent-rgb), .09); color: var(--accent-text); font-size: calc(12px * var(--type-scale)); font-weight: 850; }
     .media-copy { min-width: 0; flex: 1; }
     .media-copy p { margin: 3px 0 0; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.5; }
     .media-count { color: var(--muted); font-size: calc(12px * var(--type-scale)); white-space: nowrap; }
@@ -373,9 +373,6 @@
     .follow-button[aria-pressed="true"] { border-color: var(--accent); background: rgba(var(--accent-rgb), .14); }
     .dossier-open { width: 100%; margin-top: 12px; }
     .dossier-new { margin: 12px 0 0; padding: 10px 13px; border: 1px solid rgba(var(--accent-rgb), .34); border-radius: 14px 4px 14px 4px; background: rgba(var(--accent-rgb), .08); }
-    .signal { display: flex; gap: 3px; margin: 10px 0 4px; }
-    .signal i { height: 6px; flex: 1; border-radius: 2px; background: var(--surface-3); }
-    .signal i.on { background: var(--accent); }
     .dossier-section { margin-top: 20px; }
     .followed-row { display: block; width: 100%; min-height: 56px; margin-bottom: 8px; padding: 10px 13px; border: 1px solid var(--line); border-radius: 14px 4px 14px 4px; background: var(--surface); color: var(--text); text-align: left; cursor: pointer; }
     .followed-row strong { display: block; font-size: calc(13px * var(--type-scale)); line-height: 1.4; }
@@ -607,9 +604,6 @@
     .flip-check { background-color: var(--accent); display: inline-grid; place-items: center; width: 92px; height: 92px; font-size: 40px; color: var(--accent-ink); background-image: linear-gradient(135deg, var(--accent), var(--accent-2)); border-radius: 58% 42% 55% 45% / 48% 58% 42% 52%; }
     :root[data-motion="subtle"] .flip[open] { animation: sheet-in .35s cubic-bezier(.22,1.2,.36,1); }
     :root[data-motion="subtle"] .flip-slide.current .flip-check { animation: blob 3s ease-in-out infinite alternate; }
-    .bubbles { display: inline-flex; margin-right: 8px; vertical-align: middle; }
-    .bubbles i { display: grid; place-items: center; width: 31px; height: 31px; margin-left: -4px; border-radius: 50%; border: 2px solid var(--card); background: color-mix(in srgb, var(--accent) calc(34% - var(--i) * 5%), var(--card)); color: var(--text); font-style: normal; font-size: 12px; font-weight: 800; }
-    .bubbles i:first-child { margin-left: 0; }
     #newsStories .story, #libraryStories .story { touch-action: pan-y; position: relative; }
     :root[data-mode][data-mode][data-mode] .story-list .story[data-swipe="save"], :root[data-mode][data-mode][data-mode] .story-list .story[data-swipe="later"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--card)); }
     .story[data-swipe]:not([data-swipe=""])::after { position: absolute; top: 10px; right: 14px; padding: 4px 12px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font-size: 13px; font-weight: 800; width: max-content; height: auto; }
@@ -660,7 +654,6 @@
     :root[data-style="archi"][data-mode][data-mode][data-mode] .briefing-lead { border: 1px solid var(--card-line); border-left: 4px solid var(--accent); background: var(--card); }
     :root[data-style="archi"][data-mode] .lead-image { -webkit-mask: none; mask: none; }
     :root[data-style="archi"][data-mode][data-mode][data-mode] .primary-button { background-image: none; }
-    :root[data-style="archi"] .bubbles i { border-radius: 0; }
     :root[data-style="archi"] .nav-slider { height: 3px; border-radius: 0; background: var(--accent); }
     :root[data-style="archi"] .flip-bars i { border-radius: 0; }
     /* La une : bandeau de journal */
@@ -688,6 +681,19 @@
     .compare-title strong { display: block; font-size: calc(16px * var(--type-scale)); line-height: 1.35; }
     .compare-title span, .compare-title small { display: block; margin-top: 3px; font-size: calc(12px * var(--type-scale)); line-height: 1.4; color: var(--muted); }
     .week-brief { margin-bottom: 13px; }
+
+    .media-names { display: block; width: 100%; margin-bottom: 3px; color: var(--text); font-weight: 750; line-height: 1.5; }
+    .timeline-list h4 { margin: 21px 0 8px; font-size: calc(16px * var(--type-scale)); }
+    .timeline-item { margin-left: 5px; padding: 0 0 13px 16px; border-left: 2px solid var(--line); position: relative; }
+    .timeline-item::before { content: ''; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+    .timeline-open { display: block; width: 100%; min-height: 44px; padding: 0; border: 0; background: none; color: var(--text); text-align: left; cursor: pointer; }
+    .timeline-open small { display: block; margin-bottom: 3px; font-size: calc(12px * var(--type-scale)); color: var(--muted); }
+    .timeline-open small b { color: var(--text); text-transform: uppercase; letter-spacing: .06em; }
+    .timeline-open strong { display: block; font-size: calc(16px * var(--type-scale)); line-height: 1.4; }
+    .timeline-item .wrong-link { padding-left: 0; color: var(--muted); }
+    details.memory-history summary { min-height: 44px; display: flex; align-items: center; }
+
+    :root .brand .brand-mark.brand-mark { border: 0; background: none; box-shadow: none; padding: 0; color: var(--text); }
 </style>
 </head>
 <body>
@@ -695,7 +701,7 @@
   <header class="topbar">
     <div class="shell topbar-inner">
       <div class="brand" aria-label="NEXUS, journal d'information">
-        <div class="brand-mark" aria-hidden="true">N</div>
+        <div class="brand-mark" aria-hidden="true"><svg viewBox="18 12 64 76" width="100%" height="100%" fill="currentColor"><path d="M22 16h56v4H22zM22 23h56v1.5H22zM22 76h56v1.5H22zM22 80h56v4H22z"/><path d="M29 31h5v38h-5zM66 31h5v38h-5zM29 31h13l29 39H58zM24 31h10v3H24zM61 31h15v3H61zM24 67h15v3H24z"/></svg></div>
         <div><div class="brand-name">NEXUS</div><div class="brand-sub">Journal d'information</div></div>
       </div>
       <div class="top-actions">
@@ -1318,13 +1324,12 @@
       $('#mediaCatalog').innerHTML = sources.length ? sources.map(([name,items]) => {
         const cats = [...new Set(items.map(item => item.category).filter(Boolean))].sort((a,b) => a.localeCompare(b,'fr'));
         const latest = items.reduce((max,item) => Math.max(max,timestamp(item.date)),0);
-        return `<article class="media-card surface"><span class="media-avatar" aria-hidden="true">${escapeHTML(name.split(/\s+/).slice(0,2).map(part => part[0] || '').join('').toUpperCase())}</span><div class="media-copy"><h3>${escapeHTML(name)}</h3><p>${items.length} publications · ${escapeHTML(cats.join(' · ') || 'Rubrique non précisée')}<br>Dernière publication : ${latest ? escapeHTML(formatDate(latest)) : 'date inconnue'}</p><button class="text-button" type="button" data-open-source="${escapeHTML(name)}">Voir les articles →</button></div><span class="media-count">${items.filter(item => item.imageUrl).length} visuels</span></article>`;
+        return `<article class="media-card surface"><div class="media-copy"><h3>${escapeHTML(name)}</h3><p>${items.length} publications · ${escapeHTML(cats.join(' · ') || 'Rubrique non précisée')}<br>Dernière publication : ${latest ? escapeHTML(formatDate(latest)) : 'date inconnue'}</p><button class="text-button" type="button" data-open-source="${escapeHTML(name)}">Voir les articles →</button></div><span class="media-count">${items.filter(item => item.imageUrl).length} visuels</span></article>`;
       }).join('') : '<div class="surface empty">Aucune source disponible dans le flux actuel.</div>';
     }
     const MATCH_WORDS = { 'Signal textuel fort':'Textes très proches', 'Signal textuel modéré':'Textes proches', 'À vérifier':'À vérifier' };
     const openEvents = new Set();
-    const initials = name => String(name || '?').replace(/^(The|Le|La) /, '').split(/\s+/).slice(0, 2).map(part => part[0] || '').join('').toUpperCase();
-    const bubbles = names => `<span class="bubbles" aria-hidden="true">${[...new Set(names.filter(Boolean))].slice(0, 5).map((name, i) => `<i style="--i:${i}">${escapeHTML(initials(name))}</i>`).join('')}</span>`;
+    const mediaNames = names => { const list = [...new Set(names.filter(Boolean))]; return `<span class="media-names">${escapeHTML(list.slice(0, 4).join(' · '))}${list.length > 4 ? ` et ${list.length - 4} autre${list.length > 5 ? 's' : ''}` : ''}</span>`; };
     function renderCoverage() {
       const groups = Array.isArray(eventsData?.events) ? eventsData.events : [];
       const wide = count => count >= 8 ? '<p class="notice">Sujet large : ce dossier peut réunir plusieurs faits distincts.</p>' : '';
@@ -1333,7 +1338,7 @@
         const members = Array.isArray(event.articles) ? event.articles.slice(0,6) : [];
         const label = String(event.match_label || 'Rapprochement à examiner');
         const count = Number(event.article_count || members.length); const media = Number(event.source_count || event.sources?.length || 0);
-        return `<details class="coverage-card surface" data-event="${escapeHTML(event.id || '')}" ${openEvents.has(event.id) ? 'open' : ''}><summary><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><span class="coverage-top">${bubbles(event.sources || members.map(item => item.source))}<span>${media} média${media > 1 ? 's' : ''} · ${count} article${count > 1 ? 's' : ''}</span><span class="coverage-score">${escapeHTML(MATCH_WORDS[label] || 'Ressemblance à vérifier')}</span></span></summary>${dossierButton(memoryRecords().find(record => record.source_event_id === event.id))}${compareButton(memoryRecords().find(record => record.source_event_id === event.id), count)}${wide(count)}${members.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link || '')}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}</details>`;
+        return `<details class="coverage-card surface" data-event="${escapeHTML(event.id || '')}" ${openEvents.has(event.id) ? 'open' : ''}><summary><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><span class="coverage-top">${mediaNames(event.sources || members.map(item => item.source))}<span>${media} média${media > 1 ? 's' : ''} · ${count} article${count > 1 ? 's' : ''}</span><span class="coverage-score">${escapeHTML(MATCH_WORDS[label] || 'Ressemblance à vérifier')}</span></span></summary>${dossierButton(memoryRecords().find(record => record.source_event_id === event.id))}${compareButton(memoryRecords().find(record => record.source_event_id === event.id), count)}${wide(count)}${members.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link || '')}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}</details>`;
       }).join('') : '<div class="surface empty">Aucun dossier événementiel n’est disponible pour le moment.</div>';
     }
     const memoryRecords = () => Array.isArray(memoryData?.events) ? memoryData.events : [];
@@ -1380,6 +1385,22 @@
         return `<button class="compare-title" type="button" data-open-link="${escapeHTML(item.link)}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong>${article && isTranslated(article) ? `<span>Titre original : ${escapeHTML(article.originalTitle)}</span>` : ''}<small>${escapeHTML(formatDate(item.date))}</small></button>`;
       }).join('')}</div>`).join('')}</div>`;
     }
+    const dayLabel = value => {
+      const time = timestamp(value); if (!time) return 'Date inconnue';
+      const day = new Date(time), today = new Date(), yesterday = new Date(Date.now() - 86400000);
+      if (day.toDateString() === today.toDateString()) return 'Aujourd’hui';
+      if (day.toDateString() === yesterday.toDateString()) return 'Hier';
+      const text = day.toLocaleDateString('fr-FR', { weekday:'long', day:'numeric', month:'long' });
+      return text.charAt(0).toUpperCase() + text.slice(1);
+    };
+    const hourLabel = value => timestamp(value) ? new Date(timestamp(value)).toLocaleTimeString('fr-FR', { hour:'2-digit', minute:'2-digit' }) : '';
+    function timelineView(items) {
+      let previous = '';
+      return `<div class="timeline-list">${items.map(item => {
+        const day = dayLabel(item.date), heading = day === previous ? '' : `<h4>${escapeHTML(day)}</h4>`; previous = day;
+        return `${heading}<div class="timeline-item"><button class="timeline-open" type="button" data-open-link="${escapeHTML(item.link)}"><small><b>${escapeHTML(item.source || 'Source inconnue')}</b> ${escapeHTML(hourLabel(item.date))}</small><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong></button><button class="text-button wrong-link" type="button" data-wrong="${escapeHTML(safeURL(item.link))}">Pas le même sujet ? Retirer</button></div>`;
+      }).join('')}</div>`;
+    }
     function renderDossier() {
       const record = memoryRecords().find(item => item.stable_id === currentDossier); if (!record) return;
       const fresh = newSince(record); const following = followed.includes(record.stable_id);
@@ -1394,11 +1415,10 @@
         ${following && 'PeriodicSyncManager' in window ? '<p class="meta">Pour une alerte à chaque nouvel article : Réglages → Alertes → Activer l’alerte. L’horaire dépend d’Android.</p>' : ''}
         ${changes.length ? `<section class="dossier-section dossier-changes"><h3>Ce qui a changé</h3><p class="dossier-new">${changes.length} article${changes.length > 1 ? 's' : ''} de plus depuis votre dernière ouverture</p><ul>${changes.slice(0,5).map(item => `<li><strong>${escapeHTML(item.source || 'Source inconnue')}</strong> — ${escapeHTML(item.title || '')}</li>`).join('')}</ul></section>` : fresh ? `<p class="dossier-new">${fresh} nouvel${fresh > 1 ? 's' : ''} article${fresh > 1 ? 's' : ''} depuis votre dernière visite.</p>` : ''}
         ${dossierContext(items, media)}
-        <div class="signal" aria-hidden="true">${[1,2,3,4,5,6].map(n => `<i class="${n <= media ? 'on' : ''}"></i>`).join('')}</div>
         <p class="memory-meta">${media} média${media > 1 ? 's' : ''} · repéré le ${escapeHTML(formatDate(record.tracked_since || record.first_seen))}</p>
-        <section class="dossier-section"><h3>Les titres, média par média</h3>${items.length > 1 ? `<div class="compare-switch" role="group" aria-label="Présentation des titres"><button class="chip" type="button" data-compare="off" aria-pressed="${!comparing}">Liste</button><button class="chip" type="button" data-compare="on" aria-pressed="${comparing}">Comparer les titres</button></div>` : ''}${items.length >= 8 ? '<p class="notice">Sujet large : ce dossier peut réunir plusieurs faits distincts.</p>' : ''}<p class="notice">Rapprochement automatique : ce n’est pas une vérification des faits.</p>
-        ${comparing ? compareView(items) : items.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link)}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button><button class="text-button wrong-link" type="button" data-wrong="${escapeHTML(safeURL(item.link))}">Pas le même sujet ? Retirer</button>`).join('')}${hidden.length ? `<p class="notice">${hidden.length} article${hidden.length > 1 ? 's' : ''} retiré${hidden.length > 1 ? 's' : ''} par vous sur cet appareil.</p><button class="quiet-button" type="button" data-restore-links>Les remettre</button>` : ''}</section>
-        <section class="dossier-section memory-history"><h3>Chronologie des observations</h3><ol>${history.map(item => { const added = Number(item.new_article_count || 0); const sources = Array.isArray(item.new_sources) ? item.new_sources : []; return `<li><strong>${escapeHTML(formatDate(item.observed_at))}</strong><br>${added ? `${added} nouvel${added > 1 ? 's' : ''} article${added > 1 ? 's' : ''}` : 'Point de suivi'}${sources.length ? ` · ${escapeHTML(sources.join(', '))}` : ''}</li>`; }).join('')}</ol></section>`;
+        <section class="dossier-section"><h3>Les articles</h3>${items.length > 1 ? `<div class="compare-switch" role="group" aria-label="Présentation des titres"><button class="chip" type="button" data-compare="off" aria-pressed="${!comparing}">Par date</button><button class="chip" type="button" data-compare="on" aria-pressed="${comparing}">Comparer les titres</button></div>` : ''}${items.length >= 8 ? '<p class="notice">Sujet large : ce dossier peut réunir plusieurs faits distincts.</p>' : ''}<p class="notice">Rapprochement automatique : ce n’est pas une vérification des faits.</p>
+        ${comparing ? compareView(items) : timelineView(items)}${hidden.length ? `<p class="notice">${hidden.length} article${hidden.length > 1 ? 's' : ''} retiré${hidden.length > 1 ? 's' : ''} par vous sur cet appareil.</p><button class="quiet-button" type="button" data-restore-links>Les remettre</button>` : ''}</section>
+        <details class="dossier-section memory-history"><summary>Historique du suivi (${history.length})</summary><ol>${history.map(item => { const added = Number(item.new_article_count || 0); const sources = Array.isArray(item.new_sources) ? item.new_sources : []; return `<li><strong>${escapeHTML(dayLabel(item.observed_at))} · ${escapeHTML(hourLabel(item.observed_at))}</strong><br>${added ? `${added} nouvel${added > 1 ? 's' : ''} article${added > 1 ? 's' : ''}` : 'Point de suivi'}${sources.length ? ` · ${escapeHTML(sources.join(', '))}` : ''}</li>`; }).join('')}</ol></details>`;
     }
     function renderFollowed() {
       const wrap = $('#followedWrap');
