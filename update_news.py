@@ -14,6 +14,7 @@ import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from urllib.request import Request, urlopen
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit, urlparse
 
 try:
@@ -208,6 +209,7 @@ def first_img_in_html(*values):
 def find_feed_media(item, descriptions):
     image_url = first_img_in_html(*descriptions)
     audio_url = video_url = generic_url = ""
+    largest_width, largest_url = 0, ""
     for node in item.iter():
         tag = local_name(node.tag)
         attrs = {str(key).lower(): value for key, value in node.attrib.items()}
@@ -223,6 +225,9 @@ def find_feed_media(item, descriptions):
         is_video = medium == "video" or mime.startswith("video/") or path.endswith((".mp4", ".webm", ".m4v", ".mov"))
         if tag == "link" and rel != "enclosure":
             continue
+        width = str(attrs.get("width", ""))
+        if is_image and width.isdigit() and int(width) > largest_width:
+            largest_width, largest_url = int(width), candidate
         if not image_url and is_image:
             image_url = candidate
         elif not audio_url and is_audio:
@@ -231,7 +236,27 @@ def find_feed_media(item, descriptions):
             video_url = candidate
         elif not generic_url and rel == "enclosure":
             generic_url = candidate
+    # Quand le flux propose plusieurs tailles, garder la plus grande : la photo s'affiche en pleine largeur.
+    if largest_width >= 300:
+        image_url = largest_url
     return image_url, audio_url, video_url, generic_url
+
+
+def image_exists(url):
+    try:
+        request = Request(url, method="HEAD", headers={"User-Agent": "NEXUS/1.0"})
+        with urlopen(request, timeout=8) as response:
+            return response.headers.get_content_type().startswith("image/")
+    except Exception:
+        return False
+
+
+def larger_image(url, exists=image_exists):
+    """La BBC publie des vignettes de 240 px : prendre la version 800 px seulement si elle répond."""
+    if "ichef.bbci.co.uk/ace/standard/240/" not in url:
+        return url
+    candidate = url.replace("/ace/standard/240/", "/ace/standard/800/", 1)
+    return candidate if exists(candidate) else url
 
 
 def load_translation_cache():
@@ -345,7 +370,7 @@ def fetch_feed(feed):
                 "source": source, "category": category
             }
             if image_url:
-                article["imageUrl"] = image_url
+                article["imageUrl"] = larger_image(image_url)
             if audio_url:
                 article["audioUrl"] = audio_url
             if video_url:

@@ -378,17 +378,29 @@ def make_event(group: list[int], articles: list[dict[str, Any]], idf: dict[str, 
     oldest = min((item["date"] for item in members if item["date"]), default=None)
 
     pair_scores = []
+    best = [0.0] * len(members)
     for i, first in enumerate(members):
-        for second in members[i + 1:]:
-            pair = score_pair(first, second, idf)
+        for j in range(i + 1, len(members)):
+            pair = score_pair(first, members[j], idf)
             if pair:
                 pair_scores.append(pair["score"])
+                best[i] = max(best[i], pair["score"])
+                best[j] = max(best[j], pair["score"])
     average_score = sum(pair_scores) / len(pair_scores) if pair_scores else 0.0
     floor_score = min(pair_scores) if pair_scores else 0.0
+    label_average, label_floor = average_score, floor_score
+    # In a larger dossier the weakest of all pairs is almost always low. When most
+    # members share at least two title or summary terms, judge each article on its
+    # closest counterpart instead. A chain without that common core keeps the strict reading.
+    if len(members) >= 3:
+        counts = Counter(term for item in members for term in _anchor_terms(item["title_tokens"] | item["description_tokens"]))
+        core = [term for term, count in counts.items() if count >= 0.75 * len(members)]
+        if len(core) >= 2:
+            label_average, label_floor = sum(best) / len(best), min(best)
     # Labels are editorial review cues, never calibrated probabilities.
-    if average_score >= 0.52 and floor_score >= 0.34:
+    if label_average >= 0.52 and label_floor >= 0.34:
         match_label = "Signal textuel fort"
-    elif average_score >= 0.39 and floor_score >= 0.27:
+    elif label_average >= 0.39 and label_floor >= 0.27:
         match_label = "Signal textuel modéré"
     else:
         match_label = "À vérifier"

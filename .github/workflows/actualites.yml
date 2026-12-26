@@ -9,6 +9,8 @@ on:
       - "opus_translator.py"
       - "convert_opus.py"
       - "test_opus_translator.py"
+      - "test_images.py"
+      - "test_match_labels.py"
       - ".github/workflows/actualites.yml"
       - "nexus_intelligence.py"
       - "event_memory.py"
@@ -75,6 +77,8 @@ jobs:
           test_event_memory
           test_prepare_v56
           test_opus_translator
+          test_images
+          test_match_labels
 
       - name: Restaurer le modele de traduction
         uses: actions/cache@v4

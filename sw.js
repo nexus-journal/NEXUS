@@ -1,5 +1,5 @@
 /* NEXUS V5.9 — cache versionné, données réseau prioritaires et mode hors ligne. */
-const CACHE_NAME = 'nexus-v8-13';
+const CACHE_NAME = 'nexus-v8-14';
 const APP_BASE = new URL('./', self.location.href);
 const CORE_FILES = [
   new URL('./', APP_BASE).href,
@@ -155,8 +155,35 @@ self.addEventListener('notificationclick', event => {
 
 // Alerte facultative, sans serveur : Android réveille l'application quand il le décide.
 self.addEventListener('periodicsync', event => {
-  if (event.tag === 'nexus-morning') event.waitUntil(announceNews());
+  if (event.tag === 'nexus-morning') event.waitUntil(Promise.allSettled([announceNews(), announceFollowed()]));
 });
+
+// Dossiers suivis : une alerte seulement si un lien jamais vu apparaît.
+async function announceFollowed() {
+  const hour = new Date().getHours();
+  if (hour < 6) return;
+  const meta = await caches.open('meta-nexus');
+  const key = new URL('followed', APP_BASE).href;
+  const known = await (await meta.match(key))?.json() || {};
+  if (!Object.keys(known).length) return;
+  const response = await fetch(new URL('event_history.json', APP_BASE), { cache: 'no-store' });
+  if (!response.ok) return;
+  const records = (await response.json()).events || [];
+  for (const [id, links] of Object.entries(known)) {
+    const record = records.find(item => item.stable_id === id);
+    if (!record) continue;
+    const current = (record.articles || []).map(item => item.link);
+    const added = links ? current.filter(link => !links.includes(link)).length : 0;
+    if (added) {
+      await self.registration.showNotification('Dossier suivi', {
+        body: `${added} nouvel${added > 1 ? 's' : ''} article${added > 1 ? 's' : ''} · ${record.title}`,
+        icon: './icon-192.png', badge: './icon-192.png', tag: `nexus-follow-${id}`, data: { url: `./?dossier=${encodeURIComponent(id)}` }
+      });
+    }
+    known[id] = [...new Set([...(links || []), ...current])].slice(-200);
+  }
+  await meta.put(key, new Response(JSON.stringify(known)));
+}
 
 async function announceNews() {
   const now = new Date();
