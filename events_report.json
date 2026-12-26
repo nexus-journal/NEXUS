@@ -1,27 +1,27 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-25T20:46:38.829423+00:00",
-  "input_article_count": 267,
-  "valid_unique_article_count": 267,
+  "generated_at": "2026-12-26T00:39:33.963164+00:00",
+  "input_article_count": 272,
+  "valid_unique_article_count": 272,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 14,
+  "event_count": 15,
   "grouped_article_count": 39,
-  "unmatched_article_count": 228,
-  "source_count": 38,
+  "unmatched_article_count": 233,
+  "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "8c9a758c5e6d",
-      "title": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
+      "id": "18e12ce5a4ce",
+      "title": "La Finlande dit que l'objet abattu était probablement un missile de croisière russe",
       "article_count": 6,
       "source_count": 6,
       "sources": [
         "Deutsche Welle",
         "Financial Times",
-        "franceinfo",
         "Le Figaro",
         "Le Monde",
+        "The Guardian",
         "The New York Times"
       ],
       "keywords": [
@@ -30,26 +30,26 @@
         "russie"
       ],
       "match_score": 0.3421,
-      "match_floor": 0.2448,
+      "match_floor": 0.2413,
       "match_label": "À vérifier"
     },
     {
-      "id": "81f322de6204",
-      "title": "Les Ukrainiens craignent une reprise des attaques à la fin du cessez-le-feu de Noël",
+      "id": "cf5e77a37b14",
+      "title": "La Russie lance une attaque de missiles contre Kiev après l'expiration du cessez-le-feu de Noël",
       "article_count": 5,
       "source_count": 4,
       "sources": [
-        "Al Jazeera",
         "BBC News",
+        "Le Figaro",
         "Sky News",
         "The Guardian"
       ],
       "keywords": [
         "treve",
-        "ukraine"
+        "russie"
       ],
-      "match_score": 0.3127,
-      "match_floor": 0.2428,
+      "match_score": 0.2933,
+      "match_floor": 0.2431,
       "match_label": "À vérifier"
     },
     {
@@ -67,28 +67,139 @@
         "pape",
         "noel"
       ],
-      "match_score": 0.3225,
-      "match_floor": 0.2572,
+      "match_score": 0.3226,
+      "match_floor": 0.2575,
       "match_label": "À vérifier"
     },
     {
-      "id": "0b3f9f928ab3",
-      "title": "Cancer du pancréas : «Je suis la plus heureuse du monde», le combat victorieux de Valérie Paecht pour l’accès au Rasonque",
-      "article_count": 4,
-      "source_count": 3,
+      "id": "90c5947bd164",
+      "title": "Au moins 19 morts lors du Stampede de Noël au Nigeria",
+      "article_count": 2,
+      "source_count": 2,
       "sources": [
-        "France 24",
-        "franceinfo",
-        "Libération"
+        "Deutsche Welle",
+        "The New York Times"
       ],
       "keywords": [
-        "pancrea",
-        "cancer",
-        "traitement"
+        "nigeria",
+        "police",
+        "mort",
+        "noel"
       ],
-      "match_score": 0.3276,
-      "match_floor": 0.2696,
+      "match_score": 0.391,
+      "match_floor": 0.391,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "030c2cb49a62",
+      "title": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "BBC News",
+        "RFI"
+      ],
+      "keywords": [
+        "privee",
+        "lunette",
+        "decision",
+        "vente",
+        "bas",
+        "appel",
+        "meta",
+        "vie"
+      ],
+      "match_score": 0.4274,
+      "match_floor": 0.4274,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "e2b329ee8cbb",
+      "title": "Eure : un garçon de six ans et sa mère grièvement blessés après avoir été percutés successivement par deux trains",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "franceinfo",
+        "Le Figaro"
+      ],
+      "keywords": [
+        "percute",
+        "bernay",
+        "absolue",
+        "urgence",
+        "eure",
+        "mere",
+        "victime",
+        "train"
+      ],
+      "match_score": 0.4244,
+      "match_floor": 0.4244,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "46795c5a5528",
+      "title": "Guerre en Ukraine : la France est \"déterminée à accroître la pression sur la Russie\" pour \"faire cesser ses actions hostiles\"",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "France 24",
+        "franceinfo"
+      ],
+      "keywords": [
+        "hostile",
+        "cesser",
+        "action",
+        "france"
+      ],
+      "match_score": 0.2831,
+      "match_floor": 0.2831,
       "match_label": "À vérifier"
+    },
+    {
+      "id": "067d00e0be11",
+      "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "franceinfo",
+        "Le Figaro"
+      ],
+      "keywords": [
+        "presente",
+        "juge",
+        "pronostic",
+        "jumelle",
+        "defenestre",
+        "pantin",
+        "suspect",
+        "reanimation"
+      ],
+      "match_score": 0.5095,
+      "match_floor": 0.5095,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "9062bb76b18e",
+      "title": "Les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans le remake des finales NBA",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "franceinfo",
+        "Le Monde"
+      ],
+      "keywords": [
+        "wembanyama",
+        "joueur",
+        "spur",
+        "imposent",
+        "finale",
+        "knick",
+        "nba",
+        "victor"
+      ],
+      "match_score": 0.5261,
+      "match_floor": 0.5261,
+      "match_label": "Signal textuel fort"
     },
     {
       "id": "473248f17431",
@@ -105,8 +216,8 @@
         "mort",
         "ans"
       ],
-      "match_score": 0.2816,
-      "match_floor": 0.2816,
+      "match_score": 0.2818,
+      "match_floor": 0.2818,
       "match_label": "À vérifier"
     },
     {
@@ -119,140 +230,59 @@
         "The New York Times"
       ],
       "keywords": [
-        "charle",
         "roi",
+        "charle",
         "adresse",
         "technologie",
         "dit",
         "noel"
       ],
-      "match_score": 0.3254,
-      "match_floor": 0.3254,
+      "match_score": 0.3253,
+      "match_floor": 0.3253,
       "match_label": "À vérifier"
     },
     {
-      "id": "9ffb507c5137",
-      "title": "Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Monde",
-        "Libération"
-      ],
-      "keywords": [
-        "coulee",
-        "perou",
-        "nino",
-        "boue",
-        "mort",
-        "decembre"
-      ],
-      "match_score": 0.3897,
-      "match_floor": 0.3897,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "ad4e110a3e04",
-      "title": "Val-de-Marne : une fusillade à Villejuif fait un mort et un blessé en pleine rue",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Figaro",
-        "Libération"
-      ],
-      "keywords": [
-        "villejuif",
-        "deroule",
-        "val",
-        "marne",
-        "fusillade",
-        "fuite",
-        "pris",
-        "rue"
-      ],
-      "match_score": 0.6732,
-      "match_floor": 0.6732,
-      "match_label": "Signal textuel fort"
-    },
-    {
-      "id": "b0a6fc059cde",
-      "title": "Le contrôle des puces américaines causerait des «chocs massifs» aux chaînes d'approvisionnement, prévient la Chine",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "Financial Times"
-      ],
-      "keywords": [
-        "commerciale",
-        "puce",
-        "americaine",
-        "chine",
-        "trump"
-      ],
-      "match_score": 0.2747,
-      "match_floor": 0.2747,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "786f2ef618d7",
-      "title": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Figaro",
-        "Le Monde"
-      ],
-      "keywords": [
-        "concrete",
-        "missionne",
-        "bercy",
-        "economiste",
-        "deficit",
-        "quatre",
-        "reduire",
-        "presidentielle"
-      ],
-      "match_score": 0.337,
-      "match_floor": 0.337,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "46795c5a5528",
-      "title": "Guerre en Ukraine : la France est \"déterminée à accroître la pression sur la Russie\" pour \"faire cesser ses actions hostiles\"",
+      "id": "2e8243275cb4",
+      "title": "Cancer du pancréas : «Je suis la plus heureuse du monde», le combat victorieux de Valérie Paecht pour l’accès au Rasonque",
       "article_count": 2,
       "source_count": 2,
       "sources": [
         "France 24",
-        "franceinfo"
+        "Libération"
       ],
       "keywords": [
-        "cesser",
-        "hostile",
-        "action",
-        "france"
+        "rasonque",
+        "pancrea",
+        "cancer",
+        "emmanuel",
+        "macron",
+        "traitement",
+        "france",
+        "annonce"
       ],
-      "match_score": 0.2831,
-      "match_floor": 0.2831,
+      "match_score": 0.3013,
+      "match_floor": 0.3013,
       "match_label": "À vérifier"
     },
     {
-      "id": "861847b1957d",
-      "title": "Vente de lunettes intelligentes Meta interdites aux Pays-Bas",
+      "id": "924d08c46944",
+      "title": "La Chine met en garde contre le chaos économique mondial concernant la loi américaine sur les puces",
       "article_count": 2,
       "source_count": 2,
       "sources": [
         "BBC News",
-        "TechCrunch"
+        "NPR"
       ],
       "keywords": [
-        "privee",
-        "meta",
-        "vente",
-        "vie"
+        "legislation",
+        "loi",
+        "puce",
+        "trump",
+        "chine",
+        "americaine"
       ],
-      "match_score": 0.2918,
-      "match_floor": 0.2918,
+      "match_score": 0.2757,
+      "match_floor": 0.2757,
       "match_label": "À vérifier"
     },
     {
@@ -265,17 +295,17 @@
         "NPR"
       ],
       "keywords": [
-        "prolonger",
         "restriction",
+        "prolonger",
         "commerciale",
-        "treve",
         "chine",
-        "mois",
+        "treve",
         "unis",
+        "mois",
         "etat"
       ],
-      "match_score": 0.6082,
-      "match_floor": 0.6082,
+      "match_score": 0.609,
+      "match_floor": 0.609,
       "match_label": "Signal textuel fort"
     },
     {
@@ -294,25 +324,226 @@
         "ukraine",
         "dit"
       ],
-      "match_score": 0.2827,
-      "match_floor": 0.2827,
+      "match_score": 0.2828,
+      "match_floor": 0.2828,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 14,
-      "matched_index": 5,
-      "score": 0.3052,
+      "article_index": 17,
+      "matched_index": 8,
+      "score": 0.2902,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
-      "description_jaccard": 0.1364,
+      "description_jaccard": 0.0833,
+      "shared_terms": [
+        "incursion",
+        "otan",
+        "aerien",
+        "finlande",
+        "abattu",
+        "croisiere",
+        "missile",
+        "espace",
+        "etait",
+        "russie",
+        "dit"
+      ],
+      "shared_title_terms": [
+        "abattu",
+        "finlande",
+        "missile",
+        "russie"
+      ],
+      "anchor_terms": [
+        "abattu",
+        "aerien",
+        "espace",
+        "finlande",
+        "incursion",
+        "missile",
+        "russie"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 19,
+      "matched_index": 10,
+      "score": 0.3211,
+      "title_jaccard": 0.3571,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.0417,
+      "shared_terms": [
+        "explosion",
+        "kiev",
+        "treve",
+        "russie",
+        "noel",
+        "apre"
+      ],
+      "shared_title_terms": [
+        "apre",
+        "kiev",
+        "noel",
+        "russie",
+        "treve"
+      ],
+      "anchor_terms": [
+        "apre",
+        "kiev",
+        "russie",
+        "treve"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 33,
+      "matched_index": 25,
+      "score": 0.4244,
+      "title_jaccard": 0.3889,
+      "title_overlap": 0.5833,
+      "description_jaccard": 0.2,
+      "shared_terms": [
+        "percute",
+        "bernay",
+        "absolue",
+        "urgence",
+        "eure",
+        "mere",
+        "victime",
+        "train",
+        "ans",
+        "deux",
+        "ete",
+        "apre"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "apre",
+        "deux",
+        "ete",
+        "mere",
+        "percute",
+        "train"
+      ],
+      "anchor_terms": [
+        "absolue",
+        "apre",
+        "bernay",
+        "deux",
+        "mere",
+        "percute",
+        "train",
+        "urgence",
+        "victime"
+      ],
+      "delta_hours": 0.9
+    },
+    {
+      "article_index": 36,
+      "matched_index": 32,
+      "score": 0.5095,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.7273,
+      "description_jaccard": 0.2188,
+      "shared_terms": [
+        "presente",
+        "juge",
+        "pronostic",
+        "jumelle",
+        "defenestre",
+        "pantin",
+        "suspect",
+        "reanimation",
+        "bebe",
+        "vital",
+        "engage",
+        "examen"
+      ],
+      "shared_title_terms": [
+        "bebe",
+        "defenestre",
+        "examen",
+        "juge",
+        "mise",
+        "pantin",
+        "presente",
+        "vue"
+      ],
+      "anchor_terms": [
+        "bebe",
+        "defenestre",
+        "engage",
+        "examen",
+        "juge",
+        "jumelle",
+        "mise",
+        "mois",
+        "pantin",
+        "presente",
+        "pronostic",
+        "reanimation",
+        "toujour",
+        "vital"
+      ],
+      "delta_hours": 0.5
+    },
+    {
+      "article_index": 39,
+      "matched_index": 37,
+      "score": 0.5261,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.8571,
+      "description_jaccard": 0.1935,
+      "shared_terms": [
+        "wembanyama",
+        "joueur",
+        "spur",
+        "imposent",
+        "finale",
+        "knick",
+        "nba",
+        "victor",
+        "antonio",
+        "san",
+        "six",
+        "face"
+      ],
+      "shared_title_terms": [
+        "imposent",
+        "knick",
+        "nba",
+        "spur",
+        "victor",
+        "wembanyama"
+      ],
+      "anchor_terms": [
+        "antonio",
+        "apre",
+        "imposent",
+        "joueur",
+        "knick",
+        "mois",
+        "spur",
+        "victor",
+        "wembanyama"
+      ],
+      "delta_hours": 0.4
+    },
+    {
+      "article_index": 40,
+      "matched_index": 8,
+      "score": 0.3024,
+      "title_jaccard": 0.2667,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.1481,
       "shared_terms": [
         "otan",
         "aerien",
-        "croisiere",
         "finlande",
         "abattu",
+        "croisiere",
         "missile",
         "espace",
         "russie"
@@ -332,12 +563,82 @@
         "otan",
         "russie"
       ],
-      "delta_hours": 0.8
+      "delta_hours": 3.7
     },
     {
-      "article_index": 17,
-      "matched_index": 7,
-      "score": 0.2816,
+      "article_index": 40,
+      "matched_index": 17,
+      "score": 0.289,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.1522,
+      "shared_terms": [
+        "otan",
+        "aerien",
+        "armee",
+        "finlande",
+        "abattu",
+        "menace",
+        "croisiere",
+        "missile",
+        "espace",
+        "air",
+        "russie"
+      ],
+      "shared_title_terms": [
+        "abattu",
+        "finlande",
+        "missile",
+        "russie"
+      ],
+      "anchor_terms": [
+        "abattu",
+        "aerien",
+        "armee",
+        "croisiere",
+        "espace",
+        "finlande",
+        "missile",
+        "russie"
+      ],
+      "delta_hours": 3.2
+    },
+    {
+      "article_index": 47,
+      "matched_index": 4,
+      "score": 0.391,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.1,
+      "shared_terms": [
+        "stampede",
+        "nigeria",
+        "police",
+        "investigating",
+        "food",
+        "day",
+        "christma"
+      ],
+      "shared_title_terms": [
+        "christma",
+        "day",
+        "nigeria",
+        "stampede"
+      ],
+      "anchor_terms": [
+        "christma",
+        "food",
+        "investigating",
+        "nigeria",
+        "police",
+        "stampede"
+      ],
+      "delta_hours": 5.1
+    },
+    {
+      "article_index": 48,
+      "matched_index": 42,
+      "score": 0.2818,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -360,41 +661,47 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 18,
-      "matched_index": 12,
-      "score": 0.3897,
-      "title_jaccard": 0.4167,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.0357,
+      "article_index": 53,
+      "matched_index": 17,
+      "score": 0.2906,
+      "title_jaccard": 0.2667,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.1224,
       "shared_terms": [
-        "coulee",
-        "perou",
-        "nino",
-        "boue",
-        "mort",
-        "decembre"
+        "intercepte",
+        "otan",
+        "aerien",
+        "finlande",
+        "menace",
+        "violation",
+        "missile",
+        "espace",
+        "etait",
+        "russie"
       ],
       "shared_title_terms": [
-        "boue",
-        "coulee",
-        "mort",
-        "nino",
-        "perou"
+        "finlande",
+        "missile",
+        "otan",
+        "russie"
       ],
       "anchor_terms": [
-        "boue",
-        "coulee",
-        "decembre",
-        "mort",
-        "nino",
-        "perou"
+        "aerien",
+        "espace",
+        "etait",
+        "finlande",
+        "menace",
+        "missile",
+        "otan",
+        "russie",
+        "violation"
       ],
-      "delta_hours": 0.4
+      "delta_hours": 4.6
     },
     {
-      "article_index": 26,
-      "matched_index": 5,
-      "score": 0.2744,
+      "article_index": 53,
+      "matched_index": 40,
+      "score": 0.2739,
       "title_jaccard": 0.1875,
       "title_overlap": 0.3333,
       "description_jaccard": 0.0968,
@@ -423,12 +730,12 @@
       "delta_hours": 1.5
     },
     {
-      "article_index": 26,
-      "matched_index": 14,
-      "score": 0.2472,
+      "article_index": 53,
+      "matched_index": 8,
+      "score": 0.2413,
       "title_jaccard": 0.2,
       "title_overlap": 0.3333,
-      "description_jaccard": 0.08,
+      "description_jaccard": 0.0645,
       "shared_terms": [
         "otan",
         "aerien",
@@ -450,22 +757,24 @@
         "missile",
         "russie"
       ],
-      "delta_hours": 0.6
+      "delta_hours": 5.2
     },
     {
-      "article_index": 35,
-      "matched_index": 14,
-      "score": 0.6042,
+      "article_index": 58,
+      "matched_index": 8,
+      "score": 0.621,
       "title_jaccard": 1.0,
       "title_overlap": 1.0,
-      "description_jaccard": 0.0,
+      "description_jaccard": 0.0645,
       "shared_terms": [
         "objet",
         "probablement",
-        "croisiere",
         "finlande",
+        "attaque",
         "abattu",
+        "croisiere",
         "missile",
+        "ukraine",
         "etait",
         "russie",
         "dit"
@@ -483,27 +792,62 @@
       ],
       "anchor_terms": [
         "abattu",
+        "attaque",
         "croisiere",
         "etait",
         "finlande",
         "missile",
         "objet",
         "probablement",
-        "russie"
+        "russie",
+        "ukraine"
       ],
-      "delta_hours": 1.1
+      "delta_hours": 5.7
     },
     {
-      "article_index": 35,
-      "matched_index": 5,
-      "score": 0.2857,
+      "article_index": 58,
+      "matched_index": 17,
+      "score": 0.3072,
+      "title_jaccard": 0.2667,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.0784,
+      "shared_terms": [
+        "finlande",
+        "abattu",
+        "croisiere",
+        "missile",
+        "autre",
+        "etait",
+        "russie",
+        "dit"
+      ],
+      "shared_title_terms": [
+        "abattu",
+        "finlande",
+        "missile",
+        "russie"
+      ],
+      "anchor_terms": [
+        "abattu",
+        "autre",
+        "etait",
+        "finlande",
+        "missile",
+        "russie"
+      ],
+      "delta_hours": 5.1
+    },
+    {
+      "article_index": 58,
+      "matched_index": 40,
+      "score": 0.2854,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0968,
       "shared_terms": [
-        "croisiere",
         "finlande",
         "abattu",
+        "croisiere",
         "missile",
         "pays",
         "russie",
@@ -524,233 +868,17 @@
       "delta_hours": 2.0
     },
     {
-      "article_index": 35,
-      "matched_index": 26,
-      "score": 0.2618,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.1613,
-      "shared_terms": [
-        "alexander",
-        "stubb",
-        "finlande",
-        "missile",
-        "president",
-        "pays",
-        "etait",
-        "russie"
-      ],
-      "shared_title_terms": [
-        "finlande",
-        "missile",
-        "russie"
-      ],
-      "anchor_terms": [
-        "alexander",
-        "etait",
-        "finlande",
-        "missile",
-        "president",
-        "russie",
-        "stubb"
-      ],
-      "delta_hours": 0.5
-    },
-    {
-      "article_index": 41,
-      "matched_index": 14,
-      "score": 0.3461,
-      "title_jaccard": 0.3529,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.0769,
-      "shared_terms": [
-        "aerien",
-        "probablement",
-        "croisiere",
-        "finlande",
-        "abattu",
-        "missile",
-        "espace",
-        "russie"
-      ],
-      "shared_title_terms": [
-        "abattu",
-        "croisiere",
-        "finlande",
-        "missile",
-        "probablement",
-        "russie"
-      ],
-      "anchor_terms": [
-        "abattu",
-        "aerien",
-        "croisiere",
-        "espace",
-        "finlande",
-        "missile",
-        "probablement",
-        "russie"
-      ],
-      "delta_hours": 1.4
-    },
-    {
-      "article_index": 41,
-      "matched_index": 35,
-      "score": 0.3274,
-      "title_jaccard": 0.3529,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.0278,
-      "shared_terms": [
-        "probablement",
-        "croisiere",
-        "finlande",
-        "abattu",
-        "missile",
-        "russie"
-      ],
-      "shared_title_terms": [
-        "abattu",
-        "croisiere",
-        "finlande",
-        "missile",
-        "probablement",
-        "russie"
-      ],
-      "anchor_terms": [
-        "abattu",
-        "croisiere",
-        "finlande",
-        "missile",
-        "probablement",
-        "russie"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 41,
-      "matched_index": 5,
-      "score": 0.2924,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.129,
-      "shared_terms": [
-        "finlandaise",
-        "aerien",
-        "croisiere",
-        "finlande",
-        "abattu",
-        "missile",
-        "espace",
-        "russie"
-      ],
-      "shared_title_terms": [
-        "abattu",
-        "finlande",
-        "missile",
-        "russie"
-      ],
-      "anchor_terms": [
-        "abattu",
-        "aerien",
-        "espace",
-        "finlandaise",
-        "finlande",
-        "missile",
-        "russie"
-      ],
-      "delta_hours": 2.3
-    },
-    {
-      "article_index": 43,
-      "matched_index": 22,
-      "score": 0.6732,
-      "title_jaccard": 0.8889,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.1562,
-      "shared_terms": [
-        "villejuif",
-        "deroule",
-        "val",
-        "marne",
-        "fusillade",
-        "fuite",
-        "pris",
-        "rue",
-        "blesse",
-        "pleine",
-        "fait",
-        "mort"
-      ],
-      "shared_title_terms": [
-        "blesse",
-        "fusillade",
-        "marne",
-        "mort",
-        "pleine",
-        "rue",
-        "val",
-        "villejuif"
-      ],
-      "anchor_terms": [
-        "blesse",
-        "deroule",
-        "fait",
-        "fuite",
-        "fusillade",
-        "marne",
-        "mort",
-        "pleine",
-        "pris",
-        "troi",
-        "villejuif"
-      ],
-      "delta_hours": 1.3
-    },
-    {
-      "article_index": 46,
-      "matched_index": 28,
-      "score": 0.337,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "concrete",
-        "missionne",
-        "bercy",
-        "economiste",
-        "deficit",
-        "quatre",
-        "reduire",
-        "presidentielle"
-      ],
-      "shared_title_terms": [
-        "bercy",
-        "deficit",
-        "economiste",
-        "missionne",
-        "quatre"
-      ],
-      "anchor_terms": [
-        "bercy",
-        "deficit",
-        "economiste",
-        "missionne",
-        "quatre"
-      ],
-      "delta_hours": 1.1
-    },
-    {
-      "article_index": 60,
-      "matched_index": 8,
-      "score": 0.3254,
+      "article_index": 71,
+      "matched_index": 43,
+      "score": 0.3253,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0758,
       "shared_terms": [
         "charle",
         "address",
-        "eclipse",
         "king",
+        "eclipse",
         "humanity",
         "light",
         "technology",
@@ -778,16 +906,16 @@
       "delta_hours": 4.3
     },
     {
-      "article_index": 62,
-      "matched_index": 55,
-      "score": 0.2812,
+      "article_index": 72,
+      "matched_index": 67,
+      "score": 0.2808,
       "title_jaccard": 0.2143,
       "title_overlap": 0.375,
       "description_jaccard": 0.1167,
       "shared_terms": [
+        "pope",
         "during",
         "leo",
-        "pope",
         "intelligence",
         "artificial",
         "war",
@@ -809,53 +937,24 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 67,
-      "matched_index": 25,
-      "score": 0.2747,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.1,
-      "shared_terms": [
-        "cause",
-        "trade",
-        "chip",
-        "warn",
-        "china",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "china",
-        "chip",
-        "warn"
-      ],
-      "anchor_terms": [
-        "china",
-        "chip",
-        "trade",
-        "trump",
-        "warn"
-      ],
-      "delta_hours": 4.3
-    },
-    {
-      "article_index": 71,
-      "matched_index": 35,
-      "score": 0.5155,
+      "article_index": 81,
+      "matched_index": 58,
+      "score": 0.5151,
       "title_jaccard": 0.6,
       "title_overlap": 0.75,
       "description_jaccard": 0.125,
       "shared_terms": [
-        "stubb",
         "downed",
+        "stubb",
         "finland",
         "cruise",
-        "missile",
-        "likely",
         "president",
+        "likely",
+        "missile",
         "russia",
         "said",
-        "russie",
-        "says"
+        "says",
+        "russie"
       ],
       "shared_title_terms": [
         "cruise",
@@ -880,18 +979,18 @@
       "delta_hours": 4.0
     },
     {
-      "article_index": 71,
-      "matched_index": 14,
-      "score": 0.4412,
+      "article_index": 81,
+      "matched_index": 8,
+      "score": 0.4375,
       "title_jaccard": 0.5455,
       "title_overlap": 0.75,
-      "description_jaccard": 0.0714,
+      "description_jaccard": 0.0909,
       "shared_terms": [
-        "aerien",
         "probablement",
-        "croisiere",
+        "aerien",
         "finlande",
         "abattu",
+        "croisiere",
         "missile",
         "espace",
         "etait",
@@ -915,66 +1014,65 @@
         "missile",
         "russie"
       ],
-      "delta_hours": 5.2
+      "delta_hours": 9.7
     },
     {
-      "article_index": 71,
-      "matched_index": 41,
-      "score": 0.3863,
-      "title_jaccard": 0.2941,
+      "article_index": 81,
+      "matched_index": 17,
+      "score": 0.4188,
+      "title_jaccard": 0.3846,
       "title_overlap": 0.625,
-      "description_jaccard": 0.25,
+      "description_jaccard": 0.2083,
       "shared_terms": [
-        "exceptionnelle",
-        "ambassadeur",
-        "convoque",
-        "explosif",
-        "transportant",
-        "grave",
+        "soupconne",
         "aerien",
-        "probablement",
-        "croisiere",
         "finlande",
         "abattu",
-        "violation"
+        "violation",
+        "croisiere",
+        "missile",
+        "espace",
+        "etait",
+        "russie",
+        "dit",
+        "apre"
       ],
       "shared_title_terms": [
         "abattu",
-        "croisiere",
         "finlande",
         "missile",
-        "russie"
+        "russie",
+        "soupconne"
       ],
       "anchor_terms": [
         "abattu",
         "aerien",
-        "ambassadeur",
-        "convoque",
+        "apre",
         "croisiere",
         "espace",
-        "exceptionnelle",
+        "etait",
         "finlande",
-        "grave",
         "missile",
         "russie",
+        "soupconne",
         "violation"
       ],
-      "delta_hours": 3.7
+      "delta_hours": 9.2
     },
     {
-      "article_index": 83,
-      "matched_index": 51,
+      "article_index": 90,
+      "matched_index": 63,
       "score": 0.4731,
       "title_jaccard": 0.5385,
       "title_overlap": 0.7778,
       "description_jaccard": 0.037,
       "shared_terms": [
+        "gaza",
         "darkness",
+        "pope",
         "sudan",
         "leo",
-        "pope",
         "children",
-        "gaza",
         "ukraine",
         "christma"
       ],
@@ -999,47 +1097,48 @@
       "delta_hours": 3.8
     },
     {
-      "article_index": 91,
-      "matched_index": 2,
-      "score": 0.3334,
-      "title_jaccard": 0.2857,
-      "title_overlap": 0.5714,
-      "description_jaccard": 0.093,
+      "article_index": 108,
+      "matched_index": 77,
+      "score": 0.2757,
+      "title_jaccard": 0.2105,
+      "title_overlap": 0.3636,
+      "description_jaccard": 0.0714,
       "shared_terms": [
-        "attaque",
-        "treve",
-        "ukraine",
-        "unis",
-        "etat",
-        "noel"
+        "legislation",
+        "loi",
+        "puce",
+        "trump",
+        "chine",
+        "americaine"
       ],
       "shared_title_terms": [
-        "attaque",
-        "noel",
-        "treve",
-        "ukraine"
+        "americaine",
+        "chine",
+        "loi",
+        "puce"
       ],
       "anchor_terms": [
-        "attaque",
-        "etat",
-        "treve",
-        "ukraine"
+        "americaine",
+        "chine",
+        "legislation",
+        "puce",
+        "trump"
       ],
-      "delta_hours": 8.3
+      "delta_hours": 3.1
     },
     {
-      "article_index": 103,
-      "matched_index": 27,
-      "score": 0.3011,
+      "article_index": 110,
+      "matched_index": 54,
+      "score": 0.3013,
       "title_jaccard": 0.2143,
       "title_overlap": 0.5,
       "description_jaccard": 0.0943,
       "shared_terms": [
         "rasonque",
-        "macron",
         "pancrea",
-        "emmanuel",
         "cancer",
+        "emmanuel",
+        "macron",
         "traitement",
         "france",
         "annonce"
@@ -1062,79 +1161,15 @@
       "delta_hours": 7.7
     },
     {
-      "article_index": 103,
-      "matched_index": 32,
-      "score": 0.3582,
-      "title_jaccard": 0.2941,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "pancrea",
-        "cancer",
-        "traitement",
-        "nouveau",
-        "contre"
-      ],
-      "shared_title_terms": [
-        "cancer",
-        "contre",
-        "nouveau",
-        "pancrea",
-        "traitement"
-      ],
-      "anchor_terms": [
-        "cancer",
-        "contre",
-        "pancrea",
-        "traitement"
-      ],
-      "delta_hours": 7.4
-    },
-    {
-      "article_index": 104,
-      "matched_index": 27,
-      "score": 0.2696,
-      "title_jaccard": 0.1333,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.1463,
-      "shared_terms": [
-        "valerie",
-        "paecht",
-        "emmanuel",
-        "macron",
-        "pancrea",
-        "acce",
-        "cancer",
-        "traitement",
-        "laboratoire",
-        "annonce"
-      ],
-      "shared_title_terms": [
-        "cancer",
-        "pancrea"
-      ],
-      "anchor_terms": [
-        "acce",
-        "annonce",
-        "cancer",
-        "emmanuel",
-        "laboratoire",
-        "macron",
-        "pancrea",
-        "traitement"
-      ],
-      "delta_hours": 7.7
-    },
-    {
-      "article_index": 106,
-      "matched_index": 33,
+      "article_index": 113,
+      "matched_index": 28,
       "score": 0.2831,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "cesser",
         "hostile",
+        "cesser",
         "action",
         "france"
       ],
@@ -1150,79 +1185,90 @@
         "france",
         "hostile"
       ],
-      "delta_hours": 7.6
+      "delta_hours": 11.6
     },
     {
-      "article_index": 138,
-      "matched_index": 77,
-      "score": 0.3339,
-      "title_jaccard": 0.2353,
-      "title_overlap": 0.4444,
+      "article_index": 144,
+      "matched_index": 27,
+      "score": 0.3732,
+      "title_jaccard": 0.3125,
+      "title_overlap": 0.5556,
       "description_jaccard": 0.1667,
       "shared_terms": [
         "tient",
-        "partie",
+        "accusation",
         "violation",
+        "partie",
         "treve",
         "ukraine",
         "russie",
-        "deux",
-        "noel"
+        "premiere",
+        "deux"
       ],
       "shared_title_terms": [
+        "accusation",
         "russie",
-        "tient",
-        "treve",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "deux",
-        "partie",
-        "russie",
-        "tient",
         "treve",
         "ukraine",
         "violation"
       ],
-      "delta_hours": 18.6
+      "anchor_terms": [
+        "accusation",
+        "deux",
+        "partie",
+        "russie",
+        "treve",
+        "ukraine",
+        "violation"
+      ],
+      "delta_hours": 27.5
     },
     {
-      "article_index": 164,
-      "matched_index": 148,
-      "score": 0.2918,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0476,
+      "article_index": 153,
+      "matched_index": 24,
+      "score": 0.4274,
+      "title_jaccard": 0.5556,
+      "title_overlap": 0.7143,
+      "description_jaccard": 0.122,
       "shared_terms": [
-        "privacy",
-        "sale",
-        "glasse",
-        "meta"
+        "privee",
+        "lunette",
+        "decision",
+        "vente",
+        "bas",
+        "appel",
+        "meta",
+        "vie",
+        "pays"
       ],
       "shared_title_terms": [
-        "glasse",
+        "bas",
+        "lunette",
         "meta",
-        "sale"
+        "pays",
+        "vente"
       ],
       "anchor_terms": [
-        "glasse",
+        "appel",
+        "decision",
+        "lunette",
         "meta",
-        "privacy",
-        "sale"
+        "privee",
+        "vente"
       ],
-      "delta_hours": 2.9
+      "delta_hours": 29.4
     },
     {
-      "article_index": 184,
-      "matched_index": 160,
-      "score": 0.6082,
+      "article_index": 188,
+      "matched_index": 164,
+      "score": 0.609,
       "title_jaccard": 0.8571,
       "title_overlap": 1.0,
       "description_jaccard": 0.0294,
       "shared_terms": [
-        "agree",
         "restriction",
         "extend",
+        "agree",
         "truce",
         "trade",
         "china",
@@ -1248,9 +1294,9 @@
       "delta_hours": 7.9
     },
     {
-      "article_index": 204,
-      "matched_index": 169,
-      "score": 0.2827,
+      "article_index": 207,
+      "matched_index": 172,
+      "score": 0.2828,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1,
