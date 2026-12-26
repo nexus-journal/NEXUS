@@ -106,7 +106,6 @@
     h2 { margin: 0 0 5px; font-size: calc(19px * var(--type-scale)); line-height: 1.2; letter-spacing: -.035em; font-weight: 690; }
     h3 { margin: 0; font-size: calc(15px * var(--type-scale)); line-height: 1.4; letter-spacing: -.02em; font-weight: 680; }
     p { margin-top: 0; }
-    .lede { max-width: 650px; margin: 0; color: var(--muted); font-size: calc(13px * var(--type-scale)); }
     .surface { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
     .hero { position: relative; overflow: hidden; margin-bottom: 14px; padding: 22px; }
     .hero::after {
@@ -116,7 +115,6 @@
       content: ""; pointer-events: none;
     }
     .hero h1 { position: relative; max-width: 560px; z-index: 1; }
-    .hero .lede { position: relative; z-index: 1; max-width: 540px; }
     .hero-meta { position: relative; z-index: 1; display: flex; gap: 7px 13px; flex-wrap: wrap; margin-top: 16px; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .hero-meta span { min-width: 0; }
     .freshness { color: var(--success); }
@@ -150,7 +148,7 @@
     .briefing-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .briefing-duration { margin-left: auto; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .audio-status { min-height: 18px; margin-top: 8px; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
-    .primary-button, .quiet-button, .text-button, .action-button, .profile-button {
+    .primary-button, .quiet-button, .text-button, .action-button {
       min-height: 42px; display: inline-flex; align-items: center; justify-content: center; gap: 7px;
       border-radius: 10px; font-size: calc(12px * var(--type-scale)); font-weight: 720; text-align: center;
     }
@@ -179,8 +177,8 @@
       background: var(--surface); color: var(--text); font-size: calc(13px * var(--type-scale));
     }
     .search::placeholder, .text-input::placeholder { color: var(--muted); opacity: .8; }
-    .category-row, .chip-row { display: flex; gap: 7px; overflow-x: auto; padding: 3px 0 10px; scrollbar-width: none; }
-    .category-row::-webkit-scrollbar, .chip-row::-webkit-scrollbar { display: none; }
+    .category-row { display: flex; gap: 7px; overflow-x: auto; padding: 3px 0 10px; scrollbar-width: none; }
+    .category-row::-webkit-scrollbar { display: none; }
     .chip { min-height: 36px; flex: none; padding: 7px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--muted); font-size: calc(12px * var(--type-scale)); white-space: nowrap; }
     .chip.active { border-color: rgba(var(--accent-rgb), .55); background: rgba(var(--accent-rgb), .11); color: var(--text); }
     .advanced-filters { margin: 3px 0 10px; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
@@ -188,27 +186,11 @@
     .filter-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; margin-top: 10px; }
     .results-line { margin: 5px 0 10px; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .load-more { display: flex; justify-content: center; margin: 16px 0; }
-    .analysis-tabs, .library-tabs { display: flex; gap: 6px; overflow-x: auto; margin: 14px 0 13px; padding-bottom: 3px; scrollbar-width: none; }
+    .library-tabs { display: flex; gap: 6px; overflow-x: auto; margin: 14px 0 13px; padding-bottom: 3px; scrollbar-width: none; }
     .tab-button { min-height: 40px; flex: none; padding: 8px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--muted); font-size: calc(12px * var(--type-scale)); font-weight: 720; white-space: nowrap; }
     .tab-button[aria-selected="true"] { border-color: rgba(var(--accent-rgb), .52); background: rgba(var(--accent-rgb), .12); color: var(--text); }
     [role="tabpanel"] { min-width: 0; }
-    .analysis-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 9px; }
-    .analysis-tile { padding: 14px; }
-    .analysis-number { margin: 6px 0 1px; font-size: calc(27px * var(--type-scale)); font-weight: 710; line-height: 1.05; letter-spacing: -.055em; font-variant-numeric: tabular-nums; }
-    .analysis-label { color: var(--muted); font-size: calc(12px * var(--type-scale)); }
-    .topic-list { padding: 4px 13px; }
-    .topic-row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: calc(12px * var(--type-scale)); }
-    .topic-row:last-child { border-bottom: 0; }
-    .topic-count { color: var(--muted); font-size: calc(12px * var(--type-scale)); font-variant-numeric: tabular-nums; }
-    .source-list { display: flex; flex-wrap: wrap; gap: 7px; }
-    .source-pill { min-height: 36px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .notice { margin: 10px 0 0; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.6; }
-    .trend-panel { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; min-height: 130px; padding: 13px; align-items: end; }
-    .trend-day { min-width: 0; display: grid; grid-template-rows: 18px 1fr 17px; gap: 5px; justify-items: center; text-align: center; }
-    .trend-count { color: var(--muted); font-size: calc(12px * var(--type-scale)); font-variant-numeric: tabular-nums; }
-    .trend-track { width: 100%; height: 76px; display: flex; align-items: end; overflow: hidden; border-radius: 5px; background: var(--surface-2); }
-    .trend-bar { width: 100%; min-height: 3px; border-radius: 5px 5px 2px 2px; background: var(--accent); }
-    .trend-label { color: var(--muted); font-size: calc(12px * var(--type-scale)); text-transform: capitalize; }
     .coverage-list, .memory-list { display: grid; gap: 10px; }
     .coverage-card, .memory-card { padding: 14px; }
     .coverage-top, .memory-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
@@ -221,7 +203,6 @@
     .media-copy { min-width: 0; flex: 1; }
     .media-copy p { margin: 3px 0 0; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.5; }
     .media-count { color: var(--muted); font-size: calc(12px * var(--type-scale)); white-space: nowrap; }
-    .memory-group { margin: 17px 0 8px; color: var(--muted); font-size: calc(12px * var(--type-scale)); font-weight: 820; letter-spacing: .13em; text-transform: uppercase; }
     .memory-meta { margin: 4px 0 0; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.5; }
     .memory-links { display: grid; gap: 7px; margin-top: 10px; }
     .memory-links a { font-size: calc(12px * var(--type-scale)); line-height: 1.45; overflow-wrap: anywhere; }
@@ -230,9 +211,6 @@
     .memory-history ol { display: grid; gap: 8px; margin: 10px 0 0; padding-left: 18px; }
     .memory-history li { padding-left: 2px; color: var(--muted); font-size: calc(12px * var(--type-scale)); line-height: 1.5; }
     .studio-stack { display: grid; gap: 12px; }
-    .studio-panel { padding: 16px; }
-    .panel-head { margin-bottom: 12px; }
-    .panel-head p { margin: 4px 0 0; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     .studio-label { margin: 15px 0 8px; color: var(--muted); font-size: calc(12px * var(--type-scale)); font-weight: 820; letter-spacing: .12em; text-transform: uppercase; }
     .studio-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); }
     .field-copy { min-width: 0; }
@@ -246,7 +224,6 @@
     .pref-list { display: flex; flex-wrap: wrap; gap: 7px; }
     .pref-chip { min-height: 36px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); color: var(--muted); font-size: calc(12px * var(--type-scale)); cursor: pointer; }
     .pref-chip[aria-pressed="true"] { border-color: rgba(var(--accent-rgb), .52); background: rgba(var(--accent-rgb), .12); color: var(--text); }
-    .profile-row { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 8px; }
     .backup-actions { display: flex; gap: 8px; flex-wrap: wrap; }
     .bottom-nav {
       position: fixed; right: 0; bottom: 0; left: 0; z-index: 30;
@@ -280,7 +257,6 @@
     .audio-speed { width: 72px; min-height: 38px; padding: 5px 6px; font-size: calc(12px * var(--type-scale)); }
     .toast { position: fixed; right: 16px; bottom: calc(145px + env(safe-area-inset-bottom)); left: 16px; z-index: 80; width: max-content; max-width: calc(100% - 32px); margin: 0 auto; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-3); color: var(--text); font-size: calc(12px * var(--type-scale)); opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity .16s, transform .16s; }
     .toast.show { opacity: 1; transform: translateY(0); }
-    .visually-hidden { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important; }
     :root[data-cards="lift"] .surface { box-shadow: 0 12px 30px rgba(0,0,0,.16); }
     :root[data-cards="glass"] .surface { background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: blur(12px); }
     :root[data-density="compact"] .story { padding: 10px; }
@@ -306,16 +282,14 @@
       .reader { padding: 15px; }
       .reader-actions > * { flex: 1 1 42%; }
       .briefing-stats { font-size: calc(12px * var(--type-scale)); }
-      .analysis-tabs, .library-tabs { margin-right: -2px; }
+      .library-tabs { margin-right: -2px; }
     }
     /* Cibles tactiles confortables */
-    .chip, .source-pill, .pref-chip, .text-button, .segmented button, .tab-button { min-height: 42px; }
+    .chip, .pref-chip, .text-button, .segmented button, .tab-button { min-height: 42px; }
     .action-button { width: 44px; min-height: 44px; }
     .nav-button { font-size: min(calc(12px * var(--type-scale)), 12px); }
     .briefing-stats strong { white-space: nowrap; }
     .briefing-stats span { white-space: nowrap; }
-    .translated { padding: 1px 6px; border: 1px solid var(--line); border-radius: 999px; }
-    .translated[hidden] { display: none; }
 
     /* Finition des cartes */
     :root[data-cards="lift"] .surface { border-top-color: rgba(var(--accent-rgb), .34); background: linear-gradient(165deg, var(--surface-2), var(--surface) 55%); box-shadow: 0 16px 34px rgba(0,0,0,.34), inset 0 1px 0 rgba(var(--accent-rgb), .08); }
@@ -358,10 +332,10 @@
     html { -webkit-tap-highlight-color: transparent; caret-color: var(--accent); scrollbar-color: var(--surface-3) transparent; }
     ::selection { background: rgba(var(--accent-rgb), .32); color: var(--text); }
     h1, h2, h3, .story-title, .briefing-lead-title { text-wrap: balance; }
-    .meta, .hero-meta, .analysis-number, .trend-count { font-variant-numeric: tabular-nums; }
+    .meta, .hero-meta { font-variant-numeric: tabular-nums; }
     button, .primary-button, .quiet-button { transition: transform .12s cubic-bezier(.16,1,.3,1), background-color .15s, border-color .15s; }
     button:active:not(:disabled), a.primary-button:active { transform: scale(.97); }
-    .chip, .source-pill, .pref-chip, .text-button, .segmented button, .tab-button, .resume-dismiss { min-height: 44px; }
+    .chip, .pref-chip, .text-button, .segmented button, .tab-button, .resume-dismiss { min-height: 44px; }
     .brand-mark { flex: none; }
 
     .home-grid { grid-template-columns: minmax(0, 1fr); }
@@ -378,7 +352,7 @@
     .hero-meta { margin-top: 10px; }
     #resumeWrap { margin-top: 13px; }
     .briefing { border-radius: 24px 6px 24px 6px; }
-    .story-desc, .briefing-lead-summary, .lede { font-size: calc(14px * var(--type-scale)); }
+    .story-desc, .briefing-lead-summary { font-size: calc(14px * var(--type-scale)); }
     .briefing-item small { -webkit-line-clamp: 2; }
 
     /* Flux : une ouverture, puis des lignes faciles à parcourir */
@@ -393,7 +367,6 @@
     @media (max-width: 759px) {
       .studio-row:has(.segmented) { flex-direction: column; align-items: stretch; }
       .segmented button { flex: 1; font-size: calc(12px * var(--type-scale)); }
-      .analysis-tabs { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
     }
 
     /* Dossiers vivants */
@@ -429,9 +402,9 @@
 
     /* Lisibilité et zones tactiles (audit mobile) */
     .icon-button, .audio-dock .icon-button { width: 44px; height: 44px; }
-    .primary-button, .quiet-button, .text-button, .profile-button, .resume-dismiss, .briefing-item button, .story-title, .chip, .source-pill, .pref-chip, .segmented button, .tab-button { min-height: 44px; }
+    .primary-button, .quiet-button, .text-button, .resume-dismiss, .briefing-item button, .story-title, .chip, .pref-chip, .segmented button, .tab-button { min-height: 44px; }
     .action-button { width: 44px; min-height: 44px; }
-    .source-pill, .pref-chip, .resume-dismiss { min-width: 44px; }
+    .pref-chip, .resume-dismiss { min-width: 44px; }
     input[type="color"] { width: 44px; height: 44px; }
     input[type="range"] { min-height: 44px; }
     .brand-sub { font-size: 11px; }
@@ -454,7 +427,7 @@
     :root[data-mode="dark"][data-cards="mat"] .story-title {font-size:calc(17px * var(--type-scale));}
     :root[data-mode="dark"][data-cards="mat"] #newsStories > .story:first-child:not(.no-image) {border-radius:0;}
     :root[data-mode="dark"][data-cards="mat"] .story-image {border-radius:0;}
-    :root[data-mode="dark"][data-cards="mat"] .primary-button, :root[data-mode="dark"][data-cards="mat"] .quiet-button, :root[data-mode="dark"][data-cards="mat"] .action-button, :root[data-mode="dark"][data-cards="mat"] .tab-button, :root[data-mode="dark"][data-cards="mat"] .chip, :root[data-mode="dark"][data-cards="mat"] .source-pill, :root[data-mode="dark"][data-cards="mat"] .pref-chip, :root[data-mode="dark"][data-cards="mat"] .search, :root[data-mode="dark"][data-cards="mat"] .filter-select, :root[data-mode="dark"][data-cards="mat"] .text-input, :root[data-mode="dark"][data-cards="mat"] .icon-button, :root[data-mode="dark"][data-cards="mat"] .since, :root[data-mode="dark"][data-cards="mat"] .followed-row, :root[data-mode="dark"][data-cards="mat"] .dossier-new, :root[data-mode="dark"][data-cards="mat"] .segmented, :root[data-mode="dark"][data-cards="mat"] .segmented button, :root[data-mode="dark"][data-cards="mat"] .nav-button, :root[data-mode="dark"][data-cards="mat"] .reader {border-radius:0;}
+    :root[data-mode="dark"][data-cards="mat"] .primary-button, :root[data-mode="dark"][data-cards="mat"] .quiet-button, :root[data-mode="dark"][data-cards="mat"] .action-button, :root[data-mode="dark"][data-cards="mat"] .tab-button, :root[data-mode="dark"][data-cards="mat"] .chip, :root[data-mode="dark"][data-cards="mat"] .pref-chip, :root[data-mode="dark"][data-cards="mat"] .search, :root[data-mode="dark"][data-cards="mat"] .filter-select, :root[data-mode="dark"][data-cards="mat"] .text-input, :root[data-mode="dark"][data-cards="mat"] .icon-button, :root[data-mode="dark"][data-cards="mat"] .since, :root[data-mode="dark"][data-cards="mat"] .followed-row, :root[data-mode="dark"][data-cards="mat"] .dossier-new, :root[data-mode="dark"][data-cards="mat"] .segmented, :root[data-mode="dark"][data-cards="mat"] .segmented button, :root[data-mode="dark"][data-cards="mat"] .nav-button, :root[data-mode="dark"][data-cards="mat"] .reader {border-radius:0;}
     :root[data-mode="dark"][data-cards="mat"] .nav-button {border-top:3px solid transparent;}
     :root[data-mode="dark"][data-cards="mat"] .nav-button[aria-current="page"] {background:transparent;border-top-color:var(--accent);color:var(--text);}
     :root[data-mode="dark"][data-cards="mat"] .section-head {border-top:2px solid var(--text);padding-top:12px;}
@@ -490,10 +463,9 @@
     }
     .caught-up { margin-top: 20px; padding: 18px; text-align: center; }
     .caught-up .backup-actions { justify-content: center; }
-    .wrong-link, .translated[data-toggle-original] { min-height: 44px; font-size: calc(12px * var(--type-scale)); }
+    .wrong-link { min-height: 44px; font-size: calc(12px * var(--type-scale)); }
     .past-dossiers { margin-top: 22px; }
     .memory-links a { display: flex; align-items: center; min-height: 44px; }
-    .notif-value { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 8px; overflow-wrap: anywhere; }
     .dossier-changes ul { padding-left: 18px; }
     .source-down { margin: 6px 0; }
     .set-group { padding: 0; }
@@ -506,7 +478,6 @@
     .set-body { padding: 0 16px 16px; }
     .set-body .backup-actions { margin-top: 10px; flex-wrap: wrap; }
     .set-body a.primary-button, .set-body a.quiet-button { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
-    .set-steps { padding-left: 20px; } .set-steps a { display: inline-block; min-height: 44px; line-height: 44px; color: var(--accent-text); }
     .danger-button { border-color: #a5524b; }
     #briefingEdition, .briefing-top > :not(:first-child), #briefingSummary { display: none; }
     details.coverage-card > summary { display: block; min-height: 44px; cursor: pointer; list-style: none; }
@@ -516,7 +487,6 @@
     details.coverage-card[open] > summary h3::after { content: ' ⌄'; }
     details.coverage-card > summary .coverage-top { margin: 0; color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     details.coverage-card[open] > summary { margin-bottom: 10px; }
-    .translated-link { min-width: 44px; min-height: 44px; margin: -14px 0; padding: 0 6px; border: 0; background: transparent; color: var(--accent-text); font-size: inherit; text-decoration: underline; cursor: pointer; }
     :root[data-mode] .story .action-button:not(.active) { border-color: transparent; background: transparent; }
     .story-actions { margin-top: 2px; margin-left: -12px; }
     /* Mouvements repris de transitions.dev (indicateur glissant, interrupteur, accordéon, message) */
@@ -592,7 +562,7 @@
     :root[data-mode] .story-list .story:active, :root[data-mode] .briefing-item:active { scale: .98; border-color: var(--accent); }
     :root[data-mode][data-mode][data-mode] :is(.primary-button, .quiet-button, .chip, .tab-button, .search, .filter-select) { border-radius: 999px; }
     :root[data-mode][data-mode][data-mode] .primary-button { background-color: var(--accent); background-image: linear-gradient(120deg, var(--accent), var(--accent-2)); border-color: transparent; }
-    :root[data-mode][data-mode][data-mode] :is(.icon-button, .profile-button, .to-top) { border-radius: 50%; }
+    :root[data-mode][data-mode][data-mode] :is(.icon-button, .to-top) { border-radius: 50%; }
     :root[data-mode][data-mode][data-mode] .reader { border-radius: 30px 30px 14px 14px; }
     :root[data-mode] .story-image, :root[data-mode] .reader-image { border-radius: 18px; }
     .briefing-index { color: var(--accent-2); }
@@ -700,8 +670,7 @@
     :root[data-style="archi"][data-mode="dark"][data-cards="mat"][data-palette] { --bg:#0a0a0a; --surface:#111111; --surface-2:#161616; --surface-3:#262626; --line:#2b2a27; }
     :root[data-style="archi"] .ambient, :root[data-style="archi"] #homeTitle::after, :root[data-style="archi"] #page-home .hero::before { display: none; }
     :root[data-style="archi"][data-mode][data-mode] body { background: var(--bg); }
-    :root[data-style="archi"][data-mode][data-mode][data-mode] :is(#newsStories, #libraryStories, .story-list) .story,
-    :root[data-style="archi"][data-mode][data-mode][data-mode] :is(.briefing-item, .coverage-card, .resume-card, .briefing-lead, .primary-button, .quiet-button, .chip, .tab-button, .search, .filter-select, .icon-button, .profile-button, .to-top, .reader, .story-image, .reader-image, .lead-image, .flip-image, .flip-check, .swatch) { border-radius: 0; }
+    :root[data-style="archi"][data-mode][data-mode][data-mode] :is(#newsStories, #libraryStories, .story-list) .story, :root[data-style="archi"][data-mode][data-mode][data-mode] :is(.briefing-item, .coverage-card, .resume-card, .briefing-lead, .primary-button, .quiet-button, .chip, .tab-button, .search, .filter-select, .icon-button, .to-top, .reader, .story-image, .reader-image, .lead-image, .flip-image, .flip-check, .swatch) { border-radius: 0; }
     :root[data-style="archi"][data-mode][data-mode][data-mode] .briefing-lead { border: 1px solid var(--card-line); border-left: 4px solid var(--accent); background: var(--card); }
     :root[data-style="archi"][data-mode] .lead-image { -webkit-mask: none; mask: none; }
     :root[data-style="archi"][data-mode][data-mode][data-mode] .primary-button { background-image: none; }
@@ -724,7 +693,16 @@
     /* Une seule taille de photo dans les listes : grand format, au-dessus du titre */
     #newsStories > .story:not(.no-image), #libraryStories > .story:not(.no-image) { display: flex; flex-direction: column-reverse; gap: 13px; }
     #newsStories > .story.story .story-image, #libraryStories > .story.story .story-image { width: 100%; height: 190px; object-fit: cover; }
-  </style>
+  
+    .compare-switch { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 13px; }
+    .compare-switch .chip { min-height: 44px; }
+    .compare-media { padding: 13px 0; border-top: 2px solid var(--line); }
+    .compare-media h4 { margin: 0 0 5px; font-size: calc(12px * var(--type-scale)); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+    .compare-title { display: block; width: 100%; min-height: 44px; padding: 5px 0; border: 0; background: none; color: var(--text); text-align: left; cursor: pointer; }
+    .compare-title strong { display: block; font-size: calc(16px * var(--type-scale)); line-height: 1.35; }
+    .compare-title span, .compare-title small { display: block; margin-top: 3px; font-size: calc(12px * var(--type-scale)); line-height: 1.4; color: var(--muted); }
+    .week-brief { margin-bottom: 13px; }
+</style>
 </head>
 <body>
   <div class="ambient" aria-hidden="true"><i></i><i></i></div>
@@ -801,6 +779,10 @@
 
       <section class="page" id="page-dossiers" aria-labelledby="dossiersTitle">
         <div class="page-head"><h1 id="dossiersTitle">Dossiers</h1></div>
+        <details class="advanced-filters week-brief" id="weekBrief" hidden><summary>La semaine en bref</summary>
+          <p class="meta">Les sujets restés le plus longtemps dans le journal ces 7 jours.</p>
+          <div id="weekList"></div>
+        </details>
         <div class="section-head"><h2>En ce moment</h2><span class="meta" id="coverageCount">—</span></div>
         <details class="why"><summary>Rapprochements automatiques, à vérifier <span aria-hidden="true">ⓘ</span></summary><p class="notice">Plusieurs médias peuvent reprendre une même source. Leur nombre ne prouve pas une confirmation indépendante. Ce n’est pas une vérification des faits.</p></details>
         <div class="coverage-list" id="coverageGroups"><div class="surface empty">Pas encore assez de publications pour comparer les couvertures.</div></div>
@@ -1366,7 +1348,7 @@
         const members = Array.isArray(event.articles) ? event.articles.slice(0,6) : [];
         const label = String(event.match_label || 'Rapprochement à examiner');
         const count = Number(event.article_count || members.length); const media = Number(event.source_count || event.sources?.length || 0);
-        return `<details class="coverage-card surface" data-event="${escapeHTML(event.id || '')}" ${openEvents.has(event.id) ? 'open' : ''}><summary><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><span class="coverage-top">${bubbles(event.sources || members.map(item => item.source))}<span>${media} média${media > 1 ? 's' : ''} · ${count} article${count > 1 ? 's' : ''}</span><span class="coverage-score">${escapeHTML(MATCH_WORDS[label] || 'Ressemblance à vérifier')}</span></span></summary>${dossierButton(memoryRecords().find(record => record.source_event_id === event.id))}${wide(count)}${members.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link || '')}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}</details>`;
+        return `<details class="coverage-card surface" data-event="${escapeHTML(event.id || '')}" ${openEvents.has(event.id) ? 'open' : ''}><summary><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><span class="coverage-top">${bubbles(event.sources || members.map(item => item.source))}<span>${media} média${media > 1 ? 's' : ''} · ${count} article${count > 1 ? 's' : ''}</span><span class="coverage-score">${escapeHTML(MATCH_WORDS[label] || 'Ressemblance à vérifier')}</span></span></summary>${dossierButton(memoryRecords().find(record => record.source_event_id === event.id))}${compareButton(memoryRecords().find(record => record.source_event_id === event.id), count)}${wide(count)}${members.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link || '')}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}</details>`;
       }).join('') : '<div class="surface empty">Aucun dossier événementiel n’est disponible pour le moment.</div>';
     }
     const memoryRecords = () => Array.isArray(memoryData?.events) ? memoryData.events : [];
@@ -1376,6 +1358,7 @@
         || memoryRecords().find(record => (record.articles || []).some(item => safeURL(item.link) === link)) || null;
     }
     const dossierButton = (record, label = 'Ouvrir le dossier') => record?.stable_id ? `<button class="quiet-button dossier-open" type="button" data-dossier="${escapeHTML(record.stable_id)}">${escapeHTML(label)}</button>` : '';
+    const compareButton = (record, count) => record?.stable_id && count > 1 ? `<button class="quiet-button dossier-open" type="button" data-dossier="${escapeHTML(record.stable_id)}" data-compare-open>Comparer les titres</button>` : '';
     const newSince = record => previousVisit ? (record.snapshots || []).filter(item => timestamp(item.observed_at) > previousVisit).reduce((sum, item) => sum + Number(item.new_article_count || 0), 0) : 0;
     const dossierItems = record => (record.articles || []).filter(item => safeURL(item.link) && !(hiddenLinks[record.stable_id] || []).includes(safeURL(item.link)));
     // Contexte : un extrait du premier article réuni, jamais un texte inventé.
@@ -1402,6 +1385,16 @@
       seen[id] = [...new Set([...(seen[id] || []), ...links])].slice(-60);
       writeJSON(SEEN_KEY, Object.fromEntries(Object.entries(seen).slice(-200)));
     }
+    let comparing = false;
+    // Les titres tels que publiés, regroupés par média : aucune analyse ajoutée.
+    function compareView(items) {
+      const groups = new Map();
+      items.forEach(item => { const name = item.source || 'Source inconnue'; if (!groups.has(name)) groups.set(name, []); groups.get(name).push(item); });
+      return `<div class="compare-list">${[...groups].sort((a, b) => a[0].localeCompare(b[0], 'fr')).map(([name, list]) => `<div class="compare-media"><h4>${escapeHTML(name)}</h4>${list.map(item => {
+        const article = articleById(safeURL(item.link));
+        return `<button class="compare-title" type="button" data-open-link="${escapeHTML(item.link)}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong>${article && isTranslated(article) ? `<span>Titre original : ${escapeHTML(article.originalTitle)}</span>` : ''}<small>${escapeHTML(formatDate(item.date))}</small></button>`;
+      }).join('')}</div>`).join('')}</div>`;
+    }
     function renderDossier() {
       const record = memoryRecords().find(item => item.stable_id === currentDossier); if (!record) return;
       const fresh = newSince(record); const following = followed.includes(record.stable_id);
@@ -1413,12 +1406,13 @@
       $('#dossierCategory').textContent = `${record.category || 'Autres'} · ${record.status === 'active' ? 'en suivi' : 'en veille'}`;
       $('#dossierTitle').textContent = record.title || 'Événement sans titre';
       $('#dossierBody').innerHTML = `<button class="quiet-button follow-button" type="button" data-follow="${escapeHTML(record.stable_id)}" aria-pressed="${following}">${following ? '✓ Suivi' : '＋ Suivre ce dossier'}</button>
+        ${following && 'PeriodicSyncManager' in window ? '<p class="meta">Pour une alerte à chaque nouvel article : Réglages → Alertes → Activer l’alerte. L’horaire dépend d’Android.</p>' : ''}
         ${changes.length ? `<section class="dossier-section dossier-changes"><h3>Ce qui a changé</h3><p class="dossier-new">${changes.length} article${changes.length > 1 ? 's' : ''} de plus depuis votre dernière ouverture</p><ul>${changes.slice(0,5).map(item => `<li><strong>${escapeHTML(item.source || 'Source inconnue')}</strong> — ${escapeHTML(item.title || '')}</li>`).join('')}</ul></section>` : fresh ? `<p class="dossier-new">${fresh} nouvel${fresh > 1 ? 's' : ''} article${fresh > 1 ? 's' : ''} depuis votre dernière visite.</p>` : ''}
         ${dossierContext(items, media)}
         <div class="signal" aria-hidden="true">${[1,2,3,4,5,6].map(n => `<i class="${n <= media ? 'on' : ''}"></i>`).join('')}</div>
         <p class="memory-meta">${media} média${media > 1 ? 's' : ''} · repéré le ${escapeHTML(formatDate(record.tracked_since || record.first_seen))}</p>
-        <section class="dossier-section"><h3>Les titres, média par média</h3>${items.length >= 8 ? '<p class="notice">Sujet large : ce dossier peut réunir plusieurs faits distincts.</p>' : ''}<p class="notice">Rapprochement automatique : ce n’est pas une vérification des faits.</p>
-        ${items.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link)}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button><button class="text-button wrong-link" type="button" data-wrong="${escapeHTML(safeURL(item.link))}">Pas le même sujet ? Retirer</button>`).join('')}${hidden.length ? `<p class="notice">${hidden.length} article${hidden.length > 1 ? 's' : ''} retiré${hidden.length > 1 ? 's' : ''} par vous sur cet appareil.</p><button class="quiet-button" type="button" data-restore-links>Les remettre</button>` : ''}</section>
+        <section class="dossier-section"><h3>Les titres, média par média</h3>${items.length > 1 ? `<div class="compare-switch" role="group" aria-label="Présentation des titres"><button class="chip" type="button" data-compare="off" aria-pressed="${!comparing}">Liste</button><button class="chip" type="button" data-compare="on" aria-pressed="${comparing}">Comparer les titres</button></div>` : ''}${items.length >= 8 ? '<p class="notice">Sujet large : ce dossier peut réunir plusieurs faits distincts.</p>' : ''}<p class="notice">Rapprochement automatique : ce n’est pas une vérification des faits.</p>
+        ${comparing ? compareView(items) : items.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link)}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button><button class="text-button wrong-link" type="button" data-wrong="${escapeHTML(safeURL(item.link))}">Pas le même sujet ? Retirer</button>`).join('')}${hidden.length ? `<p class="notice">${hidden.length} article${hidden.length > 1 ? 's' : ''} retiré${hidden.length > 1 ? 's' : ''} par vous sur cet appareil.</p><button class="quiet-button" type="button" data-restore-links>Les remettre</button>` : ''}</section>
         <section class="dossier-section memory-history"><h3>Chronologie des observations</h3><ol>${history.map(item => { const added = Number(item.new_article_count || 0); const sources = Array.isArray(item.new_sources) ? item.new_sources : []; return `<li><strong>${escapeHTML(formatDate(item.observed_at))}</strong><br>${added ? `${added} nouvel${added > 1 ? 's' : ''} article${added > 1 ? 's' : ''}` : 'Point de suivi'}${sources.length ? ` · ${escapeHTML(sources.join(', '))}` : ''}</li>`; }).join('')}</ol></section>`;
     }
     function renderFollowed() {
@@ -1426,6 +1420,23 @@
       const records = followed.map(id => memoryRecords().find(item => item.stable_id === id)).filter(Boolean);
       wrap.hidden = !records.length;
       wrap.innerHTML = records.length ? '<div class="section-head"><h2>Vos dossiers suivis</h2></div>' + records.map(record => { const fresh = newSince(record); return `<button class="followed-row" type="button" data-dossier="${escapeHTML(record.stable_id)}"><strong>${escapeHTML(record.title || 'Événement sans titre')}</strong><small>${fresh ? `${fresh} nouveau${fresh > 1 ? 'x' : ''} · ` : ''}dernier signal ${escapeHTML(formatDate(record.last_seen))}</small></button>`; }).join('') : '';
+    }
+    // Le service worker ne lit pas localStorage : on lui laisse les dossiers suivis et les liens déjà connus.
+    async function syncFollowed() {
+      if (!('caches' in window)) return;
+      try {
+        const known = {};
+        followed.forEach(id => { const record = memoryRecords().find(item => item.stable_id === id); known[id] = record ? [...(record.articles || []).map(item => item.link), ...(hiddenLinks[id] || [])] : null; });
+        const meta = await caches.open('meta-nexus');
+        await meta.put(new URL('followed', location.href).href, new Response(JSON.stringify(known)));
+      } catch (_) { /* Sans cache disponible, pas d'alerte de suivi. */ }
+    }
+    let linkedDossier = new URLSearchParams(location.search).get('dossier');
+    function openLinkedDossier() {
+      if (!linkedDossier || !memoryRecords().some(item => item.stable_id === linkedDossier)) return;
+      const id = linkedDossier; linkedDossier = null;
+      history.replaceState(history.state, '', location.pathname);
+      openDossier(id);
     }
     function openDossier(id) {
       if (!memoryRecords().some(item => item.stable_id === id)) return;
@@ -1449,7 +1460,7 @@
     }
     function toggleFollow(id) {
       followed = followed.includes(id) ? followed.filter(item => item !== id) : [id, ...followed].slice(0, 30);
-      writeJSON(FOLLOW_KEY, followed); renderDossier(); renderFollowed();
+      writeJSON(FOLLOW_KEY, followed); renderDossier(); renderFollowed(); syncFollowed();
       toast(followed.includes(id) ? 'Dossier suivi : il apparaît sur l’accueil.' : 'Dossier retiré du suivi.');
     }
     function memoryCard(event) {
@@ -1475,14 +1486,25 @@
         if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json();
       }).then(data => {
         if (!data || !Array.isArray(data.events)) throw new Error('Format de mémoire invalide');
-        memoryData = data; memoryLoadedAt = Date.now(); writeJSON(KEYS.memory, data); renderMemory(data); renderFollowed();
+        memoryData = data; memoryLoadedAt = Date.now(); writeJSON(KEYS.memory, data); renderMemory(data); renderWeek(); renderFollowed(); syncFollowed(); openLinkedDossier();
       }).catch(error => {
         renderMemory(memoryData);
         $('#memoryEvents').insertAdjacentHTML('afterbegin', `<div class="notice">Mémoire distante indisponible : ${escapeHTML(error.message)}. Les données locales éventuellement conservées restent affichées.</div>`);
       }).finally(() => { memoryRequest = null; });
       return memoryRequest;
     }
-    function renderDossiers() { renderCoverage(); renderMemory(memoryData); loadMemory(); }
+    // Durée = écart entre la première publication réunie et le dernier signal observé.
+    function weekTop(records, now = Date.now()) {
+      return records.map(record => ({ record, span: timestamp(record.last_seen) - timestamp(record.first_seen) }))
+        .filter(item => now - timestamp(item.record.last_seen) <= 7 * 86400000 && item.span >= 86400000 && Number(item.record.source_count || 0) > 1)
+        .sort((a, b) => b.span - a.span || Number(b.record.source_count || 0) - Number(a.record.source_count || 0)).slice(0, 5);
+    }
+    function renderWeek() {
+      const top = weekTop(memoryRecords());
+      $('#weekBrief').hidden = !top.length;
+      $('#weekList').innerHTML = top.map(({ record, span }, index) => { const days = Math.round(span / 86400000); return `<button class="followed-row week-row" type="button" data-dossier="${escapeHTML(record.stable_id)}"><strong>${index + 1}. ${escapeHTML(record.title || 'Événement sans titre')}</strong><small>sur ${days} jour${days > 1 ? 's' : ''} · ${Number(record.source_count || 0)} médias</small></button>`; }).join('');
+    }
+    function renderDossiers() { renderCoverage(); renderWeek(); renderMemory(memoryData); loadMemory(); }
     function renderSettings() {
       renderPreferences(); renderMediaDirectory(); renderVoices(); updateReminderLink(); renderAlertState();
       const status = readJSON(STATUS_KEY, []);
@@ -1548,6 +1570,7 @@
         if (page === 'dossiers') renderDossiers();
         if (page === 'library') renderLibrary();
         if (page === 'studio') renderSettings();
+        if (page === 'news') setTimeout(showSwipeDemo, 500);
         window.scrollTo({ top:0, behavior:'instant' });
       };
       if (!changed) { show(); return; }
@@ -1921,14 +1944,15 @@
         toast(articles.length ? 'Connexion indisponible : affichage des dernières données enregistrées.' : 'Les actualités ne sont pas disponibles pour le moment.');
       } finally {
         if (refreshing) {
-          refreshing = false; $('#refreshButton').disabled = false; renderAll();
+          refreshing = false; $('#refreshButton').disabled = false; renderAll(); syncFollowed(); openLinkedDossier();
         }
       }
     }
 
     document.addEventListener('click', event => {
       const target = event.target.closest('button, a'); if (!target) return;
-      if (target.dataset.dossier) { openDossier(target.dataset.dossier); return; }
+      if (target.dataset.compare) { comparing = target.dataset.compare === 'on'; renderDossier(); $(`[data-compare="${target.dataset.compare}"]`)?.focus({ preventScroll:true }); return; }
+      if (target.dataset.dossier) { comparing = target.hasAttribute('data-compare-open'); openDossier(target.dataset.dossier); if (comparing) $('.compare-switch')?.scrollIntoView({ block:'start' }); return; }
       if (target.dataset.follow) { toggleFollow(target.dataset.follow); return; }
       if (target.dataset.since) { navigate(target.dataset.since); return; }
       if (target.dataset.wrong) { setHidden(target.dataset.wrong); return; }
@@ -2162,6 +2186,24 @@
     document.addEventListener('pointerup', endSwipe);
     document.addEventListener('pointercancel', endSwipe);
     document.addEventListener('click', event => { if (swiped) { swiped = false; event.stopPropagation(); event.preventDefault(); } }, true);
+
+    /* Première visite des Actualités : la première carte montre ses deux gestes, une seule fois. */
+    function showSwipeDemo() {
+      if (activePage !== 'news' || readJSON('nexusSwipeDemoV1', false)) return;
+      const card = $('#newsStories .story');
+      if (!card) return;
+      writeJSON('nexusSwipeDemoV1', true);
+      toast('Glissez une carte : à droite pour enregistrer, à gauche pour lire plus tard.');
+      if (!canAnimate()) return;
+      const steps = [['save', 70], ['', 0], ['later', -70], ['', 0]];
+      const next = index => {
+        if (index >= steps.length || swipe) { delete card.dataset.swipe; card.style.translate = ''; card.style.transition = ''; return; }
+        const [name, x] = steps[index];
+        card.style.transition = 'translate .35s ease'; card.dataset.swipe = name; card.style.translate = `${x}px 0`;
+        setTimeout(() => next(index + 1), name ? 900 : 400);
+      };
+      setTimeout(() => next(0), 700);
+    }
 
     /* Tirer l'en-tête d'un article vers le bas pour le fermer. */
     (() => {
