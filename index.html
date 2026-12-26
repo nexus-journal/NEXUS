@@ -649,24 +649,24 @@
     .reader-top::before { content: ''; position: absolute; top: 4px; left: 50%; width: 42px; height: 4px; margin-left: -21px; border-radius: 9px; background: var(--line); }
     main { min-height: 100vh; }
     /* Page de journal : la feuille se replie, son dos accroche la lumière et porte une ombre. */
-    .curl { position: fixed; z-index: 25; top: 62px; left: 0; width: 96px; height: 100vh; display: none; pointer-events: none; }
-    .curl::before { content: ''; position: absolute; inset: 0; transform-origin: 0 0; transform: skewX(-3.4deg);
-      background: linear-gradient(90deg, transparent 0, rgba(0,0,0,.34) 7px, color-mix(in srgb, var(--text) 9%, var(--surface)) 9px, color-mix(in srgb, var(--text) 26%, var(--surface)) 44px, color-mix(in srgb, var(--text) 13%, var(--surface)) 57px, rgba(0,0,0,.55) 60px, rgba(0,0,0,.22) 72px, transparent 96px); }
+    .curl { position: fixed; z-index: 25; top: 62px; left: 0; width: 48px; height: 100vh; display: none; pointer-events: none; }
+    .curl::before { content: ''; position: absolute; inset: 0; transform-origin: 0 0; transform: skewX(-1.8deg);
+      background: linear-gradient(90deg, transparent 0, rgba(0,0,0,.14) 5px, color-mix(in srgb, var(--text) 4%, var(--surface)) 6px, color-mix(in srgb, var(--text) 12%, var(--surface)) 23px, color-mix(in srgb, var(--text) 6%, var(--surface)) 29px, rgba(0,0,0,.3) 30px, rgba(0,0,0,.1) 38px, transparent 48px); }
     :root[data-turn="on"] #pageCurl { display: block; view-transition-name: curl; }
     :root[data-motion="subtle"][data-turn="on"] main { view-transition-name: sheet; }
     :root[data-turn="on"]::view-transition-old(root), :root[data-turn="on"]::view-transition-new(root), ::view-transition-group(sheet), ::view-transition-group(curl), ::view-transition-old(curl) { animation: none; }
     ::view-transition-old(curl) { display: none; }
     ::view-transition-old(sheet), ::view-transition-new(sheet) { height: auto; mix-blend-mode: normal; background: var(--bg); animation: none; }
     ::view-transition-old(sheet) { translate: 0 calc(-1px * var(--turn-scroll, 0)); }
-    :root[data-dir="next"]::view-transition-old(sheet) { z-index: 2; translate: none; animation: fold .68s cubic-bezier(.45,.05,.3,1) both; }
-    :root[data-dir="back"]::view-transition-new(sheet) { z-index: 2; animation: fold .68s cubic-bezier(.45,.05,.3,1) reverse both; }
-    :root[data-dir="next"]::view-transition-new(curl) { animation: curl-move .68s cubic-bezier(.45,.05,.3,1) both; }
-    :root[data-dir="back"]::view-transition-new(curl) { animation: curl-move .68s cubic-bezier(.45,.05,.3,1) reverse both; }
+    :root[data-dir="next"]::view-transition-old(sheet) { z-index: 2; translate: none; animation: fold .44s cubic-bezier(.4,0,.2,1) both; }
+    :root[data-dir="back"]::view-transition-new(sheet) { z-index: 2; animation: fold .44s cubic-bezier(.4,0,.2,1) reverse both; }
+    :root[data-dir="next"]::view-transition-new(curl) { animation: curl-move .44s cubic-bezier(.4,0,.2,1) both; }
+    :root[data-dir="back"]::view-transition-new(curl) { animation: curl-move .44s cubic-bezier(.4,0,.2,1) reverse both; }
     /* La découpe est mesurée depuis le bord de la feuille : on retire sa marge à gauche. */
     @keyframes fold {
-      from { clip-path: polygon(-60px 0, calc(100vw + 46px - var(--turn-left, 0px)) 0, calc(100vw - var(--turn-left, 0px)) 100vh, -60px 100vh); }
-      to { clip-path: polygon(-60px 0, calc(-30px - var(--turn-left, 0px)) 0, calc(-76px - var(--turn-left, 0px)) 100vh, -60px 100vh); } }
-    @keyframes curl-move { from { transform: translateX(calc(100vw - 14px)); } to { transform: translateX(-90px); } }
+      from { clip-path: polygon(-60px 0, calc(100vw + 24px - var(--turn-left, 0px)) 0, calc(100vw - var(--turn-left, 0px)) 100vh, -60px 100vh); }
+      to { clip-path: polygon(-60px 0, calc(-30px - var(--turn-left, 0px)) 0, calc(-54px - var(--turn-left, 0px)) 100vh, -60px 100vh); } }
+    @keyframes curl-move { from { transform: translateX(calc(100vw - 6px)); } to { transform: translateX(-60px); } }
     :root[data-paint="on"]::view-transition-new(root) { animation: paint .65s ease-out; }
     :root[data-paint="on"]::view-transition-old(root) { animation: none; }
     @keyframes paint { from { clip-path: circle(0 at var(--px) var(--py)); } to { clip-path: circle(150% at var(--px) var(--py)); } }
@@ -1781,7 +1781,7 @@
     let soundContext = null;
     const soundBuffers = {};
     function paperSamples(kind, rate) {
-      const length = Math.round(rate * ({ turn: .62, open: .22, stamp: .13 }[kind]));
+      const length = Math.round(rate * ({ turn: .44, open: .22, stamp: .13 }[kind]));
       const data = new Float32Array(length);
       let low = 0, grain = 1;
       for (let i = 0; i < length; i++) {
@@ -1809,7 +1809,7 @@
         const source = soundContext.createBufferSource(), gain = soundContext.createGain();
         source.buffer = soundBuffers[kind];
         source.playbackRate.value = .92 + Math.random() * .16;
-        gain.gain.value = kind === 'stamp' ? .5 : .32;
+        gain.gain.value = kind === 'stamp' ? .38 : .2;
         source.connect(gain).connect(soundContext.destination);
         source.start();
       } catch (error) { /* son indisponible : la page reste utilisable */ }
@@ -2091,7 +2091,7 @@
     let flipPage = 0;
     function turnLeaves() {
       const width = track.clientWidth || 1, position = track.scrollLeft / width, move = !stillness();
-      const curl = $('#flipCurl'), slant = 46;
+      const curl = $('#flipCurl'), slant = 24;
       let fold = null;
       [...track.children].forEach((slide, i) => {
         const offset = i - position, leaf = slide.firstElementChild;
@@ -2104,7 +2104,7 @@
         leaf.style.clipPath = `polygon(0 0, ${fold}px 0, ${fold - slant}px 100%, 0 100%)`;
       });
       curl.style.display = fold === null ? 'none' : 'block';
-      if (fold !== null) { curl.style.top = `${track.offsetTop}px`; curl.style.transform = `translateX(${fold - 60}px)`; }
+      if (fold !== null) { curl.style.top = `${track.offsetTop}px`; curl.style.transform = `translateX(${fold - 30}px)`; }
     }
     function flipUpdate() {
       turnLeaves();
