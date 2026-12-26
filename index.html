@@ -658,10 +658,10 @@
     ::view-transition-old(curl) { display: none; }
     ::view-transition-old(sheet), ::view-transition-new(sheet) { height: auto; mix-blend-mode: normal; background: var(--bg); animation: none; }
     ::view-transition-old(sheet) { translate: 0 calc(-1px * var(--turn-scroll, 0)); }
-    :root[data-dir="next"]::view-transition-old(sheet) { z-index: 2; translate: none; animation: fold .44s cubic-bezier(.4,0,.2,1) both; }
-    :root[data-dir="back"]::view-transition-new(sheet) { z-index: 2; animation: fold .44s cubic-bezier(.4,0,.2,1) reverse both; }
-    :root[data-dir="next"]::view-transition-new(curl) { animation: curl-move .44s cubic-bezier(.4,0,.2,1) both; }
-    :root[data-dir="back"]::view-transition-new(curl) { animation: curl-move .44s cubic-bezier(.4,0,.2,1) reverse both; }
+    :root[data-dir="next"]::view-transition-old(sheet) { z-index: 2; translate: none; animation: fold .35s cubic-bezier(.4,0,.2,1) both; }
+    :root[data-dir="back"]::view-transition-new(sheet) { z-index: 2; animation: fold .35s cubic-bezier(.4,0,.2,1) reverse both; }
+    :root[data-dir="next"]::view-transition-new(curl) { animation: curl-move .35s cubic-bezier(.4,0,.2,1) both; }
+    :root[data-dir="back"]::view-transition-new(curl) { animation: curl-move .35s cubic-bezier(.4,0,.2,1) reverse both; }
     /* La découpe est mesurée depuis le bord de la feuille : on retire sa marge à gauche. */
     @keyframes fold {
       from { clip-path: polygon(-60px 0, calc(100vw + 24px - var(--turn-left, 0px)) 0, calc(100vw - var(--turn-left, 0px)) 100vh, -60px 100vh); }
@@ -716,6 +716,11 @@
     .edition-line { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px 13px; margin: 0; padding: 8px 0; border-top: 1px solid var(--line); border-bottom: 3px double var(--text); color: var(--muted); font-size: calc(12px * var(--type-scale)); }
     :root[data-mode] .since { text-align: left; }
     :root[data-mode][data-mode][data-mode] .briefing-lead-title, .briefing-item button, .flip-copy h2, .reader-title { font-family: Georgia, 'Noto Serif', 'Times New Roman', serif; letter-spacing: -.01em; }
+    /* Réglages : quatre rubriques, sous-parties titrées */
+    .set-sub + .set-sub { margin-top: 21px; padding-top: 21px; border-top: 1px solid var(--line); }
+    :root[data-mode] .set-title { margin: 0 0 8px; font-size: calc(12px * var(--type-scale)); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+    .reader-bottom-close { width: 100%; margin-top: 13px; }
+    .set-sub .backup-actions + h3 { margin-top: 21px; }
   </style>
 </head>
 <body>
@@ -816,26 +821,21 @@
       <section class="page" id="page-studio" aria-labelledby="studioTitle">
         <div class="page-head"><h1 id="studioTitle">Réglages</h1></div>
         <div class="studio-stack">
-          <details class="set-group surface" id="set-display" name="settings">
-            <summary><span><strong>Affichage</strong><small>Thème, taille du texte, mouvements</small></span></summary>
+          <details class="set-group surface" id="grp-look" name="settings">
+            <summary><span><strong>Apparence</strong><small>Affichage, couleurs et effets</small></span></summary>
             <div class="set-body">
+            <section class="set-sub" id="set-display"><h2 class="set-title">Affichage</h2>
             <div class="studio-row"><div class="field-copy"><strong>Style</strong><small>Formes douces ou lignes droites sur noir</small></div><div class="segmented" id="styleChoices"><button type="button" data-style-choice="organic">Organique</button><button type="button" data-style-choice="archi">Architecture</button></div></div>
             <div class="studio-row"><div class="field-copy"><strong>Mode d'affichage</strong><small>Auto suit le réglage du téléphone</small></div><div class="segmented" id="modeChoices"><button type="button" data-mode="dark" class="active">Sombre</button><button type="button" data-mode="light">Clair</button><button type="button" data-mode="auto">Auto</button></div></div>
             <div class="studio-row"><div class="field-copy"><strong>Taille du texte</strong><small><span id="fontSizeValue">15 px</span></small></div><input id="fontSizeRange" type="range" min="14" max="18" step="1" value="15" aria-label="Taille du texte"></div>
             <div class="studio-row"><div class="field-copy"><strong>Mouvements</strong><small>Respecte aussi les préférences du téléphone</small></div><select class="filter-select" id="motionSelect" style="max-width:150px"><option value="off">Désactivés</option><option value="subtle" selected>Discrets</option></select></div>
-            </div>
-          </details>
-          <details class="set-group surface" id="set-colors" name="settings">
-            <summary><span><strong>Couleurs</strong><small>Palette et couleur d’accent</small></span></summary>
-            <div class="set-body">
+            </section>
+            <section class="set-sub" id="set-colors"><h2 class="set-title">Couleurs</h2>
               <div class="swatches" id="paletteChoices"><button type="button" class="swatch" data-palette-choice="monolithe" aria-pressed="false"><i style="background:linear-gradient(135deg,#c5d0c8,#aeb9c4)"></i>Monolithe</button><button type="button" class="swatch" data-palette-choice="ambre" aria-pressed="false"><i style="background:linear-gradient(135deg,#e8b45a,#f08e6a)"></i>Ambre</button><button type="button" class="swatch" data-palette-choice="ocean" aria-pressed="false"><i style="background:linear-gradient(135deg,#6cc3e8,#9aa8ff)"></i>Océan</button><button type="button" class="swatch" data-palette-choice="corail" aria-pressed="false"><i style="background:linear-gradient(135deg,#ff8f7a,#ffc27a)"></i>Corail</button><button type="button" class="swatch" data-palette-choice="violet" aria-pressed="false"><i style="background:linear-gradient(135deg,#b7a2ff,#f0a0e0)"></i>Violet</button><button type="button" class="swatch" data-palette-choice="emeraude" aria-pressed="false"><i style="background:linear-gradient(135deg,#63d6a3,#a9e07a)"></i>Émeraude</button><button type="button" class="swatch" data-palette-choice="aurore" aria-pressed="false"><i style="background:linear-gradient(135deg,#b9a8ff,#86e3ce)"></i>Aurore</button><button type="button" class="swatch" data-palette-choice="argile" aria-pressed="false"><i style="background:linear-gradient(135deg,#f0a077,#f2d19b)"></i>Argile</button><button type="button" class="swatch" data-palette-choice="lagon" aria-pressed="false"><i style="background:linear-gradient(135deg,#5fd8d0,#8db8ff)"></i>Lagon</button><button type="button" class="swatch" data-palette-choice="pivoine" aria-pressed="false"><i style="background:linear-gradient(135deg,#ff9ec0,#ffc59a)"></i>Pivoine</button><button type="button" class="swatch" data-palette-choice="sauge" aria-pressed="false"><i style="background:linear-gradient(135deg,#b5d3a4,#e6d9a8)"></i>Sauge</button></div>
               <div class="studio-row"><div class="field-copy"><strong>Couleur d’accent</strong><small>Choisissez la vôtre</small></div><input id="accentColor" type="color" aria-label="Couleur d’accent"></div>
               <button class="quiet-button" id="accentReset" type="button">Reprendre celle de la palette</button>
-            </div>
-          </details>
-          <details class="set-group surface" id="set-fx" name="settings">
-            <summary><span><strong>Effets</strong><small>Toucher, lumière et repères</small></span></summary>
-            <div class="set-body">
+            </section>
+            <section class="set-sub" id="set-fx"><h2 class="set-title">Effets</h2>
               <label class="switch"><span><strong>Bruits de papier</strong><small>Page tournée et tampon, au volume des médias</small></span><input type="checkbox" data-fx="sound"></label>
               <label class="switch"><span><strong>Effet au toucher</strong><small>Onde et léger enfoncement</small></span><input type="checkbox" data-fx="press"></label>
               <label class="switch"><span><strong>Vibration</strong><small>Petit retour sur les boutons</small></span><input type="checkbox" data-fx="haptic"></label>
@@ -843,57 +843,55 @@
               <label class="switch"><span><strong>Retour en haut</strong><small>Bouton après avoir défilé</small></span><input type="checkbox" data-fx="top"></label>
               <label class="switch"><span><strong>Fond vivant</strong><small>Deux lueurs qui dérivent lentement</small></span><input type="checkbox" data-fx="ambient"></label>
               <label class="switch"><span><strong>Halo coloré</strong><small>Lumière douce de votre couleur</small></span><input type="checkbox" data-fx="glow"></label>
+            </section>
             </div>
           </details>
-          <details class="set-group surface" id="set-audio" name="settings">
-            <summary><span><strong>Lecture audio</strong><small>Voix et vitesse du briefing</small></span></summary>
+          <details class="set-group surface" id="grp-alerts" name="settings">
+            <summary><span><strong>Audio et alertes</strong><small>Voix et notification du matin</small></span></summary>
             <div class="set-body">
+            <section class="set-sub" id="set-audio"><h2 class="set-title">Lecture audio</h2>
               <div class="studio-row"><div class="field-copy"><strong>Voix</strong><small>Voix françaises de ce téléphone</small></div><select class="filter-select" id="voiceSelect" aria-label="Voix de lecture"></select></div>
               <div class="studio-row"><div class="field-copy"><strong>Vitesse</strong><small>Appliquée aux prochaines phrases</small></div><select class="filter-select" id="speedSetting" aria-label="Vitesse de lecture"><option value="0.85">0,85×</option><option value="1">1×</option><option value="1.15">1,15×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select></div>
               <button class="quiet-button" id="voiceTest" type="button">▶ Tester la voix</button>
-            </div>
-          </details>
-          <details class="set-group surface" id="set-prefs" name="settings">
-            <summary><span><strong>Mes préférences</strong><small>Thèmes et médias mis en avant</small></span></summary>
-            <div class="set-body">
-              <div class="studio-label">Thèmes à privilégier</div><div class="pref-list" id="topicPreferences"><span class="notice">Les thèmes apparaîtront avec les premières actualités.</span></div>
-            <div class="studio-label">Médias à privilégier</div><div class="pref-list" id="sourcePreferences"><span class="notice">Les médias apparaîtront avec les premières actualités.</span></div>
-            <p class="notice">Les préférences éditoriales réordonnent la sélection de l'accueil et du briefing. Dans « Actualités », toutes les publications restent accessibles et filtrables.</p>
-              <button class="quiet-button" id="clearPrefs" type="button">Tout désélectionner</button>
-            </div>
-          </details>
-          <details class="set-group surface" id="set-notif" name="settings">
-            <summary><span><strong>Notification du matin</strong><small>Avec votre téléphone seulement</small></span></summary>
-            <div class="set-body">
+            </section>
+            <section class="set-sub" id="set-notif"><h2 class="set-title">Notification du matin</h2>
               <h3>Rappel à heure fixe</h3><p class="notice">Votre agenda vous prévient chaque jour, même hors ligne.</p>
               <label class="studio-row"><span class="field-copy"><strong>Heure</strong></span><input class="text-input" id="reminderTime" type="time" value="07:00"></label>
               <div class="backup-actions"><a class="primary-button" id="reminderGoogle" href="#" target="_blank" rel="noopener noreferrer">Ajouter à Google Agenda</a><button class="quiet-button" id="reminderFile" type="button">Autre agenda (fichier)</button></div>
               <h3>Alerte automatique de NEXUS</h3><p class="notice">Annonce les nouveaux articles, au plus une fois par jour. Android choisit le moment : l’heure n’est pas garantie. Demande NEXUS installé sur l’écran d’accueil avec Chrome.</p>
               <div class="backup-actions"><button class="quiet-button" id="autoAlert" type="button">Activer l’alerte</button><button class="quiet-button" id="testAlert" type="button">Tester une notification</button></div>
               <p class="notice" id="notifStatus" aria-live="polite"></p>
+            </section>
             </div>
           </details>
-          <details class="set-group surface" id="set-sources" name="settings">
-            <summary><span><strong>Sources</strong><small>État des flux et liste des médias</small></span></summary>
+          <details class="set-group surface" id="grp-content" name="settings">
+            <summary><span><strong>Contenu</strong><small>Vos préférences et les sources</small></span></summary>
             <div class="set-body">
+            <section class="set-sub" id="set-prefs"><h2 class="set-title">Mes préférences</h2>
+              <div class="studio-label">Thèmes à privilégier</div><div class="pref-list" id="topicPreferences"><span class="notice">Les thèmes apparaîtront avec les premières actualités.</span></div>
+            <div class="studio-label">Médias à privilégier</div><div class="pref-list" id="sourcePreferences"><span class="notice">Les médias apparaîtront avec les premières actualités.</span></div>
+            <p class="notice">Les préférences éditoriales réordonnent la sélection de l'accueil et du briefing. Dans « Actualités », toutes les publications restent accessibles et filtrables.</p>
+              <button class="quiet-button" id="clearPrefs" type="button">Tout désélectionner</button>
+            </section>
+            <section class="set-sub" id="set-sources"><h2 class="set-title">Sources</h2>
               <div id="sourceStatus"></div>
               <details class="advanced-filters"><summary>Liste des médias <span class="meta" id="mediaCatalogCount"></span></summary><div class="story-list" id="mediaCatalog"></div></details>
+            </section>
             </div>
           </details>
-          <details class="set-group surface" id="set-data" name="settings">
-            <summary><span><strong>Mes données</strong><small>Sauvegarde, historique, effacement</small></span></summary>
+          <details class="set-group surface" id="grp-app" name="settings">
+            <summary><span><strong>Application et données</strong><small>Sauvegarde, mise à jour, vie privée</small></span></summary>
             <div class="set-body">
+            <section class="set-sub" id="set-data"><h2 class="set-title">Mes données</h2>
               <div class="backup-actions"><button class="quiet-button" id="exportDataButton" type="button">Exporter mes données</button><button class="quiet-button" id="importDataButton" type="button">Restaurer une sauvegarde</button><input id="importDataInput" type="file" accept="application/json,.json" hidden></div>
               <p class="notice" id="backupStatus" aria-live="polite">Aucun compte ni cloud : vos données restent locales.</p>
               <div class="backup-actions"><button class="quiet-button" id="clearHistory" type="button">Effacer l’historique de lecture</button><button class="quiet-button danger-button" id="wipeData" type="button">Tout effacer sur ce téléphone</button></div>
-            </div>
-          </details>
-          <details class="set-group surface" id="set-app" name="settings">
-            <summary><span><strong>Application</strong><small>Mise à jour, partage, confidentialité</small></span></summary>
-            <div class="set-body">
+            </section>
+            <section class="set-sub" id="set-app"><h2 class="set-title">Application</h2>
               <div class="backup-actions"><button class="quiet-button" id="updateApp" type="button">Chercher une mise à jour</button><button class="quiet-button" id="shareApp" type="button">Partager NEXUS</button></div>
               <h3>Comment les dossiers sont formés</h3><p class="notice">Un programme compare les mots des titres et résumés. C’est un rapprochement automatique, pas une vérification des faits.</p>
               <h3>Vie privée</h3><p class="notice">Aucun compte. Vos favoris, votre historique et vos réglages restent sur ce téléphone.</p>
+            </section>
             </div>
           </details>
         </div>
@@ -947,6 +945,7 @@
       </div>
       <section class="reader-related" id="readerRelated" hidden></section>
       <p class="reader-note">Résumé transmis par le média. Article complet à la source.</p>
+      <button class="quiet-button reader-bottom-close" id="closeReaderBottom" type="button">Fermer</button>
     </article>
   </div>
   <dialog class="flip" id="flip" aria-label="L’essentiel, une actualité par écran">
@@ -1781,7 +1780,7 @@
     let soundContext = null;
     const soundBuffers = {};
     function paperSamples(kind, rate) {
-      const length = Math.round(rate * ({ turn: .44, open: .22, stamp: .13 }[kind]));
+      const length = Math.round(rate * ({ turn: .35, open: .22, stamp: .13 }[kind]));
       const data = new Float32Array(length);
       let low = 0, grain = 1;
       for (let i = 0; i < length; i++) {
@@ -1978,7 +1977,7 @@
     $('#periodFilter').addEventListener('change', event => { periodFilter = event.target.value; renderNews(); });
     $('#loadMoreButton').addEventListener('click', () => { pageLimit += 14; renderNews(); });
     $('#refreshButton').addEventListener('click', refreshNews);
-    $('#closeReader').addEventListener('click', closeReader);
+    $('#closeReader').addEventListener('click', closeReader); $('#closeReaderBottom').addEventListener('click', closeReader);
     $('#closeDossier').addEventListener('click', closeDossier);
     $('#dossierBackdrop').addEventListener('click', event => { if (event.target === $('#dossierBackdrop')) closeDossier(); });
     $('#shareButton').hidden = !navigator.share;
