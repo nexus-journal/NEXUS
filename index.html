@@ -655,6 +655,44 @@
     :root[data-paint="on"]::view-transition-old(root) { animation: none; }
     @keyframes paint { from { clip-path: circle(0 at var(--px) var(--py)); } to { clip-path: circle(150% at var(--px) var(--py)); } }
     @media (prefers-reduced-motion: reduce) { .hero::before, .flip[open], .flip-check { animation: none !important; } .flip-slide > * { transition: none !important; opacity: 1 !important; translate: 0 !important; } }
+
+    /* Rythme de Fibonacci : 3, 5, 8, 13, 21, 34 */
+    :root { --page-gutter: 13px; }
+    main { padding-top: 21px; }
+    .page-head { margin-bottom: 21px; }
+    .section-head { gap: 13px; margin: 34px 0 13px; }
+    :root[data-mode] #page-home .hero { margin-bottom: 21px; }
+    .flip-open { margin-top: 21px; }
+    #newsStories.story-list, #libraryStories.story-list, .coverage-list, .briefing-list { gap: 13px; }
+    :root[data-mode][data-mode][data-mode] :is(#newsStories, #libraryStories, .story-list) .story, :root[data-mode][data-mode][data-mode] .coverage-card, :root[data-mode][data-mode][data-mode] .briefing-lead { padding: 21px; }
+    :root[data-mode][data-mode][data-mode] .briefing-lead { margin: 13px 0; }
+    :root[data-mode][data-mode][data-mode] .briefing-item { padding: 21px 13px; gap: 8px; grid-template-columns: 34px minmax(0,1fr); }
+    :root[data-mode][data-mode][data-mode] .resume-card { padding: 13px; margin-bottom: 13px; }
+    .story .meta { margin-bottom: 8px; }
+    .story-title { margin: 0 0 8px; }
+    .briefing-lead-title { margin: 8px 0; }
+    .story-desc { margin: 0; }
+    .story-actions { margin-top: 13px; }
+    .briefing-item small { margin-top: 8px; }
+    :root[data-mode] .lead-image { width: calc(100% + 42px); margin: -21px -21px 13px; }
+    :root[data-mode] .reader { padding: 21px; }
+    :root[data-mode] .reader-top { top: -21px; margin: -21px 0 13px; }
+    .flip-slide { padding: 5px 21px 34px; }
+    .flip-image { margin-bottom: 21px; }
+    .flip-copy h2 { margin: 13px 0; }
+
+    /* Style Architecture : noir, lignes droites, sans lueurs */
+    :root[data-style="archi"][data-mode="dark"][data-cards="mat"][data-palette] { --bg:#0a0a0a; --surface:#111111; --surface-2:#161616; --surface-3:#262626; --line:#2b2a27; }
+    :root[data-style="archi"] .ambient, :root[data-style="archi"] #homeTitle::after, :root[data-style="archi"] #page-home .hero::before { display: none; }
+    :root[data-style="archi"][data-mode][data-mode] body { background: var(--bg); }
+    :root[data-style="archi"][data-mode][data-mode][data-mode] :is(#newsStories, #libraryStories, .story-list) .story,
+    :root[data-style="archi"][data-mode][data-mode][data-mode] :is(.briefing-item, .coverage-card, .resume-card, .briefing-lead, .primary-button, .quiet-button, .chip, .tab-button, .search, .filter-select, .icon-button, .profile-button, .to-top, .reader, .story-image, .reader-image, .lead-image, .flip-image, .flip-check, .swatch) { border-radius: 0; }
+    :root[data-style="archi"][data-mode][data-mode][data-mode] .briefing-lead { border: 1px solid var(--card-line); border-left: 4px solid var(--accent); background: var(--card); }
+    :root[data-style="archi"][data-mode] .lead-image { -webkit-mask: none; mask: none; }
+    :root[data-style="archi"][data-mode][data-mode][data-mode] .primary-button { background-image: none; }
+    :root[data-style="archi"] .bubbles i { border-radius: 0; }
+    :root[data-style="archi"] .nav-slider { height: 3px; border-radius: 0; background: var(--accent); }
+    :root[data-style="archi"] .flip-bars i { border-radius: 0; }
   </style>
 </head>
 <body>
@@ -757,6 +795,7 @@
           <details class="set-group surface" id="set-display" name="settings">
             <summary><span><strong>Affichage</strong><small>Thème, taille du texte, mouvements</small></span></summary>
             <div class="set-body">
+            <div class="studio-row"><div class="field-copy"><strong>Style</strong><small>Formes douces ou lignes droites sur noir</small></div><div class="segmented" id="styleChoices"><button type="button" data-style-choice="organic">Organique</button><button type="button" data-style-choice="archi">Architecture</button></div></div>
             <div class="studio-row"><div class="field-copy"><strong>Mode d'affichage</strong><small>Auto suit le réglage du téléphone</small></div><div class="segmented" id="modeChoices"><button type="button" data-mode="dark" class="active">Sombre</button><button type="button" data-mode="light">Clair</button><button type="button" data-mode="auto">Auto</button></div></div>
             <div class="studio-row"><div class="field-copy"><strong>Taille du texte</strong><small><span id="fontSizeValue">15 px</span></small></div><input id="fontSizeRange" type="range" min="14" max="18" step="1" value="15" aria-label="Taille du texte"></div>
             <div class="studio-row"><div class="field-copy"><strong>Mouvements</strong><small>Respecte aussi les préférences du téléphone</small></div><select class="filter-select" id="motionSelect" style="max-width:150px"><option value="off">Désactivés</option><option value="subtle" selected>Discrets</option></select></div>
@@ -910,7 +949,7 @@
     const CATEGORIES = ['France', 'Monde', 'Technologie', 'Sciences', 'Économie', 'Environnement', 'Défense', 'Exploration', 'Autres'];
     const DEFAULT_SETTINGS = {
       mode: 'dark', intensity: 'balanced', density: 'comfortable', cards: 'mat', accent: '#c5d0c8',
-      fontSize: 15, width: 'standard', motion: 'subtle', topics: [], sources: [], palette: 'monolithe', customAccent: '', fx: {}
+      fontSize: 15, width: 'standard', motion: 'subtle', topics: [], sources: [], palette: 'monolithe', customAccent: '', style: 'organic', fx: {}
     };
     const ICONS = { star: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>', plus: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>', check: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>' };
     const PALETTES = {monolithe:['#c5d0c8','#43564a'],ambre:['#e8b45a','#7a5200'],ocean:['#6cc3e8','#0b5f86'],corail:['#ff8f7a','#a63522'],violet:['#b7a2ff','#5a3fb0'],emeraude:['#63d6a3','#106645'],aurore:['#b9a8ff','#4c3aa6'],argile:['#f0a077','#8f3f1f'],lagon:['#5fd8d0','#0a6660'],pivoine:['#ff9ec0','#9d2355'],sauge:['#b5d3a4','#3d6130']};
@@ -1653,6 +1692,9 @@
       root.style.setProperty('--accent-rgb', rgb.join(','));
       root.style.setProperty('--accent-2', custom ? `color-mix(in srgb, ${accent} 72%, ${root.dataset.mode === 'light' ? '#000' : '#fff'})` : SECOND[palette][root.dataset.mode === 'light' ? 1 : 0]);
       root.dataset.ambient = effects.ambient ? 'on' : 'off';
+      root.dataset.style = settings.style === 'archi' ? 'archi' : 'organic';
+      if (root.dataset.style === 'archi') root.style.setProperty('--accent-2', accent);
+      $$('[data-style-choice]').forEach(button => { const on = button.dataset.styleChoice === root.dataset.style; button.classList.toggle('active', on); button.setAttribute('aria-pressed', String(on)); });
       const luminance = rgb.map(value => { const channel = value / 255; return channel <= .04045 ? channel / 12.92 : ((channel + .055) / 1.055) ** 2.4; });
       const perceived = .2126 * luminance[0] + .7152 * luminance[1] + .0722 * luminance[2];
       root.style.setProperty('--accent-ink', perceived > .2 ? '#101513' : '#ffffff');
@@ -1903,6 +1945,7 @@
     $('#importDataInput').addEventListener('change', event => { const file = event.target.files?.[0]; if (file) importData(file); event.target.value = ''; });
     $('#fontSizeRange').addEventListener('input', event => { settings.fontSize = Number(event.target.value); applySettings(); });
     $('#motionSelect').addEventListener('change', event => { settings.motion = event.target.value; applySettings(); });
+    $('#styleChoices').addEventListener('click', event => { const button = event.target.closest('[data-style-choice]'); if (!button) return; settings.style = button.dataset.styleChoice; transition(applySettings); });
     $('#modeChoices').addEventListener('click', event => { const button = event.target.closest('[data-mode]'); if (!button) return; settings.mode = button.dataset.mode; applySettings(); });
     $('#paletteChoices').addEventListener('click', event => { const button = event.target.closest('[data-palette-choice]'); if (!button) return; const root = document.documentElement; root.style.setProperty('--px', `${event.clientX}px`); root.style.setProperty('--py', `${event.clientY}px`); const update = () => { settings.palette = button.dataset.paletteChoice; settings.customAccent = ''; applySettings(); }; if (!stillness() && document.startViewTransition) { root.dataset.paint = 'on'; document.startViewTransition(update).finished.finally(() => delete root.dataset.paint); } else update(); });
     $('#accentColor').addEventListener('input', event => { settings.customAccent = event.target.value; applySettings(); });
