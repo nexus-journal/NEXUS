@@ -382,7 +382,7 @@
     .briefing-item small { -webkit-line-clamp: 2; }
 
     /* Flux : une ouverture, puis des lignes faciles à parcourir */
-    #newsStories .story-desc, #homeStories .story-desc, #libraryStories .story-desc { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+    #newsStories .story-desc, #libraryStories .story-desc { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
     #newsStories > .story:first-child:not(.no-image) { display: flex; flex-direction: column-reverse; border-radius: 6px 24px 6px 24px; }
     #newsStories > .story:first-child .story-image { width: 100%; height: 180px; }
     #newsStories > .story:first-child .story-title { font-size: calc(20px * var(--type-scale)); }
@@ -545,9 +545,158 @@
     :root[data-motion="subtle"] .toast { filter: blur(2px); transform: translateY(16px) scale(.97); transition: opacity .25s cubic-bezier(.22,1,.36,1), transform .25s cubic-bezier(.22,1,.36,1), filter .25s; }
     :root[data-motion="subtle"] .toast.show { filter: blur(0); transform: none; transition-duration: .35s; }
     @media (prefers-reduced-motion: reduce) { .nav-slider, details::details-content, .switch input::after { transition: none !important; animation: none !important; } }
+    /* Calme et démarcation : un bloc par information */
+    :root { --card: color-mix(in srgb, var(--text) 6%, var(--bg)); --card-line: color-mix(in srgb, var(--text) 16%, var(--bg)); }
+    :root[data-mode="light"] { --card: var(--surface); }
+    .hero-meta { display: none; }
+    #newsStories.story-list, #libraryStories.story-list, .coverage-list, .briefing-list { display: grid; gap: 12px; }
+    :root[data-mode][data-mode][data-mode] :is(#newsStories, #libraryStories, .story-list) .story, :root[data-mode][data-mode][data-mode] .briefing-item, :root[data-mode][data-mode][data-mode] .briefing-lead, :root[data-mode][data-mode][data-mode] .coverage-card, :root[data-mode][data-mode][data-mode] .resume-card {
+      margin: 0; padding: 14px; border: 1px solid var(--card-line); border-radius: 12px; background: var(--card); box-shadow: none; }
+    :root[data-mode][data-mode][data-mode] .briefing-lead { border-left: 4px solid var(--accent); margin: 10px 0 12px; }
+    :root[data-mode][data-mode][data-mode][data-glow="on"] .briefing-lead { box-shadow: -10px 0 28px -14px rgba(var(--accent-rgb), .8); }
+    :root[data-mode][data-mode][data-mode] .briefing-item { grid-template-columns: 36px minmax(0,1fr); }
+    :root[data-mode][data-mode][data-mode] .briefing { border: 0; background: transparent; box-shadow: none; padding-left: 0; padding-right: 0; }
+    .why summary { min-height: 44px; display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: calc(13px * var(--type-scale)); cursor: pointer; list-style: none; }
+    .why summary::-webkit-details-marker { display: none; }
+    .why .notice { margin: 0 0 12px; }
+    .reader-more { flex: 1 1 100%; }
+    .reader-more summary { min-height: 44px; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: calc(13px * var(--type-scale)); font-weight: 700; cursor: pointer; list-style: none; }
+    .reader-more summary::-webkit-details-marker { display: none; }
+    .reader-more summary::after { content: ' ▾'; }
+    .reader-more[open] summary::after { content: ' ▴'; }
+    .reader-top { position: sticky; top: -19px; z-index: 3; margin: -19px 0 12px; padding: 12px 0 8px; background: var(--surface); }
+    :root[data-mode="dark"][data-cards="mat"][data-palette="aurore"] {--bg:#0b0b12;--surface:#12121c;--surface-2:#191927;--surface-3:#27273a;--line:#2b2b40;}
+    :root[data-mode="light"][data-palette="aurore"] {--bg:#efeef8;--surface:#faf9ff;--surface-2:#f0eefb;--surface-3:#e3e0f4;}
+    :root[data-mode="dark"][data-cards="mat"][data-palette="argile"] {--bg:#100c0a;--surface:#181210;--surface-2:#201815;--surface-3:#31241f;--line:#382a24;}
+    :root[data-mode="light"][data-palette="argile"] {--bg:#f4ece6;--surface:#fdf9f6;--surface-2:#f4ebe4;--surface-3:#e9dbd1;}
+    :root[data-mode="dark"][data-cards="mat"][data-palette="lagon"] {--bg:#071011;--surface:#0c1719;--surface-2:#112022;--surface-3:#1c3235;--line:#20393c;}
+    :root[data-mode="light"][data-palette="lagon"] {--bg:#e7f2f1;--surface:#f6fcfb;--surface-2:#e9f5f4;--surface-3:#d8ebea;}
+    :root[data-mode="dark"][data-cards="mat"][data-palette="pivoine"] {--bg:#100a0d;--surface:#181015;--surface-2:#21161d;--surface-3:#33222c;--line:#3a2732;}
+    :root[data-mode="light"][data-palette="pivoine"] {--bg:#f6ecf0;--surface:#fef8fa;--surface-2:#f6ebf0;--surface-3:#ecdae2;}
+    :root[data-mode="dark"][data-cards="mat"][data-palette="sauge"] {--bg:#0b0e0a;--surface:#121710;--surface-2:#181f15;--surface-3:#263021;--line:#2c3826;}
+    :root[data-mode="light"][data-palette="sauge"] {--bg:#edf1e8;--surface:#f9fbf6;--surface-2:#eef3e9;--surface-3:#dfe7d7;}
+
+    /* Organique : formes douces, deux teintes, mouvements lents */
+    :root { --accent-2: var(--accent); }
+    body { isolation: isolate; }
+    .ambient { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+    .ambient i { position: absolute; width: 120vmax; height: 120vmax; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 17%, transparent), transparent); top: -70vmax; left: -50vmax; }
+    .ambient i + i { top: auto; left: auto; bottom: -75vmax; right: -60vmax; background: radial-gradient(closest-side, color-mix(in srgb, var(--accent-2) 13%, transparent), transparent); }
+    :root[data-ambient="off"] .ambient { display: none; }
+    :root[data-motion="subtle"] .ambient i { animation: drift 18s ease-in-out infinite alternate; }
+    :root[data-motion="subtle"] .ambient i + i { animation-duration: 23s; animation-direction: alternate-reverse; }
+    @keyframes drift { to { translate: 22vmax 14vmax; scale: 1.15; } }
+    :root[data-mode][data-mode][data-mode] :is(#newsStories, #libraryStories, .story-list) .story, :root[data-mode][data-mode][data-mode] .briefing-item, :root[data-mode][data-mode][data-mode] .coverage-card, :root[data-mode][data-mode][data-mode] .resume-card { border-radius: 24px 24px 24px 8px; transition: scale .25s cubic-bezier(.22,1.4,.36,1), border-color .25s; }
+    :root[data-mode][data-mode][data-mode] .briefing-lead { border: 1.5px solid transparent; border-radius: 30px 30px 30px 10px; padding: 18px;
+      background: linear-gradient(var(--card), var(--card)) padding-box, linear-gradient(140deg, var(--accent), var(--card-line) 45%, var(--accent-2)) border-box; }
+    :root[data-mode] .story-list .story:active, :root[data-mode] .briefing-item:active { scale: .98; border-color: var(--accent); }
+    :root[data-mode][data-mode][data-mode] :is(.primary-button, .quiet-button, .chip, .tab-button, .search, .filter-select) { border-radius: 999px; }
+    :root[data-mode][data-mode][data-mode] .primary-button { background-color: var(--accent); background-image: linear-gradient(120deg, var(--accent), var(--accent-2)); border-color: transparent; }
+    :root[data-mode][data-mode][data-mode] :is(.icon-button, .profile-button, .to-top) { border-radius: 50%; }
+    :root[data-mode][data-mode][data-mode] .reader { border-radius: 30px 30px 14px 14px; }
+    :root[data-mode] .story-image, :root[data-mode] .reader-image { border-radius: 18px; }
+    .briefing-index { color: var(--accent-2); }
+    .nav-slider { height: 4px; border-radius: 0 0 99px 99px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transition: transform .5s cubic-bezier(.34,1.45,.5,1), opacity .15s; }
+    #homeTitle::after { content: ''; display: block; width: 120px; height: 12px; margin-top: 10px; background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='12'%3E%3Cpath d='M2 8q14-8 29 0t29 0t29 0t29 0' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat;
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='12'%3E%3Cpath d='M2 8q14-8 29 0t29 0t29 0t29 0' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat; }
+    :root[data-motion="subtle"] #homeTitle::after { animation: draw 1.1s .2s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes draw { from { clip-path: inset(0 100% 0 0); } }
+    .ripple { background: radial-gradient(circle, rgba(var(--accent-rgb), .6), transparent 70%); animation-duration: .65s; }
+    .swatch { border-radius: 22px 22px 22px 8px; }
+    .swatch i { width: 34px; height: 34px; border-radius: 58% 42% 55% 45% / 48% 58% 42% 52%; }
+    :root[data-motion="subtle"] .swatch[aria-pressed="true"] i { animation: blob 6s ease-in-out infinite alternate; }
+    @keyframes blob { to { border-radius: 42% 58% 40% 60% / 60% 42% 58% 40%; rotate: 25deg; } }
+    @media (prefers-reduced-motion: reduce) { .ambient i, .swatch i, #homeTitle::after { animation: none !important; } .nav-slider { transition: none !important; } }
+
+    /* Photo, feuilletage, gestes, transitions */
+    .lead-image { display: block; width: calc(100% + 36px); height: 190px; margin: -18px -18px 14px; object-fit: cover; border-radius: 28px 28px 0 0; -webkit-mask: linear-gradient(#000 62%, transparent); mask: linear-gradient(#000 62%, transparent); }
+    .hero { position: relative; }
+    #page-home .hero::before { content: ''; position: absolute; z-index: 0; right: 6px; top: 26px; width: 66px; height: 66px; border-radius: 58% 42% 55% 45% / 48% 58% 42% 52%; background: linear-gradient(140deg, var(--accent), var(--accent-2)); opacity: .8; pointer-events: none; }
+    :root[data-motion="subtle"] #page-home .hero::before { animation: blob 9s ease-in-out infinite alternate; }
+    .flip-open { margin-top: 16px; position: relative; }
+    .flip-open[hidden] { display: none; }
+    .flip { width: 100%; max-width: 620px; height: 100%; max-height: 100%; margin: auto; padding: 0; border: 0; background: var(--bg); color: var(--text); overflow: hidden; }
+    .flip[open] { display: flex; flex-direction: column; }
+    .flip-top { display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
+    .flip-bars { display: flex; flex: 1; gap: 5px; }
+    .flip-bars i { flex: 1; height: 4px; border-radius: 9px; background: var(--line); transition: background .3s; }
+    .flip-bars i.on { background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+    .flip-track { flex: 1; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; }
+    .flip-slide { flex: 0 0 100%; scroll-snap-align: center; scroll-snap-stop: always; overflow-y: auto; display: flex; flex-direction: column; padding: 4px 16px 28px; }
+    .flip-slide > :first-child { margin-top: auto; }
+    .flip-slide > :last-child { margin-bottom: auto; }
+    .flip-image { width: 100%; height: 30vh; flex: none; object-fit: cover; border-radius: 34px 34px 34px 10px; margin-bottom: 18px; }
+    .flip-copy h2 { margin: 12px 0; font-size: calc(27px * var(--type-scale)); line-height: 1.16; letter-spacing: -.025em; }
+    .flip-copy p { color: var(--muted); line-height: 1.6; display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 7; }
+    .flip-copy .primary-button { width: 100%; margin-top: 8px; }
+    .flip-end { text-align: center; }
+    .flip-end .quiet-button { margin-top: 12px; }
+    .flip-check { background-color: var(--accent); display: inline-grid; place-items: center; width: 92px; height: 92px; font-size: 40px; color: var(--accent-ink); background-image: linear-gradient(135deg, var(--accent), var(--accent-2)); border-radius: 58% 42% 55% 45% / 48% 58% 42% 52%; }
+    :root[data-motion="subtle"] .flip[open] { animation: sheet-in .35s cubic-bezier(.22,1.2,.36,1); }
+    :root[data-motion="subtle"] .flip-slide > * { transition: opacity .35s, translate .45s cubic-bezier(.22,1.25,.36,1); opacity: .25; translate: 0 18px; }
+    :root[data-motion="subtle"] .flip-slide.current > * { opacity: 1; translate: 0; }
+    :root[data-motion="subtle"] .flip-slide.current .flip-check { animation: blob 3s ease-in-out infinite alternate; }
+    .bubbles { display: inline-flex; margin-right: 8px; vertical-align: middle; }
+    .bubbles i { display: grid; place-items: center; width: 31px; height: 31px; margin-left: -4px; border-radius: 50%; border: 2px solid var(--card); background: color-mix(in srgb, var(--accent) calc(34% - var(--i) * 5%), var(--card)); color: var(--text); font-style: normal; font-size: 12px; font-weight: 800; }
+    .bubbles i:first-child { margin-left: 0; }
+    #newsStories .story, #libraryStories .story { touch-action: pan-y; position: relative; }
+    :root[data-mode][data-mode][data-mode] .story-list .story[data-swipe="save"], :root[data-mode][data-mode][data-mode] .story-list .story[data-swipe="later"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--card)); }
+    .story[data-swipe]:not([data-swipe=""])::after { position: absolute; top: 10px; right: 14px; padding: 4px 12px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font-size: 13px; font-weight: 800; width: max-content; height: auto; }
+    .story[data-swipe="save"]::after { content: '★ Enregistrer'; right: auto; left: 14px; }
+    .story[data-swipe="later"]::after { content: '＋ À lire'; }
+    .reader-top { touch-action: none; }
+    .reader-top::before { content: ''; position: absolute; top: 4px; left: 50%; width: 42px; height: 4px; margin-left: -21px; border-radius: 9px; background: var(--line); }
+    :root[data-dir="next"] ::view-transition-new(root) { animation: from-right .36s cubic-bezier(.22,1,.36,1); }
+    :root[data-dir="back"] ::view-transition-new(root) { animation: from-left .36s cubic-bezier(.22,1,.36,1); }
+    @keyframes from-right { from { opacity: 0; transform: translateX(34px); } }
+    @keyframes from-left { from { opacity: 0; transform: translateX(-34px); } }
+    :root[data-paint="on"]::view-transition-new(root) { animation: paint .65s ease-out; }
+    :root[data-paint="on"]::view-transition-old(root) { animation: none; }
+    @keyframes paint { from { clip-path: circle(0 at var(--px) var(--py)); } to { clip-path: circle(150% at var(--px) var(--py)); } }
+    @media (prefers-reduced-motion: reduce) { .hero::before, .flip[open], .flip-check { animation: none !important; } .flip-slide > * { transition: none !important; opacity: 1 !important; translate: 0 !important; } }
+
+    /* Rythme de Fibonacci : 3, 5, 8, 13, 21, 34 */
+    :root { --page-gutter: 13px; }
+    main { padding-top: 21px; }
+    .page-head { margin-bottom: 21px; }
+    .section-head { gap: 13px; margin: 34px 0 13px; }
+    :root[data-mode] #page-home .hero { margin-bottom: 21px; }
+    .flip-open { margin-top: 21px; }
+    #newsStories.story-list, #libraryStories.story-list, .coverage-list, .briefing-list { gap: 13px; }
+    :root[data-mode][data-mode][data-mode] :is(#newsStories, #libraryStories, .story-list) .story, :root[data-mode][data-mode][data-mode] .coverage-card, :root[data-mode][data-mode][data-mode] .briefing-lead { padding: 21px; }
+    :root[data-mode][data-mode][data-mode] .briefing-lead { margin: 13px 0; }
+    :root[data-mode][data-mode][data-mode] .briefing-item { padding: 21px 13px; gap: 8px; grid-template-columns: 34px minmax(0,1fr); }
+    :root[data-mode][data-mode][data-mode] .resume-card { padding: 13px; margin-bottom: 13px; }
+    .story .meta { margin-bottom: 8px; }
+    .story-title { margin: 0 0 8px; }
+    .briefing-lead-title { margin: 8px 0; }
+    .story-desc { margin: 0; }
+    .story-actions { margin-top: 13px; }
+    .briefing-item small { margin-top: 8px; }
+    :root[data-mode] .lead-image { width: calc(100% + 42px); margin: -21px -21px 13px; }
+    :root[data-mode] .reader { padding: 21px; }
+    :root[data-mode] .reader-top { top: -21px; margin: -21px 0 13px; }
+    .flip-slide { padding: 5px 21px 34px; }
+    .flip-image { margin-bottom: 21px; }
+    .flip-copy h2 { margin: 13px 0; }
+
+    /* Style Architecture : noir, lignes droites, sans lueurs */
+    :root[data-style="archi"][data-mode="dark"][data-cards="mat"][data-palette] { --bg:#0a0a0a; --surface:#111111; --surface-2:#161616; --surface-3:#262626; --line:#2b2a27; }
+    :root[data-style="archi"] .ambient, :root[data-style="archi"] #homeTitle::after, :root[data-style="archi"] #page-home .hero::before { display: none; }
+    :root[data-style="archi"][data-mode][data-mode] body { background: var(--bg); }
+    :root[data-style="archi"][data-mode][data-mode][data-mode] :is(#newsStories, #libraryStories, .story-list) .story,
+    :root[data-style="archi"][data-mode][data-mode][data-mode] :is(.briefing-item, .coverage-card, .resume-card, .briefing-lead, .primary-button, .quiet-button, .chip, .tab-button, .search, .filter-select, .icon-button, .profile-button, .to-top, .reader, .story-image, .reader-image, .lead-image, .flip-image, .flip-check, .swatch) { border-radius: 0; }
+    :root[data-style="archi"][data-mode][data-mode][data-mode] .briefing-lead { border: 1px solid var(--card-line); border-left: 4px solid var(--accent); background: var(--card); }
+    :root[data-style="archi"][data-mode] .lead-image { -webkit-mask: none; mask: none; }
+    :root[data-style="archi"][data-mode][data-mode][data-mode] .primary-button { background-image: none; }
+    :root[data-style="archi"] .bubbles i { border-radius: 0; }
+    :root[data-style="archi"] .nav-slider { height: 3px; border-radius: 0; background: var(--accent); }
+    :root[data-style="archi"] .flip-bars i { border-radius: 0; }
   </style>
 </head>
 <body>
+  <div class="ambient" aria-hidden="true"><i></i><i></i></div>
   <header class="topbar">
     <div class="shell topbar-inner">
       <div class="brand" aria-label="NEXUS, journal d'information">
@@ -571,6 +720,7 @@
           <p class="eyebrow" id="todayLabel">ÉDITION DU JOUR</p>
           <h1 id="homeTitle">L'essentiel</h1>
           <button class="since" type="button" id="sinceLast" hidden></button>
+          <button class="primary-button flip-open" id="flipOpen" type="button" hidden>Feuilleter l’essentiel <span aria-hidden="true">→</span></button>
           <div class="hero-meta">
             <span id="collectionLabel">Collecte NEXUS : en attente</span>
             <span id="verificationLabel">Vérification locale : —</span>
@@ -597,8 +747,6 @@
           <div class="home-side">
             <div id="resumeWrap" hidden></div>
             <div id="followedWrap" hidden></div>
-            <div class="section-head"><div><h2>Dernières publications</h2></div><button class="text-button" type="button" data-go="news">Tout voir →</button></div>
-            <div class="story-list" id="homeStories"><div class="surface empty">Les actualités apparaîtront ici.</div></div>
             <div class="surface caught-up" id="caughtUp" hidden><h2>✓ Vous êtes à jour</h2><p class="notice">Vous avez fait le tour de l’essentiel.</p><div class="backup-actions"><button class="quiet-button" type="button" data-go="dossiers">Voir les dossiers</button><button class="quiet-button" type="button" data-go="news">Tout le flux</button></div></div>
           </div>
         </div>
@@ -620,9 +768,9 @@
       </section>
 
       <section class="page" id="page-dossiers" aria-labelledby="dossiersTitle">
-        <div class="page-head"><h1 id="dossiersTitle">Dossiers</h1><p class="lede">Un même sujet, vu par plusieurs médias.</p></div>
+        <div class="page-head"><h1 id="dossiersTitle">Dossiers</h1></div>
         <div class="section-head"><h2>En ce moment</h2><span class="meta" id="coverageCount">—</span></div>
-        <p class="notice">Rapprochements automatiques : plusieurs médias peuvent reprendre une même source. Leur nombre ne prouve pas une confirmation indépendante. Ce n’est pas une vérification des faits.</p>
+        <details class="why"><summary>Rapprochements automatiques, à vérifier <span aria-hidden="true">ⓘ</span></summary><p class="notice">Plusieurs médias peuvent reprendre une même source. Leur nombre ne prouve pas une confirmation indépendante. Ce n’est pas une vérification des faits.</p></details>
         <div class="coverage-list" id="coverageGroups"><div class="surface empty">Pas encore assez de publications pour comparer les couvertures.</div></div>
         <details class="advanced-filters past-dossiers"><summary>Dossiers passés</summary>
           <p class="meta" id="memoryUpdated">—</p>
@@ -631,7 +779,7 @@
       </section>
 
       <section class="page" id="page-library" aria-labelledby="libraryTitle">
-        <div class="page-head"><p class="eyebrow">VOTRE SÉLECTION</p><h1 id="libraryTitle">Bibliothèque</h1><p class="lede">Les articles enregistrés, à lire plus tard ou déjà consultés. Les copies sauvegardées restent privées sur cet appareil. La sauvegarde se trouve dans Réglages.</p></div>
+        <div class="page-head"><h1 id="libraryTitle">Bibliothèque</h1></div>
         <div class="library-tabs" role="tablist" aria-label="Contenu de la bibliothèque">
           <button class="tab-button" type="button" id="library-tab-saved" data-library-tab="saved" role="tab" aria-selected="true" aria-controls="library-panel" tabindex="0">Enregistrés</button>
           <button class="tab-button" type="button" id="library-tab-later" data-library-tab="later" role="tab" aria-selected="false" aria-controls="library-panel" tabindex="-1">À lire</button>
@@ -642,11 +790,12 @@
       </section>
 
       <section class="page" id="page-studio" aria-labelledby="studioTitle">
-        <div class="page-head"><p class="eyebrow">NEXUS</p><h1 id="studioTitle">Réglages</h1><p class="lede">Tout ce qui se règle, rangé par rubrique.</p></div>
+        <div class="page-head"><h1 id="studioTitle">Réglages</h1></div>
         <div class="studio-stack">
           <details class="set-group surface" id="set-display" name="settings">
             <summary><span><strong>Affichage</strong><small>Thème, taille du texte, mouvements</small></span></summary>
             <div class="set-body">
+            <div class="studio-row"><div class="field-copy"><strong>Style</strong><small>Formes douces ou lignes droites sur noir</small></div><div class="segmented" id="styleChoices"><button type="button" data-style-choice="organic">Organique</button><button type="button" data-style-choice="archi">Architecture</button></div></div>
             <div class="studio-row"><div class="field-copy"><strong>Mode d'affichage</strong><small>Auto suit le réglage du téléphone</small></div><div class="segmented" id="modeChoices"><button type="button" data-mode="dark" class="active">Sombre</button><button type="button" data-mode="light">Clair</button><button type="button" data-mode="auto">Auto</button></div></div>
             <div class="studio-row"><div class="field-copy"><strong>Taille du texte</strong><small><span id="fontSizeValue">15 px</span></small></div><input id="fontSizeRange" type="range" min="14" max="18" step="1" value="15" aria-label="Taille du texte"></div>
             <div class="studio-row"><div class="field-copy"><strong>Mouvements</strong><small>Respecte aussi les préférences du téléphone</small></div><select class="filter-select" id="motionSelect" style="max-width:150px"><option value="off">Désactivés</option><option value="subtle" selected>Discrets</option></select></div>
@@ -655,7 +804,7 @@
           <details class="set-group surface" id="set-colors" name="settings">
             <summary><span><strong>Couleurs</strong><small>Palette et couleur d’accent</small></span></summary>
             <div class="set-body">
-              <div class="swatches" id="paletteChoices"><button type="button" class="swatch" data-palette-choice="monolithe" aria-pressed="false"><i style="background:#c5d0c8"></i>Monolithe</button><button type="button" class="swatch" data-palette-choice="ambre" aria-pressed="false"><i style="background:#e8b45a"></i>Ambre</button><button type="button" class="swatch" data-palette-choice="ocean" aria-pressed="false"><i style="background:#6cc3e8"></i>Océan</button><button type="button" class="swatch" data-palette-choice="corail" aria-pressed="false"><i style="background:#ff8f7a"></i>Corail</button><button type="button" class="swatch" data-palette-choice="violet" aria-pressed="false"><i style="background:#b7a2ff"></i>Violet</button><button type="button" class="swatch" data-palette-choice="emeraude" aria-pressed="false"><i style="background:#63d6a3"></i>Émeraude</button></div>
+              <div class="swatches" id="paletteChoices"><button type="button" class="swatch" data-palette-choice="monolithe" aria-pressed="false"><i style="background:linear-gradient(135deg,#c5d0c8,#aeb9c4)"></i>Monolithe</button><button type="button" class="swatch" data-palette-choice="ambre" aria-pressed="false"><i style="background:linear-gradient(135deg,#e8b45a,#f08e6a)"></i>Ambre</button><button type="button" class="swatch" data-palette-choice="ocean" aria-pressed="false"><i style="background:linear-gradient(135deg,#6cc3e8,#9aa8ff)"></i>Océan</button><button type="button" class="swatch" data-palette-choice="corail" aria-pressed="false"><i style="background:linear-gradient(135deg,#ff8f7a,#ffc27a)"></i>Corail</button><button type="button" class="swatch" data-palette-choice="violet" aria-pressed="false"><i style="background:linear-gradient(135deg,#b7a2ff,#f0a0e0)"></i>Violet</button><button type="button" class="swatch" data-palette-choice="emeraude" aria-pressed="false"><i style="background:linear-gradient(135deg,#63d6a3,#a9e07a)"></i>Émeraude</button><button type="button" class="swatch" data-palette-choice="aurore" aria-pressed="false"><i style="background:linear-gradient(135deg,#b9a8ff,#86e3ce)"></i>Aurore</button><button type="button" class="swatch" data-palette-choice="argile" aria-pressed="false"><i style="background:linear-gradient(135deg,#f0a077,#f2d19b)"></i>Argile</button><button type="button" class="swatch" data-palette-choice="lagon" aria-pressed="false"><i style="background:linear-gradient(135deg,#5fd8d0,#8db8ff)"></i>Lagon</button><button type="button" class="swatch" data-palette-choice="pivoine" aria-pressed="false"><i style="background:linear-gradient(135deg,#ff9ec0,#ffc59a)"></i>Pivoine</button><button type="button" class="swatch" data-palette-choice="sauge" aria-pressed="false"><i style="background:linear-gradient(135deg,#b5d3a4,#e6d9a8)"></i>Sauge</button></div>
               <div class="studio-row"><div class="field-copy"><strong>Couleur d’accent</strong><small>Choisissez la vôtre</small></div><input id="accentColor" type="color" aria-label="Couleur d’accent"></div>
               <button class="quiet-button" id="accentReset" type="button">Reprendre celle de la palette</button>
             </div>
@@ -667,6 +816,7 @@
               <label class="switch"><span><strong>Vibration</strong><small>Petit retour sur les boutons</small></span><input type="checkbox" data-fx="haptic"></label>
               <label class="switch"><span><strong>Barre de lecture</strong><small>Montre où vous en êtes dans la page</small></span><input type="checkbox" data-fx="progress"></label>
               <label class="switch"><span><strong>Retour en haut</strong><small>Bouton après avoir défilé</small></span><input type="checkbox" data-fx="top"></label>
+              <label class="switch"><span><strong>Fond vivant</strong><small>Deux lueurs qui dérivent lentement</small></span><input type="checkbox" data-fx="ambient"></label>
               <label class="switch"><span><strong>Halo coloré</strong><small>Lumière douce de votre couleur</small></span><input type="checkbox" data-fx="glow"></label>
             </div>
           </details>
@@ -762,16 +912,22 @@
       <div class="reader-actions">
         <a class="primary-button" id="originalLink" href="#" target="_blank" rel="noopener noreferrer">Lire à la source ↗</a>
         <button class="quiet-button" id="readerFavorite" type="button">☆ Enregistrer</button>
+        <details class="reader-more" id="readerMore"><summary>Plus d’options</summary><div class="reader-actions">
         <button class="quiet-button" id="readerLater" type="button">＋ À lire plus tard</button>
         <button class="quiet-button" id="readerReadState" type="button">Marquer comme lu</button>
         <button class="quiet-button" id="readerOriginal" type="button" hidden>Voir l'original</button>
         <button class="quiet-button" id="speakButton" type="button">Écouter le résumé</button>
         <button class="quiet-button" id="shareButton" type="button" hidden>Partager</button>
+        </div></details>
       </div>
       <section class="reader-related" id="readerRelated" hidden></section>
-      <p class="reader-note">NEXUS affiche le titre et le résumé transmis par le média. La lecture audio porte sur ce résumé, pas sur l'article intégral. Le texte complet reste accessible sur le site de la source.</p>
+      <p class="reader-note">Résumé transmis par le média. Article complet à la source.</p>
     </article>
   </div>
+  <dialog class="flip" id="flip" aria-label="L’essentiel, une actualité par écran">
+    <div class="flip-top"><div class="flip-bars" id="flipBars" aria-hidden="true"></div><span class="meta" id="flipCount" aria-live="polite"></span><button class="icon-button" id="flipClose" type="button" aria-label="Fermer">×</button></div>
+    <div class="flip-track" id="flipTrack"></div>
+  </dialog>
   <div class="read-progress" id="readProgress" aria-hidden="true"></div>
   <button class="to-top" id="toTop" type="button" aria-label="Revenir en haut" hidden>↑</button>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -793,11 +949,12 @@
     const CATEGORIES = ['France', 'Monde', 'Technologie', 'Sciences', 'Économie', 'Environnement', 'Défense', 'Exploration', 'Autres'];
     const DEFAULT_SETTINGS = {
       mode: 'dark', intensity: 'balanced', density: 'comfortable', cards: 'mat', accent: '#c5d0c8',
-      fontSize: 15, width: 'standard', motion: 'subtle', topics: [], sources: [], palette: 'monolithe', customAccent: '', fx: {}
+      fontSize: 15, width: 'standard', motion: 'subtle', topics: [], sources: [], palette: 'monolithe', customAccent: '', style: 'organic', fx: {}
     };
     const ICONS = { star: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>', plus: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>', check: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>' };
-    const PALETTES = {monolithe:['#c5d0c8','#43564a'],ambre:['#e8b45a','#7a5200'],ocean:['#6cc3e8','#0b5f86'],corail:['#ff8f7a','#a63522'],violet:['#b7a2ff','#5a3fb0'],emeraude:['#63d6a3','#106645']};
-    const FX_DEFAULTS = { press: true, haptic: false, progress: true, top: true, glow: false };
+    const PALETTES = {monolithe:['#c5d0c8','#43564a'],ambre:['#e8b45a','#7a5200'],ocean:['#6cc3e8','#0b5f86'],corail:['#ff8f7a','#a63522'],violet:['#b7a2ff','#5a3fb0'],emeraude:['#63d6a3','#106645'],aurore:['#b9a8ff','#4c3aa6'],argile:['#f0a077','#8f3f1f'],lagon:['#5fd8d0','#0a6660'],pivoine:['#ff9ec0','#9d2355'],sauge:['#b5d3a4','#3d6130']};
+    const SECOND = {monolithe:['#aeb9c4','#3d4a59'],ambre:['#f08e6a','#8f3a1c'],ocean:['#9aa8ff','#3a449c'],corail:['#ffc27a','#8a4a08'],violet:['#f0a0e0','#8c2f7d'],emeraude:['#a9e07a','#3f6212'],aurore:['#86e3ce','#0d665a'],argile:['#f2d19b','#735012'],lagon:['#8db8ff','#2b50a8'],pivoine:['#ffc59a','#8a4413'],sauge:['#e6d9a8','#655516']};
+    const FX_DEFAULTS = { press: true, haptic: false, progress: true, top: true, glow: false, ambient: true };
     const fx = () => ({ ...FX_DEFAULTS, ...(settings.fx || {}) });
     const $ = (selector, root = document) => root.querySelector(selector);
     const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -1029,12 +1186,17 @@
       else setStatus('En attente', 'normal');
     }
 
+    const shortDate = value => {
+      const date = parseDate(value);
+      if (!date) return formatDate(value);
+      return date.toDateString() === new Date().toDateString() ? formatTime(value) : date.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' });
+    };
     function storyCard(article) {
       const image = mediaURL(article.imageUrl);
       const saved = isSaved(article.id); const queued = isLater(article.id); const read = isRead(article.id);
       return `<article class="story surface ${image ? '' : 'no-image'}">
         <div class="story-main">
-          <div class="meta"><span class="tag">${escapeHTML(article.category || 'Autres')}</span><span>${escapeHTML(article.source || 'Source inconnue')}</span><span>· ${escapeHTML(formatDate(article.date))}</span>${isTranslated(article) ? `<button class="translated-link" type="button" data-toggle-original="${escapeHTML(article.id)}" aria-label="Traduction automatique : afficher le texte original">Traduit</button>` : ''}</div>
+          <div class="meta"><span class="tag">${escapeHTML(article.category || 'Autres')}</span><span>${escapeHTML(article.source || 'Source inconnue')} · ${escapeHTML(shortDate(article.date))}</span></div>
           <button class="story-title" type="button" data-open="${escapeHTML(article.id)}">${escapeHTML(article.title)}</button>
           <p class="story-desc">${escapeHTML(articleSummary(article))}</p>
           <div class="story-actions">
@@ -1054,8 +1216,9 @@
       $('#briefingSummary').textContent = articles.length ? 'Choisi selon vos préférences, les sujets repris par plusieurs médias, puis la fraîcheur.' : 'Les actualités apparaîtront ici dès que news.json sera disponible.';
       const lead = items[0];
       const leadSources = Number(lead ? eventByLink().get(lead.link)?.source_count || 0 : 0);
-      $('#briefingLead').innerHTML = lead ? `<div class="briefing-kicker">À LA UNE · ${escapeHTML(lead.category || 'Autres')}</div><div class="meta">${escapeHTML(lead.source)} · ${escapeHTML(formatDate(lead.date))}${isTranslated(lead) ? ' · Traduction auto' : ''}${leadSources > 1 ? ` · ${leadSources} médias sur un sujet proche (rapprochement automatique)` : ''}</div><button class="briefing-lead-title" type="button" data-open="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</button><p class="briefing-lead-summary">${escapeHTML(articleSummary(lead))}</p>${dossierButton(dossierForLink(lead.link), 'Suivre l’histoire')}` : '<div class="empty">Aucune publication disponible pour préparer le briefing.</div>';
+      $('#briefingLead').innerHTML = lead ? `${mediaURL(lead.imageUrl) ? `<img class="lead-image" src="${escapeHTML(mediaURL(lead.imageUrl))}" alt="">` : ''}<div class="briefing-kicker">À LA UNE · ${escapeHTML(lead.category || 'Autres')}</div><div class="meta">${escapeHTML(lead.source)} · ${escapeHTML(shortDate(lead.date))}${leadSources > 1 ? ` · sujet proche dans ${leadSources} médias` : ''}${isTranslated(lead) ? ' · traduit' : ''}</div><button class="briefing-lead-title" type="button" data-open="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</button><p class="briefing-lead-summary">${escapeHTML(articleSummary(lead))}</p>${dossierButton(dossierForLink(lead.link), 'Suivre l’histoire')}` : '<div class="empty">Aucune publication disponible pour préparer le briefing.</div>';
       $('#briefingList').innerHTML = items.slice(1).map((item, index) => `<div class="briefing-item"><span class="briefing-index">0${index + 2}</span><div><button type="button" data-open="${escapeHTML(item.id)}">${escapeHTML(item.title)}</button><small>${escapeHTML(item.source)} · ${escapeHTML(articleSummary(item))}</small></div></div>`).join('');
+      $('#flipOpen').hidden = !items.length;
       $('#briefingDuration').textContent = items.length ? `≈ ${estimateMinutes(items)} min` : '';
       $('#briefingPlay').disabled = !items.length || !('speechSynthesis' in window);
       if (!('speechSynthesis' in window)) $('#briefingStatus').textContent = 'Synthèse vocale non prise en charge par ce navigateur.';
@@ -1091,7 +1254,6 @@
       $('#todayLabel').textContent = new Date().toLocaleDateString('fr-FR', { weekday:'long', day:'numeric', month:'long' }).toUpperCase();
       $('#articleCountLabel').textContent = `${articles.length} publication${articles.length === 1 ? '' : 's'}`;
       const inBriefing = new Set(briefingArticles().map(item => item.id));
-      $('#homeStories').innerHTML = articles.length ? prioritizedArticles().filter(item => !inBriefing.has(item.id)).slice(0,3).map(storyCard).join('') : '<div class="surface empty">Aucune actualité disponible. Vérifiez que news.json est présent à côté de index.html.</div>';
       $('#caughtUp').hidden = !articles.length;
       renderResume(); renderBriefing(); renderFreshness();
     }
@@ -1136,8 +1298,10 @@
         return `<article class="media-card surface"><span class="media-avatar" aria-hidden="true">${escapeHTML(name.split(/\s+/).slice(0,2).map(part => part[0] || '').join('').toUpperCase())}</span><div class="media-copy"><h3>${escapeHTML(name)}</h3><p>${items.length} publications · ${escapeHTML(cats.join(' · ') || 'Rubrique non précisée')}<br>Dernière publication : ${latest ? escapeHTML(formatDate(latest)) : 'date inconnue'}</p><button class="text-button" type="button" data-open-source="${escapeHTML(name)}">Voir les articles →</button></div><span class="media-count">${items.filter(item => item.imageUrl).length} visuels</span></article>`;
       }).join('') : '<div class="surface empty">Aucune source disponible dans le flux actuel.</div>';
     }
-    const MATCH_WORDS = { 'Signal textuel fort':'Ressemblance forte', 'Signal textuel modéré':'Ressemblance moyenne', 'À vérifier':'Ressemblance faible : à vérifier' };
+    const MATCH_WORDS = { 'Signal textuel fort':'Textes très proches', 'Signal textuel modéré':'Textes proches', 'À vérifier':'À vérifier' };
     const openEvents = new Set();
+    const initials = name => String(name || '?').replace(/^(The|Le|La) /, '').split(/\s+/).slice(0, 2).map(part => part[0] || '').join('').toUpperCase();
+    const bubbles = names => `<span class="bubbles" aria-hidden="true">${[...new Set(names.filter(Boolean))].slice(0, 5).map((name, i) => `<i style="--i:${i}">${escapeHTML(initials(name))}</i>`).join('')}</span>`;
     function renderCoverage() {
       const groups = Array.isArray(eventsData?.events) ? eventsData.events : [];
       const wide = count => count >= 8 ? '<p class="notice">Sujet large : ce dossier peut réunir plusieurs faits distincts.</p>' : '';
@@ -1146,7 +1310,7 @@
         const members = Array.isArray(event.articles) ? event.articles.slice(0,6) : [];
         const label = String(event.match_label || 'Rapprochement à examiner');
         const count = Number(event.article_count || members.length); const media = Number(event.source_count || event.sources?.length || 0);
-        return `<details class="coverage-card surface" data-event="${escapeHTML(event.id || '')}" ${openEvents.has(event.id) ? 'open' : ''}><summary><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><span class="coverage-top"><span>${media} média${media > 1 ? 's' : ''} · ${count} article${count > 1 ? 's' : ''}</span><span class="coverage-score">${escapeHTML(MATCH_WORDS[label] || 'Ressemblance à vérifier')}</span></span></summary>${dossierButton(memoryRecords().find(record => record.source_event_id === event.id))}${wide(count)}${members.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link || '')}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}</details>`;
+        return `<details class="coverage-card surface" data-event="${escapeHTML(event.id || '')}" ${openEvents.has(event.id) ? 'open' : ''}><summary><h3>${escapeHTML(event.title || 'Événement sans titre')}</h3><span class="coverage-top">${bubbles(event.sources || members.map(item => item.source))}<span>${media} média${media > 1 ? 's' : ''} · ${count} article${count > 1 ? 's' : ''}</span><span class="coverage-score">${escapeHTML(MATCH_WORDS[label] || 'Ressemblance à vérifier')}</span></span></summary>${dossierButton(memoryRecords().find(record => record.source_event_id === event.id))}${wide(count)}${members.map(item => `<button class="coverage-article" type="button" data-open-link="${escapeHTML(item.link || '')}"><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong><small>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(formatDate(item.date))}</small></button>`).join('')}</details>`;
       }).join('') : '<div class="surface empty">Aucun dossier événementiel n’est disponible pour le moment.</div>';
     }
     const memoryRecords = () => Array.isArray(memoryData?.events) ? memoryData.events : [];
@@ -1315,6 +1479,8 @@
       if (!['home','dossiers','news','library','studio'].includes(page)) page = 'home';
       if (record && page !== activePage) history.pushState({ page }, '');
       const changed = page !== activePage;
+      const order = ['home','dossiers','news','library','studio'];
+      document.documentElement.dataset.dir = order.indexOf(page) < order.indexOf(activePage) ? 'back' : 'next';
       activePage = page;
       const show = () => {
         $$('.page').forEach(section => section.classList.toggle('active', section.id === `page-${page}`));
@@ -1352,7 +1518,7 @@
       const originalAvailable = (article.originalTitle && article.originalTitle !== article.title) || (article.originalDescription && article.originalDescription !== article.description);
       $('#readerOriginal').hidden = !originalAvailable; $('#readerOriginal').textContent = 'Voir l’original';
       $('#originalLink').href = safeURL(article.link) || '#'; $('#originalLink').hidden = !safeURL(article.link);
-      $('#readerBackdrop').classList.add('open'); document.body.style.overflow = 'hidden';
+      $('#readerMore').open = false; $('#readerBackdrop').classList.add('open'); document.body.style.overflow = 'hidden';
       renderRelated(article);
       updateReaderActions(); renderAll(); $('#readerPanel').focus(); $('#readerPanel').scrollTop = 0;
     }
@@ -1524,6 +1690,11 @@
       root.style.setProperty('--accent', accent);
       const rgb = accent.match(/[0-9a-f]{2}/gi).map(value => parseInt(value,16));
       root.style.setProperty('--accent-rgb', rgb.join(','));
+      root.style.setProperty('--accent-2', custom ? `color-mix(in srgb, ${accent} 72%, ${root.dataset.mode === 'light' ? '#000' : '#fff'})` : SECOND[palette][root.dataset.mode === 'light' ? 1 : 0]);
+      root.dataset.ambient = effects.ambient ? 'on' : 'off';
+      root.dataset.style = settings.style === 'archi' ? 'archi' : 'organic';
+      if (root.dataset.style === 'archi') root.style.setProperty('--accent-2', accent);
+      $$('[data-style-choice]').forEach(button => { const on = button.dataset.styleChoice === root.dataset.style; button.classList.toggle('active', on); button.setAttribute('aria-pressed', String(on)); });
       const luminance = rgb.map(value => { const channel = value / 255; return channel <= .04045 ? channel / 12.92 : ((channel + .055) / 1.055) ** 2.4; });
       const perceived = .2126 * luminance[0] + .7152 * luminance[1] + .0722 * luminance[2];
       root.style.setProperty('--accent-ink', perceived > .2 ? '#101513' : '#ffffff');
@@ -1538,10 +1709,12 @@
       $('#modeChoices').querySelectorAll('[data-mode]').forEach(button => button.classList.toggle('active', button.dataset.mode === (settings.mode === 'auto' ? 'auto' : root.dataset.mode)));
       writeJSON(KEYS.settings, settings);
     }
+    let lastScrollY = 0;
     function updateScrollEffects() {
       const effects = fx(); const max = document.documentElement.scrollHeight - window.innerHeight;
       $('#readProgress').style.transform = `scaleX(${effects.progress && max > 0 ? Math.min(1, window.scrollY / max) : 0})`;
-      $('#toTop').hidden = !(effects.top && window.scrollY > 600);
+      $('#toTop').hidden = !(effects.top && window.scrollY > 600 && window.scrollY < lastScrollY);
+      lastScrollY = window.scrollY;
     }
     const stillness = () => settings.motion === 'off' || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const calendarTime = () => /^\d\d:\d\d$/.test($('#reminderTime').value) ? $('#reminderTime').value : '07:00';
@@ -1772,8 +1945,9 @@
     $('#importDataInput').addEventListener('change', event => { const file = event.target.files?.[0]; if (file) importData(file); event.target.value = ''; });
     $('#fontSizeRange').addEventListener('input', event => { settings.fontSize = Number(event.target.value); applySettings(); });
     $('#motionSelect').addEventListener('change', event => { settings.motion = event.target.value; applySettings(); });
+    $('#styleChoices').addEventListener('click', event => { const button = event.target.closest('[data-style-choice]'); if (!button) return; settings.style = button.dataset.styleChoice; transition(applySettings); });
     $('#modeChoices').addEventListener('click', event => { const button = event.target.closest('[data-mode]'); if (!button) return; settings.mode = button.dataset.mode; applySettings(); });
-    $('#paletteChoices').addEventListener('click', event => { const button = event.target.closest('[data-palette-choice]'); if (!button) return; settings.palette = button.dataset.paletteChoice; settings.customAccent = ''; applySettings(); });
+    $('#paletteChoices').addEventListener('click', event => { const button = event.target.closest('[data-palette-choice]'); if (!button) return; const root = document.documentElement; root.style.setProperty('--px', `${event.clientX}px`); root.style.setProperty('--py', `${event.clientY}px`); const update = () => { settings.palette = button.dataset.paletteChoice; settings.customAccent = ''; applySettings(); }; if (!stillness() && document.startViewTransition) { root.dataset.paint = 'on'; document.startViewTransition(update).finished.finally(() => delete root.dataset.paint); } else update(); });
     $('#accentColor').addEventListener('input', event => { settings.customAccent = event.target.value; applySettings(); });
     $('#accentReset').addEventListener('click', () => { settings.customAccent = ''; applySettings(); });
     $$('[data-fx]').forEach(input => input.addEventListener('change', () => { settings.fx = { ...fx(), [input.dataset.fx]: input.checked }; applySettings(); if (input.dataset.fx === 'haptic' && input.checked) navigator.vibrate?.(30); }));
@@ -1794,6 +1968,7 @@
       if (!(image instanceof HTMLImageElement)) return;
       if (image.classList.contains('story-image')) { image.closest('.story')?.classList.add('no-image'); image.remove(); }
       else if (image.id === 'readerImage') image.hidden = true;
+      else if (image.matches('.lead-image, .flip-image')) image.remove();
     }, true);
 
     window.addEventListener('popstate', event => {
@@ -1813,6 +1988,70 @@
 
     window.addEventListener('pagehide', rememberVisit);
 
+    /* Feuilleter l'essentiel : défilement horizontal natif, fin explicite. */
+    const flip = $('#flip'), track = $('#flipTrack');
+    function flipUpdate() {
+      const total = track.children.length - 1; const at = Math.round(track.scrollLeft / (track.clientWidth || 1));
+      $$('#flipBars i').forEach((bar, i) => bar.classList.toggle('on', i <= at));
+      $('#flipCount').textContent = at < total ? `${at + 1} / ${total}` : 'Terminé';
+      [...track.children].forEach((slide, i) => slide.classList.toggle('current', i === at));
+    }
+    function openFlip() {
+      const items = briefingArticles(); if (!items.length) return;
+      track.innerHTML = items.map(item => `<section class="flip-slide">${mediaURL(item.imageUrl) ? `<img class="flip-image" src="${escapeHTML(mediaURL(item.imageUrl))}" alt="">` : ''}<div class="flip-copy"><div class="meta"><span class="tag">${escapeHTML(item.category || 'Autres')}</span><span>${escapeHTML(item.source || 'Source inconnue')} · ${escapeHTML(shortDate(item.date))}${isTranslated(item) ? ' · traduit' : ''}</span></div><h2>${escapeHTML(item.title)}</h2><p>${escapeHTML(articleSummary(item))}</p><button class="primary-button" type="button" data-flip-read="${escapeHTML(item.id)}">Lire</button></div></section>`).join('')
+        + '<section class="flip-slide flip-end"><div class="flip-copy"><span class="flip-check" aria-hidden="true">✓</span><h2>Vous êtes à jour</h2><p>Vous avez fait le tour de l’essentiel.</p><button class="quiet-button" type="button" data-flip-close>Revenir à l’accueil</button></div></section>';
+      $('#flipBars').innerHTML = items.map(() => '<i></i>').join('');
+      flip.showModal(); track.scrollLeft = 0; flipUpdate();
+    }
+    $('#flipOpen').addEventListener('click', openFlip);
+    $('#flipClose').addEventListener('click', () => flip.close());
+    track.addEventListener('scroll', flipUpdate, { passive: true });
+    track.addEventListener('click', event => {
+      const read = event.target.closest('[data-flip-read]');
+      if (read) { flip.close(); openReader(read.dataset.flipRead); return; }
+      if (event.target.closest('[data-flip-close]')) flip.close();
+    });
+
+    /* Glisser une carte : à droite enregistre, à gauche met de côté. Les boutons restent disponibles. */
+    let swipe = null, swiped = false;
+    document.addEventListener('pointerdown', event => {
+      swiped = false;
+      const card = event.target.closest('#newsStories .story, #libraryStories .story');
+      swipe = card && event.isPrimary && !event.target.closest('.story-actions') ? { card, x: event.clientX, y: event.clientY, dx: 0, on: false } : null;
+    });
+    document.addEventListener('pointermove', event => {
+      if (!swipe) return;
+      const dx = event.clientX - swipe.x, dy = event.clientY - swipe.y;
+      if (!swipe.on) { if (Math.abs(dy) > 12) { swipe = null; return; } if (Math.abs(dx) < 14) return; swipe.on = true; }
+      swipe.dx = Math.max(-130, Math.min(130, dx));
+      swipe.card.style.translate = `${swipe.dx}px 0`;
+      swipe.card.dataset.swipe = swipe.dx > 80 ? 'save' : swipe.dx < -80 ? 'later' : '';
+    });
+    const endSwipe = event => {
+      if (!swipe) return;
+      const { card, dx, on } = swipe; swipe = null;
+      card.style.translate = ''; delete card.dataset.swipe;
+      if (!on) return;
+      swiped = true;
+      if (event.type === 'pointercancel' || Math.abs(dx) <= 80) return;
+      const button = card.querySelector(dx > 0 ? '[data-favorite]' : '[data-later]');
+      const was = button?.getAttribute('aria-pressed') === 'true';
+      if (!button) return;
+      setTimeout(() => { swiped = false; button.click(); toast(dx > 0 ? (was ? 'Retiré des enregistrés' : 'Enregistré') : (was ? 'Retiré de « À lire »' : 'Ajouté à « À lire »')); }, 0);
+    };
+    document.addEventListener('pointerup', endSwipe);
+    document.addEventListener('pointercancel', endSwipe);
+    document.addEventListener('click', event => { if (swiped) { swiped = false; event.stopPropagation(); event.preventDefault(); } }, true);
+
+    /* Tirer l'en-tête d'un article vers le bas pour le fermer. */
+    (() => {
+      const top = $('#readerPanel .reader-top'), panel = $('#readerPanel'); let start = null, pull = 0;
+      top.addEventListener('pointerdown', event => { if (event.target.closest('button')) return; start = event.clientY; pull = 0; top.setPointerCapture(event.pointerId); });
+      top.addEventListener('pointermove', event => { if (start === null) return; pull = Math.max(0, event.clientY - start); panel.style.translate = `0 ${pull}px`; });
+      const end = () => { if (start === null) return; start = null; panel.style.translate = ''; if (pull > 110) closeReader(); };
+      top.addEventListener('pointerup', end); top.addEventListener('pointercancel', end);
+    })();
+
     /* Animations : apparition en cascade au défilement, rebond sur les actions. Sans bibliothèque. */
     const REVEAL = '.story, .briefing-item, .followed-row, .media-card, .coverage-card';
     const revealed = new Set();
@@ -1825,7 +2064,7 @@
         revealObserver.unobserve(entry.target);
         revealed.add(revealKey(entry.target));
         if (!animation) return;
-        animation.effect.updateTiming({ delay: Math.min(index, 5) * 45 });
+        animation.effect.updateTiming({ delay: Math.min(index, 5) * 70 });
         animation.play();
       });
     }) : null;
@@ -1833,7 +2072,7 @@
       if (!revealObserver || !canAnimate()) return;
       $$(REVEAL).forEach(node => {
         if (waiting.has(node) || revealed.has(revealKey(node))) return;
-        const animation = node.animate([{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: 'cubic-bezier(.16,1,.3,1)', fill: 'backwards' });
+        const animation = node.animate([{ opacity: 0, transform: 'translateY(22px) scale(.96)' }, { opacity: 1, transform: 'none' }], { duration: 520, easing: 'cubic-bezier(.22,1.25,.36,1)', fill: 'backwards' });
         animation.pause();
         waiting.set(node, animation);
         revealObserver.observe(node);
