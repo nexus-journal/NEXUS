@@ -622,21 +622,7 @@
     .curl { position: fixed; z-index: 25; top: 62px; left: 0; width: 48px; height: 100vh; display: none; pointer-events: none; }
     .curl::before { content: ''; position: absolute; inset: 0; transform-origin: 0 0; transform: skewX(-1.8deg);
       background: linear-gradient(90deg, transparent 0, rgba(0,0,0,.14) 5px, color-mix(in srgb, var(--text) 4%, var(--surface)) 6px, color-mix(in srgb, var(--text) 12%, var(--surface)) 23px, color-mix(in srgb, var(--text) 6%, var(--surface)) 29px, rgba(0,0,0,.3) 30px, rgba(0,0,0,.1) 38px, transparent 48px); }
-    :root[data-turn="on"] #pageCurl { display: block; view-transition-name: curl; }
-    :root[data-motion="subtle"][data-turn="on"] main { view-transition-name: sheet; }
-    :root[data-turn="on"]::view-transition-old(root), :root[data-turn="on"]::view-transition-new(root), ::view-transition-group(sheet), ::view-transition-group(curl), ::view-transition-old(curl) { animation: none; }
-    ::view-transition-old(curl) { display: none; }
-    ::view-transition-old(sheet), ::view-transition-new(sheet) { height: auto; mix-blend-mode: normal; background: var(--bg); animation: none; }
-    ::view-transition-old(sheet) { translate: 0 calc(-1px * var(--turn-scroll, 0)); }
-    :root[data-dir="next"]::view-transition-old(sheet) { z-index: 2; translate: none; animation: fold .35s cubic-bezier(.4,0,.2,1) both; }
-    :root[data-dir="back"]::view-transition-new(sheet) { z-index: 2; animation: fold .35s cubic-bezier(.4,0,.2,1) reverse both; }
-    :root[data-dir="next"]::view-transition-new(curl) { animation: curl-move .35s cubic-bezier(.4,0,.2,1) both; }
-    :root[data-dir="back"]::view-transition-new(curl) { animation: curl-move .35s cubic-bezier(.4,0,.2,1) reverse both; }
     /* La découpe est mesurée depuis le bord de la feuille : on retire sa marge à gauche. */
-    @keyframes fold {
-      from { clip-path: polygon(-60px 0, calc(100vw + 24px - var(--turn-left, 0px)) 0, calc(100vw - var(--turn-left, 0px)) 100vh, -60px 100vh); }
-      to { clip-path: polygon(-60px 0, calc(-30px - var(--turn-left, 0px)) 0, calc(-54px - var(--turn-left, 0px)) 100vh, -60px 100vh); } }
-    @keyframes curl-move { from { transform: translateX(calc(100vw - 6px)); } to { transform: translateX(-60px); } }
     :root[data-paint="on"]::view-transition-new(root) { animation: paint .65s ease-out; }
     :root[data-paint="on"]::view-transition-old(root) { animation: none; }
     @keyframes paint { from { clip-path: circle(0 at var(--px) var(--py)); } to { clip-path: circle(150% at var(--px) var(--py)); } }
@@ -938,7 +924,6 @@
     <div class="flip-track" id="flipTrack"></div>
     <div class="curl" id="flipCurl" aria-hidden="true"></div>
   </dialog>
-  <div class="curl" id="pageCurl" aria-hidden="true"></div>
   <div class="read-progress" id="readProgress" aria-hidden="true"></div>
   <button class="to-top" id="toTop" type="button" aria-label="Revenir en haut" hidden>↑</button>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -1554,12 +1539,22 @@
       if (!still && document.startViewTransition) return document.startViewTransition(update);
       update(); return null;
     }
+    let turningPage = false;
+    // La page apparaît comme une encre qui se fixe, puis ses blocs arrivent l'un après l'autre.
+    function cascade(section) {
+      if (!section || !canAnimate()) return;
+      const blocks = node => [...node.children].flatMap(child => {
+        const box = child.getBoundingClientRect();
+        if (!box.height || box.top > window.innerHeight) return [];
+        return box.height > window.innerHeight * .45 && child.children.length > 1 && !child.matches('.story, .briefing-lead, .coverage-card') ? blocks(child) : [child];
+      });
+      section.animate([{ opacity: 0, filter: 'blur(3px)' }, { opacity: 1, filter: 'blur(0)' }], { duration: 420, easing: 'ease-out' });
+      blocks(section).slice(0, 9).forEach((node, index) => node.animate([{ opacity: 0, transform: 'translateY(18px)' }, { opacity: 1, transform: 'none' }], { duration: 340, delay: 90 + index * 80, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'backwards' }));
+    }
     function navigate(page, record = true) {
       if (!['home','dossiers','news','library','studio'].includes(page)) page = 'home';
       if (record && page !== activePage) history.pushState({ page }, '');
       const changed = page !== activePage;
-      const order = ['home','dossiers','news','library','studio'];
-      document.documentElement.dataset.dir = order.indexOf(page) < order.indexOf(activePage) ? 'back' : 'next';
       activePage = page;
       const show = () => {
         $$('.page').forEach(section => section.classList.toggle('active', section.id === `page-${page}`));
@@ -1575,10 +1570,8 @@
       };
       if (!changed) { show(); return; }
       playPaper('turn');
-      const root = document.documentElement; root.dataset.turn = 'on'; root.style.setProperty('--turn-scroll', String(Math.round(window.scrollY))); root.style.setProperty('--turn-left', `${document.querySelector('main').getBoundingClientRect().left}px`);
-      const turning = transition(show);
-      const done = () => delete root.dataset.turn;
-      if (turning) turning.finished.finally(done); else done();
+      turningPage = true; show(); cascade($(`#page-${page}`));
+      setTimeout(() => { turningPage = false; });
     }
 
     function openReader(id) {
@@ -2233,7 +2226,7 @@
     function prepareReveal() {
       if (!revealObserver || !canAnimate()) return;
       $$(REVEAL).forEach(node => {
-        if (document.documentElement.dataset.turn) { revealed.add(revealKey(node)); return; }
+        if (turningPage) { revealed.add(revealKey(node)); return; }
         if (waiting.has(node) || revealed.has(revealKey(node))) return;
         const animation = node.animate([{ opacity: 0, transform: 'translateY(22px) scale(.96)' }, { opacity: 1, transform: 'none' }], { duration: 520, easing: 'cubic-bezier(.22,1.25,.36,1)', fill: 'backwards' });
         animation.pause();
