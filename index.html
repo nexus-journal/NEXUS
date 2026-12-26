@@ -622,6 +622,7 @@
     .flip-bars { display: flex; flex: 1; gap: 5px; }
     .flip-bars i { flex: 1; height: 4px; border-radius: 9px; background: var(--line); transition: background .3s; }
     .flip-bars i.on { background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+    #flipCurl { position: absolute; }
     .flip-track { flex: 1; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; }
     .flip-slide { position: relative; flex: 0 0 100%; scroll-snap-align: center; scroll-snap-stop: always; }
     .leaf { position: absolute; inset: 0; overflow-y: auto; display: flex; flex-direction: column; padding: 4px 16px 28px; background: var(--bg); transform-origin: 0 50%; }
@@ -646,16 +647,26 @@
     .story[data-swipe="later"]::after { content: '＋ À lire'; }
     .reader-top { touch-action: none; }
     .reader-top::before { content: ''; position: absolute; top: 4px; left: 50%; width: 42px; height: 4px; margin-left: -21px; border-radius: 9px; background: var(--line); }
+    main { min-height: 100vh; }
+    /* Page de journal : la feuille se replie, son dos accroche la lumière et porte une ombre. */
+    .curl { position: fixed; z-index: 25; top: 62px; left: 0; width: 96px; height: 100vh; display: none; pointer-events: none; }
+    .curl::before { content: ''; position: absolute; inset: 0; transform-origin: 0 0; transform: skewX(-3.4deg);
+      background: linear-gradient(90deg, transparent 0, rgba(0,0,0,.34) 7px, color-mix(in srgb, var(--text) 9%, var(--surface)) 9px, color-mix(in srgb, var(--text) 26%, var(--surface)) 44px, color-mix(in srgb, var(--text) 13%, var(--surface)) 57px, rgba(0,0,0,.55) 60px, rgba(0,0,0,.22) 72px, transparent 96px); }
+    :root[data-turn="on"] #pageCurl { display: block; view-transition-name: curl; }
     :root[data-motion="subtle"][data-turn="on"] main { view-transition-name: sheet; }
-    :root[data-turn="on"]::view-transition-old(root), :root[data-turn="on"]::view-transition-new(root) { animation: none; }
-    ::view-transition-old(sheet), ::view-transition-new(sheet) { height: auto; transform-origin: 0 0; mix-blend-mode: normal; }
-    ::view-transition-old(sheet) { background: var(--bg); }
-    :root[data-dir="next"]::view-transition-old(sheet) { z-index: 2; animation: leaf-away .55s cubic-bezier(.45,.05,.35,1) both; }
-    :root[data-dir="next"]::view-transition-new(sheet) { z-index: 1; animation: none; }
-    :root[data-dir="back"]::view-transition-old(sheet) { z-index: 1; animation: none; }
-    :root[data-dir="back"]::view-transition-new(sheet) { z-index: 2; background: var(--bg); animation: leaf-back .55s cubic-bezier(.45,.05,.35,1) both; }
-    @keyframes leaf-away { to { transform: perspective(1400px) rotateY(-96deg); filter: brightness(.55); } }
-    @keyframes leaf-back { from { transform: perspective(1400px) rotateY(-96deg); filter: brightness(.55); } }
+    :root[data-turn="on"]::view-transition-old(root), :root[data-turn="on"]::view-transition-new(root), ::view-transition-group(sheet), ::view-transition-group(curl), ::view-transition-old(curl) { animation: none; }
+    ::view-transition-old(curl) { display: none; }
+    ::view-transition-old(sheet), ::view-transition-new(sheet) { height: auto; mix-blend-mode: normal; background: var(--bg); animation: none; }
+    ::view-transition-old(sheet) { translate: 0 calc(-1px * var(--turn-scroll, 0)); }
+    :root[data-dir="next"]::view-transition-old(sheet) { z-index: 2; translate: none; animation: fold .68s cubic-bezier(.45,.05,.3,1) both; }
+    :root[data-dir="back"]::view-transition-new(sheet) { z-index: 2; animation: fold .68s cubic-bezier(.45,.05,.3,1) reverse both; }
+    :root[data-dir="next"]::view-transition-new(curl) { animation: curl-move .68s cubic-bezier(.45,.05,.3,1) both; }
+    :root[data-dir="back"]::view-transition-new(curl) { animation: curl-move .68s cubic-bezier(.45,.05,.3,1) reverse both; }
+    /* La découpe est mesurée depuis le bord de la feuille : on retire sa marge à gauche. */
+    @keyframes fold {
+      from { clip-path: polygon(-60px 0, calc(100vw + 46px - var(--turn-left, 0px)) 0, calc(100vw - var(--turn-left, 0px)) 100vh, -60px 100vh); }
+      to { clip-path: polygon(-60px 0, calc(-30px - var(--turn-left, 0px)) 0, calc(-76px - var(--turn-left, 0px)) 100vh, -60px 100vh); } }
+    @keyframes curl-move { from { transform: translateX(calc(100vw - 14px)); } to { transform: translateX(-90px); } }
     :root[data-paint="on"]::view-transition-new(root) { animation: paint .65s ease-out; }
     :root[data-paint="on"]::view-transition-old(root) { animation: none; }
     @keyframes paint { from { clip-path: circle(0 at var(--px) var(--py)); } to { clip-path: circle(150% at var(--px) var(--py)); } }
@@ -941,7 +952,9 @@
   <dialog class="flip" id="flip" aria-label="L’essentiel, une actualité par écran">
     <div class="flip-top"><div class="flip-bars" id="flipBars" aria-hidden="true"></div><span class="meta" id="flipCount" aria-live="polite"></span><button class="icon-button" id="flipClose" type="button" aria-label="Fermer">×</button></div>
     <div class="flip-track" id="flipTrack"></div>
+    <div class="curl" id="flipCurl" aria-hidden="true"></div>
   </dialog>
+  <div class="curl" id="pageCurl" aria-hidden="true"></div>
   <div class="read-progress" id="readProgress" aria-hidden="true"></div>
   <button class="to-top" id="toTop" type="button" aria-label="Revenir en haut" hidden>↑</button>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -1537,7 +1550,7 @@
       };
       if (!changed) { show(); return; }
       playPaper('turn');
-      const root = document.documentElement; root.dataset.turn = 'on';
+      const root = document.documentElement; root.dataset.turn = 'on'; root.style.setProperty('--turn-scroll', String(Math.round(window.scrollY))); root.style.setProperty('--turn-left', `${document.querySelector('main').getBoundingClientRect().left}px`);
       const turning = transition(show);
       const done = () => delete root.dataset.turn;
       if (turning) turning.finished.finally(done); else done();
@@ -1768,7 +1781,7 @@
     let soundContext = null;
     const soundBuffers = {};
     function paperSamples(kind, rate) {
-      const length = Math.round(rate * ({ turn: .42, open: .22, stamp: .13 }[kind]));
+      const length = Math.round(rate * ({ turn: .62, open: .22, stamp: .13 }[kind]));
       const data = new Float32Array(length);
       let low = 0, grain = 1;
       for (let i = 0; i < length; i++) {
@@ -2078,14 +2091,20 @@
     let flipPage = 0;
     function turnLeaves() {
       const width = track.clientWidth || 1, position = track.scrollLeft / width, move = !stillness();
+      const curl = $('#flipCurl'), slant = 46;
+      let fold = null;
       [...track.children].forEach((slide, i) => {
         const offset = i - position, leaf = slide.firstElementChild;
+        const turning = move && offset < -.002 && offset > -.998;
         slide.style.zIndex = track.children.length - i;
-        // La feuille reste en place et pivote sur la reliure ; la suivante attend dessous.
-        leaf.style.transform = !move || Math.abs(offset) >= 1 || Math.abs(offset) < .001 ? ''
-          : offset < 0 ? `translateX(${-offset * width}px) perspective(1300px) rotateY(${offset * 95}deg)` : `translateX(${-offset * width}px)`;
-        leaf.style.filter = move && offset < -.001 && offset > -1 ? `brightness(${1 + offset * .45})` : '';
+        // La feuille reste en place et se replie ; la suivante attend dessous.
+        leaf.style.transform = move && Math.abs(offset) < .998 && Math.abs(offset) > .002 ? `translateX(${-offset * width}px)` : '';
+        if (!turning) { leaf.style.clipPath = ''; return; }
+        fold = width + slant - (-offset) * (width + slant + 30);
+        leaf.style.clipPath = `polygon(0 0, ${fold}px 0, ${fold - slant}px 100%, 0 100%)`;
       });
+      curl.style.display = fold === null ? 'none' : 'block';
+      if (fold !== null) { curl.style.top = `${track.offsetTop}px`; curl.style.transform = `translateX(${fold - 60}px)`; }
     }
     function flipUpdate() {
       turnLeaves();
@@ -2170,6 +2189,7 @@
     function prepareReveal() {
       if (!revealObserver || !canAnimate()) return;
       $$(REVEAL).forEach(node => {
+        if (document.documentElement.dataset.turn) { revealed.add(revealKey(node)); return; }
         if (waiting.has(node) || revealed.has(revealKey(node))) return;
         const animation = node.animate([{ opacity: 0, transform: 'translateY(22px) scale(.96)' }, { opacity: 1, transform: 'none' }], { duration: 520, easing: 'cubic-bezier(.22,1.25,.36,1)', fill: 'backwards' });
         animation.pause();
