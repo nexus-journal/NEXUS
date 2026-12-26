@@ -457,12 +457,21 @@
     return text.charAt(0).toUpperCase() + text.slice(1);
   };
   const hourLabel = value => timestamp(value) ? new Date(timestamp(value)).toLocaleTimeString('fr-FR', { hour:'2-digit', minute:'2-digit' }) : '';
-  function timelineView(items) {
-    let previous = '';
-    return `<div class="timeline-list">${items.map(item => {
-      const day = dayLabel(item.date), heading = day === previous ? '' : `<h4>${escapeHTML(day)}</h4>`; previous = day;
-      return `${heading}<div class="timeline-item"><button class="timeline-open" type="button" data-open-link="${escapeHTML(item.link)}"><small><b>${escapeHTML(item.source || 'Source inconnue')}</b> ${escapeHTML(hourLabel(item.date))}</small><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong></button><button class="text-button wrong-link" type="button" data-wrong="${escapeHTML(safeURL(item.link))}">Pas le même sujet ? Retirer</button></div>`;
-    }).join('')}</div>`;
+  let fixingDossier = false;
+  function storyView(items) {
+    const when = item => `${dayLabel(item.date)} · ${hourLabel(item.date)}`;
+    const remove = item => fixingDossier ? `<button class="text-button wrong-link" type="button" data-wrong="${escapeHTML(safeURL(item.link))}">Retirer cet article</button>` : '';
+    const row = (item, index) => `<div class="story-row"><span class="briefing-index">${String(index + 2).padStart(2, '0')}</span><div><button class="story-open" type="button" data-open-link="${escapeHTML(item.link)}"><small><b>${escapeHTML(item.source || 'Source inconnue')}</b> ${escapeHTML(when(item))}</small><strong>${escapeHTML(item.title || 'Ouvrir la publication')}</strong></button>${remove(item)}</div></div>`;
+    const [lead, ...rest] = items;
+    if (!lead) return '';
+    const article = articleById(safeURL(lead.link));
+    const image = article ? mediaURL(article.imageUrl) : '';
+    const summary = article?.description ? (articleSummary(article).match(/[^.!?…]+[.!?…]+/g) || [articleSummary(article)]).slice(0, 2).join(' ').trim().slice(0, 260) : '';
+    const more = rest.slice(3);
+    return `<div class="story-lead"><button class="story-open" type="button" data-open-link="${escapeHTML(lead.link)}">${image ? `<img src="${escapeHTML(image)}" alt="">` : ''}<small><b>${escapeHTML(lead.source || 'Source inconnue')}</b> ${escapeHTML(when(lead))}</small><strong>${escapeHTML(lead.title || 'Ouvrir la publication')}</strong>${summary ? `<span>${escapeHTML(summary)}</span>` : ''}</button>${remove(lead)}</div>
+      ${rest.slice(0, 3).map(row).join('')}
+      ${more.length ? `<details class="story-more"${fixingDossier ? ' open' : ''}><summary>Voir les ${more.length} autre${more.length > 1 ? 's' : ''}</summary>${more.map((item, index) => row(item, index + 3)).join('')}</details>` : ''}
+      <button class="text-button fix-toggle" type="button" data-fix-dossier aria-pressed="${fixingDossier}">${fixingDossier ? 'Terminé' : 'Un article hors sujet ?'}</button>`;
   }
   function renderDossier() {
     const record = memoryRecords().find(item => item.stable_id === currentDossier); if (!record) return;
@@ -479,8 +488,8 @@
       ${changes.length ? `<section class="dossier-section dossier-changes"><h3>Ce qui a changé</h3><p class="dossier-new">${changes.length} article${changes.length > 1 ? 's' : ''} de plus depuis votre dernière ouverture</p><ul>${changes.slice(0,5).map(item => `<li><strong>${escapeHTML(item.source || 'Source inconnue')}</strong> — ${escapeHTML(item.title || '')}</li>`).join('')}</ul></section>` : fresh ? `<p class="dossier-new">${fresh} nouvel${fresh > 1 ? 's' : ''} article${fresh > 1 ? 's' : ''} depuis votre dernière visite.</p>` : ''}
       ${dossierContext(items, media)}
       <p class="memory-meta">${media} média${media > 1 ? 's' : ''} · repéré le ${escapeHTML(formatDate(record.tracked_since || record.first_seen))}</p>
-      <section class="dossier-section"><h3>Les articles</h3>${items.length > 1 ? `<div class="compare-switch" role="group" aria-label="Présentation des titres"><button class="chip" type="button" data-compare="off" aria-pressed="${!comparing}">Par date</button><button class="chip" type="button" data-compare="on" aria-pressed="${comparing}">Comparer les titres</button></div>` : ''}${items.length >= 8 ? '<p class="notice">Sujet large : ce dossier peut réunir plusieurs faits distincts.</p>' : ''}<p class="notice">Rapprochement automatique : ce n’est pas une vérification des faits.</p>
-      ${comparing ? compareView(items) : timelineView(items)}${hidden.length ? `<p class="notice">${hidden.length} article${hidden.length > 1 ? 's' : ''} retiré${hidden.length > 1 ? 's' : ''} par vous sur cet appareil.</p><button class="quiet-button" type="button" data-restore-links>Les remettre</button>` : ''}</section>
+      <section class="dossier-section"><h3>Les articles</h3>${items.length > 1 ? `<div class="compare-switch" role="group" aria-label="Présentation des titres"><button class="chip" type="button" data-compare="off" aria-pressed="${!comparing}">À lire</button><button class="chip" type="button" data-compare="on" aria-pressed="${comparing}">Comparer les titres</button></div>` : ''}${items.length >= 8 ? '<p class="notice">Sujet large : ce dossier peut réunir plusieurs faits distincts.</p>' : ''}<p class="notice">Rapprochement automatique : ce n’est pas une vérification des faits.</p>
+      ${comparing ? compareView(items) : storyView(items)}${hidden.length ? `<p class="notice">${hidden.length} article${hidden.length > 1 ? 's' : ''} retiré${hidden.length > 1 ? 's' : ''} par vous sur cet appareil.</p><button class="quiet-button" type="button" data-restore-links>Les remettre</button>` : ''}</section>
       <details class="dossier-section memory-history"><summary>Historique du suivi (${history.length})</summary><ol>${history.map(item => { const added = Number(item.new_article_count || 0); const sources = Array.isArray(item.new_sources) ? item.new_sources : []; return `<li><strong>${escapeHTML(dayLabel(item.observed_at))} · ${escapeHTML(hourLabel(item.observed_at))}</strong><br>${added ? `${added} nouvel${added > 1 ? 's' : ''} article${added > 1 ? 's' : ''}` : 'Point de suivi'}${sources.length ? ` · ${escapeHTML(sources.join(', '))}` : ''}</li>`; }).join('')}</ol></details>`;
   }
   const dossierRow = (record, note) => `<button class="followed-row" type="button" data-dossier="${escapeHTML(record.stable_id)}"><strong>${escapeHTML(record.title || 'Événement sans titre')}</strong><small>${escapeHTML(note)}</small></button>`;
@@ -556,7 +565,7 @@
     showDossier(id);
   }
   function showDossier(id) {
-    currentDossier = id; trackDossier(id); renderDossier();
+    fixingDossier = false; currentDossier = id; trackDossier(id); renderDossier();
     $('#dossierBackdrop').classList.add('open'); document.body.style.overflow = 'hidden';
     $('#dossierPanel').scrollTop = 0; $('#dossierPanel').focus();
   }
@@ -1073,6 +1082,7 @@
     if (target.dataset.dossier) { comparing = target.hasAttribute('data-compare-open'); openDossier(target.dataset.dossier); if (comparing) $('.compare-switch')?.scrollIntoView({ block:'start' }); return; }
     if (target.dataset.follow) { toggleFollow(target.dataset.follow); return; }
     if (target.dataset.since) { navigate(target.dataset.since); return; }
+    if (target.hasAttribute('data-fix-dossier')) { fixingDossier = !fixingDossier; renderDossier(); $('[data-fix-dossier]')?.focus({ preventScroll:true }); return; }
     if (target.dataset.wrong) { setHidden(target.dataset.wrong); return; }
     if (target.hasAttribute('data-restore-links')) { setHidden(null); return; }
     if (target.dataset.copy) {
