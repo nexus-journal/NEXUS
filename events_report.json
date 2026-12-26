@@ -1,211 +1,148 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-26T13:46:35.273983+00:00",
-  "input_article_count": 275,
-  "valid_unique_article_count": 275,
+  "generated_at": "2026-12-26T15:40:46.052223+00:00",
+  "input_article_count": 274,
+  "valid_unique_article_count": 274,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 10,
-  "grouped_article_count": 30,
-  "unmatched_article_count": 245,
+  "event_count": 7,
+  "grouped_article_count": 20,
+  "unmatched_article_count": 254,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "ed8e43d6aeec",
-      "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
-      "article_count": 9,
-      "source_count": 9,
+      "id": "cfa2efeaa7a2",
+      "title": "Kiev frappé par des missiles peu de temps après la fin du cessez-le-feu de Noël, selon le maire",
+      "article_count": 6,
+      "source_count": 6,
       "sources": [
         "BBC News",
         "Financial Times",
-        "franceinfo",
-        "Le Figaro",
-        "Le Monde",
+        "Libération",
         "NPR",
-        "RFI",
         "The Guardian",
         "The New York Times"
       ],
       "keywords": [
-        "kiev",
+        "frappe",
         "treve",
-        "russie"
+        "russie",
+        "fin"
       ],
-      "match_score": 0.3619,
-      "match_floor": 0.2446,
-      "match_label": "À vérifier"
+      "match_score": 0.3789,
+      "match_floor": 0.2637,
+      "match_label": "Signal textuel modéré"
     },
     {
-      "id": "c2846cc3d91e",
-      "title": "Une attaque de Boko Haram tue des dizaines de soldats tchadiens",
+      "id": "2a3a94773640",
+      "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen pour meurtre et tentatives de meurtre",
       "article_count": 4,
       "source_count": 4,
       "sources": [
+        "franceinfo",
+        "Le Figaro",
+        "Le Monde",
+        "Libération"
+      ],
+      "keywords": [
+        "tentative",
+        "pantin",
+        "meurtre",
+        "mis",
+        "examen"
+      ],
+      "match_score": 0.4792,
+      "match_floor": 0.3789,
+      "match_label": "Signal textuel fort"
+    },
+    {
+      "id": "5b716f6485bb",
+      "title": "Boko Haram tue 56 soldats tchadiens près de la frontière nigérienne, selon l'armée",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
         "BBC News",
-        "Deutsche Welle",
-        "Libération",
         "NPR"
       ],
       "keywords": [
-        "tchad",
+        "tchadien",
+        "soldat",
         "boko",
+        "tchad",
         "haram",
-        "tue"
+        "tue",
+        "attaque",
+        "pays"
       ],
-      "match_score": 0.4154,
-      "match_floor": 0.2521,
+      "match_score": 0.4502,
+      "match_floor": 0.4502,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "87175e3618a6",
+      "title": "Des voitures incendiées au Bangladesh alors que le Premier ministre Hasina devrait revenir",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "RFI"
+      ],
+      "keywords": [
+        "bangladesh",
+        "hasina",
+        "inde",
+        "sheikh",
+        "partisan",
+        "retour",
+        "ministre",
+        "premiere"
+      ],
+      "match_score": 0.2834,
+      "match_floor": 0.2834,
       "match_label": "À vérifier"
     },
     {
-      "id": "1c0d5720e386",
-      "title": "Ebola : plus de 7 000 morts en RDC",
-      "article_count": 3,
-      "source_count": 3,
+      "id": "cd600668d315",
+      "title": "Kim Jong Un ouvre une nouvelle station de ski pour stimuler le tourisme en Corée du Nord",
+      "article_count": 2,
+      "source_count": 2,
       "sources": [
         "Al Jazeera",
+        "Deutsche Welle"
+      ],
+      "keywords": [
+        "coree",
+        "kim",
+        "ski",
+        "ouvre",
+        "nord",
+        "station",
+        "chine"
+      ],
+      "match_score": 0.5285,
+      "match_floor": 0.5285,
+      "match_label": "Signal textuel fort"
+    },
+    {
+      "id": "bff7ff75537b",
+      "title": "République démocratique du Congo : le bilan de l’épidémie d’Ebola dépasse les 7 000 morts",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
         "Deutsche Welle",
         "Sky News"
       ],
       "keywords": [
         "ebola",
+        "epidemie",
+        "congo",
         "000",
         "mort"
       ],
-      "match_score": 0.4608,
-      "match_floor": 0.366,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "a00ee7c34177",
-      "title": "Israël : Benyamin Nétanyahou appelle à une nouvelle manifestation à Tel-Aviv contre son successeur, Gadi Eisenkot",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Monde",
-        "Libération"
-      ],
-      "keywords": [
-        "netanyahou",
-        "eisenkot",
-        "partisan",
-        "violence",
-        "manifestation",
-        "israel",
-        "ministre",
-        "contre"
-      ],
-      "match_score": 0.3357,
-      "match_floor": 0.3357,
+      "match_score": 0.3662,
+      "match_floor": 0.3662,
       "match_label": "À vérifier"
-    },
-    {
-      "id": "c8cdd5ddd5cb",
-      "title": "Enquête ouverte, battue organisée, trottinette retrouvée... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "franceinfo",
-        "Libération"
-      ],
-      "keywords": [
-        "quitte",
-        "moselle",
-        "meurthe",
-        "domicile",
-        "adolescente",
-        "joy",
-        "nuit",
-        "ans"
-      ],
-      "match_score": 0.3211,
-      "match_floor": 0.3211,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "dfb5411ca8a5",
-      "title": "Au moins 14 personnes âgées tuées dans un incendie dans une maison de retraite au Brésil",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "Deutsche Welle"
-      ],
-      "keywords": [
-        "retraite",
-        "bresil",
-        "incendie",
-        "maison",
-        "tuee",
-        "sud",
-        "autre",
-        "personne"
-      ],
-      "match_score": 0.4983,
-      "match_floor": 0.4983,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "7a2b17c5472d",
-      "title": "Le Pakistan ferme le bureau d’Al Jazeera à Islamabad",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "The New York Times"
-      ],
-      "keywords": [
-        "jazeera",
-        "reseau",
-        "pakistan",
-        "attaque"
-      ],
-      "match_score": 0.2893,
-      "match_floor": 0.2893,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "d6c0c97d596d",
-      "title": "Les glissements de terrain en Amérique du Sud tuent des dizaines",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "Sky News"
-      ],
-      "keywords": [
-        "terrain",
-        "glissement",
-        "equateur",
-        "suite",
-        "personne"
-      ],
-      "match_score": 0.2917,
-      "match_floor": 0.2917,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "a38581737af3",
-      "title": "Les États-Unis et la Chine conviennent de prolonger la trêve commerciale de six mois",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "NPR"
-      ],
-      "keywords": [
-        "conviennent",
-        "six",
-        "prolonger",
-        "commerciale",
-        "restriction",
-        "chine",
-        "mois",
-        "unis"
-      ],
-      "match_score": 0.6666,
-      "match_floor": 0.6666,
-      "match_label": "Signal textuel fort"
     },
     {
       "id": "b9df197115e7",
@@ -223,26 +160,325 @@
         "dit",
         "ukraine"
       ],
-      "match_score": 0.2832,
-      "match_floor": 0.2832,
+      "match_score": 0.2834,
+      "match_floor": 0.2834,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 7,
-      "matched_index": 1,
-      "score": 0.3539,
-      "title_jaccard": 0.3125,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.1818,
+      "article_index": 14,
+      "matched_index": 11,
+      "score": 0.2834,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.2286,
       "shared_terms": [
-        "prive",
+        "bangladesh",
+        "hasina",
+        "inde",
+        "sheikh",
+        "partisan",
+        "retour",
+        "ministre",
+        "premiere"
+      ],
+      "shared_title_terms": [
+        "bangladesh",
+        "hasina",
+        "ministre"
+      ],
+      "anchor_terms": [
+        "bangladesh",
+        "hasina",
+        "inde",
+        "ministre",
+        "partisan",
+        "retour",
+        "sheikh"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 39,
+      "matched_index": 29,
+      "score": 0.5059,
+      "title_jaccard": 0.5714,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.1034,
+      "shared_terms": [
+        "nourrisson",
+        "bebe",
+        "defenestre",
+        "tentative",
+        "pantin",
+        "peine",
+        "meurtre",
+        "mis",
+        "examen",
+        "mois",
+        "deux"
+      ],
+      "shared_title_terms": [
+        "bebe",
+        "defenestre",
+        "deux",
+        "examen",
+        "meurtre",
+        "mis",
+        "pantin",
+        "tentative"
+      ],
+      "anchor_terms": [
+        "bebe",
+        "defenestre",
+        "deux",
+        "examen",
+        "meurtre",
+        "mois",
+        "nourrisson",
+        "pantin",
+        "peine",
+        "tentative"
+      ],
+      "delta_hours": 0.4
+    },
+    {
+      "article_index": 40,
+      "matched_index": 39,
+      "score": 0.5764,
+      "title_jaccard": 0.6667,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.1034,
+      "shared_terms": [
+        "reclusion",
+        "suspect",
+        "defenestre",
+        "criminelle",
+        "bebe",
+        "perpetuite",
+        "tentative",
+        "pantin",
+        "meurtre",
+        "mis",
+        "examen"
+      ],
+      "shared_title_terms": [
+        "bebe",
+        "defenestre",
+        "examen",
+        "meurtre",
+        "mis",
+        "pantin",
+        "suspect",
+        "tentative"
+      ],
+      "anchor_terms": [
+        "bebe",
+        "criminelle",
+        "defenestre",
+        "examen",
+        "meurtre",
+        "pantin",
+        "perpetuite",
+        "reclusion",
+        "suspect",
+        "tentative"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 40,
+      "matched_index": 29,
+      "score": 0.5295,
+      "title_jaccard": 0.6364,
+      "title_overlap": 0.875,
+      "description_jaccard": 0.0714,
+      "shared_terms": [
+        "bebe",
+        "defenestre",
+        "homme",
+        "tentative",
+        "pantin",
+        "meurtre",
+        "mis",
+        "examen",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "bebe",
+        "defenestre",
+        "examen",
+        "meurtre",
+        "mis",
+        "pantin",
+        "tentative"
+      ],
+      "anchor_terms": [
+        "bebe",
+        "defenestre",
+        "examen",
+        "homme",
+        "meurtre",
+        "pantin",
+        "tentative"
+      ],
+      "delta_hours": 0.4
+    },
+    {
+      "article_index": 47,
+      "matched_index": 39,
+      "score": 0.4478,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.2273,
+      "shared_terms": [
+        "jumelle",
+        "reclusion",
+        "mere",
+        "morte",
+        "criminelle",
+        "perpetuite",
+        "tentative",
+        "pantin",
+        "meurtre",
+        "cause",
+        "mis",
+        "examen"
+      ],
+      "shared_title_terms": [
+        "examen",
+        "meurtre",
+        "mis",
+        "pantin",
+        "tentative"
+      ],
+      "anchor_terms": [
+        "criminelle",
+        "examen",
+        "meurtre",
+        "morte",
+        "pantin",
+        "perpetuite",
+        "reclusion",
+        "risque",
+        "tentative"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 47,
+      "matched_index": 40,
+      "score": 0.4367,
+      "title_jaccard": 0.4545,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.1364,
+      "shared_terms": [
+        "reclusion",
+        "criminelle",
+        "perpetuite",
+        "tentative",
+        "pantin",
+        "meurtre",
+        "mis",
+        "examen"
+      ],
+      "shared_title_terms": [
+        "examen",
+        "meurtre",
+        "mis",
+        "pantin",
+        "tentative"
+      ],
+      "anchor_terms": [
+        "criminelle",
+        "examen",
+        "meurtre",
+        "pantin",
+        "perpetuite",
+        "reclusion",
+        "tentative"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 47,
+      "matched_index": 29,
+      "score": 0.3789,
+      "title_jaccard": 0.3846,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.0417,
+      "shared_terms": [
+        "tentative",
+        "pantin",
+        "meurtre",
+        "mis",
+        "examen",
+        "deux"
+      ],
+      "shared_title_terms": [
+        "examen",
+        "meurtre",
+        "mis",
+        "pantin",
+        "tentative"
+      ],
+      "anchor_terms": [
+        "deux",
+        "examen",
+        "meurtre",
+        "pantin",
+        "tentative"
+      ],
+      "delta_hours": 0.5
+    },
+    {
+      "article_index": 52,
+      "matched_index": 28,
+      "score": 0.5285,
+      "title_jaccard": 0.6,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.0357,
+      "shared_terms": [
+        "coree",
+        "kim",
+        "ski",
+        "ouvre",
+        "nord",
+        "station",
+        "chine"
+      ],
+      "shared_title_terms": [
+        "coree",
+        "kim",
+        "nord",
+        "ouvre",
+        "ski",
+        "station"
+      ],
+      "anchor_terms": [
+        "chine",
+        "coree",
+        "nord",
+        "ouvre",
+        "station"
+      ],
+      "delta_hours": 0.7
+    },
+    {
+      "article_index": 58,
+      "matched_index": 26,
+      "score": 0.3012,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.075,
+      "shared_terms": [
         "blesse",
         "kiev",
         "frappe",
-        "ukraine",
+        "missile",
         "treve",
+        "ukraine",
         "fin",
         "russie",
         "personne"
@@ -250,119 +486,93 @@
       "shared_title_terms": [
         "fin",
         "frappe",
-        "russie",
-        "treve",
-        "ukraine"
+        "missile",
+        "treve"
       ],
       "anchor_terms": [
         "blesse",
         "frappe",
         "kiev",
+        "missile",
         "personne",
+        "treve"
+      ],
+      "delta_hours": 1.3
+    },
+    {
+      "article_index": 58,
+      "matched_index": 33,
+      "score": 0.314,
+      "title_jaccard": 0.2941,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.0345,
+      "shared_terms": [
         "prive",
+        "frappe",
+        "missile",
+        "treve",
+        "ukraine",
+        "fin",
+        "russie",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "fin",
+        "missile",
         "russie",
         "treve",
         "ukraine"
       ],
-      "delta_hours": 0.3
+      "anchor_terms": [
+        "missile",
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 1.0
     },
     {
-      "article_index": 14,
-      "matched_index": 1,
-      "score": 0.328,
-      "title_jaccard": 0.3333,
+      "article_index": 59,
+      "matched_index": 26,
+      "score": 0.4356,
+      "title_jaccard": 0.4167,
       "title_overlap": 0.7143,
-      "description_jaccard": 0.0,
+      "description_jaccard": 0.1316,
       "shared_terms": [
+        "prevue",
         "kiev",
         "frappe",
+        "troi",
+        "vacance",
         "treve",
         "fin",
         "russie",
+        "premiere",
+        "noel",
+        "apre"
+      ],
+      "shared_title_terms": [
+        "apre",
+        "fin",
+        "frappe",
+        "kiev",
         "noel"
       ],
-      "shared_title_terms": [
-        "fin",
+      "anchor_terms": [
+        "apre",
         "frappe",
         "kiev",
-        "noel",
-        "russie"
+        "prevue",
+        "treve",
+        "troi",
+        "vacance"
       ],
-      "anchor_terms": [
-        "frappe",
-        "kiev",
-        "russie"
-      ],
-      "delta_hours": 0.5
+      "delta_hours": 1.5
     },
     {
-      "article_index": 14,
-      "matched_index": 7,
-      "score": 0.265,
-      "title_jaccard": 0.2727,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "ends",
-        "kyiv",
-        "russia",
-        "treve"
-      ],
-      "shared_title_terms": [
-        "ends",
-        "russia",
-        "treve"
-      ],
-      "anchor_terms": [
-        "ends",
-        "russia",
-        "treve"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 17,
-      "matched_index": 7,
-      "score": 0.4656,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.2778,
-      "shared_terms": [
-        "strike",
-        "injured",
-        "kyiv",
-        "person",
-        "ends",
-        "russia",
-        "killed",
-        "ukraine",
-        "treve",
-        "one"
-      ],
-      "shared_title_terms": [
-        "ends",
-        "russia",
-        "strike",
-        "treve",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "ends",
-        "injured",
-        "killed",
-        "kyiv",
-        "person",
-        "russia",
-        "strike",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 17,
-      "matched_index": 14,
-      "score": 0.3731,
+      "article_index": 60,
+      "matched_index": 59,
+      "score": 0.3742,
       "title_jaccard": 0.4,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0,
@@ -388,173 +598,21 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 17,
-      "matched_index": 1,
-      "score": 0.3685,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.1667,
-      "shared_terms": [
-        "kiev",
-        "frappe",
-        "ukraine",
-        "attaque",
-        "treve",
-        "fin",
-        "autre",
-        "russie",
-        "personne"
-      ],
-      "shared_title_terms": [
-        "fin",
-        "frappe",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "attaque",
-        "autre",
-        "frappe",
-        "kiev",
-        "personne",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 0.6
-    },
-    {
-      "article_index": 29,
-      "matched_index": 24,
-      "score": 0.3357,
-      "title_jaccard": 0.2941,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0976,
-      "shared_terms": [
-        "netanyahou",
-        "eisenkot",
-        "partisan",
-        "violence",
-        "manifestation",
-        "israel",
-        "ministre",
-        "contre",
-        "premier"
-      ],
-      "shared_title_terms": [
-        "contre",
-        "eisenkot",
-        "israel",
-        "manifestation",
-        "netanyahou"
-      ],
-      "anchor_terms": [
-        "contre",
-        "eisenkot",
-        "israel",
-        "manifestation",
-        "ministre",
-        "netanyahou",
-        "partisan",
-        "violence"
-      ],
-      "delta_hours": 0.6
-    },
-    {
-      "article_index": 41,
-      "matched_index": 12,
-      "score": 0.3339,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.1562,
-      "shared_terms": [
-        "capitale",
-        "kiev",
-        "missile",
-        "heure",
-        "attaque",
-        "ukraine",
-        "treve",
-        "guerre",
-        "russie",
-        "noel",
-        "apre"
-      ],
-      "shared_title_terms": [
-        "guerre",
-        "kiev",
-        "russie",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "apre",
-        "capitale",
-        "guerre",
-        "heure",
-        "kiev",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 1.4
-    },
-    {
-      "article_index": 45,
-      "matched_index": 14,
-      "score": 0.4342,
-      "title_jaccard": 0.4167,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.1282,
-      "shared_terms": [
-        "prevue",
-        "vacance",
-        "kiev",
-        "troi",
-        "frappe",
-        "treve",
-        "fin",
-        "russie",
-        "premiere",
-        "noel",
-        "apre"
-      ],
-      "shared_title_terms": [
-        "apre",
-        "fin",
-        "frappe",
-        "kiev",
-        "noel"
-      ],
-      "anchor_terms": [
-        "apre",
-        "frappe",
-        "kiev",
-        "prevue",
-        "treve",
-        "troi",
-        "vacance"
-      ],
-      "delta_hours": 1.7
-    },
-    {
-      "article_index": 45,
-      "matched_index": 17,
-      "score": 0.3637,
+      "article_index": 60,
+      "matched_index": 26,
+      "score": 0.3464,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5714,
-      "description_jaccard": 0.122,
+      "description_jaccard": 0.0714,
       "shared_terms": [
-        "blessee",
         "kiev",
         "frappe",
-        "ukraine",
         "treve",
+        "ukraine",
         "fin",
         "russie",
         "personne",
-        "apre",
-        "ete"
+        "apre"
       ],
       "shared_title_terms": [
         "apre",
@@ -564,7 +622,6 @@
       ],
       "anchor_terms": [
         "apre",
-        "blessee",
         "frappe",
         "kiev",
         "personne",
@@ -573,329 +630,118 @@
       "delta_hours": 1.6
     },
     {
-      "article_index": 45,
-      "matched_index": 7,
-      "score": 0.3071,
-      "title_jaccard": 0.2857,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.1,
+      "article_index": 60,
+      "matched_index": 58,
+      "score": 0.4658,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.7143,
+      "description_jaccard": 0.2778,
       "shared_terms": [
-        "blesse",
-        "kiev",
-        "frappe",
-        "missile",
-        "ukraine",
+        "strike",
+        "injured",
+        "ends",
+        "person",
+        "kyiv",
+        "killed",
+        "russia",
         "treve",
+        "ukraine",
+        "one"
+      ],
+      "shared_title_terms": [
+        "ends",
+        "russia",
+        "strike",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "ends",
+        "injured",
+        "killed",
+        "kyiv",
+        "person",
+        "russia",
+        "strike",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 60,
+      "matched_index": 33,
+      "score": 0.2858,
+      "title_jaccard": 0.2353,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.0667,
+      "shared_terms": [
+        "frappe",
+        "treve",
+        "ukraine",
         "fin",
         "russie",
-        "personne",
+        "apre",
         "ete"
       ],
       "shared_title_terms": [
         "fin",
-        "frappe",
-        "missile",
-        "treve"
-      ],
-      "anchor_terms": [
-        "blesse",
-        "frappe",
-        "kiev",
-        "missile",
-        "personne",
-        "treve"
-      ],
-      "delta_hours": 1.9
-    },
-    {
-      "article_index": 49,
-      "matched_index": 1,
-      "score": 0.3891,
-      "title_jaccard": 0.375,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.0263,
-      "shared_terms": [
-        "zaporijjia",
-        "kiev",
-        "frappe",
-        "nuit",
-        "ukraine",
-        "treve",
-        "mort",
-        "russie",
-        "deux",
-        "noel"
-      ],
-      "shared_title_terms": [
-        "frappe",
-        "kiev",
-        "mort",
         "russie",
         "treve",
         "ukraine"
       ],
       "anchor_terms": [
         "frappe",
-        "kiev",
-        "mort",
         "russie",
         "treve",
         "ukraine"
       ],
-      "delta_hours": 2.5
+      "delta_hours": 1.3
     },
     {
-      "article_index": 49,
-      "matched_index": 17,
-      "score": 0.3765,
+      "article_index": 71,
+      "matched_index": 6,
+      "score": 0.4502,
       "title_jaccard": 0.4545,
       "title_overlap": 0.7143,
-      "description_jaccard": 0.0606,
+      "description_jaccard": 0.1304,
       "shared_terms": [
-        "kiev",
-        "frappe",
-        "ukraine",
-        "treve",
-        "russie",
-        "apre"
+        "tchadien",
+        "soldat",
+        "boko",
+        "tchad",
+        "haram",
+        "tue",
+        "attaque",
+        "pays"
       ],
       "shared_title_terms": [
-        "apre",
-        "frappe",
-        "russie",
-        "treve",
-        "ukraine"
+        "boko",
+        "haram",
+        "soldat",
+        "tchadien",
+        "tue"
       ],
       "anchor_terms": [
-        "apre",
-        "frappe",
-        "kiev",
-        "russie",
-        "treve",
-        "ukraine"
+        "attaque",
+        "boko",
+        "haram",
+        "soldat",
+        "tchad",
+        "tchadien"
       ],
-      "delta_hours": 1.9
+      "delta_hours": 3.8
     },
     {
-      "article_index": 49,
-      "matched_index": 45,
-      "score": 0.3129,
-      "title_jaccard": 0.2667,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.2128,
-      "shared_terms": [
-        "prolonger",
-        "moscou",
-        "kiev",
-        "frappe",
-        "missile",
-        "appel",
-        "ukraine",
-        "treve",
-        "mort",
-        "russie",
-        "noel",
-        "apre"
-      ],
-      "shared_title_terms": [
-        "apre",
-        "frappe",
-        "kiev",
-        "treve"
-      ],
-      "anchor_terms": [
-        "appel",
-        "apre",
-        "frappe",
-        "kiev",
-        "mort",
-        "moscou",
-        "prolonger",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 49,
-      "matched_index": 41,
-      "score": 0.4068,
-      "title_jaccard": 0.3846,
-      "title_overlap": 0.5556,
-      "description_jaccard": 0.1892,
-      "shared_terms": [
-        "capitale",
-        "kiev",
-        "frappe",
-        "missile",
-        "ukraine",
-        "treve",
-        "guerre",
-        "mort",
-        "russie",
-        "noel",
-        "apre"
-      ],
-      "shared_title_terms": [
-        "guerre",
-        "kiev",
-        "mort",
-        "russie",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "capitale",
-        "frappe",
-        "guerre",
-        "kiev",
-        "missile",
-        "mort",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 0.7
-    },
-    {
-      "article_index": 49,
-      "matched_index": 12,
-      "score": 0.3623,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.2188,
-      "shared_terms": [
-        "expiration",
-        "capitale",
-        "prolonger",
-        "moscou",
-        "kiev",
-        "missile",
-        "appel",
-        "ukraine",
-        "treve",
-        "guerre",
-        "russie",
-        "noel"
-      ],
-      "shared_title_terms": [
-        "guerre",
-        "kiev",
-        "russie",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "appel",
-        "capitale",
-        "guerre",
-        "kiev",
-        "moscou",
-        "prolonger",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 2.1
-    },
-    {
-      "article_index": 65,
-      "matched_index": 30,
-      "score": 0.3211,
-      "title_jaccard": 0.2222,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.1429,
-      "shared_terms": [
-        "quitte",
-        "moselle",
-        "meurthe",
-        "domicile",
-        "adolescente",
-        "joy",
-        "nuit",
-        "ans",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "adolescente",
-        "joy",
-        "meurthe",
-        "moselle"
-      ],
-      "anchor_terms": [
-        "adolescente",
-        "domicile",
-        "meurthe",
-        "moselle",
-        "nuit",
-        "quitte"
-      ],
-      "delta_hours": 1.4
-    },
-    {
-      "article_index": 66,
-      "matched_index": 43,
-      "score": 0.4989,
-      "title_jaccard": 0.625,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "tops",
-        "ebola",
-        "toll",
-        "death",
-        "congo",
-        "000"
-      ],
-      "shared_title_terms": [
-        "000",
-        "congo",
-        "death",
-        "ebola",
-        "toll"
-      ],
-      "anchor_terms": [
-        "congo",
-        "death",
-        "ebola",
-        "toll"
-      ],
-      "delta_hours": 0.8
-    },
-    {
-      "article_index": 68,
-      "matched_index": 43,
-      "score": 0.5175,
-      "title_jaccard": 0.5714,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.0556,
-      "shared_terms": [
-        "ebola",
-        "rdc",
-        "000",
-        "mort"
-      ],
-      "shared_title_terms": [
-        "000",
-        "ebola",
-        "mort",
-        "rdc"
-      ],
-      "anchor_terms": [
-        "ebola",
-        "mort"
-      ],
-      "delta_hours": 0.9
-    },
-    {
-      "article_index": 68,
-      "matched_index": 66,
-      "score": 0.366,
+      "article_index": 86,
+      "matched_index": 84,
+      "score": 0.3662,
       "title_jaccard": 0.3636,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "epidemie",
         "ebola",
+        "epidemie",
         "congo",
         "000",
         "mort"
@@ -914,51 +760,17 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 78,
-      "matched_index": 44,
-      "score": 0.5743,
-      "title_jaccard": 0.75,
-      "title_overlap": 0.8571,
-      "description_jaccard": 0.087,
-      "shared_terms": [
-        "tchadien",
-        "soldat",
-        "haram",
-        "tchad",
-        "boko",
-        "tue",
-        "attaque"
-      ],
-      "shared_title_terms": [
-        "attaque",
-        "boko",
-        "haram",
-        "soldat",
-        "tchadien",
-        "tue"
-      ],
-      "anchor_terms": [
-        "attaque",
-        "boko",
-        "haram",
-        "soldat",
-        "tchad",
-        "tchadien"
-      ],
-      "delta_hours": 1.8
-    },
-    {
-      "article_index": 79,
-      "matched_index": 45,
-      "score": 0.5457,
+      "article_index": 94,
+      "matched_index": 26,
+      "score": 0.5475,
       "title_jaccard": 0.6364,
       "title_overlap": 0.875,
-      "description_jaccard": 0.1905,
+      "description_jaccard": 0.1951,
       "shared_terms": [
-        "peu",
         "kiev",
-        "temp",
+        "peu",
         "frappe",
+        "temp",
         "missile",
         "treve",
         "fin",
@@ -984,12 +796,12 @@
         "temp",
         "treve"
       ],
-      "delta_hours": 2.4
+      "delta_hours": 5.5
     },
     {
-      "article_index": 79,
-      "matched_index": 14,
-      "score": 0.5324,
+      "article_index": 94,
+      "matched_index": 59,
+      "score": 0.534,
       "title_jaccard": 0.6667,
       "title_overlap": 0.8571,
       "description_jaccard": 0.04,
@@ -1020,239 +832,9 @@
       "delta_hours": 4.0
     },
     {
-      "article_index": 79,
-      "matched_index": 17,
-      "score": 0.448,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.0769,
-      "shared_terms": [
-        "kiev",
-        "frappe",
-        "treve",
-        "fin",
-        "russie",
-        "apre"
-      ],
-      "shared_title_terms": [
-        "apre",
-        "fin",
-        "frappe",
-        "russie",
-        "treve"
-      ],
-      "anchor_terms": [
-        "apre",
-        "frappe",
-        "kiev",
-        "russie",
-        "treve"
-      ],
-      "delta_hours": 3.9
-    },
-    {
-      "article_index": 80,
-      "matched_index": 78,
-      "score": 0.5495,
-      "title_jaccard": 0.6,
-      "title_overlap": 0.8571,
-      "description_jaccard": 0.1364,
-      "shared_terms": [
-        "lac",
-        "tchadien",
-        "soldat",
-        "tchad",
-        "haram",
-        "boko",
-        "tue",
-        "armee",
-        "pres",
-        "attaque"
-      ],
-      "shared_title_terms": [
-        "armee",
-        "boko",
-        "haram",
-        "soldat",
-        "tchadien",
-        "tue"
-      ],
-      "anchor_terms": [
-        "armee",
-        "attaque",
-        "boko",
-        "haram",
-        "soldat",
-        "tchad",
-        "tchadien"
-      ],
-      "delta_hours": 1.2
-    },
-    {
-      "article_index": 80,
-      "matched_index": 44,
-      "score": 0.4491,
-      "title_jaccard": 0.4545,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.1304,
-      "shared_terms": [
-        "tchadien",
-        "soldat",
-        "haram",
-        "tchad",
-        "boko",
-        "tue",
-        "attaque",
-        "pays"
-      ],
-      "shared_title_terms": [
-        "boko",
-        "haram",
-        "soldat",
-        "tchadien",
-        "tue"
-      ],
-      "anchor_terms": [
-        "attaque",
-        "boko",
-        "haram",
-        "soldat",
-        "tchad",
-        "tchadien"
-      ],
-      "delta_hours": 3.0
-    },
-    {
-      "article_index": 86,
-      "matched_index": 31,
-      "score": 0.4983,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.125,
-      "shared_terms": [
-        "retraite",
-        "bresil",
-        "incendie",
-        "maison",
-        "tuee",
-        "sud",
-        "autre",
-        "personne",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "bresil",
-        "incendie",
-        "maison",
-        "retraite"
-      ],
-      "anchor_terms": [
-        "autre",
-        "bresil",
-        "incendie",
-        "maison",
-        "retraite"
-      ],
-      "delta_hours": 4.2
-    },
-    {
-      "article_index": 89,
-      "matched_index": 64,
-      "score": 0.2893,
-      "title_jaccard": 0.2222,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.0769,
-      "shared_terms": [
-        "jazeera",
-        "network",
-        "pakistan",
-        "move",
-        "attack"
-      ],
-      "shared_title_terms": [
-        "jazeera",
-        "pakistan"
-      ],
-      "anchor_terms": [
-        "attack",
-        "jazeera",
-        "move",
-        "pakistan"
-      ],
-      "delta_hours": 3.8
-    },
-    {
-      "article_index": 100,
-      "matched_index": 87,
-      "score": 0.2917,
-      "title_jaccard": 0.1667,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.2222,
-      "shared_terms": [
-        "terrain",
-        "glissement",
-        "equateur",
-        "suite",
-        "personne"
-      ],
-      "shared_title_terms": [
-        "glissement",
-        "terrain"
-      ],
-      "anchor_terms": [
-        "glissement",
-        "personne",
-        "suite",
-        "terrain"
-      ],
-      "delta_hours": 3.9
-    },
-    {
-      "article_index": 198,
-      "matched_index": 178,
-      "score": 0.6666,
-      "title_jaccard": 1.0,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.0278,
-      "shared_terms": [
-        "conviennent",
-        "six",
-        "prolonger",
-        "commerciale",
-        "restriction",
-        "chine",
-        "mois",
-        "unis",
-        "treve",
-        "etat"
-      ],
-      "shared_title_terms": [
-        "chine",
-        "commerciale",
-        "conviennent",
-        "etat",
-        "mois",
-        "prolonger",
-        "six",
-        "treve",
-        "unis"
-      ],
-      "anchor_terms": [
-        "chine",
-        "commerciale",
-        "conviennent",
-        "etat",
-        "mois",
-        "prolonger",
-        "restriction",
-        "treve"
-      ],
-      "delta_hours": 7.9
-    },
-    {
       "article_index": 216,
       "matched_index": 184,
-      "score": 0.2832,
+      "score": 0.2834,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1,
