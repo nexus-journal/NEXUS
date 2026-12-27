@@ -1,55 +1,56 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-27T19:58:27.103276+00:00",
+  "generated_at": "2026-12-27T20:28:37.144654+00:00",
   "input_article_count": 279,
   "valid_unique_article_count": 279,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 14,
-  "grouped_article_count": 40,
-  "unmatched_article_count": 239,
+  "event_count": 13,
+  "grouped_article_count": 42,
+  "unmatched_article_count": 237,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "5499d7cc6afb",
-      "title": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola",
+      "id": "b0091f337979",
+      "title": "Les États-Unis renforcent leur présence militaire près de Cuba alors que les spéculations de grève augmentent",
       "article_count": 6,
       "source_count": 6,
       "sources": [
-        "BBC News",
+        "Al Jazeera",
+        "CNBC",
+        "Defense News",
+        "Financial Times",
+        "Sky News",
+        "The Guardian"
+      ],
+      "keywords": [
+        "cuba"
+      ],
+      "match_score": 0.3048,
+      "match_floor": 0.2424,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "fb9fb47b7182",
+      "title": "Cameroun: après la bousculade meurtrière au concert de Tiakola, les spectateurs font part de leur colère",
+      "article_count": 6,
+      "source_count": 6,
+      "sources": [
         "Deutsche Welle",
         "Le Monde",
+        "RFI",
         "Sky News",
         "The Guardian",
         "The New York Times"
       ],
       "keywords": [
+        "rappeur",
         "concert"
       ],
-      "match_score": 0.3644,
-      "match_floor": 0.2463,
+      "match_score": 0.3441,
+      "match_floor": 0.2424,
       "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "f749bb0f33d4",
-      "title": "Israël intensifie son action militaire au Liban avec des frappes aériennes visant le Hezbollah",
-      "article_count": 4,
-      "source_count": 4,
-      "sources": [
-        "BBC News",
-        "Libération",
-        "NPR",
-        "The Guardian"
-      ],
-      "keywords": [
-        "hezbollah",
-        "israelienne",
-        "frappe"
-      ],
-      "match_score": 0.2846,
-      "match_floor": 0.2595,
-      "match_label": "À vérifier"
     },
     {
       "id": "e5fa268e15b1",
@@ -63,8 +64,8 @@
       ],
       "keywords": [
         "motte",
-        "manege",
         "fillette",
+        "manege",
         "grande",
         "ans"
       ],
@@ -73,41 +74,95 @@
       "match_label": "Signal textuel modéré"
     },
     {
-      "id": "9b240d5c31d3",
-      "title": "Le nombre de cas confirmés d’Ebola au Congo dépasse les 14 000, selon le gouvernement",
+      "id": "03e26c454532",
+      "title": "«On a éveillé des consciences qui étaient en dormance» : la marche antiraciste entamée à Marseille est arrivée à Trappes",
       "article_count": 3,
       "source_count": 3,
       "sources": [
-        "Al Jazeera",
-        "NPR",
-        "Sky News"
+        "France 24",
+        "Libération",
+        "RFI"
       ],
       "keywords": [
-        "epidemie",
-        "ebola",
-        "000"
+        "marseille",
+        "bossio",
+        "trappe",
+        "wangi",
+        "pengo",
+        "marche",
+        "fin"
       ],
-      "match_score": 0.3769,
-      "match_floor": 0.3457,
-      "match_label": "Signal textuel modéré"
+      "match_score": 0.3313,
+      "match_floor": 0.2881,
+      "match_label": "À vérifier"
     },
     {
-      "id": "43aa07fdb040",
-      "title": "Les États-Unis renforcent leur présence militaire près de Cuba alors que les spéculations de grève augmentent",
+      "id": "5b08852268b8",
+      "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal",
       "article_count": 3,
       "source_count": 3,
       "sources": [
-        "CNBC",
-        "Defense News",
-        "Financial Times"
+        "franceinfo",
+        "Le Monde",
+        "Libération"
       ],
       "keywords": [
-        "cuba",
-        "militaire"
+        "moselle",
+        "meurthe",
+        "joy",
+        "canal",
+        "disparition",
+        "recherche",
+        "ans"
       ],
-      "match_score": 0.3379,
-      "match_floor": 0.2423,
-      "match_label": "Signal textuel modéré"
+      "match_score": 0.3466,
+      "match_floor": 0.2894,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "3369d5fcf7c2",
+      "title": "Finlande : l’engin volant abattu mercredi était bien un missile de croisière russe Kh-101, confirme la police",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "franceinfo",
+        "Le Figaro",
+        "Le Monde"
+      ],
+      "keywords": [
+        "101",
+        "volant",
+        "finlande",
+        "explosif",
+        "engin",
+        "abattu",
+        "confirme",
+        "enquete"
+      ],
+      "match_score": 0.5949,
+      "match_floor": 0.5487,
+      "match_label": "Signal textuel fort"
+    },
+    {
+      "id": "40d6448929f7",
+      "title": "Israël intensifie son action militaire au Liban avec des frappes aériennes visant le Hezbollah",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "BBC News",
+        "NPR",
+        "The Guardian"
+      ],
+      "keywords": [
+        "israelienne",
+        "hezbollah",
+        "frappe",
+        "attaque",
+        "mois"
+      ],
+      "match_score": 0.3013,
+      "match_floor": 0.2736,
+      "match_label": "À vérifier"
     },
     {
       "id": "f74cefe078dd",
@@ -125,77 +180,8 @@
         "ukraine",
         "russie"
       ],
-      "match_score": 0.34,
-      "match_floor": 0.2834,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "cda78babbbcc",
-      "title": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "franceinfo",
-        "Le Monde"
-      ],
-      "keywords": [
-        "101",
-        "finlande",
-        "explosif",
-        "engin",
-        "volant",
-        "technique",
-        "confirme",
-        "abattu"
-      ],
-      "match_score": 0.6876,
-      "match_floor": 0.6876,
-      "match_label": "Signal textuel fort"
-    },
-    {
-      "id": "1fd99ca985b2",
-      "title": "Racisme en France: de Marseille à Trappes, la marche contre les discriminations prend fin",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "France 24",
-        "RFI"
-      ],
-      "keywords": [
-        "trappe",
-        "pengo",
-        "wangi",
-        "marseille",
-        "bossio",
-        "hommage",
-        "racisme",
-        "france"
-      ],
-      "match_score": 0.3985,
-      "match_floor": 0.3985,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "910b56c0e122",
-      "title": "Disparition de Joy, 15 ans : le canal de Bauzemont partiellement vidé pour retrouver l’adolescente",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "franceinfo",
-        "Libération"
-      ],
-      "keywords": [
-        "meurthe",
-        "moselle",
-        "adolescente",
-        "joy",
-        "vide",
-        "canal",
-        "disparition",
-        "veille"
-      ],
-      "match_score": 0.3395,
-      "match_floor": 0.3395,
+      "match_score": 0.3399,
+      "match_floor": 0.2831,
       "match_label": "À vérifier"
     },
     {
@@ -218,26 +204,23 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "7029292c99a4",
-      "title": "La CARICOM propose une médiation entre Cuba et les États-Unis dans un contexte de tensions croissantes",
+      "id": "f6d62ef2dac0",
+      "title": "Le nombre de cas confirmés d’Ebola au Congo dépasse les 14 000, selon le gouvernement",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "Al Jazeera",
-        "RFI"
+        "NPR",
+        "Sky News"
       ],
       "keywords": [
-        "propose",
-        "caricom",
-        "tension",
-        "cuba",
-        "ile",
-        "militaire",
-        "unis",
-        "etat"
+        "epidemie",
+        "ebola",
+        "congo",
+        "000",
+        "gouvernement"
       ],
-      "match_score": 0.329,
-      "match_floor": 0.329,
+      "match_score": 0.3464,
+      "match_floor": 0.3464,
       "match_label": "À vérifier"
     },
     {
@@ -253,13 +236,13 @@
         "pompe",
         "iss",
         "sortie",
-        "internationale",
         "astronaute",
+        "internationale",
         "station",
         "spatiale"
       ],
-      "match_score": 0.3247,
-      "match_floor": 0.3247,
+      "match_score": 0.3249,
+      "match_floor": 0.3249,
       "match_label": "À vérifier"
     },
     {
@@ -280,8 +263,8 @@
         "ans",
         "apre"
       ],
-      "match_score": 0.3035,
-      "match_floor": 0.3035,
+      "match_score": 0.3034,
+      "match_floor": 0.3034,
       "match_label": "À vérifier"
     },
     {
@@ -300,28 +283,149 @@
         "ukraine",
         "dit"
       ],
-      "match_score": 0.2834,
-      "match_floor": 0.2834,
+      "match_score": 0.2836,
+      "match_floor": 0.2836,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 6,
+      "article_index": 13,
+      "matched_index": 10,
+      "score": 0.5494,
+      "title_jaccard": 0.6923,
+      "title_overlap": 0.8182,
+      "description_jaccard": 0.0833,
+      "shared_terms": [
+        "101",
+        "volant",
+        "finlande",
+        "explosif",
+        "engin",
+        "abattu",
+        "charge",
+        "confirme",
+        "enquete",
+        "missile",
+        "russie",
+        "etait"
+      ],
+      "shared_title_terms": [
+        "101",
+        "abattu",
+        "confirme",
+        "engin",
+        "etait",
+        "finlande",
+        "missile",
+        "russie",
+        "volant"
+      ],
+      "anchor_terms": [
+        "abattu",
+        "charge",
+        "confirme",
+        "engin",
+        "etait",
+        "explosif",
+        "finlande",
+        "missile",
+        "russie",
+        "volant"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 14,
       "matched_index": 1,
-      "score": 0.6876,
+      "score": 0.3081,
+      "title_jaccard": 0.1875,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.225,
+      "shared_terms": [
+        "attentat",
+        "yveline",
+        "pengo",
+        "marseille",
+        "bossio",
+        "ensemble",
+        "trappe",
+        "wangi",
+        "vivre",
+        "marche",
+        "fin",
+        "decembre"
+      ],
+      "shared_title_terms": [
+        "marche",
+        "marseille",
+        "trappe"
+      ],
+      "anchor_terms": [
+        "attentat",
+        "bossio",
+        "decembre",
+        "ensemble",
+        "marche",
+        "marseille",
+        "pengo",
+        "trappe",
+        "vivre",
+        "wangi",
+        "yveline"
+      ],
+      "delta_hours": 0.5
+    },
+    {
+      "article_index": 15,
+      "matched_index": 3,
+      "score": 0.2894,
+      "title_jaccard": 0.1765,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.1081,
+      "shared_terms": [
+        "bauzemont",
+        "trottinette",
+        "vidange",
+        "meurthe",
+        "moselle",
+        "canal",
+        "joy",
+        "operation",
+        "disparition",
+        "telephone",
+        "recherche",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "canal",
+        "disparition",
+        "joy"
+      ],
+      "anchor_terms": [
+        "canal",
+        "disparition",
+        "telephone",
+        "trottinette"
+      ],
+      "delta_hours": 0.4
+    },
+    {
+      "article_index": 18,
+      "matched_index": 13,
+      "score": 0.6865,
       "title_jaccard": 1.0,
       "title_overlap": 1.0,
       "description_jaccard": 0.0606,
       "shared_terms": [
         "101",
+        "volant",
         "finlande",
+        "technique",
         "explosif",
         "engin",
-        "volant",
-        "technique",
-        "confirme",
         "abattu",
+        "confirme",
         "enquete",
         "missile",
         "russie",
@@ -356,8 +460,52 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 13,
-      "matched_index": 8,
+      "article_index": 18,
+      "matched_index": 10,
+      "score": 0.5487,
+      "title_jaccard": 0.6923,
+      "title_overlap": 0.8182,
+      "description_jaccard": 0.04,
+      "shared_terms": [
+        "101",
+        "volant",
+        "finlande",
+        "explosif",
+        "engin",
+        "abattu",
+        "confirme",
+        "enquete",
+        "missile",
+        "russie",
+        "etait"
+      ],
+      "shared_title_terms": [
+        "101",
+        "abattu",
+        "confirme",
+        "engin",
+        "etait",
+        "finlande",
+        "missile",
+        "russie",
+        "volant"
+      ],
+      "anchor_terms": [
+        "abattu",
+        "confirme",
+        "engin",
+        "etait",
+        "explosif",
+        "finlande",
+        "missile",
+        "russie",
+        "volant"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 25,
+      "matched_index": 20,
       "score": 0.322,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
@@ -381,8 +529,48 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 32,
-      "matched_index": 5,
+      "article_index": 27,
+      "matched_index": 12,
+      "score": 0.38,
+      "title_jaccard": 0.3636,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.0893,
+      "shared_terms": [
+        "mediate",
+        "caricom",
+        "tension",
+        "amid",
+        "caribbean",
+        "offer",
+        "cuba",
+        "island",
+        "trump",
+        "between",
+        "government",
+        "military"
+      ],
+      "shared_title_terms": [
+        "between",
+        "cuba",
+        "mediate",
+        "offer"
+      ],
+      "anchor_terms": [
+        "between",
+        "caribbean",
+        "cuba",
+        "government",
+        "island",
+        "mediate",
+        "military",
+        "offer",
+        "trump"
+      ],
+      "delta_hours": 0.5
+    },
+    {
+      "article_index": 41,
+      "matched_index": 17,
       "score": 0.5298,
       "title_jaccard": 0.6,
       "title_overlap": 0.8571,
@@ -390,12 +578,12 @@
       "shared_terms": [
         "montpellier",
         "meurt",
-        "tombee",
-        "accident",
         "serait",
+        "accident",
+        "tombee",
         "motte",
-        "manege",
         "fillette",
+        "manege",
         "grande",
         "ans"
       ],
@@ -420,19 +608,19 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 32,
-      "matched_index": 10,
-      "score": 0.5458,
+      "article_index": 41,
+      "matched_index": 22,
+      "score": 0.5457,
       "title_jaccard": 0.6,
       "title_overlap": 0.8571,
       "description_jaccard": 0.1935,
       "shared_terms": [
-        "placee",
-        "vue",
         "meurt",
+        "vue",
+        "placee",
         "motte",
-        "manege",
         "fillette",
+        "manege",
         "garde",
         "grande",
         "personne",
@@ -460,18 +648,58 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 40,
-      "matched_index": 5,
+      "article_index": 42,
+      "matched_index": 9,
+      "score": 0.4003,
+      "title_jaccard": 0.4286,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0962,
+      "shared_terms": [
+        "meurtriere",
+        "tiakola",
+        "bousculade",
+        "yaounde",
+        "cameroun",
+        "concert",
+        "rappeur",
+        "cour",
+        "decembre",
+        "apre"
+      ],
+      "shared_title_terms": [
+        "apre",
+        "bousculade",
+        "cameroun",
+        "concert",
+        "meurtriere",
+        "tiakola"
+      ],
+      "anchor_terms": [
+        "apre",
+        "bousculade",
+        "cameroun",
+        "concert",
+        "cour",
+        "decembre",
+        "meurtriere",
+        "tiakola",
+        "yaounde"
+      ],
+      "delta_hours": 1.6
+    },
+    {
+      "article_index": 47,
+      "matched_index": 17,
       "score": 0.43,
       "title_jaccard": 0.4545,
       "title_overlap": 0.7143,
       "description_jaccard": 0.0741,
       "shared_terms": [
-        "tombee",
         "accident",
+        "tombee",
         "motte",
-        "manege",
         "fillette",
+        "manege",
         "grande",
         "ans"
       ],
@@ -493,18 +721,18 @@
       "delta_hours": 1.6
     },
     {
-      "article_index": 40,
-      "matched_index": 32,
+      "article_index": 47,
+      "matched_index": 41,
       "score": 0.5508,
       "title_jaccard": 0.75,
       "title_overlap": 0.8571,
       "description_jaccard": 0.0571,
       "shared_terms": [
-        "tombee",
         "accident",
+        "tombee",
         "motte",
-        "manege",
         "fillette",
+        "manege",
         "grande",
         "ans"
       ],
@@ -527,17 +755,17 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 40,
-      "matched_index": 10,
-      "score": 0.4262,
+      "article_index": 47,
+      "matched_index": 22,
+      "score": 0.4261,
       "title_jaccard": 0.4545,
       "title_overlap": 0.7143,
       "description_jaccard": 0.0909,
       "shared_terms": [
         "motte",
-        "morte",
-        "manege",
         "fillette",
+        "manege",
+        "morte",
         "grande",
         "ans"
       ],
@@ -557,50 +785,57 @@
       "delta_hours": 1.4
     },
     {
-      "article_index": 43,
-      "matched_index": 21,
-      "score": 0.4218,
-      "title_jaccard": 0.4,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.0417,
+      "article_index": 50,
+      "matched_index": 3,
+      "score": 0.4113,
+      "title_jaccard": 0.4667,
+      "title_overlap": 0.6364,
+      "description_jaccard": 0.0541,
       "shared_terms": [
-        "ebola",
-        "outbreak",
-        "congo",
-        "case",
-        "number",
-        "000"
+        "valentin",
+        "meurthe",
+        "moselle",
+        "canal",
+        "joy",
+        "disparition",
+        "recherche",
+        "ans"
       ],
       "shared_title_terms": [
-        "000",
-        "case",
-        "congo",
-        "ebola"
+        "canal",
+        "disparition",
+        "joy",
+        "meurthe",
+        "moselle",
+        "recherche",
+        "valentin"
       ],
       "anchor_terms": [
-        "case",
-        "congo",
-        "ebola",
-        "outbreak"
+        "canal",
+        "disparition",
+        "meurthe",
+        "moselle",
+        "recherche",
+        "valentin"
       ],
-      "delta_hours": 1.1
+      "delta_hours": 2.2
     },
     {
-      "article_index": 44,
-      "matched_index": 3,
-      "score": 0.3395,
+      "article_index": 50,
+      "matched_index": 15,
+      "score": 0.3392,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1579,
       "shared_terms": [
+        "adolescente",
+        "vide",
         "meurthe",
         "moselle",
-        "adolescente",
-        "joy",
-        "vide",
-        "canal",
-        "disparition",
         "veille",
+        "canal",
+        "joy",
+        "disparition",
         "recherche",
         "noel",
         "ans",
@@ -622,21 +857,21 @@
       "delta_hours": 1.8
     },
     {
-      "article_index": 50,
-      "matched_index": 36,
+      "article_index": 54,
+      "matched_index": 44,
       "score": 0.2736,
       "title_jaccard": 0.1538,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1633,
       "shared_terms": [
         "commandant",
+        "israelienne",
         "eisenkot",
         "hezbollah",
         "gadi",
-        "israelienne",
         "frappe",
-        "ministre",
         "attaque",
+        "ministre",
         "mois",
         "premier"
       ],
@@ -657,8 +892,8 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 53,
-      "matched_index": 41,
+      "article_index": 57,
+      "matched_index": 48,
       "score": 0.3746,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
@@ -669,8 +904,8 @@
         "strike",
         "missile",
         "using",
-        "attack",
-        "ukraine"
+        "ukraine",
+        "attack"
       ],
       "shared_title_terms": [
         "ballistic",
@@ -689,21 +924,59 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 57,
-      "matched_index": 34,
+      "article_index": 61,
+      "matched_index": 9,
+      "score": 0.3597,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.1591,
+      "shared_terms": [
+        "franco",
+        "congolai",
+        "tiakola",
+        "bousculade",
+        "cameroun",
+        "yaounde",
+        "concert",
+        "rappeur",
+        "capitale",
+        "mort"
+      ],
+      "shared_title_terms": [
+        "bousculade",
+        "cameroun",
+        "concert",
+        "tiakola"
+      ],
+      "anchor_terms": [
+        "bousculade",
+        "cameroun",
+        "capitale",
+        "concert",
+        "congolai",
+        "franco",
+        "rappeur",
+        "tiakola",
+        "yaounde"
+      ],
+      "delta_hours": 2.8
+    },
+    {
+      "article_index": 61,
+      "matched_index": 42,
       "score": 0.3567,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1579,
       "shared_terms": [
-        "yaounde",
-        "cameroun",
-        "bousculade",
-        "rappeur",
-        "tiakola",
         "foule",
+        "tiakola",
+        "bousculade",
+        "cameroun",
         "stade",
+        "yaounde",
         "concert",
+        "rappeur",
         "personne"
       ],
       "shared_title_terms": [
@@ -725,53 +998,20 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 62,
-      "matched_index": 16,
-      "score": 0.329,
-      "title_jaccard": 0.3846,
-      "title_overlap": 0.5556,
-      "description_jaccard": 0.0465,
-      "shared_terms": [
-        "propose",
-        "caricom",
-        "tension",
-        "cuba",
-        "ile",
-        "militaire",
-        "unis",
-        "etat"
-      ],
-      "shared_title_terms": [
-        "caricom",
-        "cuba",
-        "etat",
-        "propose",
-        "unis"
-      ],
-      "anchor_terms": [
-        "caricom",
-        "cuba",
-        "etat",
-        "militaire",
-        "propose"
-      ],
-      "delta_hours": 2.4
-    },
-    {
-      "article_index": 64,
-      "matched_index": 57,
-      "score": 0.3757,
+      "article_index": 66,
+      "matched_index": 61,
+      "score": 0.3755,
       "title_jaccard": 0.2308,
       "title_overlap": 0.5,
       "description_jaccard": 0.3,
       "shared_terms": [
         "congolese",
-        "french",
-        "stadium",
-        "yaounde",
         "crush",
+        "french",
         "cameroon",
+        "stadium",
         "tiakola",
+        "yaounde",
         "capital",
         "concert",
         "thousand",
@@ -800,21 +1040,21 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 64,
-      "matched_index": 34,
-      "score": 0.2844,
+      "article_index": 66,
+      "matched_index": 42,
+      "score": 0.2847,
       "title_jaccard": 0.2143,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1765,
       "shared_terms": [
         "entree",
-        "yaounde",
-        "cameroun",
-        "rappeur",
-        "tiakola",
-        "stade",
-        "concert",
         "francai",
+        "tiakola",
+        "cameroun",
+        "stade",
+        "yaounde",
+        "concert",
+        "rappeur",
         "produit",
         "autre",
         "personne",
@@ -841,23 +1081,23 @@
       "delta_hours": 1.5
     },
     {
-      "article_index": 65,
-      "matched_index": 64,
+      "article_index": 67,
+      "matched_index": 66,
       "score": 0.4959,
       "title_jaccard": 0.5,
       "title_overlap": 0.75,
       "description_jaccard": 0.1622,
       "shared_terms": [
         "fans",
-        "french",
-        "rapper",
-        "stadium",
-        "yaounde",
         "crush",
+        "rapper",
+        "french",
         "cameroon",
+        "stadium",
         "tiakola",
-        "concert",
+        "yaounde",
         "capital",
+        "concert",
         "least",
         "killed"
       ],
@@ -885,21 +1125,21 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 65,
-      "matched_index": 57,
-      "score": 0.4418,
+      "article_index": 67,
+      "matched_index": 61,
+      "score": 0.4419,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.16,
       "shared_terms": [
-        "french",
-        "stadium",
-        "yaounde",
         "crush",
+        "french",
         "cameroon",
+        "stadium",
         "tiakola",
-        "concert",
+        "yaounde",
         "capital",
+        "concert",
         "killed"
       ],
       "shared_title_terms": [
@@ -921,20 +1161,20 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 65,
-      "matched_index": 34,
-      "score": 0.3711,
+      "article_index": 67,
+      "matched_index": 42,
+      "score": 0.3712,
       "title_jaccard": 0.3636,
       "title_overlap": 0.8,
       "description_jaccard": 0.0882,
       "shared_terms": [
-        "yaounde",
-        "cameroun",
-        "rappeur",
+        "francai",
         "tiakola",
+        "cameroun",
         "stade",
+        "yaounde",
         "concert",
-        "francai"
+        "rappeur"
       ],
       "shared_title_terms": [
         "cameroun",
@@ -954,9 +1194,9 @@
       "delta_hours": 1.6
     },
     {
-      "article_index": 68,
-      "matched_index": 35,
-      "score": 0.3035,
+      "article_index": 70,
+      "matched_index": 43,
+      "score": 0.3034,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0909,
@@ -984,17 +1224,17 @@
       "delta_hours": 2.2
     },
     {
-      "article_index": 72,
-      "matched_index": 65,
-      "score": 0.3569,
+      "article_index": 74,
+      "matched_index": 67,
+      "score": 0.3571,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.0455,
       "shared_terms": [
         "rapper",
         "cameroon",
-        "concert",
         "capital",
+        "concert",
         "least",
         "killed",
         "before"
@@ -1015,8 +1255,8 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 72,
-      "matched_index": 64,
+      "article_index": 74,
+      "matched_index": 66,
       "score": 0.3493,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
@@ -1025,8 +1265,8 @@
         "rapper",
         "die",
         "cameroon",
-        "concert",
         "capital",
+        "concert",
         "least",
         "killed",
         "before",
@@ -1051,16 +1291,16 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 72,
-      "matched_index": 57,
-      "score": 0.2758,
+      "article_index": 74,
+      "matched_index": 61,
+      "score": 0.2757,
       "title_jaccard": 0.2,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1071,
       "shared_terms": [
         "bousculade",
-        "rappeur",
         "concert",
+        "rappeur",
         "capitale",
         "personne"
       ],
@@ -1077,125 +1317,20 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 73,
-      "matched_index": 57,
-      "score": 0.5063,
-      "title_jaccard": 0.625,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.0345,
-      "shared_terms": [
-        "stadium",
-        "crush",
-        "cameroon",
-        "tiakola",
-        "concert",
-        "killed",
-        "people"
-      ],
-      "shared_title_terms": [
-        "cameroon",
-        "concert",
-        "crush",
-        "killed",
-        "tiakola"
-      ],
-      "anchor_terms": [
-        "cameroon",
-        "concert",
-        "crush",
-        "killed",
-        "people",
-        "tiakola"
-      ],
-      "delta_hours": 1.5
-    },
-    {
-      "article_index": 73,
-      "matched_index": 65,
-      "score": 0.4433,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "stadium",
-        "crush",
-        "cameroon",
-        "tiakola",
-        "concert",
-        "killed",
-        "before"
-      ],
-      "shared_title_terms": [
-        "before",
-        "cameroon",
-        "concert",
-        "crush",
-        "killed"
-      ],
-      "anchor_terms": [
-        "before",
-        "cameroon",
-        "concert",
-        "crush",
-        "killed"
-      ],
-      "delta_hours": 1.1
-    },
-    {
-      "article_index": 73,
-      "matched_index": 64,
-      "score": 0.435,
-      "title_jaccard": 0.4167,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.1,
-      "shared_terms": [
-        "entrance",
-        "witnesse",
-        "stadium",
-        "venue",
-        "crush",
-        "cameroon",
-        "tiakola",
-        "concert",
-        "killed",
-        "before",
-        "people"
-      ],
-      "shared_title_terms": [
-        "before",
-        "cameroon",
-        "crush",
-        "stadium",
-        "tiakola"
-      ],
-      "anchor_terms": [
-        "before",
-        "cameroon",
-        "crush",
-        "entrance",
-        "people",
-        "stadium",
-        "tiakola",
-        "venue",
-        "witnesse"
-      ],
-      "delta_hours": 1.2
-    },
-    {
-      "article_index": 76,
-      "matched_index": 2,
-      "score": 0.3985,
+      "article_index": 77,
+      "matched_index": 14,
+      "score": 0.3977,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.3214,
       "shared_terms": [
-        "trappe",
-        "pengo",
-        "wangi",
-        "marseille",
-        "bossio",
         "hommage",
         "racisme",
+        "bossio",
+        "marseille",
+        "trappe",
+        "wangi",
+        "pengo",
         "france",
         "marche",
         "fin",
@@ -1222,23 +1357,54 @@
       "delta_hours": 4.3
     },
     {
-      "article_index": 79,
-      "matched_index": 36,
-      "score": 0.3543,
+      "article_index": 77,
+      "matched_index": 1,
+      "score": 0.2881,
+      "title_jaccard": 0.1875,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.1724,
+      "shared_terms": [
+        "marseille",
+        "bossio",
+        "trappe",
+        "wangi",
+        "pengo",
+        "marche",
+        "fin"
+      ],
+      "shared_title_terms": [
+        "marche",
+        "marseille",
+        "trappe"
+      ],
+      "anchor_terms": [
+        "bossio",
+        "marche",
+        "marseille",
+        "pengo",
+        "trappe",
+        "wangi"
+      ],
+      "delta_hours": 4.9
+    },
+    {
+      "article_index": 80,
+      "matched_index": 44,
+      "score": 0.3546,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.1698,
       "shared_terms": [
         "liban",
-        "hezbollah",
-        "responsable",
-        "israel",
         "israelienne",
+        "hezbollah",
+        "israel",
+        "responsable",
         "frappe",
-        "region",
         "attaque",
-        "mois",
-        "militaire"
+        "region",
+        "militaire",
+        "mois"
       ],
       "shared_title_terms": [
         "hezbollah",
@@ -1261,17 +1427,17 @@
       "delta_hours": 3.4
     },
     {
-      "article_index": 79,
-      "matched_index": 50,
-      "score": 0.2752,
+      "article_index": 80,
+      "matched_index": 54,
+      "score": 0.2756,
       "title_jaccard": 0.1667,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1481,
       "shared_terms": [
-        "hezbollah",
-        "tue",
         "israelienne",
+        "hezbollah",
         "frappe",
+        "tue",
         "attaque",
         "mois"
       ],
@@ -1289,8 +1455,8 @@
     },
     {
       "article_index": 105,
-      "matched_index": 22,
-      "score": 0.3247,
+      "matched_index": 33,
+      "score": 0.3249,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
       "description_jaccard": 0.1304,
@@ -1298,8 +1464,8 @@
         "pompe",
         "iss",
         "sortie",
-        "internationale",
         "astronaute",
+        "internationale",
         "station",
         "spatiale"
       ],
@@ -1321,9 +1487,59 @@
       "delta_hours": 8.1
     },
     {
+      "article_index": 128,
+      "matched_index": 12,
+      "score": 0.2794,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.102,
+      "shared_terms": [
+        "cuba",
+        "ile",
+        "force",
+        "unis",
+        "etat"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "etat",
+        "unis"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "etat",
+        "force"
+      ],
+      "delta_hours": 20.2
+    },
+    {
+      "article_index": 128,
+      "matched_index": 27,
+      "score": 0.2642,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.0357,
+      "shared_terms": [
+        "cuba",
+        "ile",
+        "unis",
+        "etat"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "etat",
+        "unis"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "etat"
+      ],
+      "delta_hours": 19.7
+    },
+    {
       "article_index": 132,
-      "matched_index": 38,
-      "score": 0.2809,
+      "matched_index": 4,
+      "score": 0.2812,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -1345,12 +1561,12 @@
         "mount",
         "strike"
       ],
-      "delta_hours": 23.3
+      "delta_hours": 25.3
     },
     {
       "article_index": 132,
       "matched_index": 131,
-      "score": 0.4905,
+      "score": 0.4906,
       "title_jaccard": 0.5455,
       "title_overlap": 0.75,
       "description_jaccard": 0.3043,
@@ -1358,9 +1574,9 @@
         "spotted",
         "passenger",
         "cruise",
+        "ship",
         "navy",
         "fear",
-        "ship",
         "cuba",
         "strike",
         "off",
@@ -1390,39 +1606,14 @@
     },
     {
       "article_index": 150,
-      "matched_index": 43,
-      "score": 0.3631,
-      "title_jaccard": 0.3,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.1111,
-      "shared_terms": [
-        "outbreak",
-        "ebola",
-        "congo",
-        "000"
-      ],
-      "shared_title_terms": [
-        "000",
-        "congo",
-        "ebola"
-      ],
-      "anchor_terms": [
-        "congo",
-        "ebola",
-        "outbreak"
-      ],
-      "delta_hours": 31.3
-    },
-    {
-      "article_index": 150,
-      "matched_index": 21,
-      "score": 0.3457,
+      "matched_index": 32,
+      "score": 0.3464,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0952,
       "shared_terms": [
-        "ebola",
         "outbreak",
+        "ebola",
         "congo",
         "000",
         "government"
@@ -1443,16 +1634,16 @@
     },
     {
       "article_index": 219,
-      "matched_index": 53,
-      "score": 0.3621,
+      "matched_index": 57,
+      "score": 0.3619,
       "title_jaccard": 0.5,
       "title_overlap": 0.7143,
       "description_jaccard": 0.0,
       "shared_terms": [
         "balistique",
         "missile",
-        "russie",
         "ukraine",
+        "russie",
         "premiere"
       ],
       "shared_title_terms": [
@@ -1472,8 +1663,8 @@
     },
     {
       "article_index": 219,
-      "matched_index": 41,
-      "score": 0.2834,
+      "matched_index": 48,
+      "score": 0.2831,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -1481,8 +1672,8 @@
         "homegrown",
         "ballistic",
         "missile",
-        "russie",
-        "ukraine"
+        "ukraine",
+        "russie"
       ],
       "shared_title_terms": [
         "ballistic",
@@ -1501,7 +1692,7 @@
     {
       "article_index": 231,
       "matched_index": 205,
-      "score": 0.2834,
+      "score": 0.2836,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1,
