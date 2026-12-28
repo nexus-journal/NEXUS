@@ -1,23 +1,45 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-28T00:08:58.563146+00:00",
-  "input_article_count": 281,
-  "valid_unique_article_count": 281,
+  "generated_at": "2026-12-28T02:52:37.764646+00:00",
+  "input_article_count": 279,
+  "valid_unique_article_count": 279,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 15,
+  "event_count": 16,
   "grouped_article_count": 48,
-  "unmatched_article_count": 233,
+  "unmatched_article_count": 231,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "2283fad570e2",
-      "title": "Le nouvel arrivant politique Saii remporte l’élection présidentielle en Serbie",
+      "id": "e0f5dedf427e",
+      "title": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
       "article_count": 7,
       "source_count": 7,
       "sources": [
-        "Al Jazeera",
+        "BBC News",
+        "CNBC",
+        "Financial Times",
+        "Le Monde",
+        "RFI",
+        "Sky News",
+        "TechCrunch"
+      ],
+      "keywords": [
+        "loi",
+        "exportation",
+        "trump"
+      ],
+      "match_score": 0.3244,
+      "match_floor": 0.2484,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "4c816fa26088",
+      "title": "Le nouvel arrivant politique Saii remporte l’élection présidentielle en Serbie",
+      "article_count": 6,
+      "source_count": 6,
+      "sources": [
         "BBC News",
         "Deutsche Welle",
         "franceinfo",
@@ -26,79 +48,69 @@
         "The Guardian"
       ],
       "keywords": [
-        "elu",
-        "remporte",
-        "saii",
-        "dirige",
-        "preliminaire",
-        "liste",
-        "participation",
-        "etudiante"
+        "radomir"
       ],
-      "match_score": 0.3966,
-      "match_floor": 0.2996,
+      "match_score": 0.4219,
+      "match_floor": 0.3378,
       "match_label": "Signal textuel modéré"
     },
     {
-      "id": "93281e0ebdd2",
-      "title": "Trump dit que le projet de loi sur le contrôle des exportations de la Chine deviendra loi sans sa signature",
-      "article_count": 6,
-      "source_count": 6,
-      "sources": [
-        "BBC News",
-        "CNBC",
-        "Financial Times",
-        "Le Figaro",
-        "RFI",
-        "TechCrunch"
-      ],
-      "keywords": [
-        "exportation",
-        "loi",
-        "trump"
-      ],
-      "match_score": 0.3467,
-      "match_floor": 0.2557,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "eaa2271c4a90",
-      "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant tué par une frappe israélienne",
-      "article_count": 6,
-      "source_count": 6,
-      "sources": [
-        "BBC News",
-        "franceinfo",
-        "Le Monde",
-        "NPR",
-        "Sky News",
-        "The Guardian"
-      ],
-      "keywords": [
-        "hezbollah"
-      ],
-      "match_score": 0.3193,
-      "match_floor": 0.2643,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "01cb0189dc9d",
-      "title": "Plus de 20 morts dans un écrasement au stade du Cameroun avant le concert de Tiakola",
-      "article_count": 5,
-      "source_count": 5,
+      "id": "cf49034f4504",
+      "title": "Des organisateurs arrêtés après la mort de 21 personnes lors du concert Crush de Tiakola au Cameroun",
+      "article_count": 4,
+      "source_count": 4,
       "sources": [
         "BBC News",
         "Deutsche Welle",
         "Sky News",
-        "The Guardian",
         "The New York Times"
       ],
       "keywords": [
         "concert"
       ],
-      "match_score": 0.3928,
-      "match_floor": 0.2461,
+      "match_score": 0.3605,
+      "match_floor": 0.276,
       "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "907ceef4c00b",
+      "title": "Zelensky salue la frappe sur la Russie en utilisant uniquement des missiles balistiques ukrainiens et des missiles de croisière",
+      "article_count": 4,
+      "source_count": 4,
+      "sources": [
+        "BBC News",
+        "Defense News",
+        "Deutsche Welle",
+        "The New York Times"
+      ],
+      "keywords": [
+        "balistique",
+        "missile",
+        "ukraine",
+        "russie"
+      ],
+      "match_score": 0.3721,
+      "match_floor": 0.2831,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "15dc6a8d1267",
+      "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant tué par une frappe israélienne",
+      "article_count": 4,
+      "source_count": 4,
+      "sources": [
+        "franceinfo",
+        "NPR",
+        "Sky News",
+        "The Guardian"
+      ],
+      "keywords": [
+        "liban",
+        "hezbollah"
+      ],
+      "match_score": 0.3145,
+      "match_floor": 0.2647,
+      "match_label": "À vérifier"
     },
     {
       "id": "4ca02707a727",
@@ -119,33 +131,35 @@
         "recherche",
         "ans"
       ],
-      "match_score": 0.3459,
-      "match_floor": 0.2877,
+      "match_score": 0.3458,
+      "match_floor": 0.2879,
       "match_label": "À vérifier"
     },
     {
-      "id": "f74cefe078dd",
-      "title": "L'Ukraine appelle à une grève à l'aide de missiles balistiques locaux",
-      "article_count": 3,
-      "source_count": 3,
+      "id": "d23988cfd649",
+      "title": "Un troisième Noël au Nigeria fait 12 morts",
+      "article_count": 2,
+      "source_count": 2,
       "sources": [
-        "Defense News",
-        "Deutsche Welle",
-        "The New York Times"
+        "Al Jazeera",
+        "Sky News"
       ],
       "keywords": [
-        "balistique",
-        "missile",
-        "russie",
-        "ukraine"
+        "nigeria",
+        "periode",
+        "bousculade",
+        "troi",
+        "noel",
+        "personne",
+        "ete"
       ],
-      "match_score": 0.3404,
-      "match_floor": 0.2835,
+      "match_score": 0.3649,
+      "match_floor": 0.3649,
       "match_label": "À vérifier"
     },
     {
-      "id": "4c3672a73223",
-      "title": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération",
+      "id": "fd483834315d",
+      "title": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba ; Donald Trump entretient le doute sur une possible opération",
       "article_count": 2,
       "source_count": 2,
       "sources": [
@@ -153,8 +167,8 @@
         "Le Monde"
       ],
       "keywords": [
-        "elus",
         "ravitailleur",
+        "elus",
         "floride",
         "avion",
         "operation",
@@ -162,8 +176,8 @@
         "donald",
         "militaire"
       ],
-      "match_score": 0.3299,
-      "match_floor": 0.3299,
+      "match_score": 0.3353,
+      "match_floor": 0.3353,
       "match_label": "À vérifier"
     },
     {
@@ -179,8 +193,8 @@
         "cuba",
         "militaire"
       ],
-      "match_score": 0.2808,
-      "match_floor": 0.2808,
+      "match_score": 0.2809,
+      "match_floor": 0.2809,
       "match_label": "À vérifier"
     },
     {
@@ -197,11 +211,11 @@
         "cuba",
         "president",
         "unis",
-        "trump",
-        "etat"
+        "etat",
+        "trump"
       ],
-      "match_score": 0.2756,
-      "match_floor": 0.2756,
+      "match_score": 0.2755,
+      "match_floor": 0.2755,
       "match_label": "À vérifier"
     },
     {
@@ -214,12 +228,12 @@
         "Space.com"
       ],
       "keywords": [
-        "pompe",
         "iss",
-        "astronaute",
+        "pompe",
         "internationale",
-        "sortie",
+        "astronaute",
         "station",
+        "sortie",
         "spatiale"
       ],
       "match_score": 0.3242,
@@ -236,16 +250,16 @@
         "Libération"
       ],
       "keywords": [
-        "bossio",
         "marseille",
-        "trappe",
-        "wangi",
         "pengo",
+        "bossio",
+        "wangi",
+        "trappe",
         "marche",
         "fin"
       ],
-      "match_score": 0.2891,
-      "match_floor": 0.2891,
+      "match_score": 0.2887,
+      "match_floor": 0.2887,
       "match_label": "À vérifier"
     },
     {
@@ -258,17 +272,17 @@
         "Libération"
       ],
       "keywords": [
-        "fillette",
-        "vue",
-        "placee",
-        "manege",
         "motte",
+        "manege",
+        "placee",
         "meurt",
+        "vue",
+        "fillette",
         "garde",
         "grande"
       ],
-      "match_score": 0.5465,
-      "match_floor": 0.5465,
+      "match_score": 0.546,
+      "match_floor": 0.546,
       "match_label": "Signal textuel fort"
     },
     {
@@ -281,14 +295,14 @@
         "Sky News"
       ],
       "keywords": [
-        "ebola",
         "epidemie",
+        "ebola",
         "congo",
         "000",
         "gouvernement"
       ],
-      "match_score": 0.3467,
-      "match_floor": 0.3467,
+      "match_score": 0.3465,
+      "match_floor": 0.3465,
       "match_label": "À vérifier"
     },
     {
@@ -309,8 +323,8 @@
         "ans",
         "apre"
       ],
-      "match_score": 0.3037,
-      "match_floor": 0.3037,
+      "match_score": 0.3036,
+      "match_floor": 0.3036,
       "match_label": "À vérifier"
     },
     {
@@ -329,27 +343,94 @@
         "ukraine",
         "dit"
       ],
-      "match_score": 0.2833,
-      "match_floor": 0.2833,
+      "match_score": 0.2834,
+      "match_floor": 0.2834,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 18,
-      "matched_index": 4,
-      "score": 0.6315,
+      "article_index": 28,
+      "matched_index": 22,
+      "score": 0.3269,
+      "title_jaccard": 0.3571,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "deviendra",
+        "signer",
+        "controle",
+        "loi",
+        "exportation",
+        "projet",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "deviendra",
+        "exportation",
+        "loi",
+        "projet",
+        "trump"
+      ],
+      "anchor_terms": [
+        "deviendra",
+        "exportation",
+        "projet",
+        "trump"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 29,
+      "matched_index": 16,
+      "score": 0.3037,
+      "title_jaccard": 0.2353,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.1026,
+      "shared_terms": [
+        "texte",
+        "laissera",
+        "relation",
+        "puce",
+        "loi",
+        "exportation",
+        "americain",
+        "donald",
+        "president",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "exportation",
+        "loi",
+        "puce",
+        "trump"
+      ],
+      "anchor_terms": [
+        "americain",
+        "exportation",
+        "president",
+        "puce",
+        "relation",
+        "texte",
+        "trump"
+      ],
+      "delta_hours": 1.9
+    },
+    {
+      "article_index": 37,
+      "matched_index": 28,
+      "score": 0.6308,
       "title_jaccard": 0.8182,
       "title_overlap": 0.9,
       "description_jaccard": 0.0952,
       "shared_terms": [
-        "become",
         "legislation",
+        "without",
+        "signature",
         "bill",
+        "become",
         "law",
         "export",
-        "signature",
-        "without",
         "sign",
         "control",
         "trump",
@@ -381,9 +462,143 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 19,
-      "matched_index": 4,
-      "score": 0.3847,
+      "article_index": 37,
+      "matched_index": 22,
+      "score": 0.3479,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.2083,
+      "shared_terms": [
+        "bill",
+        "become",
+        "law",
+        "export",
+        "chip",
+        "sign",
+        "control",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "become",
+        "bill",
+        "export",
+        "law",
+        "trump"
+      ],
+      "anchor_terms": [
+        "become",
+        "bill",
+        "chip",
+        "export",
+        "sign",
+        "trump"
+      ],
+      "delta_hours": 1.4
+    },
+    {
+      "article_index": 38,
+      "matched_index": 29,
+      "score": 0.296,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.2121,
+      "shared_terms": [
+        "signature",
+        "relation",
+        "puce",
+        "loi",
+        "exportation",
+        "donald",
+        "chine",
+        "declare",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "exportation",
+        "loi",
+        "puce",
+        "trump"
+      ],
+      "anchor_terms": [
+        "chine",
+        "declare",
+        "donald",
+        "exportation",
+        "puce",
+        "relation",
+        "signature",
+        "trump"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 38,
+      "matched_index": 16,
+      "score": 0.2575,
+      "title_jaccard": 0.2353,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.0333,
+      "shared_terms": [
+        "signera",
+        "relation",
+        "puce",
+        "loi",
+        "exportation",
+        "donald",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "exportation",
+        "loi",
+        "puce",
+        "trump"
+      ],
+      "anchor_terms": [
+        "exportation",
+        "puce",
+        "relation",
+        "trump"
+      ],
+      "delta_hours": 2.2
+    },
+    {
+      "article_index": 38,
+      "matched_index": 22,
+      "score": 0.3811,
+      "title_jaccard": 0.3571,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.125,
+      "shared_terms": [
+        "bill",
+        "export",
+        "chip",
+        "sign",
+        "donald",
+        "said",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "bill",
+        "chip",
+        "export",
+        "sign",
+        "trump"
+      ],
+      "anchor_terms": [
+        "bill",
+        "chip",
+        "donald",
+        "export",
+        "said",
+        "sign",
+        "trump"
+      ],
+      "delta_hours": 1.4
+    },
+    {
+      "article_index": 38,
+      "matched_index": 28,
+      "score": 0.3461,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.0909,
@@ -395,8 +610,8 @@
         "chine",
         "dit",
         "unis",
-        "trump",
-        "etat"
+        "etat",
+        "trump"
       ],
       "shared_title_terms": [
         "dit",
@@ -414,9 +629,9 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 19,
-      "matched_index": 18,
-      "score": 0.3803,
+      "article_index": 38,
+      "matched_index": 37,
+      "score": 0.3419,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.125,
@@ -444,57 +659,42 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 20,
-      "matched_index": 7,
-      "score": 0.5987,
-      "title_jaccard": 0.75,
-      "title_overlap": 0.9,
-      "description_jaccard": 0.1143,
+      "article_index": 51,
+      "matched_index": 22,
+      "score": 0.3156,
+      "title_jaccard": 0.2941,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1786,
       "shared_terms": [
-        "vigueur",
-        "refuse",
-        "entrer",
-        "texte",
-        "signer",
-        "laissera",
-        "relation",
+        "controle",
         "puce",
         "loi",
         "exportation",
+        "projet",
         "donald",
-        "americain"
+        "trump"
       ],
       "shared_title_terms": [
-        "entrer",
         "exportation",
-        "laissera",
         "loi",
+        "projet",
         "puce",
-        "refuse",
-        "signer",
-        "trump",
-        "vigueur"
+        "trump"
       ],
       "anchor_terms": [
-        "americain",
-        "entrer",
+        "controle",
+        "donald",
         "exportation",
-        "laissera",
-        "president",
+        "projet",
         "puce",
-        "refuse",
-        "relation",
-        "signer",
-        "texte",
-        "trump",
-        "vigueur"
+        "trump"
       ],
-      "delta_hours": 0.4
+      "delta_hours": 2.1
     },
     {
-      "article_index": 35,
-      "matched_index": 19,
-      "score": 0.2916,
+      "article_index": 51,
+      "matched_index": 38,
+      "score": 0.2909,
       "title_jaccard": 0.2941,
       "title_overlap": 0.5,
       "description_jaccard": 0.0625,
@@ -502,8 +702,8 @@
         "puce",
         "loi",
         "exportation",
-        "donald",
         "projet",
+        "donald",
         "trump"
       ],
       "shared_title_terms": [
@@ -523,15 +723,15 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 35,
-      "matched_index": 18,
-      "score": 0.272,
+      "article_index": 51,
+      "matched_index": 37,
+      "score": 0.2717,
       "title_jaccard": 0.2353,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1,
       "shared_terms": [
-        "puce",
         "controle",
+        "puce",
         "loi",
         "exportation",
         "projet",
@@ -552,44 +752,15 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 35,
-      "matched_index": 4,
-      "score": 0.2606,
-      "title_jaccard": 0.2353,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.0345,
-      "shared_terms": [
-        "controle",
-        "loi",
-        "exportation",
-        "projet",
-        "president",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "exportation",
-        "loi",
-        "projet",
-        "trump"
-      ],
-      "anchor_terms": [
-        "exportation",
-        "president",
-        "projet",
-        "trump"
-      ],
-      "delta_hours": 1.3
-    },
-    {
-      "article_index": 38,
-      "matched_index": 8,
-      "score": 0.3299,
-      "title_jaccard": 0.2632,
+      "article_index": 54,
+      "matched_index": 30,
+      "score": 0.3353,
+      "title_jaccard": 0.2778,
       "title_overlap": 0.5,
       "description_jaccard": 0.1163,
       "shared_terms": [
-        "elus",
         "ravitailleur",
+        "elus",
         "floride",
         "avion",
         "operation",
@@ -620,20 +791,20 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 46,
-      "matched_index": 33,
-      "score": 0.378,
+      "article_index": 60,
+      "matched_index": 49,
+      "score": 0.3779,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.1515,
       "shared_terms": [
         "elu",
-        "participation",
-        "etudiante",
         "liste",
+        "etudiante",
+        "participation",
         "serbie",
-        "faible",
         "candidat",
+        "faible",
         "radomir",
         "saicic",
         "president",
@@ -658,9 +829,9 @@
       "delta_hours": 1.1
     },
     {
-      "article_index": 47,
-      "matched_index": 43,
-      "score": 0.2756,
+      "article_index": 61,
+      "matched_index": 57,
+      "score": 0.2755,
       "title_jaccard": 0.25,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0317,
@@ -684,15 +855,15 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 48,
-      "matched_index": 37,
-      "score": 0.3035,
+      "article_index": 62,
+      "matched_index": 53,
+      "score": 0.3043,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5556,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "liban",
         "commandant",
+        "liban",
         "hezbollah",
         "tue",
         "apre"
@@ -713,17 +884,17 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 49,
-      "matched_index": 28,
-      "score": 0.4304,
+      "article_index": 63,
+      "matched_index": 45,
+      "score": 0.4301,
       "title_jaccard": 0.4545,
       "title_overlap": 0.625,
-      "description_jaccard": 0.1042,
+      "description_jaccard": 0.102,
       "shared_terms": [
         "preliminary",
         "vote",
-        "victory",
         "student",
+        "victory",
         "presidential",
         "movement",
         "serbia",
@@ -755,174 +926,106 @@
       "delta_hours": 1.4
     },
     {
-      "article_index": 50,
-      "matched_index": 42,
-      "score": 0.4433,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.0,
+      "article_index": 64,
+      "matched_index": 15,
+      "score": 0.3272,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0435,
       "shared_terms": [
         "tiakola",
-        "crush",
-        "stadium",
+        "cameroun",
         "concert",
-        "cameroon",
-        "killed",
-        "before"
+        "stade",
+        "mort"
       ],
       "shared_title_terms": [
-        "before",
-        "cameroon",
+        "cameroun",
         "concert",
-        "crush",
-        "killed"
+        "mort"
       ],
       "anchor_terms": [
-        "before",
-        "cameroon",
+        "cameroun",
         "concert",
-        "crush",
-        "killed"
+        "mort",
+        "stade"
       ],
-      "delta_hours": 0.8
+      "delta_hours": 4.1
     },
     {
-      "article_index": 51,
-      "matched_index": 28,
-      "score": 0.3625,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.1277,
-      "shared_terms": [
-        "backed",
-        "victory",
-        "student",
-        "presidential",
-        "movement",
-        "serbia",
-        "led",
-        "october",
-        "saicic",
-        "election"
-      ],
-      "shared_title_terms": [
-        "election",
-        "presidential",
-        "saicic",
-        "serbia"
-      ],
-      "anchor_terms": [
-        "election",
-        "movement",
-        "october",
-        "presidential",
-        "saicic",
-        "serbia",
-        "student",
-        "victory"
-      ],
-      "delta_hours": 1.7
-    },
-    {
-      "article_index": 51,
+      "article_index": 66,
       "matched_index": 49,
-      "score": 0.3608,
-      "title_jaccard": 0.3636,
-      "title_overlap": 0.5714,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "presidentielle",
-        "etudiant",
-        "serbe",
-        "victoire",
-        "mouvement",
-        "election"
-      ],
-      "shared_title_terms": [
-        "election",
-        "etudiant",
-        "presidentielle",
-        "serbe"
-      ],
-      "anchor_terms": [
-        "election",
-        "etudiant",
-        "presidentielle",
-        "serbe"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 55,
-      "matched_index": 49,
-      "score": 0.3859,
-      "title_jaccard": 0.4545,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "candidat",
-        "presidentielle",
-        "etudiant",
-        "radomir",
-        "serbe",
-        "victoire",
-        "mouvement"
-      ],
-      "shared_title_terms": [
-        "etudiant",
-        "mouvement",
-        "presidentielle",
-        "serbe",
-        "victoire"
-      ],
-      "anchor_terms": [
-        "etudiant",
-        "mouvement",
-        "presidentielle",
-        "serbe",
-        "victoire"
-      ],
-      "delta_hours": 0.5
-    },
-    {
-      "article_index": 55,
-      "matched_index": 51,
-      "score": 0.2996,
+      "score": 0.3567,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
-      "description_jaccard": 0.0,
+      "description_jaccard": 0.125,
       "shared_terms": [
-        "presidentielle",
-        "etudiant",
-        "serbe",
-        "victoire",
+        "participation",
+        "candidat",
+        "faible",
+        "radomir",
         "saicic",
-        "mouvement"
+        "victoire",
+        "ete"
       ],
       "shared_title_terms": [
-        "etudiant",
-        "presidentielle",
+        "candidat",
+        "radomir",
         "saicic",
-        "serbe"
+        "victoire"
       ],
       "anchor_terms": [
-        "etudiant",
-        "presidentielle",
+        "candidat",
+        "faible",
+        "participation",
+        "radomir",
         "saicic",
-        "serbe"
+        "victoire"
       ],
-      "delta_hours": 0.2
+      "delta_hours": 1.8
     },
     {
-      "article_index": 57,
-      "matched_index": 49,
-      "score": 0.6403,
+      "article_index": 66,
+      "matched_index": 60,
+      "score": 0.3378,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.1364,
+      "shared_terms": [
+        "participation",
+        "etudiant",
+        "candidat",
+        "faible",
+        "radomir",
+        "saicic",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "candidat",
+        "etudiant",
+        "radomir",
+        "saicic"
+      ],
+      "anchor_terms": [
+        "candidat",
+        "etudiant",
+        "faible",
+        "participation",
+        "radomir",
+        "saicic"
+      ],
+      "delta_hours": 0.7
+    },
+    {
+      "article_index": 68,
+      "matched_index": 63,
+      "score": 0.6413,
       "title_jaccard": 0.875,
       "title_overlap": 1.0,
       "description_jaccard": 0.0769,
       "shared_terms": [
-        "victory",
         "student",
+        "victory",
         "presidential",
         "movement",
         "serbia",
@@ -954,17 +1057,17 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 57,
-      "matched_index": 28,
-      "score": 0.4573,
+      "article_index": 68,
+      "matched_index": 45,
+      "score": 0.457,
       "title_jaccard": 0.5,
       "title_overlap": 0.7143,
-      "description_jaccard": 0.0962,
+      "description_jaccard": 0.0943,
       "shared_terms": [
-        "chemistry",
         "race",
-        "victory",
+        "chemistry",
         "student",
+        "victory",
         "presidential",
         "movement",
         "serbia",
@@ -996,56 +1099,23 @@
       "delta_hours": 2.0
     },
     {
-      "article_index": 57,
-      "matched_index": 55,
-      "score": 0.3868,
-      "title_jaccard": 0.4545,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.04,
-      "shared_terms": [
-        "presidentielle",
-        "etudiant",
-        "radomir",
-        "serbe",
-        "victoire",
-        "saicic",
-        "mouvement",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "etudiant",
-        "mouvement",
-        "presidentielle",
-        "serbe",
-        "victoire"
-      ],
-      "anchor_terms": [
-        "etudiant",
-        "mouvement",
-        "presidentielle",
-        "serbe",
-        "victoire"
-      ],
-      "delta_hours": 0.1
-    },
-    {
-      "article_index": 59,
-      "matched_index": 29,
-      "score": 0.2877,
+      "article_index": 70,
+      "matched_index": 46,
+      "score": 0.2879,
       "title_jaccard": 0.1765,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1081,
       "shared_terms": [
-        "vidange",
-        "bauzemont",
         "trottinette",
+        "bauzemont",
+        "vidange",
         "moselle",
         "meurthe",
         "joy",
         "canal",
         "disparition",
-        "operation",
         "telephone",
+        "operation",
         "recherche",
         "ans"
       ],
@@ -1063,21 +1133,21 @@
       "delta_hours": 2.3
     },
     {
-      "article_index": 72,
-      "matched_index": 61,
-      "score": 0.5307,
+      "article_index": 82,
+      "matched_index": 71,
+      "score": 0.5308,
       "title_jaccard": 0.6,
       "title_overlap": 0.8571,
       "description_jaccard": 0.1111,
       "shared_terms": [
         "montpellier",
-        "fillette",
-        "manege",
         "motte",
+        "manege",
         "tombee",
         "meurt",
-        "serait",
         "accident",
+        "fillette",
+        "serait",
         "grande",
         "ans"
       ],
@@ -1102,19 +1172,19 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 72,
-      "matched_index": 65,
-      "score": 0.5465,
+      "article_index": 82,
+      "matched_index": 75,
+      "score": 0.546,
       "title_jaccard": 0.6,
       "title_overlap": 0.8571,
       "description_jaccard": 0.1935,
       "shared_terms": [
-        "fillette",
-        "vue",
-        "placee",
-        "manege",
         "motte",
+        "manege",
+        "placee",
         "meurt",
+        "vue",
+        "fillette",
         "garde",
         "grande",
         "ans",
@@ -1142,9 +1212,40 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 76,
-      "matched_index": 59,
-      "score": 0.4116,
+      "article_index": 85,
+      "matched_index": 32,
+      "score": 0.3927,
+      "title_jaccard": 0.3846,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.1154,
+      "shared_terms": [
+        "ballistic",
+        "strike",
+        "russia",
+        "missile",
+        "ukraine",
+        "using"
+      ],
+      "shared_title_terms": [
+        "ballistic",
+        "missile",
+        "strike",
+        "ukraine",
+        "using"
+      ],
+      "anchor_terms": [
+        "ballistic",
+        "missile",
+        "strike",
+        "ukraine",
+        "using"
+      ],
+      "delta_hours": 5.0
+    },
+    {
+      "article_index": 86,
+      "matched_index": 70,
+      "score": 0.4114,
       "title_jaccard": 0.4667,
       "title_overlap": 0.6364,
       "description_jaccard": 0.0541,
@@ -1178,19 +1279,19 @@
       "delta_hours": 2.2
     },
     {
-      "article_index": 76,
-      "matched_index": 29,
-      "score": 0.3383,
+      "article_index": 86,
+      "matched_index": 46,
+      "score": 0.3381,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1579,
       "shared_terms": [
         "adolescente",
-        "veille",
         "moselle",
-        "meurthe",
         "vide",
+        "meurthe",
         "joy",
+        "veille",
         "canal",
         "disparition",
         "noel",
@@ -1214,68 +1315,51 @@
       "delta_hours": 4.5
     },
     {
-      "article_index": 77,
-      "matched_index": 37,
-      "score": 0.3743,
+      "article_index": 87,
+      "matched_index": 32,
+      "score": 0.4475,
       "title_jaccard": 0.4167,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.0,
+      "title_overlap": 0.7143,
+      "description_jaccard": 0.1379,
       "shared_terms": [
-        "commandant",
-        "israelienne",
-        "hezbollah",
+        "uniquement",
+        "zelensky",
+        "balistique",
         "frappe",
-        "tue"
+        "missile",
+        "utilisant",
+        "ukraine",
+        "russie",
+        "declare"
       ],
       "shared_title_terms": [
-        "commandant",
+        "balistique",
         "frappe",
-        "hezbollah",
-        "israelienne",
-        "tue"
+        "missile",
+        "russie",
+        "ukraine"
       ],
       "anchor_terms": [
-        "commandant",
+        "balistique",
+        "declare",
         "frappe",
-        "hezbollah",
-        "israelienne"
+        "missile",
+        "russie",
+        "ukraine"
       ],
-      "delta_hours": 4.2
+      "delta_hours": 5.5
     },
     {
-      "article_index": 77,
-      "matched_index": 48,
-      "score": 0.2728,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0385,
-      "shared_terms": [
-        "commandant",
-        "hezbollah",
-        "tue"
-      ],
-      "shared_title_terms": [
-        "commandant",
-        "hezbollah",
-        "tue"
-      ],
-      "anchor_terms": [
-        "commandant",
-        "hezbollah"
-      ],
-      "delta_hours": 3.3
-    },
-    {
-      "article_index": 78,
-      "matched_index": 75,
-      "score": 0.3751,
+      "article_index": 87,
+      "matched_index": 85,
+      "score": 0.3747,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.1852,
       "shared_terms": [
         "ballistic",
-        "russia",
         "strike",
+        "russia",
         "missile",
         "attack",
         "ukraine",
@@ -1298,53 +1382,20 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 81,
-      "matched_index": 42,
-      "score": 0.5064,
-      "title_jaccard": 0.625,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.0345,
-      "shared_terms": [
-        "tiakola",
-        "crush",
-        "stadium",
-        "concert",
-        "cameroon",
-        "killed",
-        "people"
-      ],
-      "shared_title_terms": [
-        "cameroon",
-        "concert",
-        "crush",
-        "killed",
-        "tiakola"
-      ],
-      "anchor_terms": [
-        "cameroon",
-        "concert",
-        "crush",
-        "killed",
-        "people",
-        "tiakola"
-      ],
-      "delta_hours": 4.8
-    },
-    {
-      "article_index": 81,
-      "matched_index": 50,
-      "score": 0.442,
+      "article_index": 89,
+      "matched_index": 64,
+      "score": 0.4429,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.16,
       "shared_terms": [
-        "french",
         "yaounde",
+        "french",
         "tiakola",
         "crush",
         "stadium",
-        "concert",
         "cameroon",
+        "concert",
         "capital",
         "killed"
       ],
@@ -1367,135 +1418,40 @@
       "delta_hours": 3.9
     },
     {
-      "article_index": 85,
-      "matched_index": 50,
-      "score": 0.4962,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.1622,
+      "article_index": 89,
+      "matched_index": 15,
+      "score": 0.3985,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.069,
       "shared_terms": [
-        "fans",
-        "french",
-        "yaounde",
-        "rapper",
         "tiakola",
         "crush",
         "stadium",
+        "cameroon",
         "concert",
-        "cameroon",
-        "capital",
-        "least",
-        "killed"
-      ],
-      "shared_title_terms": [
-        "before",
-        "cameroon",
-        "crush",
-        "french",
-        "least",
-        "rapper"
-      ],
-      "anchor_terms": [
-        "before",
-        "cameroon",
-        "capital",
-        "crush",
-        "fans",
-        "french",
-        "least",
-        "rapper",
-        "stadium",
-        "tiakola",
-        "yaounde"
-      ],
-      "delta_hours": 4.3
-    },
-    {
-      "article_index": 85,
-      "matched_index": 42,
-      "score": 0.4352,
-      "title_jaccard": 0.4167,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.1,
-      "shared_terms": [
-        "entrance",
-        "witnesse",
-        "venue",
-        "tiakola",
-        "crush",
-        "stadium",
-        "concert",
-        "cameroon",
-        "killed",
-        "before",
-        "people"
-      ],
-      "shared_title_terms": [
-        "before",
-        "cameroon",
-        "crush",
-        "stadium",
-        "tiakola"
-      ],
-      "anchor_terms": [
-        "before",
-        "cameroon",
-        "crush",
-        "entrance",
-        "people",
-        "stadium",
-        "tiakola",
-        "venue",
-        "witnesse"
-      ],
-      "delta_hours": 5.1
-    },
-    {
-      "article_index": 85,
-      "matched_index": 81,
-      "score": 0.3761,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.3,
-      "shared_terms": [
-        "congolese",
-        "french",
-        "yaounde",
-        "tiakola",
-        "crush",
-        "stadium",
-        "concert",
-        "thousand",
-        "cameroon",
-        "capital",
-        "killed",
         "military"
       ],
       "shared_title_terms": [
         "cameroon",
+        "concert",
         "crush",
         "tiakola"
       ],
       "anchor_terms": [
         "cameroon",
-        "capital",
         "concert",
-        "congolese",
         "crush",
-        "french",
         "military",
-        "people",
         "stadium",
-        "thousand",
-        "tiakola",
-        "yaounde"
+        "tiakola"
       ],
-      "delta_hours": 0.4
+      "delta_hours": 8.1
     },
     {
-      "article_index": 88,
-      "matched_index": 73,
-      "score": 0.3037,
+      "article_index": 93,
+      "matched_index": 83,
+      "score": 0.3036,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0909,
@@ -1523,16 +1479,16 @@
       "delta_hours": 2.2
     },
     {
-      "article_index": 91,
-      "matched_index": 50,
-      "score": 0.3569,
+      "article_index": 96,
+      "matched_index": 64,
+      "score": 0.3578,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.0455,
       "shared_terms": [
         "rapper",
-        "concert",
         "cameroon",
+        "concert",
         "capital",
         "least",
         "killed",
@@ -1554,51 +1510,15 @@
       "delta_hours": 5.2
     },
     {
-      "article_index": 91,
-      "matched_index": 85,
-      "score": 0.3492,
-      "title_jaccard": 0.2857,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.15,
-      "shared_terms": [
-        "rapper",
-        "die",
-        "concert",
-        "cameroon",
-        "capital",
-        "least",
-        "killed",
-        "before",
-        "people"
-      ],
-      "shared_title_terms": [
-        "before",
-        "die",
-        "least",
-        "rapper"
-      ],
-      "anchor_terms": [
-        "before",
-        "cameroon",
-        "capital",
-        "concert",
-        "killed",
-        "least",
-        "people",
-        "rapper"
-      ],
-      "delta_hours": 0.9
-    },
-    {
-      "article_index": 91,
-      "matched_index": 81,
-      "score": 0.2762,
+      "article_index": 96,
+      "matched_index": 89,
+      "score": 0.276,
       "title_jaccard": 0.2,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1071,
       "shared_terms": [
-        "bousculade",
         "rappeur",
+        "bousculade",
         "concert",
         "capitale",
         "personne"
@@ -1616,18 +1536,18 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 93,
-      "matched_index": 58,
-      "score": 0.2891,
+      "article_index": 98,
+      "matched_index": 69,
+      "score": 0.2887,
       "title_jaccard": 0.1875,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1724,
       "shared_terms": [
-        "bossio",
         "marseille",
-        "trappe",
-        "wangi",
         "pengo",
+        "bossio",
+        "wangi",
+        "trappe",
         "marche",
         "fin"
       ],
@@ -1647,74 +1567,20 @@
       "delta_hours": 4.9
     },
     {
-      "article_index": 94,
-      "matched_index": 48,
-      "score": 0.3327,
-      "title_jaccard": 0.3077,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0667,
-      "shared_terms": [
-        "liban",
-        "chef",
-        "israel",
-        "hezbollah",
-        "tue"
-      ],
-      "shared_title_terms": [
-        "hezbollah",
-        "israel",
-        "liban",
-        "tue"
-      ],
-      "anchor_terms": [
-        "hezbollah",
-        "israel",
-        "liban"
-      ],
-      "delta_hours": 6.2
-    },
-    {
-      "article_index": 94,
-      "matched_index": 77,
-      "score": 0.2745,
-      "title_jaccard": 0.1667,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.1481,
-      "shared_terms": [
-        "israelienne",
-        "hezbollah",
-        "frappe",
-        "attaque",
-        "tue",
-        "mois"
-      ],
-      "shared_title_terms": [
-        "hezbollah",
-        "tue"
-      ],
-      "anchor_terms": [
-        "attaque",
-        "hezbollah",
-        "israelienne",
-        "mois"
-      ],
-      "delta_hours": 2.9
-    },
-    {
-      "article_index": 94,
-      "matched_index": 74,
-      "score": 0.354,
+      "article_index": 99,
+      "matched_index": 84,
+      "score": 0.3547,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.1698,
       "shared_terms": [
-        "responsable",
-        "liban",
         "israel",
         "israelienne",
+        "liban",
+        "responsable",
         "hezbollah",
-        "region",
         "frappe",
+        "region",
         "attaque",
         "militaire",
         "mois"
@@ -1740,19 +1606,19 @@
       "delta_hours": 3.4
     },
     {
-      "article_index": 115,
-      "matched_index": 44,
+      "article_index": 119,
+      "matched_index": 58,
       "score": 0.3242,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
       "description_jaccard": 0.1304,
       "shared_terms": [
-        "pompe",
         "iss",
-        "astronaute",
+        "pompe",
         "internationale",
-        "sortie",
+        "astronaute",
         "station",
+        "sortie",
         "spatiale"
       ],
       "shared_title_terms": [
@@ -1773,9 +1639,9 @@
       "delta_hours": 10.7
     },
     {
-      "article_index": 137,
-      "matched_index": 26,
-      "score": 0.2808,
+      "article_index": 140,
+      "matched_index": 43,
+      "score": 0.2809,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -1800,15 +1666,43 @@
       "delta_hours": 27.7
     },
     {
-      "article_index": 154,
-      "matched_index": 68,
-      "score": 0.3467,
+      "article_index": 144,
+      "matched_index": 13,
+      "score": 0.3649,
+      "title_jaccard": 0.125,
+      "title_overlap": 0.25,
+      "description_jaccard": 0.5,
+      "shared_terms": [
+        "nigeria",
+        "periode",
+        "bousculade",
+        "troi",
+        "noel",
+        "personne",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "nigeria"
+      ],
+      "anchor_terms": [
+        "bousculade",
+        "nigeria",
+        "periode",
+        "personne",
+        "troi"
+      ],
+      "delta_hours": 33.0
+    },
+    {
+      "article_index": 157,
+      "matched_index": 78,
+      "score": 0.3465,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0952,
       "shared_terms": [
-        "ebola",
         "outbreak",
+        "ebola",
         "congo",
         "000",
         "government"
@@ -1828,17 +1722,17 @@
       "delta_hours": 32.4
     },
     {
-      "article_index": 222,
-      "matched_index": 78,
-      "score": 0.3625,
+      "article_index": 223,
+      "matched_index": 87,
+      "score": 0.3624,
       "title_jaccard": 0.5,
       "title_overlap": 0.7143,
       "description_jaccard": 0.0,
       "shared_terms": [
         "balistique",
         "missile",
-        "russie",
         "ukraine",
+        "russie",
         "premiere"
       ],
       "shared_title_terms": [
@@ -1857,9 +1751,9 @@
       "delta_hours": 90.7
     },
     {
-      "article_index": 222,
-      "matched_index": 75,
-      "score": 0.2835,
+      "article_index": 223,
+      "matched_index": 85,
+      "score": 0.2831,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -1867,8 +1761,8 @@
         "homegrown",
         "ballistic",
         "missile",
-        "russie",
-        "ukraine"
+        "ukraine",
+        "russie"
       ],
       "shared_title_terms": [
         "ballistic",
@@ -1885,9 +1779,9 @@
       "delta_hours": 91.2
     },
     {
-      "article_index": 233,
-      "matched_index": 208,
-      "score": 0.2833,
+      "article_index": 234,
+      "matched_index": 209,
+      "score": 0.2834,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1,
