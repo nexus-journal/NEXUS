@@ -1,19 +1,19 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-28T08:45:09.184793+00:00",
+  "generated_at": "2026-12-28T09:00:10.923661+00:00",
   "input_article_count": 278,
   "valid_unique_article_count": 278,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 10,
-  "grouped_article_count": 42,
-  "unmatched_article_count": 236,
+  "event_count": 8,
+  "grouped_article_count": 37,
+  "unmatched_article_count": 241,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "c907211defb0",
-      "title": "Mises à jour en direct: Trump dit que les États-Unis ont lancé une frappe militaire sur Cuba",
+      "id": "fb9927e22ed8",
+      "title": "EN DIRECT - Cuba : au moins 6 explosions entendues à La Havane, les États-Unis menacent d’une «attaque plus puissante»",
       "article_count": 17,
       "source_count": 11,
       "sources": [
@@ -32,8 +32,8 @@
       "keywords": [
         "trump"
       ],
-      "match_score": 0.3636,
-      "match_floor": 0.2451,
+      "match_score": 0.3596,
+      "match_floor": 0.243,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -54,7 +54,7 @@
         "trump"
       ],
       "match_score": 0.3328,
-      "match_floor": 0.283,
+      "match_floor": 0.2829,
       "match_label": "À vérifier"
     },
     {
@@ -74,28 +74,9 @@
         "megaspeed",
         "nvidia"
       ],
-      "match_score": 0.3513,
-      "match_floor": 0.261,
+      "match_score": 0.3512,
+      "match_floor": 0.2609,
       "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "a0a96668a6ff",
-      "title": "Séisme politique: la Serbie élit un professeur soutenu par des étudiants à la présidence",
-      "article_count": 3,
-      "source_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Deutsche Welle"
-      ],
-      "keywords": [
-        "radomir",
-        "serbe",
-        "etudiant"
-      ],
-      "match_score": 0.3768,
-      "match_floor": 0.2422,
-      "match_label": "À vérifier"
     },
     {
       "id": "43307cb29edd",
@@ -107,36 +88,13 @@
         "franceinfo"
       ],
       "keywords": [
-        "russie",
         "ukraine",
+        "russie",
         "maison",
         "frappe"
       ],
       "match_score": 0.2666,
       "match_floor": 0.2666,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "c353fdc9dc1f",
-      "title": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Deutsche Welle",
-        "Le Monde"
-      ],
-      "keywords": [
-        "hasina",
-        "bangladesh",
-        "sheikh",
-        "frontiere",
-        "ancienne",
-        "ministre",
-        "premiere",
-        "dit"
-      ],
-      "match_score": 0.3088,
-      "match_floor": 0.3088,
       "match_label": "À vérifier"
     },
     {
@@ -149,8 +107,8 @@
         "Space.com"
       ],
       "keywords": [
-        "pompe",
         "iss",
+        "pompe",
         "sortie",
         "astronaute",
         "station",
@@ -172,13 +130,13 @@
       ],
       "keywords": [
         "liban",
-        "tue",
-        "chef",
+        "hezbollah",
         "israel",
-        "hezbollah"
+        "chef",
+        "tue"
       ],
-      "match_score": 0.334,
-      "match_floor": 0.334,
+      "match_score": 0.3347,
+      "match_floor": 0.3347,
       "match_label": "À vérifier"
     },
     {
@@ -192,16 +150,16 @@
       ],
       "keywords": [
         "bhv",
-        "ferme",
         "170",
+        "ferme",
         "magasin",
         "porte",
         "grand",
         "ans",
         "apre"
       ],
-      "match_score": 0.2933,
-      "match_floor": 0.2933,
+      "match_score": 0.2934,
+      "match_floor": 0.2934,
       "match_label": "À vérifier"
     },
     {
@@ -220,69 +178,29 @@
         "non",
         "dit"
       ],
-      "match_score": 0.2833,
-      "match_floor": 0.2833,
+      "match_score": 0.2831,
+      "match_floor": 0.2831,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 10,
+      "article_index": 6,
       "matched_index": 0,
-      "score": 0.2861,
-      "title_jaccard": 0.2222,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.1622,
-      "shared_terms": [
-        "detruit",
-        "installation",
-        "havane",
-        "attaque",
-        "militaire",
-        "frappe",
-        "cuba",
-        "president",
-        "unis",
-        "etat",
-        "trump",
-        "contre"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "etat",
-        "trump",
-        "unis"
-      ],
-      "anchor_terms": [
-        "attaque",
-        "contre",
-        "cuba",
-        "etat",
-        "havane",
-        "installation",
-        "militaire",
-        "president",
-        "trump"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 10,
-      "matched_index": 3,
-      "score": 0.3127,
+      "score": 0.3128,
       "title_jaccard": 0.2353,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0968,
       "shared_terms": [
         "havane",
         "donald",
-        "americain",
         "attaque",
+        "americain",
         "cuba",
         "president",
         "unis",
-        "etat",
-        "trump"
+        "trump",
+        "etat"
       ],
       "shared_title_terms": [
         "attaque",
@@ -297,354 +215,27 @@
         "etat",
         "president"
       ],
-      "delta_hours": 0.2
+      "delta_hours": 0.1
     },
     {
-      "article_index": 16,
-      "matched_index": 0,
-      "score": 0.3615,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.3636,
+      "article_index": 12,
+      "matched_index": 6,
+      "score": 0.3259,
+      "title_jaccard": 0.2667,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.1143,
       "shared_terms": [
-        "shipyard",
-        "destroyed",
-        "havana",
-        "facility",
-        "attack",
-        "strike",
-        "naval",
-        "military",
-        "said",
-        "cuba",
-        "president",
-        "says"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "says",
-        "trump"
-      ],
-      "anchor_terms": [
-        "cuba",
-        "destroyed",
-        "facility",
-        "havana",
-        "military",
-        "naval",
-        "president",
-        "said",
-        "says",
-        "shipyard",
-        "trump"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 17,
-      "matched_index": 0,
-      "score": 0.545,
-      "title_jaccard": 0.5833,
-      "title_overlap": 0.7778,
-      "description_jaccard": 0.2353,
-      "shared_terms": [
-        "avaient",
-        "chantier",
-        "installation",
-        "lance",
-        "havane",
-        "naval",
-        "militaire",
-        "frappe",
-        "cuba",
-        "dit",
-        "declare",
-        "unis"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "dit",
-        "etat",
-        "frappe",
-        "lance",
-        "trump",
-        "unis"
-      ],
-      "anchor_terms": [
-        "avaient",
-        "chantier",
-        "cuba",
-        "declare",
-        "etat",
-        "frappe",
-        "havane",
-        "installation",
-        "lance",
-        "militaire",
-        "naval",
-        "trump"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 17,
-      "matched_index": 16,
-      "score": 0.369,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.4,
-      "shared_terms": [
-        "shipyard",
-        "destroyed",
-        "havana",
-        "facility",
-        "precision",
-        "strike",
-        "naval",
-        "military",
-        "said",
-        "cuba",
-        "says",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "says",
-        "trump"
-      ],
-      "anchor_terms": [
-        "cuba",
-        "destroyed",
-        "facility",
-        "havana",
-        "military",
-        "naval",
-        "said",
-        "says",
-        "shipyard",
-        "strike",
-        "trump"
-      ],
-      "delta_hours": 0.0
-    },
-    {
-      "article_index": 21,
-      "matched_index": 17,
-      "score": 0.6495,
-      "title_jaccard": 1.0,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.2222,
-      "shared_terms": [
+        "arme",
         "offensive",
-        "facility",
-        "launched",
-        "precision",
-        "strike",
-        "against",
-        "military",
-        "said",
-        "cuba",
-        "says",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "against",
-        "cuba",
-        "launched",
-        "precision",
-        "says",
-        "strike",
-        "trump"
-      ],
-      "anchor_terms": [
-        "against",
-        "cuba",
-        "facility",
-        "launched",
-        "military",
-        "offensive",
-        "precision",
-        "said",
-        "says",
-        "strike",
-        "trump"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 21,
-      "matched_index": 0,
-      "score": 0.4512,
-      "title_jaccard": 0.5556,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.2069,
-      "shared_terms": [
-        "facility",
-        "launched",
-        "warned",
-        "strike",
-        "attack",
-        "military",
-        "said",
-        "cuba",
-        "says",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "launched",
-        "says",
-        "strike",
-        "trump"
-      ],
-      "anchor_terms": [
-        "attack",
-        "cuba",
-        "facility",
-        "launched",
-        "military",
-        "said",
-        "says",
-        "strike",
-        "trump",
-        "warned"
-      ],
-      "delta_hours": 0.6
-    },
-    {
-      "article_index": 21,
-      "matched_index": 16,
-      "score": 0.3413,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.125,
-      "shared_terms": [
-        "facility",
+        "installation",
         "drone",
-        "precision",
-        "attack",
-        "strike",
-        "military",
-        "said",
-        "cuba",
-        "says",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "says",
-        "trump"
-      ],
-      "anchor_terms": [
-        "cuba",
-        "facility",
-        "military",
-        "said",
-        "says",
-        "trump"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 31,
-      "matched_index": 0,
-      "score": 0.3746,
-      "title_jaccard": 0.3125,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.2903,
-      "shared_terms": [
-        "avaient",
-        "chantier",
-        "detruit",
-        "installation",
-        "force",
-        "havane",
-        "naval",
-        "militaire",
+        "americain",
         "frappe",
         "cuba",
         "president",
-        "unis"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "etat",
-        "militaire",
-        "trump",
-        "unis"
-      ],
-      "anchor_terms": [
-        "avaient",
-        "chantier",
-        "contre",
-        "cuba",
-        "etat",
-        "force",
-        "havane",
-        "installation",
-        "militaire",
-        "naval",
-        "president",
-        "trump"
-      ],
-      "delta_hours": 1.0
-    },
-    {
-      "article_index": 31,
-      "matched_index": 17,
-      "score": 0.3645,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.3333,
-      "shared_terms": [
-        "port",
-        "avaient",
-        "chantier",
-        "installation",
-        "precision",
-        "havane",
-        "naval",
-        "militaire",
-        "frappe",
-        "cuba",
         "unis",
-        "etat"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "etat",
         "trump",
-        "unis"
-      ],
-      "anchor_terms": [
-        "avaient",
-        "chantier",
-        "cuba",
         "etat",
-        "frappe",
-        "havane",
-        "installation",
-        "militaire",
-        "naval",
-        "trump"
-      ],
-      "delta_hours": 0.6
-    },
-    {
-      "article_index": 31,
-      "matched_index": 21,
-      "score": 0.2868,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.1212,
-      "shared_terms": [
-        "installation",
-        "precision",
-        "militaire",
-        "cuba",
-        "unis",
-        "etat",
-        "trump",
         "contre"
       ],
       "shared_title_terms": [
@@ -654,26 +245,523 @@
         "unis"
       ],
       "anchor_terms": [
+        "americain",
+        "contre",
         "cuba",
         "etat",
-        "installation",
+        "frappe",
+        "president",
+        "trump"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 12,
+      "matched_index": 0,
+      "score": 0.272,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.1379,
+      "shared_terms": [
+        "americain",
+        "cuba",
+        "president",
+        "unis",
+        "trump",
+        "etat"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "etat",
+        "unis"
+      ],
+      "anchor_terms": [
+        "americain",
+        "cuba",
+        "etat",
+        "president",
+        "trump"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 12,
+      "matched_index": 1,
+      "score": 0.4251,
+      "title_jaccard": 0.4444,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.1515,
+      "shared_terms": [
+        "drone",
+        "strike",
+        "said",
+        "cuba",
+        "president",
+        "says",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "president",
+        "said",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 13,
+      "matched_index": 6,
+      "score": 0.3121,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1923,
+      "shared_terms": [
+        "drone",
+        "attaque",
+        "americain",
+        "militaire",
+        "cuba",
+        "unis",
+        "trump",
+        "etat",
+        "contre"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "etat",
+        "trump",
+        "unis"
+      ],
+      "anchor_terms": [
+        "americain",
+        "attaque",
+        "contre",
+        "cuba",
+        "drone",
+        "etat",
         "militaire",
         "trump"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 13,
+      "matched_index": 0,
+      "score": 0.2551,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.087,
+      "shared_terms": [
+        "attaque",
+        "americain",
+        "cuba",
+        "unis",
+        "trump",
+        "etat"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "etat",
+        "unis"
+      ],
+      "anchor_terms": [
+        "americain",
+        "attaque",
+        "cuba",
+        "etat"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 13,
+      "matched_index": 1,
+      "score": 0.4904,
+      "title_jaccard": 0.625,
+      "title_overlap": 0.8333,
+      "description_jaccard": 0.1481,
+      "shared_terms": [
+        "targeted",
+        "missile",
+        "launched",
+        "drone",
+        "attack",
+        "strike",
+        "military",
+        "cuba",
+        "says",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "launched",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "anchor_terms": [
+        "attack",
+        "cuba",
+        "drone",
+        "launched",
+        "missile",
+        "says",
+        "strike",
+        "targeted",
+        "trump"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 13,
+      "matched_index": 12,
+      "score": 0.379,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "precision",
+        "drone",
+        "strike",
+        "cuba",
+        "says",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "delta_hours": 0.0
+    },
+    {
+      "article_index": 25,
+      "matched_index": 12,
+      "score": 0.3898,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.1667,
+      "shared_terms": [
+        "facility",
+        "precision",
+        "drone",
+        "strike",
+        "said",
+        "cuba",
+        "president",
+        "says",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "drone",
+        "says",
+        "trump"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "drone",
+        "precision",
+        "president",
+        "said",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 25,
+      "matched_index": 1,
+      "score": 0.2953,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.1034,
+      "shared_terms": [
+        "missile",
+        "drone",
+        "attack",
+        "strike",
+        "military",
+        "said",
+        "cuba",
+        "president",
+        "says",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "says",
+        "trump"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "president",
+        "said",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 26,
+      "matched_index": 13,
+      "score": 0.554,
+      "title_jaccard": 0.8571,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.0385,
+      "shared_terms": [
+        "launched",
+        "precision",
+        "strike",
+        "military",
+        "cuba",
+        "says",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "launched",
+        "precision",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "launched",
+        "military",
+        "precision",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 26,
+      "matched_index": 1,
+      "score": 0.4926,
+      "title_jaccard": 0.5833,
+      "title_overlap": 0.7778,
+      "description_jaccard": 0.1053,
+      "shared_terms": [
+        "lance",
+        "militaire",
+        "frappe",
+        "dit",
+        "cuba",
+        "declare",
+        "unis",
+        "trump",
+        "etat",
+        "contre"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "dit",
+        "etat",
+        "frappe",
+        "lance",
+        "trump",
+        "unis"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "declare",
+        "etat",
+        "frappe",
+        "lance",
+        "trump"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 26,
+      "matched_index": 12,
+      "score": 0.4632,
+      "title_jaccard": 0.4444,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.2143,
+      "shared_terms": [
+        "weapon",
+        "offensive",
+        "facility",
+        "precision",
+        "against",
+        "strike",
+        "said",
+        "cuba",
+        "says",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "offensive",
+        "said",
+        "says",
+        "strike",
+        "trump",
+        "weapon"
       ],
       "delta_hours": 0.4
     },
     {
-      "article_index": 34,
-      "matched_index": 0,
-      "score": 0.659,
+      "article_index": 30,
+      "matched_index": 13,
+      "score": 0.6684,
       "title_jaccard": 0.8571,
       "title_overlap": 1.0,
-      "description_jaccard": 0.2143,
+      "description_jaccard": 0.1818,
+      "shared_terms": [
+        "build",
+        "launched",
+        "precision",
+        "drone",
+        "attack",
+        "strike",
+        "military",
+        "cuba",
+        "says",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "launched",
+        "precision",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "anchor_terms": [
+        "attack",
+        "build",
+        "cuba",
+        "drone",
+        "launched",
+        "military",
+        "precision",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "delta_hours": 0.5
+    },
+    {
+      "article_index": 30,
+      "matched_index": 26,
+      "score": 0.649,
+      "title_jaccard": 1.0,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.2222,
+      "shared_terms": [
+        "offensive",
+        "facility",
+        "launched",
+        "precision",
+        "against",
+        "strike",
+        "military",
+        "said",
+        "cuba",
+        "says",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "against",
+        "cuba",
+        "launched",
+        "precision",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "anchor_terms": [
+        "against",
+        "cuba",
+        "facility",
+        "launched",
+        "military",
+        "offensive",
+        "precision",
+        "said",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 30,
+      "matched_index": 1,
+      "score": 0.448,
+      "title_jaccard": 0.5556,
+      "title_overlap": 0.7143,
+      "description_jaccard": 0.1935,
+      "shared_terms": [
+        "launched",
+        "warned",
+        "drone",
+        "attack",
+        "strike",
+        "military",
+        "said",
+        "cuba",
+        "says",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "launched",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "anchor_terms": [
+        "attack",
+        "cuba",
+        "drone",
+        "launched",
+        "said",
+        "says",
+        "strike",
+        "trump",
+        "warned"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 43,
+      "matched_index": 1,
+      "score": 0.6423,
+      "title_jaccard": 0.8571,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.1613,
       "shared_terms": [
         "further",
         "launched",
         "strike",
-        "naval",
         "military",
         "said",
         "cuba",
@@ -694,27 +782,26 @@
         "further",
         "launched",
         "military",
-        "naval",
         "president",
         "said",
         "says",
         "strike",
         "trump"
       ],
-      "delta_hours": 1.1
+      "delta_hours": 1.3
     },
     {
-      "article_index": 34,
-      "matched_index": 17,
-      "score": 0.5424,
+      "article_index": 43,
+      "matched_index": 26,
+      "score": 0.5423,
       "title_jaccard": 0.625,
       "title_overlap": 0.8333,
       "description_jaccard": 0.1852,
       "shared_terms": [
         "launched",
         "precision",
-        "strike",
         "naval",
+        "strike",
         "military",
         "said",
         "cuba",
@@ -741,18 +828,17 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 34,
-      "matched_index": 21,
-      "score": 0.4702,
-      "title_jaccard": 0.625,
+      "article_index": 43,
+      "matched_index": 13,
+      "score": 0.4877,
+      "title_jaccard": 0.7143,
       "title_overlap": 0.8333,
-      "description_jaccard": 0.1071,
+      "description_jaccard": 0.0417,
       "shared_terms": [
         "launched",
         "precision",
         "strike",
         "military",
-        "said",
         "cuba",
         "says",
         "trump"
@@ -768,64 +854,98 @@
         "cuba",
         "launched",
         "military",
-        "said",
         "says",
         "strike",
         "trump"
       ],
-      "delta_hours": 0.5
+      "delta_hours": 1.1
     },
     {
-      "article_index": 35,
-      "matched_index": 31,
-      "score": 0.5347,
-      "title_jaccard": 0.4667,
-      "title_overlap": 0.6364,
-      "description_jaccard": 0.2593,
+      "article_index": 44,
+      "matched_index": 6,
+      "score": 0.3904,
+      "title_jaccard": 0.2778,
+      "title_overlap": 0.4545,
+      "description_jaccard": 0.1935,
       "shared_terms": [
         "port",
-        "chantier",
         "detruit",
         "mene",
         "installation",
-        "precision",
         "havane",
         "armee",
         "donald",
-        "naval",
         "annonce",
-        "americain"
+        "attaque",
+        "americain",
+        "militaire",
+        "frappe"
       ],
       "shared_title_terms": [
         "cuba",
         "donald",
         "etat",
-        "havane",
-        "port",
         "trump",
         "unis"
       ],
       "anchor_terms": [
         "americain",
         "armee",
-        "chantier",
+        "attaque",
         "cuba",
         "donald",
         "etat",
-        "havane",
         "installation",
         "militaire",
-        "naval",
-        "port",
         "president",
         "trump"
       ],
-      "delta_hours": 0.2
+      "delta_hours": 1.4
     },
     {
-      "article_index": 35,
-      "matched_index": 17,
-      "score": 0.4052,
+      "article_index": 44,
+      "matched_index": 0,
+      "score": 0.377,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.2917,
+      "shared_terms": [
+        "riposte",
+        "puissante",
+        "menace",
+        "havane",
+        "donald",
+        "attaque",
+        "americain",
+        "cuba",
+        "president",
+        "unis",
+        "trump",
+        "etat"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "etat",
+        "havane",
+        "unis"
+      ],
+      "anchor_terms": [
+        "americain",
+        "attaque",
+        "cuba",
+        "etat",
+        "havane",
+        "menace",
+        "president",
+        "puissante",
+        "riposte"
+      ],
+      "delta_hours": 1.5
+    },
+    {
+      "article_index": 44,
+      "matched_index": 26,
+      "score": 0.4056,
       "title_jaccard": 0.4286,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1613,
@@ -840,8 +960,8 @@
         "frappe",
         "cuba",
         "unis",
-        "etat",
-        "trump"
+        "trump",
+        "etat"
       ],
       "shared_title_terms": [
         "cuba",
@@ -865,69 +985,169 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 35,
-      "matched_index": 0,
-      "score": 0.3627,
-      "title_jaccard": 0.3125,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.2903,
+      "article_index": 44,
+      "matched_index": 13,
+      "score": 0.3503,
+      "title_jaccard": 0.3571,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.12,
       "shared_terms": [
-        "chantier",
-        "detruit",
-        "installation",
-        "havane",
-        "americaine",
-        "naval",
+        "precision",
         "attaque",
+        "americain",
         "militaire",
-        "frappe",
         "cuba",
-        "president",
-        "unis"
+        "unis",
+        "trump",
+        "etat"
       ],
       "shared_title_terms": [
         "cuba",
         "etat",
-        "frappe",
+        "precision",
         "trump",
         "unis"
       ],
       "anchor_terms": [
-        "americaine",
+        "americain",
         "attaque",
-        "chantier",
         "cuba",
-        "detruit",
         "etat",
-        "frappe",
-        "installation",
         "militaire",
-        "naval",
-        "president",
+        "precision",
         "trump"
       ],
       "delta_hours": 1.2
     },
     {
-      "article_index": 36,
-      "matched_index": 35,
-      "score": 0.512,
-      "title_jaccard": 0.6154,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.0889,
+      "article_index": 44,
+      "matched_index": 30,
+      "score": 0.3275,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.1212,
       "shared_terms": [
-        "mene",
+        "installation",
         "precision",
-        "armee",
-        "americaine",
+        "attaque",
+        "militaire",
+        "cuba",
+        "unis",
+        "trump",
+        "etat"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "etat",
+        "precision",
+        "trump",
+        "unis"
+      ],
+      "anchor_terms": [
+        "attaque",
+        "cuba",
+        "etat",
+        "installation",
+        "militaire",
+        "precision",
+        "trump"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 45,
+      "matched_index": 6,
+      "score": 0.4144,
+      "title_jaccard": 0.375,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.1818,
+      "shared_terms": [
+        "arme",
+        "offensive",
+        "mene",
         "havane",
+        "armee",
         "donald",
         "annonce",
         "frappe",
         "cuba",
         "president",
         "unis",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "contre",
+        "cuba",
+        "donald",
+        "etat",
+        "trump",
+        "unis"
+      ],
+      "anchor_terms": [
+        "annonce",
+        "armee",
+        "contre",
+        "cuba",
+        "donald",
+        "etat",
+        "frappe",
+        "havane",
+        "mene",
+        "president",
+        "trump"
+      ],
+      "delta_hours": 1.4
+    },
+    {
+      "article_index": 45,
+      "matched_index": 0,
+      "score": 0.2619,
+      "title_jaccard": 0.1875,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.0952,
+      "shared_terms": [
+        "havane",
+        "donald",
+        "cuba",
+        "president",
+        "unis",
+        "trump",
         "etat"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "etat",
+        "unis"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "donald",
+        "etat",
+        "president",
+        "trump"
+      ],
+      "delta_hours": 1.5
+    },
+    {
+      "article_index": 45,
+      "matched_index": 44,
+      "score": 0.5122,
+      "title_jaccard": 0.6154,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.0889,
+      "shared_terms": [
+        "mene",
+        "precision",
+        "havane",
+        "armee",
+        "americaine",
+        "donald",
+        "annonce",
+        "frappe",
+        "cuba",
+        "president",
+        "unis",
+        "trump"
       ],
       "shared_title_terms": [
         "annonce",
@@ -954,9 +1174,9 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 36,
-      "matched_index": 17,
-      "score": 0.4505,
+      "article_index": 45,
+      "matched_index": 26,
+      "score": 0.4501,
       "title_jaccard": 0.5833,
       "title_overlap": 0.7778,
       "description_jaccard": 0.1591,
@@ -968,9 +1188,9 @@
         "frappe",
         "cuba",
         "unis",
+        "trump",
         "etat",
-        "contre",
-        "trump"
+        "contre"
       ],
       "shared_title_terms": [
         "contre",
@@ -995,162 +1215,115 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 36,
-      "matched_index": 31,
-      "score": 0.383,
-      "title_jaccard": 0.3125,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.225,
+      "article_index": 45,
+      "matched_index": 30,
+      "score": 0.3698,
+      "title_jaccard": 0.4615,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0833,
       "shared_terms": [
-        "mene",
+        "offensive",
         "precision",
-        "armee",
-        "havane",
-        "donald",
-        "annonce",
-        "frappe",
         "cuba",
-        "president",
         "unis",
+        "trump",
         "etat",
-        "trump"
+        "contre"
       ],
       "shared_title_terms": [
+        "contre",
         "cuba",
-        "donald",
         "etat",
+        "precision",
         "trump",
         "unis"
       ],
       "anchor_terms": [
-        "annonce",
-        "armee",
         "contre",
         "cuba",
-        "donald",
         "etat",
-        "frappe",
-        "havane",
-        "mene",
+        "offensive",
         "precision",
+        "trump"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 48,
+      "matched_index": 0,
+      "score": 0.3339,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.2381,
+      "shared_terms": [
+        "havane",
+        "donald",
+        "attaque",
+        "americain",
+        "cuba",
+        "president",
+        "unis",
+        "trump",
+        "etat"
+      ],
+      "shared_title_terms": [
+        "attaque",
+        "cuba",
+        "havane"
+      ],
+      "anchor_terms": [
+        "americain",
+        "attaque",
+        "cuba",
+        "donald",
+        "havane",
         "president",
         "trump"
       ],
-      "delta_hours": 0.2
+      "delta_hours": 1.7
     },
     {
-      "article_index": 39,
-      "matched_index": 21,
-      "score": 0.6725,
-      "title_jaccard": 0.8571,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.1905,
+      "article_index": 48,
+      "matched_index": 6,
+      "score": 0.3337,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.2308,
       "shared_terms": [
-        "build",
-        "drone",
-        "launched",
-        "precision",
-        "attack",
-        "strike",
-        "military",
+        "port",
+        "havane",
+        "donald",
+        "annonce",
+        "attaque",
+        "americain",
+        "frappe",
         "cuba",
-        "says",
-        "trump"
+        "president",
+        "unis",
+        "trump",
+        "etat"
       ],
       "shared_title_terms": [
+        "attaque",
         "cuba",
-        "launched",
-        "precision",
-        "says",
-        "strike",
         "trump"
       ],
       "anchor_terms": [
-        "attack",
-        "build",
+        "americain",
+        "attaque",
+        "contre",
         "cuba",
-        "drone",
-        "launched",
-        "military",
-        "precision",
-        "says",
-        "strike",
+        "etat",
+        "frappe",
+        "president",
         "trump"
       ],
-      "delta_hours": 0.8
+      "delta_hours": 1.6
     },
     {
-      "article_index": 39,
-      "matched_index": 17,
-      "score": 0.5554,
-      "title_jaccard": 0.8571,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.04,
-      "shared_terms": [
-        "launched",
-        "precision",
-        "strike",
-        "military",
-        "cuba",
-        "says",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "launched",
-        "precision",
-        "says",
-        "strike",
-        "trump"
-      ],
-      "anchor_terms": [
-        "cuba",
-        "launched",
-        "military",
-        "precision",
-        "says",
-        "strike",
-        "trump"
-      ],
-      "delta_hours": 1.1
-    },
-    {
-      "article_index": 39,
-      "matched_index": 34,
-      "score": 0.4894,
-      "title_jaccard": 0.7143,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.0435,
-      "shared_terms": [
-        "launched",
-        "precision",
-        "strike",
-        "military",
-        "cuba",
-        "says",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "launched",
-        "says",
-        "strike",
-        "trump"
-      ],
-      "anchor_terms": [
-        "cuba",
-        "launched",
-        "military",
-        "says",
-        "strike",
-        "trump"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 40,
-      "matched_index": 35,
-      "score": 0.4315,
+      "article_index": 48,
+      "matched_index": 44,
+      "score": 0.4312,
       "title_jaccard": 0.4167,
       "title_overlap": 0.8333,
       "description_jaccard": 0.1154,
@@ -1158,15 +1331,15 @@
         "port",
         "havane",
         "donald",
-        "americain",
         "annonce",
         "attaque",
+        "americain",
         "frappe",
         "cuba",
         "president",
         "unis",
-        "etat",
-        "trump"
+        "trump",
+        "etat"
       ],
       "shared_title_terms": [
         "annonce",
@@ -1187,50 +1360,39 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 40,
-      "matched_index": 31,
-      "score": 0.4266,
-      "title_jaccard": 0.3077,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.3182,
+      "article_index": 48,
+      "matched_index": 12,
+      "score": 0.3754,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.2857,
       "shared_terms": [
-        "port",
-        "avaient",
-        "havane",
-        "donald",
-        "americain",
-        "annonce",
-        "frappe",
+        "against",
+        "strike",
+        "said",
         "cuba",
         "president",
-        "unis",
-        "etat",
         "trump"
       ],
       "shared_title_terms": [
         "cuba",
-        "havane",
-        "port",
+        "strike",
         "trump"
       ],
       "anchor_terms": [
-        "americain",
-        "avaient",
-        "contre",
+        "against",
         "cuba",
-        "etat",
-        "frappe",
-        "havane",
-        "port",
         "president",
+        "said",
+        "strike",
         "trump"
       ],
-      "delta_hours": 0.4
+      "delta_hours": 1.4
     },
     {
-      "article_index": 40,
-      "matched_index": 34,
-      "score": 0.3621,
+      "article_index": 48,
+      "matched_index": 43,
+      "score": 0.3618,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
       "description_jaccard": 0.1905,
@@ -1257,9 +1419,82 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 42,
-      "matched_index": 17,
-      "score": 0.7228,
+      "article_index": 50,
+      "matched_index": 6,
+      "score": 0.3776,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.2222,
+      "shared_terms": [
+        "detruit",
+        "installation",
+        "havane",
+        "attaque",
+        "americain",
+        "militaire",
+        "cuba",
+        "president",
+        "unis",
+        "trump",
+        "etat",
+        "contre"
+      ],
+      "shared_title_terms": [
+        "contre",
+        "cuba",
+        "etat",
+        "trump",
+        "unis"
+      ],
+      "anchor_terms": [
+        "americain",
+        "attaque",
+        "contre",
+        "cuba",
+        "etat",
+        "havane",
+        "installation",
+        "militaire",
+        "president",
+        "trump"
+      ],
+      "delta_hours": 1.6
+    },
+    {
+      "article_index": 50,
+      "matched_index": 0,
+      "score": 0.2708,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.125,
+      "shared_terms": [
+        "havane",
+        "attaque",
+        "americain",
+        "cuba",
+        "president",
+        "unis",
+        "trump",
+        "etat"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "etat",
+        "unis"
+      ],
+      "anchor_terms": [
+        "americain",
+        "attaque",
+        "cuba",
+        "etat",
+        "president"
+      ],
+      "delta_hours": 1.7
+    },
+    {
+      "article_index": 50,
+      "matched_index": 26,
+      "score": 0.7238,
       "title_jaccard": 0.8571,
       "title_overlap": 1.0,
       "description_jaccard": 0.3333,
@@ -1269,9 +1504,9 @@
         "havana",
         "facility",
         "launched",
-        "strike",
-        "against",
         "naval",
+        "against",
+        "strike",
         "military",
         "cuba",
         "says",
@@ -1302,54 +1537,9 @@
       "delta_hours": 1.1
     },
     {
-      "article_index": 42,
-      "matched_index": 0,
-      "score": 0.6271,
-      "title_jaccard": 0.625,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.4286,
-      "shared_terms": [
-        "shipyard",
-        "destroyed",
-        "havana",
-        "facility",
-        "launched",
-        "strike",
-        "attack",
-        "naval",
-        "military",
-        "cuba",
-        "president",
-        "says"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "launched",
-        "says",
-        "strike",
-        "trump"
-      ],
-      "anchor_terms": [
-        "attack",
-        "cuba",
-        "destroyed",
-        "facility",
-        "havana",
-        "launched",
-        "military",
-        "naval",
-        "president",
-        "says",
-        "shipyard",
-        "strike",
-        "trump"
-      ],
-      "delta_hours": 1.4
-    },
-    {
-      "article_index": 42,
-      "matched_index": 21,
-      "score": 0.6003,
+      "article_index": 50,
+      "matched_index": 30,
+      "score": 0.6002,
       "title_jaccard": 0.8889,
       "title_overlap": 1.0,
       "description_jaccard": 0.1379,
@@ -1359,12 +1549,12 @@
         "lance",
         "attaque",
         "militaire",
-        "cuba",
         "dit",
+        "cuba",
         "declare",
         "unis",
-        "etat",
         "trump",
+        "etat",
         "contre"
       ],
       "shared_title_terms": [
@@ -1393,7 +1583,43 @@
     },
     {
       "article_index": 50,
-      "matched_index": 45,
+      "matched_index": 43,
+      "score": 0.577,
+      "title_jaccard": 0.7143,
+      "title_overlap": 0.8333,
+      "description_jaccard": 0.1818,
+      "shared_terms": [
+        "launched",
+        "naval",
+        "strike",
+        "military",
+        "cuba",
+        "president",
+        "says",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "launched",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "launched",
+        "military",
+        "naval",
+        "president",
+        "says",
+        "strike",
+        "trump"
+      ],
+      "delta_hours": 0.4
+    },
+    {
+      "article_index": 56,
+      "matched_index": 52,
       "score": 0.2753,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
@@ -1419,8 +1645,8 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 58,
-      "matched_index": 50,
+      "article_index": 62,
+      "matched_index": 56,
       "score": 0.5112,
       "title_jaccard": 0.75,
       "title_overlap": 1.0,
@@ -1452,15 +1678,15 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 58,
-      "matched_index": 45,
+      "article_index": 62,
+      "matched_index": 52,
       "score": 0.3122,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0303,
       "shared_terms": [
-        "singapour",
         "megaspeed",
+        "singapour",
         "nvidia",
         "puce",
         "chine"
@@ -1481,16 +1707,16 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 69,
-      "matched_index": 5,
-      "score": 0.283,
+      "article_index": 71,
+      "matched_index": 18,
+      "score": 0.2829,
       "title_jaccard": 0.1538,
       "title_overlap": 0.2857,
       "description_jaccard": 0.1739,
       "shared_terms": [
         "reject",
-        "bill",
         "dangerou",
+        "bill",
         "advanced",
         "control",
         "chip",
@@ -1511,9 +1737,9 @@
       "delta_hours": 3.7
     },
     {
-      "article_index": 69,
-      "matched_index": 8,
-      "score": 0.3507,
+      "article_index": 71,
+      "matched_index": 21,
+      "score": 0.3506,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.125,
@@ -1543,18 +1769,18 @@
       "delta_hours": 3.6
     },
     {
-      "article_index": 71,
-      "matched_index": 50,
-      "score": 0.3716,
+      "article_index": 73,
+      "matched_index": 56,
+      "score": 0.3715,
       "title_jaccard": 0.3571,
       "title_overlap": 0.625,
       "description_jaccard": 0.1923,
       "shared_terms": [
-        "charged",
         "server",
+        "charged",
         "transfer",
-        "singapore",
         "alleged",
+        "singapore",
         "megaspeed",
         "nvidia",
         "charge"
@@ -1579,8 +1805,8 @@
       "delta_hours": 2.4
     },
     {
-      "article_index": 71,
-      "matched_index": 58,
+      "article_index": 73,
+      "matched_index": 62,
       "score": 0.3534,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
@@ -1608,8 +1834,8 @@
       "delta_hours": 1.8
     },
     {
-      "article_index": 73,
-      "matched_index": 58,
+      "article_index": 75,
+      "matched_index": 62,
       "score": 0.4215,
       "title_jaccard": 0.5,
       "title_overlap": 0.8333,
@@ -1641,15 +1867,15 @@
       "delta_hours": 2.3
     },
     {
-      "article_index": 73,
-      "matched_index": 50,
+      "article_index": 75,
+      "matched_index": 56,
       "score": 0.365,
       "title_jaccard": 0.4167,
       "title_overlap": 0.625,
       "description_jaccard": 0.087,
       "shared_terms": [
-        "singapore",
         "alleged",
+        "singapore",
         "megaspeed",
         "nvidia",
         "charge",
@@ -1673,18 +1899,18 @@
       "delta_hours": 2.9
     },
     {
-      "article_index": 73,
-      "matched_index": 45,
+      "article_index": 75,
+      "matched_index": 52,
       "score": 0.2901,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1111,
       "shared_terms": [
-        "huang",
         "jensen",
+        "huang",
         "affaire",
-        "singapour",
         "megaspeed",
+        "singapour",
         "nvidia",
         "societe",
         "puce"
@@ -1707,9 +1933,9 @@
       "delta_hours": 3.5
     },
     {
-      "article_index": 77,
-      "matched_index": 40,
-      "score": 0.272,
+      "article_index": 79,
+      "matched_index": 48,
+      "score": 0.2719,
       "title_jaccard": 0.1667,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1905,
@@ -1732,9 +1958,9 @@
       "delta_hours": 4.1
     },
     {
-      "article_index": 77,
-      "matched_index": 34,
-      "score": 0.2695,
+      "article_index": 79,
+      "matched_index": 43,
+      "score": 0.2694,
       "title_jaccard": 0.1667,
       "title_overlap": 0.3333,
       "description_jaccard": 0.16,
@@ -1759,9 +1985,9 @@
       "delta_hours": 4.5
     },
     {
-      "article_index": 77,
-      "matched_index": 42,
-      "score": 0.2605,
+      "article_index": 79,
+      "matched_index": 50,
+      "score": 0.2604,
       "title_jaccard": 0.1667,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1364,
@@ -1784,73 +2010,9 @@
       "delta_hours": 4.1
     },
     {
-      "article_index": 78,
-      "matched_index": 9,
-      "score": 0.3026,
-      "title_jaccard": 0.2727,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.12,
-      "shared_terms": [
-        "hasina",
-        "bangladesh",
-        "sheikh",
-        "former",
-        "minister",
-        "prime"
-      ],
-      "shared_title_terms": [
-        "bangladesh",
-        "hasina",
-        "sheikh"
-      ],
-      "anchor_terms": [
-        "bangladesh",
-        "former",
-        "hasina",
-        "minister",
-        "prime",
-        "sheikh"
-      ],
-      "delta_hours": 5.6
-    },
-    {
-      "article_index": 78,
-      "matched_index": 33,
-      "score": 0.3088,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.5714,
-      "description_jaccard": 0.1176,
-      "shared_terms": [
-        "hasina",
-        "bangladesh",
-        "sheikh",
-        "frontiere",
-        "ancienne",
-        "ministre",
-        "premiere",
-        "dit",
-        "pays"
-      ],
-      "shared_title_terms": [
-        "bangladesh",
-        "hasina",
-        "ministre",
-        "sheikh"
-      ],
-      "anchor_terms": [
-        "ancienne",
-        "bangladesh",
-        "frontiere",
-        "hasina",
-        "ministre",
-        "sheikh"
-      ],
-      "delta_hours": 4.8
-    },
-    {
-      "article_index": 79,
-      "matched_index": 39,
-      "score": 0.2982,
+      "article_index": 80,
+      "matched_index": 13,
+      "score": 0.2967,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -1870,12 +2032,12 @@
         "etat",
         "trump"
       ],
-      "delta_hours": 4.8
+      "delta_hours": 6.2
     },
     {
-      "article_index": 79,
-      "matched_index": 42,
-      "score": 0.2774,
+      "article_index": 80,
+      "matched_index": 50,
+      "score": 0.2772,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
       "description_jaccard": 0.04,
@@ -1883,8 +2045,8 @@
         "dit",
         "declare",
         "unis",
-        "etat",
-        "trump"
+        "trump",
+        "etat"
       ],
       "shared_title_terms": [
         "dit",
@@ -1900,9 +2062,9 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 79,
-      "matched_index": 17,
-      "score": 0.2664,
+      "article_index": 80,
+      "matched_index": 26,
+      "score": 0.2663,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0667,
@@ -1910,8 +2072,8 @@
         "dit",
         "declare",
         "unis",
-        "etat",
-        "trump"
+        "trump",
+        "etat"
       ],
       "shared_title_terms": [
         "dit",
@@ -1927,9 +2089,9 @@
       "delta_hours": 5.9
     },
     {
-      "article_index": 88,
-      "matched_index": 5,
-      "score": 0.3847,
+      "article_index": 89,
+      "matched_index": 18,
+      "score": 0.3846,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5714,
       "description_jaccard": 0.1739,
@@ -1961,15 +2123,15 @@
       "delta_hours": 8.1
     },
     {
-      "article_index": 92,
-      "matched_index": 26,
+      "article_index": 93,
+      "matched_index": 36,
       "score": 0.2666,
       "title_jaccard": 0.2308,
       "title_overlap": 0.5,
       "description_jaccard": 0.0435,
       "shared_terms": [
-        "russie",
         "ukraine",
+        "russie",
         "maison",
         "frappe"
       ],
@@ -1987,8 +2149,8 @@
       "delta_hours": 8.8
     },
     {
-      "article_index": 94,
-      "matched_index": 8,
+      "article_index": 95,
+      "matched_index": 21,
       "score": 0.2914,
       "title_jaccard": 0.2941,
       "title_overlap": 0.5,
@@ -2018,8 +2180,8 @@
       "delta_hours": 10.2
     },
     {
-      "article_index": 94,
-      "matched_index": 69,
+      "article_index": 95,
+      "matched_index": 71,
       "score": 0.2896,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
@@ -2047,9 +2209,37 @@
       "delta_hours": 6.6
     },
     {
-      "article_index": 98,
-      "matched_index": 42,
-      "score": 0.3039,
+      "article_index": 99,
+      "matched_index": 12,
+      "score": 0.3259,
+      "title_jaccard": 0.3077,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.0444,
+      "shared_terms": [
+        "cuba",
+        "president",
+        "unis",
+        "trump",
+        "etat"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "etat",
+        "trump",
+        "unis"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "etat",
+        "president",
+        "trump"
+      ],
+      "delta_hours": 11.5
+    },
+    {
+      "article_index": 99,
+      "matched_index": 50,
+      "score": 0.3038,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
       "description_jaccard": 0.025,
@@ -2057,8 +2247,8 @@
         "cuba",
         "president",
         "unis",
-        "etat",
-        "trump"
+        "trump",
+        "etat"
       ],
       "shared_title_terms": [
         "cuba",
@@ -2075,9 +2265,9 @@
       "delta_hours": 10.0
     },
     {
-      "article_index": 98,
-      "matched_index": 40,
-      "score": 0.2928,
+      "article_index": 99,
+      "matched_index": 48,
+      "score": 0.2927,
       "title_jaccard": 0.2727,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0588,
@@ -2101,124 +2291,18 @@
       "delta_hours": 10.1
     },
     {
-      "article_index": 98,
-      "matched_index": 0,
-      "score": 0.2818,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.0625,
-      "shared_terms": [
-        "americaine",
-        "cuba",
-        "president",
-        "unis",
-        "etat",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "etat",
-        "trump",
-        "unis"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "cuba",
-        "etat",
-        "president",
-        "trump"
-      ],
-      "delta_hours": 11.5
-    },
-    {
-      "article_index": 101,
-      "matched_index": 76,
-      "score": 0.6414,
-      "title_jaccard": 0.875,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.0769,
-      "shared_terms": [
-        "victory",
-        "presidential",
-        "saicic",
-        "radomir",
-        "serbia",
-        "movement",
-        "student",
-        "election",
-        "declare"
-      ],
-      "shared_title_terms": [
-        "declare",
-        "election",
-        "movement",
-        "presidential",
-        "serbia",
-        "student",
-        "victory"
-      ],
-      "anchor_terms": [
-        "declare",
-        "election",
-        "movement",
-        "presidential",
-        "radomir",
-        "saicic",
-        "serbia",
-        "student",
-        "victory"
-      ],
-      "delta_hours": 6.7
-    },
-    {
       "article_index": 115,
-      "matched_index": 14,
-      "score": 0.2702,
-      "title_jaccard": 0.1667,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.1944,
-      "shared_terms": [
-        "libanaise",
-        "beyrouth",
-        "tue",
-        "chef",
-        "israel",
-        "hezbollah",
-        "capitale",
-        "mois",
-        "attaque",
-        "militaire",
-        "frappe"
-      ],
-      "shared_title_terms": [
-        "hezbollah",
-        "israel"
-      ],
-      "anchor_terms": [
-        "attaque",
-        "beyrouth",
-        "capitale",
-        "frappe",
-        "hezbollah",
-        "israel",
-        "militaire",
-        "mois"
-      ],
-      "delta_hours": 17.4
-    },
-    {
-      "article_index": 115,
-      "matched_index": 99,
-      "score": 0.334,
+      "matched_index": 100,
+      "score": 0.3347,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0667,
       "shared_terms": [
         "liban",
-        "tue",
-        "chef",
+        "hezbollah",
         "israel",
-        "hezbollah"
+        "chef",
+        "tue"
       ],
       "shared_title_terms": [
         "hezbollah",
@@ -2236,14 +2320,14 @@
     {
       "article_index": 126,
       "matched_index": 109,
-      "score": 0.2933,
+      "score": 0.2934,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0811,
       "shared_terms": [
         "bhv",
-        "ferme",
         "170",
+        "ferme",
         "magasin",
         "porte",
         "grand",
@@ -2267,14 +2351,14 @@
     },
     {
       "article_index": 133,
-      "matched_index": 97,
+      "matched_index": 98,
       "score": 0.3241,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
       "description_jaccard": 0.1304,
       "shared_terms": [
-        "pompe",
         "iss",
+        "pompe",
         "sortie",
         "astronaute",
         "station",
@@ -2301,7 +2385,7 @@
     {
       "article_index": 234,
       "matched_index": 212,
-      "score": 0.2833,
+      "score": 0.2831,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1,
