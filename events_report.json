@@ -1,19 +1,19 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-28T21:30:11.142725+00:00",
+  "generated_at": "2026-12-28T21:45:07.464922+00:00",
   "input_article_count": 279,
   "valid_unique_article_count": 279,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 11,
-  "grouped_article_count": 57,
-  "unmatched_article_count": 222,
+  "event_count": 10,
+  "grouped_article_count": 55,
+  "unmatched_article_count": 224,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "e7261772ad2c",
-      "title": "Les États-Unis «pourront aller jusqu'au bout», déclare Trump alors que les dirigeants du monde condamnent les frappes sur Cuba",
+      "id": "f1d9aaf9ce72",
+      "title": "Trump affirme que les États-Unis sont confrontés à une menace «directe» tout en avertissant les dirigeants de Cuba",
       "article_count": 15,
       "source_count": 11,
       "sources": [
@@ -33,12 +33,12 @@
         "cuba"
       ],
       "match_score": 0.2912,
-      "match_floor": 0.2415,
+      "match_floor": 0.2414,
       "match_label": "À vérifier"
     },
     {
-      "id": "38b08de331ea",
-      "title": "EN DIRECT - Frappes américaines à Cuba : une réunion d’urgence du Conseil de sécurité de l’ONU organisée mardi après-midi",
+      "id": "3949bf30fd1b",
+      "title": "Détruit et seul, Cuba a peu de capacité à riposter après les grèves américaines",
       "article_count": 16,
       "source_count": 10,
       "sources": [
@@ -56,7 +56,7 @@
       "keywords": [
         "cuba"
       ],
-      "match_score": 0.2902,
+      "match_score": 0.2903,
       "match_floor": 0.2429,
       "match_label": "À vérifier"
     },
@@ -79,7 +79,7 @@
         "societe"
       ],
       "match_score": 0.3725,
-      "match_floor": 0.3177,
+      "match_floor": 0.3178,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -94,13 +94,13 @@
         "Sky News"
       ],
       "keywords": [
-        "poutine",
-        "finlandai",
         "finlande",
+        "finlandai",
+        "poutine",
         "russie",
         "missile"
       ],
-      "match_score": 0.3867,
+      "match_score": 0.3868,
       "match_floor": 0.2847,
       "match_label": "Signal textuel modéré"
     },
@@ -138,15 +138,15 @@
         "Sky News"
       ],
       "keywords": [
-        "bangladesh",
         "sheikh",
         "hasina",
+        "bangladesh",
         "mort",
         "ministre",
         "premier"
       ],
-      "match_score": 0.4421,
-      "match_floor": 0.2806,
+      "match_score": 0.4423,
+      "match_floor": 0.2808,
       "match_label": "Signal textuel fort"
     },
     {
@@ -171,25 +171,6 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "dc499af9700b",
-      "title": "La décision de Trump de frapper Cuba suscite des réprimandes rapides du Congrès",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "NPR",
-        "The New York Times"
-      ],
-      "keywords": [
-        "pouvoir",
-        "congre",
-        "guerre",
-        "cuba"
-      ],
-      "match_score": 0.2765,
-      "match_floor": 0.2765,
-      "match_label": "À vérifier"
-    },
-    {
       "id": "f4c0f0f8e4d1",
       "title": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
       "article_count": 2,
@@ -199,17 +180,17 @@
         "Libération"
       ],
       "keywords": [
-        "cadastral",
         "consultation",
+        "cadastral",
         "victime",
         "vol",
         "ministere",
         "plan",
-        "service",
-        "annonce"
+        "annonce",
+        "service"
       ],
-      "match_score": 0.4188,
-      "match_floor": 0.4188,
+      "match_score": 0.4189,
+      "match_floor": 0.4189,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -240,8 +221,8 @@
         "France 24"
       ],
       "keywords": [
-        "ferme",
         "bhv",
+        "ferme",
         "170",
         "magasin",
         "porte",
@@ -249,16 +230,16 @@
         "ans",
         "annee"
       ],
-      "match_score": 0.2934,
-      "match_floor": 0.2934,
+      "match_score": 0.2933,
+      "match_floor": 0.2933,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 6,
-      "matched_index": 5,
-      "score": 0.3424,
+      "article_index": 9,
+      "matched_index": 0,
+      "score": 0.3423,
       "title_jaccard": 0.2778,
       "title_overlap": 0.5,
       "description_jaccard": 0.1481,
@@ -295,20 +276,20 @@
         "president",
         "trump"
       ],
-      "delta_hours": 0.0
+      "delta_hours": 0.3
     },
     {
-      "article_index": 23,
-      "matched_index": 1,
-      "score": 0.4201,
+      "article_index": 24,
+      "matched_index": 5,
+      "score": 0.4202,
       "title_jaccard": 0.4667,
       "title_overlap": 0.6364,
       "description_jaccard": 0.0526,
       "shared_terms": [
         "reunion",
         "urgence",
-        "onu",
         "cible",
+        "onu",
         "conseil",
         "securite",
         "americaine",
@@ -338,9 +319,9 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 28,
-      "matched_index": 1,
-      "score": 0.4848,
+      "article_index": 29,
+      "matched_index": 5,
+      "score": 0.4849,
       "title_jaccard": 0.5385,
       "title_overlap": 0.7778,
       "description_jaccard": 0.125,
@@ -349,8 +330,8 @@
         "onu",
         "port",
         "conseil",
-        "securite",
         "militaire",
+        "securite",
         "havane",
         "americaine",
         "unis",
@@ -383,8 +364,8 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 28,
-      "matched_index": 23,
+      "article_index": 29,
+      "matched_index": 24,
       "score": 0.4837,
       "title_jaccard": 0.5385,
       "title_overlap": 0.7778,
@@ -424,8 +405,8 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 29,
-      "matched_index": 5,
+      "article_index": 30,
+      "matched_index": 9,
       "score": 0.3772,
       "title_jaccard": 0.3125,
       "title_overlap": 0.625,
@@ -463,9 +444,9 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 29,
-      "matched_index": 6,
-      "score": 0.2909,
+      "article_index": 30,
+      "matched_index": 0,
+      "score": 0.291,
       "title_jaccard": 0.2,
       "title_overlap": 0.375,
       "description_jaccard": 0.1562,
@@ -493,11 +474,11 @@
         "militaire",
         "trump"
       ],
-      "delta_hours": 0.8
+      "delta_hours": 1.2
     },
     {
-      "article_index": 36,
-      "matched_index": 1,
+      "article_index": 37,
+      "matched_index": 5,
       "score": 0.3018,
       "title_jaccard": 0.25,
       "title_overlap": 0.75,
@@ -522,8 +503,8 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 36,
-      "matched_index": 28,
+      "article_index": 37,
+      "matched_index": 29,
       "score": 0.2898,
       "title_jaccard": 0.3,
       "title_overlap": 0.75,
@@ -546,8 +527,8 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 36,
-      "matched_index": 23,
+      "article_index": 37,
+      "matched_index": 24,
       "score": 0.2808,
       "title_jaccard": 0.25,
       "title_overlap": 0.75,
@@ -570,8 +551,8 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 36,
-      "matched_index": 8,
+      "article_index": 37,
+      "matched_index": 11,
       "score": 0.3605,
       "title_jaccard": 0.375,
       "title_overlap": 0.75,
@@ -594,8 +575,8 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 37,
-      "matched_index": 36,
+      "article_index": 38,
+      "matched_index": 37,
       "score": 0.3057,
       "title_jaccard": 0.2727,
       "title_overlap": 0.75,
@@ -620,9 +601,9 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 37,
-      "matched_index": 8,
-      "score": 0.2892,
+      "article_index": 38,
+      "matched_index": 11,
+      "score": 0.2893,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0,
@@ -648,8 +629,8 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 42,
-      "matched_index": 36,
+      "article_index": 43,
+      "matched_index": 37,
       "score": 0.2857,
       "title_jaccard": 0.2,
       "title_overlap": 0.75,
@@ -674,8 +655,8 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 42,
-      "matched_index": 37,
+      "article_index": 43,
+      "matched_index": 38,
       "score": 0.2438,
       "title_jaccard": 0.2,
       "title_overlap": 0.4,
@@ -709,21 +690,21 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 48,
-      "matched_index": 40,
-      "score": 0.4188,
+      "article_index": 49,
+      "matched_index": 41,
+      "score": 0.4189,
       "title_jaccard": 0.2857,
       "title_overlap": 0.8,
       "description_jaccard": 0.12,
       "shared_terms": [
-        "cadastral",
         "consultation",
+        "cadastral",
         "victime",
         "vol",
         "ministere",
         "plan",
-        "service",
         "annonce",
+        "service",
         "donnee",
         "nouveau",
         "decembre"
@@ -744,8 +725,8 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 50,
-      "matched_index": 6,
+      "article_index": 51,
+      "matched_index": 0,
       "score": 0.4411,
       "title_jaccard": 0.5,
       "title_overlap": 0.7,
@@ -785,20 +766,20 @@
         "president",
         "trump"
       ],
-      "delta_hours": 1.5
+      "delta_hours": 1.8
     },
     {
-      "article_index": 50,
-      "matched_index": 29,
-      "score": 0.3391,
+      "article_index": 51,
+      "matched_index": 30,
+      "score": 0.3392,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
       "description_jaccard": 0.18,
       "shared_terms": [
         "pourquoi",
         "militaire",
-        "declare",
         "havane",
+        "declare",
         "jour",
         "unis",
         "frappe",
@@ -826,8 +807,8 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 54,
-      "matched_index": 19,
+      "article_index": 55,
+      "matched_index": 22,
       "score": 0.265,
       "title_jaccard": 0.1538,
       "title_overlap": 0.6667,
@@ -853,36 +834,9 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 57,
-      "matched_index": 21,
-      "score": 0.2765,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.0625,
-      "shared_terms": [
-        "congress",
-        "war",
-        "power",
-        "strike",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "congress",
-        "cuba",
-        "strike"
-      ],
-      "anchor_terms": [
-        "congress",
-        "cuba",
-        "power",
-        "strike"
-      ],
-      "delta_hours": 1.3
-    },
-    {
-      "article_index": 60,
-      "matched_index": 29,
-      "score": 0.2966,
+      "article_index": 61,
+      "matched_index": 30,
+      "score": 0.2967,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
       "description_jaccard": 0.0938,
@@ -911,8 +865,8 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 60,
-      "matched_index": 50,
+      "article_index": 61,
+      "matched_index": 51,
       "score": 0.2875,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
@@ -944,8 +898,8 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 60,
-      "matched_index": 5,
+      "article_index": 61,
+      "matched_index": 9,
       "score": 0.2814,
       "title_jaccard": 0.2778,
       "title_overlap": 0.5,
@@ -977,9 +931,9 @@
       "delta_hours": 1.9
     },
     {
-      "article_index": 61,
-      "matched_index": 49,
-      "score": 0.3381,
+      "article_index": 62,
+      "matched_index": 50,
+      "score": 0.3382,
       "title_jaccard": 0.3636,
       "title_overlap": 0.5714,
       "description_jaccard": 0.1064,
@@ -987,9 +941,9 @@
         "excuse",
         "vladimir",
         "appele",
-        "poutine",
-        "finlandai",
         "finlande",
+        "finlandai",
+        "poutine",
         "russie",
         "missile",
         "apre"
@@ -1013,8 +967,8 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 64,
-      "matched_index": 54,
+      "article_index": 65,
+      "matched_index": 55,
       "score": 0.3132,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5714,
@@ -1044,8 +998,8 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 64,
-      "matched_index": 19,
+      "article_index": 65,
+      "matched_index": 22,
       "score": 0.2938,
       "title_jaccard": 0.25,
       "title_overlap": 0.6667,
@@ -1068,8 +1022,8 @@
       "delta_hours": 1.6
     },
     {
-      "article_index": 69,
-      "matched_index": 37,
+      "article_index": 70,
+      "matched_index": 38,
       "score": 0.3163,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
@@ -1102,8 +1056,8 @@
       "delta_hours": 1.4
     },
     {
-      "article_index": 69,
-      "matched_index": 36,
+      "article_index": 70,
+      "matched_index": 37,
       "score": 0.2868,
       "title_jaccard": 0.3,
       "title_overlap": 0.75,
@@ -1126,8 +1080,8 @@
       "delta_hours": 1.6
     },
     {
-      "article_index": 69,
-      "matched_index": 8,
+      "article_index": 70,
+      "matched_index": 11,
       "score": 0.247,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
@@ -1152,8 +1106,8 @@
       "delta_hours": 2.4
     },
     {
-      "article_index": 71,
-      "matched_index": 61,
+      "article_index": 72,
+      "matched_index": 62,
       "score": 0.5044,
       "title_jaccard": 0.5,
       "title_overlap": 0.8,
@@ -1161,9 +1115,9 @@
       "shared_terms": [
         "vladimir",
         "aerien",
-        "poutine",
-        "finlandai",
         "finlande",
+        "finlandai",
+        "poutine",
         "russie",
         "espace",
         "missile",
@@ -1189,18 +1143,18 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 71,
-      "matched_index": 49,
-      "score": 0.3963,
+      "article_index": 72,
+      "matched_index": 50,
+      "score": 0.3964,
       "title_jaccard": 0.4444,
       "title_overlap": 0.8,
       "description_jaccard": 0.1026,
       "shared_terms": [
         "vladimir",
         "croisiere",
-        "poutine",
-        "finlandai",
         "finlande",
+        "finlandai",
+        "poutine",
         "russie",
         "missile"
       ],
@@ -1222,8 +1176,8 @@
     },
     {
       "article_index": 77,
-      "matched_index": 50,
-      "score": 0.3238,
+      "matched_index": 51,
+      "score": 0.3239,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0962,
@@ -1231,8 +1185,8 @@
         "table",
         "posed",
         "threat",
-        "attack",
         "military",
+        "attack",
         "says",
         "strike",
         "after",
@@ -1258,8 +1212,8 @@
     },
     {
       "article_index": 77,
-      "matched_index": 6,
-      "score": 0.2767,
+      "matched_index": 0,
+      "score": 0.2768,
       "title_jaccard": 0.2353,
       "title_overlap": 0.4,
       "description_jaccard": 0.1562,
@@ -1288,12 +1242,12 @@
         "militaire",
         "trump"
       ],
-      "delta_hours": 3.1
+      "delta_hours": 3.4
     },
     {
       "article_index": 77,
-      "matched_index": 5,
-      "score": 0.2415,
+      "matched_index": 9,
+      "score": 0.2414,
       "title_jaccard": 0.2,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1,
@@ -1301,8 +1255,8 @@
         "island",
         "further",
         "action",
-        "attack",
         "military",
+        "attack",
         "says",
         "strike",
         "after",
@@ -1327,17 +1281,17 @@
     },
     {
       "article_index": 84,
-      "matched_index": 71,
-      "score": 0.4102,
+      "matched_index": 72,
+      "score": 0.4103,
       "title_jaccard": 0.4444,
       "title_overlap": 0.8,
       "description_jaccard": 0.0,
       "shared_terms": [
         "admet",
         "aerien",
-        "poutine",
-        "finlandai",
         "finlande",
+        "finlandai",
+        "poutine",
         "russie",
         "espace",
         "missile"
@@ -1358,15 +1312,15 @@
     },
     {
       "article_index": 84,
-      "matched_index": 61,
+      "matched_index": 62,
       "score": 0.2847,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "finnish",
-        "putin",
         "finland",
+        "putin",
+        "finnish",
         "russie",
         "missile"
       ],
@@ -1384,8 +1338,8 @@
     },
     {
       "article_index": 94,
-      "matched_index": 17,
-      "score": 0.3571,
+      "matched_index": 20,
+      "score": 0.357,
       "title_jaccard": 0.4,
       "title_overlap": 0.8,
       "description_jaccard": 0.0,
@@ -1411,16 +1365,149 @@
     },
     {
       "article_index": 95,
-      "matched_index": 28,
+      "matched_index": 30,
+      "score": 0.2725,
+      "title_jaccard": 0.1667,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.1538,
+      "shared_terms": [
+        "installation",
+        "havane",
+        "declare",
+        "frappe",
+        "trump",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "frappe"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "declare",
+        "frappe",
+        "havane",
+        "installation",
+        "trump"
+      ],
+      "delta_hours": 3.8
+    },
+    {
+      "article_index": 95,
+      "matched_index": 9,
+      "score": 0.2618,
+      "title_jaccard": 0.1667,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.0984,
+      "shared_terms": [
+        "attacked",
+        "military",
+        "said",
+        "drone",
+        "strike",
+        "president",
+        "trump",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "strike"
+      ],
+      "anchor_terms": [
+        "attacked",
+        "cuba",
+        "drone",
+        "military",
+        "president",
+        "said",
+        "strike",
+        "trump"
+      ],
+      "delta_hours": 4.6
+    },
+    {
+      "article_index": 95,
+      "matched_index": 51,
+      "score": 0.2597,
+      "title_jaccard": 0.1333,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.1569,
+      "shared_terms": [
+        "chantier",
+        "avait",
+        "naval",
+        "havane",
+        "declare",
+        "attaque",
+        "president",
+        "frappe",
+        "trump",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "frappe"
+      ],
+      "anchor_terms": [
+        "attaque",
+        "avait",
+        "chantier",
+        "cuba",
+        "declare",
+        "frappe",
+        "havane",
+        "naval",
+        "president",
+        "trump"
+      ],
+      "delta_hours": 3.1
+    },
+    {
+      "article_index": 95,
+      "matched_index": 1,
+      "score": 0.2891,
+      "title_jaccard": 0.1538,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.2258,
+      "shared_terms": [
+        "detruit",
+        "armee",
+        "havane",
+        "drone",
+        "attaque",
+        "americaine",
+        "president",
+        "trump",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "americaine",
+        "cuba"
+      ],
+      "anchor_terms": [
+        "americaine",
+        "armee",
+        "attaque",
+        "cuba",
+        "drone",
+        "havane",
+        "president",
+        "trump"
+      ],
+      "delta_hours": 4.9
+    },
+    {
+      "article_index": 95,
+      "matched_index": 29,
       "score": 0.2933,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.129,
       "shared_terms": [
-        "port",
         "installation",
-        "attaque",
+        "port",
         "havane",
+        "attaque",
         "americaine",
         "frappe",
         "cuba"
@@ -1443,7 +1530,7 @@
     },
     {
       "article_index": 95,
-      "matched_index": 1,
+      "matched_index": 5,
       "score": 0.2913,
       "title_jaccard": 0.2143,
       "title_overlap": 0.5,
@@ -1451,8 +1538,8 @@
       "shared_terms": [
         "port",
         "cubain",
-        "drone",
         "havane",
+        "drone",
         "americaine",
         "president",
         "frappe",
@@ -1479,7 +1566,7 @@
     },
     {
       "article_index": 95,
-      "matched_index": 36,
+      "matched_index": 37,
       "score": 0.3329,
       "title_jaccard": 0.4286,
       "title_overlap": 0.75,
@@ -1503,15 +1590,15 @@
     },
     {
       "article_index": 95,
-      "matched_index": 42,
+      "matched_index": 43,
       "score": 0.287,
       "title_jaccard": 0.1765,
       "title_overlap": 0.5,
       "description_jaccard": 0.1111,
       "shared_terms": [
-        "attaque",
-        "drone",
         "havane",
+        "drone",
+        "attaque",
         "americaine",
         "president",
         "frappe",
@@ -1537,7 +1624,7 @@
     },
     {
       "article_index": 95,
-      "matched_index": 69,
+      "matched_index": 70,
       "score": 0.2803,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
@@ -1566,7 +1653,7 @@
     },
     {
       "article_index": 97,
-      "matched_index": 5,
+      "matched_index": 9,
       "score": 0.2861,
       "title_jaccard": 0.2727,
       "title_overlap": 0.6,
@@ -1594,7 +1681,7 @@
     },
     {
       "article_index": 97,
-      "matched_index": 50,
+      "matched_index": 51,
       "score": 0.2428,
       "title_jaccard": 0.2,
       "title_overlap": 0.4,
@@ -1624,7 +1711,7 @@
     },
     {
       "article_index": 97,
-      "matched_index": 69,
+      "matched_index": 70,
       "score": 0.2998,
       "title_jaccard": 0.3,
       "title_overlap": 0.6,
@@ -1652,7 +1739,7 @@
     },
     {
       "article_index": 97,
-      "matched_index": 36,
+      "matched_index": 37,
       "score": 0.2834,
       "title_jaccard": 0.25,
       "title_overlap": 0.4,
@@ -1703,8 +1790,8 @@
     },
     {
       "article_index": 97,
-      "matched_index": 19,
-      "score": 0.3296,
+      "matched_index": 22,
+      "score": 0.3297,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0938,
@@ -1730,7 +1817,7 @@
     },
     {
       "article_index": 97,
-      "matched_index": 64,
+      "matched_index": 65,
       "score": 0.2456,
       "title_jaccard": 0.2,
       "title_overlap": 0.4,
@@ -1757,7 +1844,7 @@
     },
     {
       "article_index": 101,
-      "matched_index": 58,
+      "matched_index": 59,
       "score": 0.3606,
       "title_jaccard": 0.4167,
       "title_overlap": 0.7143,
@@ -1767,8 +1854,8 @@
         "cubain",
         "programme",
         "menace",
-        "drone",
         "havane",
+        "drone",
         "unis",
         "etat"
       ],
@@ -1792,7 +1879,7 @@
     {
       "article_index": 109,
       "matched_index": 94,
-      "score": 0.3704,
+      "score": 0.3703,
       "title_jaccard": 0.4,
       "title_overlap": 0.8,
       "description_jaccard": 0.0882,
@@ -1821,8 +1908,8 @@
     },
     {
       "article_index": 109,
-      "matched_index": 17,
-      "score": 0.3532,
+      "matched_index": 20,
+      "score": 0.3531,
       "title_jaccard": 0.3846,
       "title_overlap": 0.5556,
       "description_jaccard": 0.0,
@@ -1850,8 +1937,8 @@
     },
     {
       "article_index": 111,
-      "matched_index": 36,
-      "score": 0.3623,
+      "matched_index": 37,
+      "score": 0.3624,
       "title_jaccard": 0.375,
       "title_overlap": 0.6,
       "description_jaccard": 0.0606,
@@ -1875,7 +1962,7 @@
     },
     {
       "article_index": 111,
-      "matched_index": 69,
+      "matched_index": 70,
       "score": 0.274,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
@@ -1902,7 +1989,7 @@
     {
       "article_index": 111,
       "matched_index": 95,
-      "score": 0.2502,
+      "score": 0.2503,
       "title_jaccard": 0.2222,
       "title_overlap": 0.4,
       "description_jaccard": 0.0769,
@@ -1956,7 +2043,7 @@
     },
     {
       "article_index": 112,
-      "matched_index": 58,
+      "matched_index": 59,
       "score": 0.33,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5714,
@@ -1984,8 +2071,8 @@
     },
     {
       "article_index": 113,
-      "matched_index": 2,
-      "score": 0.3238,
+      "matched_index": 6,
+      "score": 0.3239,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
       "description_jaccard": 0.1053,
@@ -2017,8 +2104,8 @@
     },
     {
       "article_index": 115,
-      "matched_index": 50,
-      "score": 0.2796,
+      "matched_index": 51,
+      "score": 0.2795,
       "title_jaccard": 0.2,
       "title_overlap": 0.4286,
       "description_jaccard": 0.098,
@@ -2046,7 +2133,7 @@
     },
     {
       "article_index": 115,
-      "matched_index": 5,
+      "matched_index": 9,
       "score": 0.2625,
       "title_jaccard": 0.1765,
       "title_overlap": 0.4286,
@@ -2100,7 +2187,7 @@
     {
       "article_index": 115,
       "matched_index": 109,
-      "score": 0.2979,
+      "score": 0.2978,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1034,
@@ -2127,8 +2214,8 @@
     },
     {
       "article_index": 115,
-      "matched_index": 17,
-      "score": 0.2499,
+      "matched_index": 20,
+      "score": 0.2498,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0,
@@ -2151,8 +2238,8 @@
     },
     {
       "article_index": 127,
-      "matched_index": 29,
-      "score": 0.2992,
+      "matched_index": 30,
+      "score": 0.299,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
       "description_jaccard": 0.0833,
@@ -2183,8 +2270,8 @@
     },
     {
       "article_index": 127,
-      "matched_index": 60,
-      "score": 0.2822,
+      "matched_index": 61,
+      "score": 0.2823,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -2213,15 +2300,15 @@
     },
     {
       "article_index": 127,
-      "matched_index": 50,
+      "matched_index": 51,
       "score": 0.2777,
       "title_jaccard": 0.2941,
       "title_overlap": 0.4545,
       "description_jaccard": 0.0377,
       "shared_terms": [
         "militaire",
-        "attaque",
         "declare",
+        "attaque",
         "unis",
         "frappe",
         "trump",
@@ -2278,7 +2365,7 @@
     {
       "article_index": 127,
       "matched_index": 94,
-      "score": 0.2712,
+      "score": 0.2711,
       "title_jaccard": 0.2308,
       "title_overlap": 0.6,
       "description_jaccard": 0.0,
@@ -2302,15 +2389,15 @@
       "delta_hours": 3.8
     },
     {
-      "article_index": 132,
+      "article_index": 131,
       "matched_index": 93,
       "score": 0.2669,
       "title_jaccard": 0.2222,
       "title_overlap": 0.5,
       "description_jaccard": 0.0833,
       "shared_terms": [
-        "mysteriou",
         "dark",
+        "mysteriou",
         "matter"
       ],
       "shared_title_terms": [
@@ -2326,8 +2413,8 @@
     },
     {
       "article_index": 136,
-      "matched_index": 29,
-      "score": 0.2782,
+      "matched_index": 30,
+      "score": 0.2783,
       "title_jaccard": 0.1765,
       "title_overlap": 0.375,
       "description_jaccard": 0.1333,
@@ -2357,7 +2444,7 @@
     },
     {
       "article_index": 136,
-      "matched_index": 6,
+      "matched_index": 0,
       "score": 0.2619,
       "title_jaccard": 0.1579,
       "title_overlap": 0.3,
@@ -2386,11 +2473,11 @@
         "president",
         "trump"
       ],
-      "delta_hours": 8.9
+      "delta_hours": 9.2
     },
     {
       "article_index": 136,
-      "matched_index": 50,
+      "matched_index": 51,
       "score": 0.2522,
       "title_jaccard": 0.15,
       "title_overlap": 0.2727,
@@ -2458,7 +2545,7 @@
     {
       "article_index": 136,
       "matched_index": 127,
-      "score": 0.246,
+      "score": 0.2461,
       "title_jaccard": 0.2105,
       "title_overlap": 0.3636,
       "description_jaccard": 0.0345,
@@ -2499,8 +2586,8 @@
         "accusation",
         "presume",
         "megaspeed",
-        "porte",
         "accuse",
+        "porte",
         "puce",
         "societe",
         "contre"
@@ -2527,17 +2614,17 @@
     },
     {
       "article_index": 144,
-      "matched_index": 2,
-      "score": 0.338,
+      "matched_index": 6,
+      "score": 0.3381,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
       "description_jaccard": 0.1562,
       "shared_terms": [
         "criminal",
         "scandal",
-        "transfer",
         "nvidia",
         "singapore",
+        "transfer",
         "megaspeed",
         "alleged",
         "company",
@@ -2561,17 +2648,17 @@
     },
     {
       "article_index": 158,
-      "matched_index": 30,
-      "score": 0.3885,
+      "matched_index": 31,
+      "score": 0.3886,
       "title_jaccard": 0.2143,
       "title_overlap": 0.5,
       "description_jaccard": 0.3333,
       "shared_terms": [
-        "facing",
         "sentence",
-        "bangladesh",
+        "facing",
         "sheikh",
         "hasina",
+        "bangladesh",
         "ousted",
         "despite",
         "death",
@@ -2596,7 +2683,7 @@
     },
     {
       "article_index": 166,
-      "matched_index": 29,
+      "matched_index": 30,
       "score": 0.2665,
       "title_jaccard": 0.2308,
       "title_overlap": 0.375,
@@ -2624,7 +2711,7 @@
     },
     {
       "article_index": 166,
-      "matched_index": 50,
+      "matched_index": 51,
       "score": 0.2577,
       "title_jaccard": 0.1875,
       "title_overlap": 0.375,
@@ -2660,7 +2747,7 @@
     },
     {
       "article_index": 166,
-      "matched_index": 6,
+      "matched_index": 0,
       "score": 0.2495,
       "title_jaccard": 0.2,
       "title_overlap": 0.375,
@@ -2686,7 +2773,7 @@
         "president",
         "trump"
       ],
-      "delta_hours": 11.8
+      "delta_hours": 12.1
     },
     {
       "article_index": 166,
@@ -2697,8 +2784,8 @@
       "description_jaccard": 0.0968,
       "shared_terms": [
         "strike",
-        "president",
         "post",
+        "president",
         "trump",
         "cuba"
       ],
@@ -2833,19 +2920,19 @@
     {
       "article_index": 169,
       "matched_index": 105,
-      "score": 0.3141,
+      "score": 0.314,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1892,
       "shared_terms": [
         "relationship",
         "bill",
-        "sign",
         "damage",
         "allow",
+        "sign",
         "export",
-        "china",
         "chip",
+        "china",
         "donald",
         "says",
         "trump"
@@ -2872,18 +2959,18 @@
     {
       "article_index": 172,
       "matched_index": 158,
-      "score": 0.6573,
+      "score": 0.6574,
       "title_jaccard": 0.8182,
       "title_overlap": 1.0,
       "description_jaccard": 0.0833,
       "shared_terms": [
-        "try",
         "vows",
-        "bangladesh",
-        "attempt",
-        "sheikh",
+        "try",
         "failed",
+        "sheikh",
+        "attempt",
         "hasina",
+        "bangladesh",
         "ousted",
         "again",
         "death",
@@ -2916,19 +3003,19 @@
     },
     {
       "article_index": 172,
-      "matched_index": 30,
-      "score": 0.2806,
+      "matched_index": 31,
+      "score": 0.2808,
       "title_jaccard": 0.0714,
       "title_overlap": 0.1667,
       "description_jaccard": 0.3,
       "shared_terms": [
-        "bangladesh",
         "sheikh",
         "hasina",
+        "bangladesh",
         "ousted",
         "minister",
-        "india",
         "prime",
+        "india",
         "death",
         "return",
         "home"
@@ -2950,18 +3037,18 @@
     {
       "article_index": 177,
       "matched_index": 113,
-      "score": 0.449,
+      "score": 0.4491,
       "title_jaccard": 0.4167,
       "title_overlap": 0.625,
       "description_jaccard": 0.2051,
       "shared_terms": [
-        "scrutiny",
+        "smuggling",
+        "jensen",
         "affair",
         "huang",
-        "jensen",
-        "smuggling",
-        "firm",
+        "scrutiny",
         "executive",
+        "firm",
         "nvidia",
         "singapore",
         "megaspeed",
@@ -3025,8 +3112,8 @@
     },
     {
       "article_index": 177,
-      "matched_index": 2,
-      "score": 0.3177,
+      "matched_index": 6,
+      "score": 0.3178,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.0625,
@@ -3068,10 +3155,10 @@
         "relationship",
         "bill",
         "become",
-        "law",
+        "allow",
         "sign",
         "damage",
-        "allow",
+        "law",
         "export"
       ],
       "shared_title_terms": [
@@ -3106,14 +3193,14 @@
     {
       "article_index": 180,
       "matched_index": 169,
-      "score": 0.3794,
+      "score": 0.3793,
       "title_jaccard": 0.4286,
       "title_overlap": 0.6,
       "description_jaccard": 0.1591,
       "shared_terms": [
         "signera",
-        "projet",
         "loi",
+        "projet",
         "exportation",
         "relation",
         "puce",
@@ -3147,22 +3234,22 @@
     {
       "article_index": 181,
       "matched_index": 105,
-      "score": 0.3662,
+      "score": 0.3663,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.25,
       "shared_terms": [
         "tougher",
         "won",
-        "bill",
         "refuse",
-        "sign",
+        "bill",
         "law",
-        "advanced",
+        "sign",
         "export",
+        "advanced",
         "control",
-        "china",
         "chip",
+        "china",
         "donald"
       ],
       "shared_title_terms": [
@@ -3188,7 +3275,7 @@
     {
       "article_index": 181,
       "matched_index": 169,
-      "score": 0.3465,
+      "score": 0.3464,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.125,
@@ -3196,8 +3283,8 @@
         "bill",
         "sign",
         "export",
-        "china",
         "chip",
+        "china",
         "donald",
         "said",
         "trump"
@@ -3229,12 +3316,12 @@
       "description_jaccard": 0.1667,
       "shared_terms": [
         "bill",
-        "sign",
         "law",
+        "sign",
         "export",
         "control",
-        "china",
         "chip",
+        "china",
         "donald",
         "said",
         "trump"
@@ -3260,13 +3347,13 @@
     {
       "article_index": 198,
       "matched_index": 190,
-      "score": 0.2934,
+      "score": 0.2933,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0811,
       "shared_terms": [
-        "ferme",
         "bhv",
+        "ferme",
         "170",
         "magasin",
         "porte",
