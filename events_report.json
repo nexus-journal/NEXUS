@@ -1,21 +1,21 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-28T10:45:09.986846+00:00",
+  "generated_at": "2026-12-28T10:53:56.669111+00:00",
   "input_article_count": 276,
   "valid_unique_article_count": 276,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 13,
-  "grouped_article_count": 45,
-  "unmatched_article_count": 231,
+  "grouped_article_count": 43,
+  "unmatched_article_count": 233,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "d7586142039a",
-      "title": "EN DIRECT - Attaques américaines contre Cuba : LFI appelle à un rassemblement ce lundi soir place de la République à Paris",
-      "article_count": 16,
-      "source_count": 10,
+      "id": "b7e461947839",
+      "title": "Trump dit que les États-Unis ont lancé une « grève de précision » contre Cuba",
+      "article_count": 13,
+      "source_count": 9,
       "sources": [
         "Al Jazeera",
         "BBC News",
@@ -23,23 +23,22 @@
         "Defense News",
         "Deutsche Welle",
         "Financial Times",
-        "Le Figaro",
         "Le Monde",
         "The New York Times",
         "The War Zone"
       ],
       "keywords": [
-        "visait",
-        "condamne",
         "troupe",
+        "visait",
         "frappent",
-        "avaient",
         "detruit",
-        "sol",
-        "communiste"
+        "avaient",
+        "ile",
+        "communiste",
+        "mise"
       ],
-      "match_score": 0.3149,
-      "match_floor": 0.2409,
+      "match_score": 0.3252,
+      "match_floor": 0.241,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -60,8 +59,8 @@
         "donald",
         "trump"
       ],
-      "match_score": 0.3387,
-      "match_floor": 0.2918,
+      "match_score": 0.3386,
+      "match_floor": 0.2917,
       "match_label": "À vérifier"
     },
     {
@@ -76,13 +75,33 @@
         "The Guardian"
       ],
       "keywords": [
-        "nvidia",
         "singapour",
+        "nvidia",
         "megaspeed"
       ],
       "match_score": 0.3652,
       "match_floor": 0.2608,
       "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "b442e467359f",
+      "title": "Disparition de Joy en Meurthe-et-Moselle: reprise des recherches par les plongeurs",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Le Figaro",
+        "Le Monde",
+        "Libération"
+      ],
+      "keywords": [
+        "plongeur",
+        "joy",
+        "disparition",
+        "recherche"
+      ],
+      "match_score": 0.5134,
+      "match_floor": 0.3948,
+      "match_label": "Signal textuel fort"
     },
     {
       "id": "7176ae5b02b7",
@@ -101,9 +120,30 @@
         "mort",
         "apre"
       ],
-      "match_score": 0.4185,
+      "match_score": 0.4186,
       "match_floor": 0.3149,
       "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "55fa22198847",
+      "title": "EN DIRECT - Attaques américaines contre Cuba : LFI appelle à un rassemblement ce lundi soir place de la République à Paris",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "Le Figaro"
+      ],
+      "keywords": [
+        "condamne",
+        "attaque",
+        "americaine",
+        "frappe",
+        "cuba",
+        "contre"
+      ],
+      "match_score": 0.3001,
+      "match_floor": 0.3001,
+      "match_label": "À vérifier"
     },
     {
       "id": "6ca4297f2047",
@@ -124,30 +164,9 @@
         "gouvernement",
         "attaque"
       ],
-      "match_score": 0.4806,
-      "match_floor": 0.4806,
+      "match_score": 0.4808,
+      "match_floor": 0.4808,
       "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "802da198c3d8",
-      "title": "Frappes américaines sur Cuba: les images de la joie de la communauté cubaine à Miami",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "franceinfo",
-        "Le Figaro"
-      ],
-      "keywords": [
-        "installation",
-        "annonce",
-        "militaire",
-        "americaine",
-        "frappe",
-        "cuba"
-      ],
-      "match_score": 0.2722,
-      "match_floor": 0.2722,
-      "match_label": "À vérifier"
     },
     {
       "id": "e15375d6ceaf",
@@ -159,41 +178,18 @@
         "franceinfo"
       ],
       "keywords": [
+        "classee",
+        "heritier",
+        "colombey",
         "eglise",
         "gaulle",
-        "heritier",
-        "classee",
-        "colombey",
-        "demeure",
-        "haute",
-        "marne"
+        "marne",
+        "monument",
+        "haute"
       ],
       "match_score": 0.4007,
       "match_floor": 0.4007,
       "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "fd7daa2cf2ab",
-      "title": "Disparition de Joy Valentin : les plongeurs reprennent leurs recherches",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Monde",
-        "Libération"
-      ],
-      "keywords": [
-        "canal",
-        "reprennent",
-        "adolescente",
-        "bauzemont",
-        "valentin",
-        "nancy",
-        "plongeur",
-        "disparu"
-      ],
-      "match_score": 0.642,
-      "match_floor": 0.642,
-      "match_label": "Signal textuel fort"
     },
     {
       "id": "ccc0c0e1745f",
@@ -217,7 +213,7 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "841104df667c",
+      "id": "a64a34dc23c7",
       "title": "Les astronautes effectuent une sortie spatiale de six heures pour réparer une pompe défectueuse sur l'ISS",
       "article_count": 2,
       "source_count": 2,
@@ -228,8 +224,8 @@
       "keywords": [
         "pompe",
         "iss",
-        "astronaute",
         "sortie",
+        "astronaute",
         "internationale",
         "station",
         "spatiale"
@@ -249,8 +245,8 @@
       ],
       "keywords": [
         "vodafone",
-        "limitee",
         "client",
+        "limitee",
         "mobile",
         "information",
         "certain",
@@ -299,15 +295,15 @@
         "drone",
         "dit"
       ],
-      "match_score": 0.2832,
-      "match_floor": 0.2832,
+      "match_score": 0.2831,
+      "match_floor": 0.2831,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 7,
-      "matched_index": 3,
+      "article_index": 3,
+      "matched_index": 0,
       "score": 0.4481,
       "title_jaccard": 0.5556,
       "title_overlap": 0.7143,
@@ -316,8 +312,8 @@
         "warned",
         "launched",
         "attack",
-        "drone",
         "military",
+        "drone",
         "strike",
         "said",
         "cuba",
@@ -345,9 +341,9 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 9,
-      "matched_index": 7,
-      "score": 0.6401,
+      "article_index": 12,
+      "matched_index": 0,
+      "score": 0.6403,
       "title_jaccard": 0.8889,
       "title_overlap": 1.0,
       "description_jaccard": 0.0385,
@@ -381,10 +377,10 @@
         "precision",
         "trump"
       ],
-      "delta_hours": 0.0
+      "delta_hours": 0.4
     },
     {
-      "article_index": 9,
+      "article_index": 12,
       "matched_index": 3,
       "score": 0.4493,
       "title_jaccard": 0.625,
@@ -413,12 +409,12 @@
         "strike",
         "trump"
       ],
-      "delta_hours": 0.2
+      "delta_hours": 0.3
     },
     {
-      "article_index": 12,
-      "matched_index": 0,
-      "score": 0.2997,
+      "article_index": 14,
+      "matched_index": 7,
+      "score": 0.3001,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
       "description_jaccard": 0.087,
@@ -446,9 +442,9 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 14,
+      "article_index": 15,
       "matched_index": 3,
-      "score": 0.3307,
+      "score": 0.331,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
       "description_jaccard": 0.0857,
@@ -475,12 +471,12 @@
         "frappe",
         "trump"
       ],
-      "delta_hours": 0.2
+      "delta_hours": 0.3
     },
     {
-      "article_index": 14,
-      "matched_index": 7,
-      "score": 0.2748,
+      "article_index": 15,
+      "matched_index": 0,
+      "score": 0.2751,
       "title_jaccard": 0.2143,
       "title_overlap": 0.375,
       "description_jaccard": 0.2069,
@@ -506,11 +502,11 @@
         "militaire",
         "trump"
       ],
-      "delta_hours": 0.1
+      "delta_hours": 0.4
     },
     {
-      "article_index": 15,
-      "matched_index": 9,
+      "article_index": 16,
+      "matched_index": 12,
       "score": 0.3359,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
@@ -536,8 +532,8 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 15,
-      "matched_index": 7,
+      "article_index": 16,
+      "matched_index": 0,
       "score": 0.3204,
       "title_jaccard": 0.3636,
       "title_overlap": 0.5714,
@@ -562,12 +558,12 @@
         "strike",
         "trump"
       ],
-      "delta_hours": 0.1
+      "delta_hours": 0.4
     },
     {
-      "article_index": 16,
-      "matched_index": 6,
-      "score": 0.4806,
+      "article_index": 17,
+      "matched_index": 8,
+      "score": 0.4808,
       "title_jaccard": 0.5385,
       "title_overlap": 0.7,
       "description_jaccard": 0.1143,
@@ -605,48 +601,20 @@
         "international",
         "viole"
       ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 17,
-      "matched_index": 10,
-      "score": 0.2722,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.0323,
-      "shared_terms": [
-        "installation",
-        "annonce",
-        "militaire",
-        "americaine",
-        "frappe",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "annonce",
-        "cuba",
-        "frappe"
-      ],
-      "delta_hours": 0.2
+      "delta_hours": 0.3
     },
     {
       "article_index": 22,
       "matched_index": 3,
-      "score": 0.4706,
+      "score": 0.4708,
       "title_jaccard": 0.6364,
       "title_overlap": 0.875,
       "description_jaccard": 0.1026,
       "shared_terms": [
         "militaire",
         "president",
-        "dit",
         "frappe",
+        "dit",
         "declare",
         "cuba",
         "trump",
@@ -671,12 +639,12 @@
         "president",
         "trump"
       ],
-      "delta_hours": 0.5
+      "delta_hours": 0.6
     },
     {
       "article_index": 22,
-      "matched_index": 14,
-      "score": 0.3879,
+      "matched_index": 15,
+      "score": 0.3883,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.4,
@@ -715,8 +683,8 @@
     },
     {
       "article_index": 22,
-      "matched_index": 7,
-      "score": 0.3745,
+      "matched_index": 0,
+      "score": 0.3747,
       "title_jaccard": 0.4167,
       "title_overlap": 0.625,
       "description_jaccard": 0.1765,
@@ -745,12 +713,40 @@
         "militaire",
         "trump"
       ],
-      "delta_hours": 0.4
+      "delta_hours": 0.7
+    },
+    {
+      "article_index": 38,
+      "matched_index": 2,
+      "score": 0.3948,
+      "title_jaccard": 0.4444,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.027,
+      "shared_terms": [
+        "gendarmerie",
+        "plongeur",
+        "joy",
+        "disparition",
+        "recherche"
+      ],
+      "shared_title_terms": [
+        "disparition",
+        "joy",
+        "plongeur",
+        "recherche"
+      ],
+      "anchor_terms": [
+        "disparition",
+        "gendarmerie",
+        "plongeur",
+        "recherche"
+      ],
+      "delta_hours": 0.8
     },
     {
       "article_index": 40,
-      "matched_index": 14,
-      "score": 0.2883,
+      "matched_index": 15,
+      "score": 0.2885,
       "title_jaccard": 0.2143,
       "title_overlap": 0.375,
       "description_jaccard": 0.1304,
@@ -779,7 +775,7 @@
     {
       "article_index": 40,
       "matched_index": 22,
-      "score": 0.2543,
+      "score": 0.2544,
       "title_jaccard": 0.2143,
       "title_overlap": 0.375,
       "description_jaccard": 0.1071,
@@ -808,7 +804,7 @@
     {
       "article_index": 40,
       "matched_index": 3,
-      "score": 0.2409,
+      "score": 0.241,
       "title_jaccard": 0.1875,
       "title_overlap": 0.3333,
       "description_jaccard": 0.0303,
@@ -828,24 +824,24 @@
         "etat",
         "frappe"
       ],
-      "delta_hours": 0.8
+      "delta_hours": 0.9
     },
     {
       "article_index": 42,
       "matched_index": 38,
-      "score": 0.642,
+      "score": 0.6419,
       "title_jaccard": 0.75,
       "title_overlap": 1.0,
       "description_jaccard": 0.2353,
       "shared_terms": [
-        "canal",
-        "reprennent",
         "adolescente",
+        "nancy",
+        "reprennent",
+        "canal",
         "bauzemont",
         "valentin",
-        "nancy",
-        "plongeur",
         "disparu",
+        "plongeur",
         "joy",
         "disparition",
         "pres",
@@ -875,6 +871,38 @@
         "valentin"
       ],
       "delta_hours": 0.2
+    },
+    {
+      "article_index": 42,
+      "matched_index": 2,
+      "score": 0.5036,
+      "title_jaccard": 0.6667,
+      "title_overlap": 0.8571,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "meurthe",
+        "moselle",
+        "plongeur",
+        "joy",
+        "disparition",
+        "recherche"
+      ],
+      "shared_title_terms": [
+        "disparition",
+        "joy",
+        "meurthe",
+        "moselle",
+        "plongeur",
+        "recherche"
+      ],
+      "anchor_terms": [
+        "disparition",
+        "meurthe",
+        "moselle",
+        "plongeur",
+        "recherche"
+      ],
+      "delta_hours": 1.0
     },
     {
       "article_index": 48,
@@ -915,12 +943,12 @@
         "programme",
         "trump"
       ],
-      "delta_hours": 1.2
+      "delta_hours": 1.3
     },
     {
       "article_index": 48,
-      "matched_index": 7,
-      "score": 0.3196,
+      "matched_index": 0,
+      "score": 0.3195,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.1622,
@@ -947,12 +975,12 @@
         "greve",
         "trump"
       ],
-      "delta_hours": 1.0
+      "delta_hours": 1.4
     },
     {
       "article_index": 48,
-      "matched_index": 9,
-      "score": 0.3018,
+      "matched_index": 12,
+      "score": 0.3019,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -979,8 +1007,8 @@
     },
     {
       "article_index": 52,
-      "matched_index": 2,
-      "score": 0.5455,
+      "matched_index": 10,
+      "score": 0.5457,
       "title_jaccard": 0.6364,
       "title_overlap": 0.875,
       "description_jaccard": 0.1154,
@@ -1020,7 +1048,7 @@
     },
     {
       "article_index": 54,
-      "matched_index": 7,
+      "matched_index": 0,
       "score": 0.3018,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
@@ -1030,8 +1058,8 @@
         "installation",
         "drone",
         "lance",
-        "attaque",
         "militaire",
+        "attaque",
         "cuba",
         "trump",
         "unis",
@@ -1054,20 +1082,20 @@
         "militaire",
         "trump"
       ],
-      "delta_hours": 1.3
+      "delta_hours": 1.6
     },
     {
       "article_index": 54,
       "matched_index": 22,
-      "score": 0.2853,
+      "score": 0.2854,
       "title_jaccard": 0.1875,
       "title_overlap": 0.375,
       "description_jaccard": 0.2258,
       "shared_terms": [
         "menace",
-        "donald",
         "installation",
         "havane",
+        "donald",
         "militaire",
         "frappe",
         "cuba",
@@ -1097,7 +1125,7 @@
     {
       "article_index": 54,
       "matched_index": 40,
-      "score": 0.2779,
+      "score": 0.2783,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0741,
@@ -1124,40 +1152,6 @@
         "frappe"
       ],
       "delta_hours": 0.5
-    },
-    {
-      "article_index": 54,
-      "matched_index": 13,
-      "score": 0.3505,
-      "title_jaccard": 0.3529,
-      "title_overlap": 0.5455,
-      "description_jaccard": 0.0294,
-      "shared_terms": [
-        "ile",
-        "attaque",
-        "militaire",
-        "americaine",
-        "cuba",
-        "unis",
-        "contre",
-        "etat"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "contre",
-        "cuba",
-        "etat",
-        "ile",
-        "unis"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "contre",
-        "cuba",
-        "etat",
-        "militaire"
-      ],
-      "delta_hours": 1.2
     },
     {
       "article_index": 55,
@@ -1192,14 +1186,14 @@
     {
       "article_index": 60,
       "matched_index": 52,
-      "score": 0.3951,
+      "score": 0.3952,
       "title_jaccard": 0.4545,
       "title_overlap": 0.8333,
       "description_jaccard": 0.0345,
       "shared_terms": [
         "immeuble",
-        "leverkusen",
         "effondrement",
+        "leverkusen",
         "allemagne",
         "mort",
         "apre"
@@ -1223,7 +1217,7 @@
     },
     {
       "article_index": 60,
-      "matched_index": 2,
+      "matched_index": 10,
       "score": 0.3149,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
@@ -1254,7 +1248,7 @@
     {
       "article_index": 64,
       "matched_index": 48,
-      "score": 0.2669,
+      "score": 0.267,
       "title_jaccard": 0.25,
       "title_overlap": 0.4,
       "description_jaccard": 0.1111,
@@ -1278,8 +1272,8 @@
     },
     {
       "article_index": 64,
-      "matched_index": 9,
-      "score": 0.2566,
+      "matched_index": 12,
+      "score": 0.2567,
       "title_jaccard": 0.2222,
       "title_overlap": 0.4,
       "description_jaccard": 0.0588,
@@ -1302,8 +1296,8 @@
     },
     {
       "article_index": 64,
-      "matched_index": 7,
-      "score": 0.2546,
+      "matched_index": 0,
+      "score": 0.2547,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0667,
@@ -1324,7 +1318,7 @@
         "greve",
         "trump"
       ],
-      "delta_hours": 1.8
+      "delta_hours": 2.1
     },
     {
       "article_index": 66,
@@ -1356,12 +1350,12 @@
         "strike",
         "trump"
       ],
-      "delta_hours": 2.0
+      "delta_hours": 2.1
     },
     {
       "article_index": 66,
-      "matched_index": 15,
-      "score": 0.4085,
+      "matched_index": 16,
+      "score": 0.4086,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1333,
@@ -1392,14 +1386,14 @@
     },
     {
       "article_index": 66,
-      "matched_index": 7,
-      "score": 0.4044,
+      "matched_index": 0,
+      "score": 0.4045,
       "title_jaccard": 0.4444,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1379,
       "shared_terms": [
-        "facility",
         "offensive",
+        "facility",
         "precision",
         "against",
         "drone",
@@ -1423,70 +1417,12 @@
         "strike",
         "trump"
       ],
-      "delta_hours": 1.9
-    },
-    {
-      "article_index": 70,
-      "matched_index": 12,
-      "score": 0.2737,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.1429,
-      "shared_terms": [
-        "attaque",
-        "militaire",
-        "americaine",
-        "declare",
-        "frappe",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "attaque",
-        "cuba"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "attaque",
-        "cuba",
-        "declare",
-        "frappe",
-        "militaire"
-      ],
-      "delta_hours": 2.1
-    },
-    {
-      "article_index": 70,
-      "matched_index": 0,
-      "score": 0.243,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.08,
-      "shared_terms": [
-        "havane",
-        "attaque",
-        "americaine",
-        "frappe",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "attaque",
-        "cuba"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "attaque",
-        "cuba",
-        "frappe",
-        "havane"
-      ],
-      "delta_hours": 2.3
+      "delta_hours": 2.2
     },
     {
       "article_index": 70,
       "matched_index": 22,
-      "score": 0.3986,
+      "score": 0.3987,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.2083,
@@ -1523,7 +1459,7 @@
     {
       "article_index": 70,
       "matched_index": 66,
-      "score": 0.39,
+      "score": 0.3901,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1667,
@@ -1558,8 +1494,8 @@
     },
     {
       "article_index": 70,
-      "matched_index": 7,
-      "score": 0.3407,
+      "matched_index": 0,
+      "score": 0.3409,
       "title_jaccard": 0.25,
       "title_overlap": 0.4286,
       "description_jaccard": 0.125,
@@ -1567,8 +1503,8 @@
         "facility",
         "precision",
         "attack",
-        "drone",
         "military",
+        "drone",
         "strike",
         "said",
         "cuba",
@@ -1588,7 +1524,7 @@
         "says",
         "trump"
       ],
-      "delta_hours": 2.2
+      "delta_hours": 2.5
     },
     {
       "article_index": 84,
@@ -1600,11 +1536,11 @@
       "shared_terms": [
         "smuggling",
         "singapore",
-        "nvidia",
         "megaspeed",
+        "nvidia",
         "charge",
-        "chip",
         "against",
+        "chip",
         "china"
       ],
       "shared_title_terms": [
@@ -1636,8 +1572,8 @@
         "criminal",
         "transfer",
         "singapore",
-        "nvidia",
         "megaspeed",
+        "nvidia",
         "charge"
       ],
       "shared_title_terms": [
@@ -1664,9 +1600,9 @@
       "shared_terms": [
         "former",
         "singapore",
+        "megaspeed",
         "alleged",
         "nvidia",
-        "megaspeed",
         "charge"
       ],
       "shared_title_terms": [
@@ -1693,13 +1629,13 @@
       "shared_terms": [
         "affair",
         "executive",
-        "jensen",
         "smuggling",
+        "jensen",
         "huang",
         "singapore",
+        "megaspeed",
         "alleged",
         "nvidia",
-        "megaspeed",
         "firm",
         "charge",
         "chip"
@@ -1736,8 +1672,8 @@
       "shared_terms": [
         "smuggling",
         "singapore",
-        "nvidia",
         "megaspeed",
+        "nvidia",
         "charge",
         "chip",
         "first"
@@ -1768,9 +1704,9 @@
       "description_jaccard": 0.0,
       "shared_terms": [
         "singapore",
+        "megaspeed",
         "alleged",
         "nvidia",
-        "megaspeed",
         "charge"
       ],
       "shared_title_terms": [
@@ -1789,8 +1725,8 @@
     },
     {
       "article_index": 97,
-      "matched_index": 9,
-      "score": 0.2995,
+      "matched_index": 12,
+      "score": 0.2994,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -1864,7 +1800,7 @@
         "etat",
         "trump"
       ],
-      "delta_hours": 8.2
+      "delta_hours": 8.3
     },
     {
       "article_index": 102,
@@ -1879,8 +1815,8 @@
         "loi",
         "exportation",
         "projet",
-        "donald",
         "puce",
+        "donald",
         "dit",
         "declare",
         "trump",
@@ -2012,7 +1948,7 @@
     {
       "article_index": 109,
       "matched_index": 102,
-      "score": 0.3323,
+      "score": 0.3322,
       "title_jaccard": 0.2941,
       "title_overlap": 0.5,
       "description_jaccard": 0.1176,
@@ -2021,8 +1957,8 @@
         "controle",
         "exportation",
         "projet",
-        "donald",
         "puce",
+        "donald",
         "president",
         "trump"
       ],
@@ -2052,8 +1988,8 @@
       "title_overlap": 0.5,
       "description_jaccard": 0.1786,
       "shared_terms": [
-        "bill",
         "taiwan",
+        "bill",
         "export",
         "control",
         "donald",
@@ -2081,7 +2017,7 @@
     {
       "article_index": 109,
       "matched_index": 68,
-      "score": 0.2918,
+      "score": 0.2917,
       "title_jaccard": 0.2941,
       "title_overlap": 0.5,
       "description_jaccard": 0.0625,
@@ -2089,8 +2025,8 @@
         "loi",
         "exportation",
         "projet",
-        "donald",
         "puce",
+        "donald",
         "trump"
       ],
       "shared_title_terms": [
@@ -2122,8 +2058,8 @@
         "affected",
         "customer",
         "mobile",
-        "information",
         "limited",
+        "information",
         "december",
         "some",
         "about",
@@ -2192,15 +2128,15 @@
       "title_overlap": 0.625,
       "description_jaccard": 0.0645,
       "shared_terms": [
+        "classee",
+        "heritier",
+        "colombey",
         "eglise",
         "gaulle",
-        "heritier",
-        "classee",
-        "colombey",
-        "demeure",
-        "haute",
         "marne",
         "monument",
+        "haute",
+        "demeure",
         "historique",
         "general",
         "maison"
@@ -2233,8 +2169,8 @@
       "shared_terms": [
         "pompe",
         "iss",
-        "astronaute",
         "sortie",
+        "astronaute",
         "internationale",
         "station",
         "spatiale"
@@ -2259,7 +2195,7 @@
     {
       "article_index": 236,
       "matched_index": 215,
-      "score": 0.2832,
+      "score": 0.2831,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1,
