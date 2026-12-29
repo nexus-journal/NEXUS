@@ -1,21 +1,21 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-29T12:30:13.170512+00:00",
-  "input_article_count": 275,
-  "valid_unique_article_count": 275,
+  "generated_at": "2026-12-29T12:45:07.803362+00:00",
+  "input_article_count": 276,
+  "valid_unique_article_count": 276,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 11,
-  "grouped_article_count": 46,
-  "unmatched_article_count": 229,
+  "event_count": 12,
+  "grouped_article_count": 48,
+  "unmatched_article_count": 228,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "2548938eb1a2",
+      "id": "bd26b16eb72f",
       "title": "EN DIRECT - Frappes américaines sur Cuba : Manuel Cuesta, figure de la dissidence, emprisonnée après l’attaque",
-      "article_count": 13,
-      "source_count": 9,
+      "article_count": 14,
+      "source_count": 10,
       "sources": [
         "Al Jazeera",
         "CNBC",
@@ -24,6 +24,7 @@
         "franceinfo",
         "Le Figaro",
         "Libération",
+        "NPR",
         "The Guardian",
         "The War Zone"
       ],
@@ -32,27 +33,26 @@
         "frappe",
         "cuba"
       ],
-      "match_score": 0.282,
+      "match_score": 0.2818,
       "match_floor": 0.2403,
       "match_label": "À vérifier"
     },
     {
-      "id": "8bee4e034a74",
+      "id": "d96efcb8fd8b",
       "title": "Dans la grève des États-Unis contre Cuba, des signaux inquiétants pour Taiwan",
-      "article_count": 10,
-      "source_count": 6,
+      "article_count": 9,
+      "source_count": 5,
       "sources": [
         "BBC News",
         "Breaking Defense",
         "Defense News",
-        "Libération",
         "The New York Times",
         "The War Zone"
       ],
       "keywords": [
         "cuba"
       ],
-      "match_score": 0.2723,
+      "match_score": 0.2725,
       "match_floor": 0.2438,
       "match_label": "À vérifier"
     },
@@ -73,8 +73,8 @@
         "chine",
         "declare"
       ],
-      "match_score": 0.2997,
-      "match_floor": 0.2457,
+      "match_score": 0.2998,
+      "match_floor": 0.2458,
       "match_label": "À vérifier"
     },
     {
@@ -92,8 +92,8 @@
         "hasina",
         "retour"
       ],
-      "match_score": 0.3098,
-      "match_floor": 0.2578,
+      "match_score": 0.3097,
+      "match_floor": 0.2577,
       "match_label": "À vérifier"
     },
     {
@@ -108,12 +108,12 @@
       ],
       "keywords": [
         "attaque",
-        "trump",
         "frappe",
+        "trump",
         "cuba"
       ],
-      "match_score": 0.2584,
-      "match_floor": 0.2403,
+      "match_score": 0.2583,
+      "match_floor": 0.2402,
       "match_label": "À vérifier"
     },
     {
@@ -128,15 +128,38 @@
       ],
       "keywords": [
         "megaspeed",
-        "singapour",
         "nvidia",
+        "singapour",
         "affaire",
-        "societe",
-        "puce"
+        "puce",
+        "societe"
       ],
       "match_score": 0.3643,
-      "match_floor": 0.319,
+      "match_floor": 0.3189,
       "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "911fb23853a0",
+      "title": "Bercy accorde un «délai de tolérance» pour payer les amendes en ligne après une suspicion de cyberattaque",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Le Figaro",
+        "Libération"
+      ],
+      "keywords": [
+        "delai",
+        "paiement",
+        "tolerance",
+        "amende",
+        "suspicion",
+        "cyberattaque",
+        "ligne",
+        "apre"
+      ],
+      "match_score": 0.5542,
+      "match_floor": 0.5542,
+      "match_label": "Signal textuel fort"
     },
     {
       "id": "6537eb745481",
@@ -148,12 +171,12 @@
         "The Guardian"
       ],
       "keywords": [
+        "vladimir",
         "finlandai",
         "aerien",
-        "vladimir",
-        "croisiere",
-        "poutine",
         "finlande",
+        "poutine",
+        "croisiere",
         "russie",
         "espace"
       ],
@@ -172,16 +195,16 @@
       ],
       "keywords": [
         "dalai",
+        "spirituel",
         "bouddhisme",
-        "provoquant",
-        "intronise",
-        "mongol",
-        "lama",
         "garcon",
-        "spirituel"
+        "intronise",
+        "lama",
+        "provoquant",
+        "mongol"
       ],
-      "match_score": 0.4676,
-      "match_floor": 0.4676,
+      "match_score": 0.4677,
+      "match_floor": 0.4677,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -199,8 +222,8 @@
         "menace",
         "cuba"
       ],
-      "match_score": 0.3383,
-      "match_floor": 0.3383,
+      "match_score": 0.3382,
+      "match_floor": 0.3382,
       "match_label": "À vérifier"
     },
     {
@@ -243,7 +266,45 @@
   ],
   "review_candidates": [
     {
-      "article_index": 5,
+      "article_index": 8,
+      "matched_index": 5,
+      "score": 0.5542,
+      "title_jaccard": 0.6364,
+      "title_overlap": 0.875,
+      "description_jaccard": 0.1739,
+      "shared_terms": [
+        "delai",
+        "paiement",
+        "tolerance",
+        "amende",
+        "suspicion",
+        "cyberattaque",
+        "ligne",
+        "apre"
+      ],
+      "shared_title_terms": [
+        "amende",
+        "apre",
+        "cyberattaque",
+        "delai",
+        "ligne",
+        "suspicion",
+        "tolerance"
+      ],
+      "anchor_terms": [
+        "amende",
+        "apre",
+        "cyberattaque",
+        "delai",
+        "ligne",
+        "paiement",
+        "suspicion",
+        "tolerance"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 11,
       "matched_index": 4,
       "score": 0.2863,
       "title_jaccard": 0.25,
@@ -252,9 +313,9 @@
       "shared_terms": [
         "securite",
         "americaine",
-        "apre",
         "frappe",
         "etat",
+        "apre",
         "cuba"
       ],
       "shared_title_terms": [
@@ -271,19 +332,19 @@
         "frappe",
         "securite"
       ],
-      "delta_hours": 0.0
+      "delta_hours": 0.4
     },
     {
-      "article_index": 12,
-      "matched_index": 0,
+      "article_index": 17,
+      "matched_index": 10,
       "score": 0.3219,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
       "description_jaccard": 0.0333,
       "shared_terms": [
         "delhi",
-        "hasina",
         "failed",
+        "hasina",
         "sheikh",
         "return"
       ],
@@ -301,17 +362,17 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 20,
-      "matched_index": 5,
-      "score": 0.2683,
+      "article_index": 24,
+      "matched_index": 11,
+      "score": 0.2682,
       "title_jaccard": 0.2353,
       "title_overlap": 0.4,
       "description_jaccard": 0.025,
       "shared_terms": [
         "droit",
         "americaine",
-        "apre",
         "frappe",
+        "apre",
         "cuba"
       ],
       "shared_title_terms": [
@@ -330,7 +391,7 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 20,
+      "article_index": 24,
       "matched_index": 4,
       "score": 0.2616,
       "title_jaccard": 0.2353,
@@ -338,8 +399,8 @@
       "description_jaccard": 0.0,
       "shared_terms": [
         "americaine",
-        "apre",
         "frappe",
+        "apre",
         "cuba"
       ],
       "shared_title_terms": [
@@ -354,12 +415,12 @@
         "cuba",
         "frappe"
       ],
-      "delta_hours": 0.2
+      "delta_hours": 0.6
     },
     {
-      "article_index": 20,
-      "matched_index": 14,
-      "score": 0.2699,
+      "article_index": 24,
+      "matched_index": 18,
+      "score": 0.2701,
       "title_jaccard": 0.1875,
       "title_overlap": 0.375,
       "description_jaccard": 0.2069,
@@ -368,8 +429,8 @@
         "droit",
         "international",
         "action",
-        "militaire",
         "avait",
+        "militaire",
         "americaine",
         "frappe",
         "cuba"
@@ -393,15 +454,15 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 28,
-      "matched_index": 9,
-      "score": 0.3766,
+      "article_index": 33,
+      "matched_index": 14,
+      "score": 0.3765,
       "title_jaccard": 0.4167,
       "title_overlap": 0.625,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "batiment",
         "detruit",
+        "batiment",
         "satellite",
         "americaine",
         "frappe",
@@ -424,15 +485,17 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 38,
-      "matched_index": 7,
-      "score": 0.266,
-      "title_jaccard": 0.2,
+      "article_index": 43,
+      "matched_index": 9,
+      "score": 0.3035,
+      "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
-      "description_jaccard": 0.0566,
+      "description_jaccard": 0.1,
       "shared_terms": [
+        "cubano",
+        "mitigee",
+        "reaction",
         "havane",
-        "attaque",
         "americaine",
         "frappe",
         "cuba"
@@ -444,33 +507,66 @@
       ],
       "anchor_terms": [
         "americaine",
-        "attaque",
         "cuba",
+        "cubano",
         "frappe",
-        "havane"
+        "havane",
+        "reaction"
       ],
-      "delta_hours": 0.6
+      "delta_hours": 0.9
     },
     {
-      "article_index": 57,
-      "matched_index": 50,
-      "score": 0.4676,
+      "article_index": 49,
+      "matched_index": 13,
+      "score": 0.4129,
+      "title_jaccard": 0.4545,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.122,
+      "shared_terms": [
+        "cannot",
+        "britain",
+        "support",
+        "says",
+        "strike",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "cannot",
+        "cuba",
+        "says",
+        "strike",
+        "support"
+      ],
+      "anchor_terms": [
+        "britain",
+        "cannot",
+        "cuba",
+        "says",
+        "strike",
+        "support"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 62,
+      "matched_index": 55,
+      "score": 0.4677,
       "title_jaccard": 0.4118,
       "title_overlap": 0.7778,
       "description_jaccard": 0.1944,
       "shared_terms": [
         "dalai",
-        "bouddhisme",
-        "provoquant",
-        "intronise",
-        "mongol",
-        "lama",
-        "garcon",
         "spirituel",
+        "bouddhisme",
+        "garcon",
+        "intronise",
+        "lama",
+        "provoquant",
+        "mongol",
         "pekin",
         "reconnu",
         "chef",
-        "chine"
+        "avait"
       ],
       "shared_title_terms": [
         "ans",
@@ -498,39 +594,9 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 69,
-      "matched_index": 29,
-      "score": 0.2704,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0625,
-      "shared_terms": [
-        "president",
-        "unis",
-        "contre",
-        "trump",
-        "etat",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "contre",
-        "cuba",
-        "etat",
-        "unis"
-      ],
-      "anchor_terms": [
-        "contre",
-        "cuba",
-        "etat",
-        "president",
-        "trump"
-      ],
-      "delta_hours": 1.3
-    },
-    {
-      "article_index": 72,
-      "matched_index": 44,
-      "score": 0.2832,
+      "article_index": 75,
+      "matched_index": 49,
+      "score": 0.2831,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1429,
@@ -555,8 +621,35 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 87,
-      "matched_index": 53,
+      "article_index": 75,
+      "matched_index": 13,
+      "score": 0.2552,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.0566,
+      "shared_terms": [
+        "peut",
+        "americaine",
+        "frappe",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "americaine",
+        "cuba",
+        "frappe",
+        "peut"
+      ],
+      "anchor_terms": [
+        "americaine",
+        "cuba",
+        "frappe",
+        "peut"
+      ],
+      "delta_hours": 1.8
+    },
+    {
+      "article_index": 89,
+      "matched_index": 58,
       "score": 0.2747,
       "title_jaccard": 0.2941,
       "title_overlap": 0.4545,
@@ -566,9 +659,9 @@
         "menace",
         "attaque",
         "militaire",
+        "frappe",
         "trump",
         "apre",
-        "frappe",
         "cuba"
       ],
       "shared_title_terms": [
@@ -589,9 +682,34 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 105,
-      "matched_index": 43,
-      "score": 0.2925,
+      "article_index": 106,
+      "matched_index": 34,
+      "score": 0.2658,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.037,
+      "shared_terms": [
+        "unis",
+        "trump",
+        "etat",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "etat",
+        "unis"
+      ],
+      "anchor_terms": [
+        "cuba",
+        "etat",
+        "trump"
+      ],
+      "delta_hours": 6.6
+    },
+    {
+      "article_index": 106,
+      "matched_index": 48,
+      "score": 0.2926,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -615,9 +733,9 @@
       "delta_hours": 6.1
     },
     {
-      "article_index": 130,
-      "matched_index": 118,
-      "score": 0.3383,
+      "article_index": 131,
+      "matched_index": 119,
+      "score": 0.3382,
       "title_jaccard": 0.3333,
       "title_overlap": 0.75,
       "description_jaccard": 0.069,
@@ -641,8 +759,8 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 133,
-      "matched_index": 33,
+      "article_index": 134,
+      "matched_index": 38,
       "score": 0.2697,
       "title_jaccard": 0.2727,
       "title_overlap": 0.4286,
@@ -668,7 +786,7 @@
       "delta_hours": 14.5
     },
     {
-      "article_index": 138,
+      "article_index": 139,
       "matched_index": 4,
       "score": 0.2784,
       "title_jaccard": 0.2727,
@@ -689,11 +807,11 @@
         "cuba",
         "frappe"
       ],
-      "delta_hours": 15.9
+      "delta_hours": 16.3
     },
     {
-      "article_index": 138,
-      "matched_index": 5,
+      "article_index": 139,
+      "matched_index": 11,
       "score": 0.2764,
       "title_jaccard": 0.2727,
       "title_overlap": 0.75,
@@ -716,9 +834,35 @@
       "delta_hours": 15.9
     },
     {
-      "article_index": 138,
-      "matched_index": 38,
-      "score": 0.3161,
+      "article_index": 139,
+      "matched_index": 9,
+      "score": 0.3248,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0833,
+      "shared_terms": [
+        "americain",
+        "americaine",
+        "frappe",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "americaine",
+        "cuba",
+        "frappe"
+      ],
+      "anchor_terms": [
+        "americain",
+        "americaine",
+        "cuba",
+        "frappe"
+      ],
+      "delta_hours": 16.1
+    },
+    {
+      "article_index": 139,
+      "matched_index": 43,
+      "score": 0.3162,
       "title_jaccard": 0.375,
       "title_overlap": 0.75,
       "description_jaccard": 0.0323,
@@ -740,87 +884,8 @@
       "delta_hours": 15.2
     },
     {
-      "article_index": 138,
-      "matched_index": 7,
-      "score": 0.3153,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.1071,
-      "shared_terms": [
-        "operation",
-        "americain",
-        "americaine",
-        "premier",
-        "frappe",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americain",
-        "americaine",
-        "cuba",
-        "frappe",
-        "operation"
-      ],
-      "delta_hours": 15.8
-    },
-    {
-      "article_index": 138,
-      "matched_index": 9,
-      "score": 0.319,
-      "title_jaccard": 0.3,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0513,
-      "shared_terms": [
-        "americain",
-        "americaine",
-        "frappe",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americain",
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "delta_hours": 15.8
-    },
-    {
-      "article_index": 138,
-      "matched_index": 28,
-      "score": 0.2975,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "americaine",
-        "frappe",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "delta_hours": 15.6
-    },
-    {
-      "article_index": 138,
-      "matched_index": 133,
+      "article_index": 139,
+      "matched_index": 134,
       "score": 0.3606,
       "title_jaccard": 0.375,
       "title_overlap": 0.75,
@@ -843,8 +908,8 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 138,
-      "matched_index": 33,
+      "article_index": 139,
+      "matched_index": 38,
       "score": 0.3148,
       "title_jaccard": 0.375,
       "title_overlap": 0.75,
@@ -867,19 +932,19 @@
       "delta_hours": 15.4
     },
     {
-      "article_index": 146,
-      "matched_index": 11,
+      "article_index": 147,
+      "matched_index": 16,
       "score": 0.3077,
       "title_jaccard": 0.1667,
       "title_overlap": 0.4,
       "description_jaccard": 0.225,
       "shared_terms": [
+        "vladimir",
         "finlandai",
         "aerien",
-        "vladimir",
-        "croisiere",
-        "poutine",
         "finlande",
+        "poutine",
+        "croisiere",
         "russie",
         "espace",
         "missile",
@@ -904,20 +969,20 @@
       "delta_hours": 17.5
     },
     {
-      "article_index": 164,
-      "matched_index": 132,
-      "score": 0.3246,
+      "article_index": 165,
+      "matched_index": 133,
+      "score": 0.3247,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
       "description_jaccard": 0.1053,
       "shared_terms": [
         "megaspeed",
-        "singapore",
         "investigation",
-        "alleged",
         "nvidia",
-        "charge",
+        "alleged",
+        "singapore",
         "case",
+        "charge",
         "chip"
       ],
       "shared_title_terms": [
@@ -937,9 +1002,36 @@
       "delta_hours": 6.8
     },
     {
-      "article_index": 173,
-      "matched_index": 143,
-      "score": 0.2778,
+      "article_index": 174,
+      "matched_index": 34,
+      "score": 0.2668,
+      "title_jaccard": 0.2667,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "unis",
+        "contre",
+        "trump",
+        "etat",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "contre",
+        "cuba",
+        "etat",
+        "unis"
+      ],
+      "anchor_terms": [
+        "contre",
+        "cuba",
+        "etat"
+      ],
+      "delta_hours": 22.8
+    },
+    {
+      "article_index": 174,
+      "matched_index": 144,
+      "score": 0.2781,
       "title_jaccard": 0.1875,
       "title_overlap": 0.375,
       "description_jaccard": 0.0741,
@@ -950,8 +1042,8 @@
         "unis",
         "frappe",
         "etat",
-        "cuba",
-        "ete"
+        "ete",
+        "cuba"
       ],
       "shared_title_terms": [
         "cuba",
@@ -966,9 +1058,9 @@
       "delta_hours": 6.0
     },
     {
-      "article_index": 173,
-      "matched_index": 156,
-      "score": 0.3271,
+      "article_index": 174,
+      "matched_index": 157,
+      "score": 0.327,
       "title_jaccard": 0.3,
       "title_overlap": 0.6,
       "description_jaccard": 0.0294,
@@ -992,8 +1084,8 @@
       "delta_hours": 3.4
     },
     {
-      "article_index": 176,
-      "matched_index": 155,
+      "article_index": 177,
+      "matched_index": 156,
       "score": 0.267,
       "title_jaccard": 0.2222,
       "title_overlap": 0.5,
@@ -1015,123 +1107,47 @@
       "delta_hours": 3.9
     },
     {
-      "article_index": 191,
-      "matched_index": 123,
-      "score": 0.2732,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.0571,
+      "article_index": 192,
+      "matched_index": 34,
+      "score": 0.3023,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0588,
       "shared_terms": [
-        "americain",
-        "unis",
-        "frappe",
-        "etat",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "etat",
-        "unis"
-      ],
-      "anchor_terms": [
-        "americain",
-        "cuba",
-        "etat",
-        "frappe"
-      ],
-      "delta_hours": 15.7
-    },
-    {
-      "article_index": 191,
-      "matched_index": 143,
-      "score": 0.2802,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.0789,
-      "shared_terms": [
-        "lance",
-        "unis",
-        "frappe",
-        "etat",
-        "cuba",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "etat",
-        "unis"
-      ],
-      "anchor_terms": [
-        "cuba",
-        "etat",
-        "frappe",
-        "lance"
-      ],
-      "delta_hours": 9.6
-    },
-    {
-      "article_index": 191,
-      "matched_index": 156,
-      "score": 0.286,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.0976,
-      "shared_terms": [
+        "greve",
         "president",
-        "strike",
+        "unis",
         "trump",
+        "etat",
         "cuba"
       ],
       "shared_title_terms": [
         "cuba",
-        "strike"
+        "etat",
+        "greve",
+        "unis"
       ],
       "anchor_terms": [
         "cuba",
+        "etat",
+        "greve",
         "president",
-        "strike",
         "trump"
       ],
-      "delta_hours": 7.0
+      "delta_hours": 26.4
     },
     {
-      "article_index": 191,
-      "matched_index": 173,
-      "score": 0.2568,
-      "title_jaccard": 0.1875,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.0303,
-      "shared_terms": [
-        "unis",
-        "trump",
-        "frappe",
-        "etat",
-        "cuba",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "cuba",
-        "etat",
-        "unis"
-      ],
-      "anchor_terms": [
-        "cuba",
-        "etat"
-      ],
-      "delta_hours": 3.6
-    },
-    {
-      "article_index": 194,
-      "matched_index": 160,
-      "score": 0.314,
+      "article_index": 195,
+      "matched_index": 161,
+      "score": 0.3141,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1892,
       "shared_terms": [
-        "relationship",
         "sign",
-        "allow",
+        "relationship",
         "bill",
+        "allow",
         "damage",
         "export",
         "chip",
@@ -1160,18 +1176,18 @@
       "delta_hours": 6.7
     },
     {
-      "article_index": 197,
-      "matched_index": 12,
-      "score": 0.3496,
+      "article_index": 198,
+      "matched_index": 17,
+      "score": 0.3495,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0,
       "shared_terms": [
         "bangladesh",
-        "hasina",
         "failed",
-        "sheikh",
         "attempt",
+        "sheikh",
+        "hasina",
         "return"
       ],
       "shared_title_terms": [
@@ -1189,15 +1205,15 @@
       "delta_hours": 29.7
     },
     {
-      "article_index": 197,
-      "matched_index": 0,
-      "score": 0.2578,
+      "article_index": 198,
+      "matched_index": 10,
+      "score": 0.2577,
       "title_jaccard": 0.1538,
       "title_overlap": 0.3333,
       "description_jaccard": 0.125,
       "shared_terms": [
-        "hasina",
         "failed",
+        "hasina",
         "sheikh",
         "india",
         "return"
@@ -1216,23 +1232,23 @@
       "delta_hours": 30.0
     },
     {
-      "article_index": 200,
-      "matched_index": 164,
+      "article_index": 201,
+      "matched_index": 165,
       "score": 0.4492,
       "title_jaccard": 0.4167,
       "title_overlap": 0.625,
       "description_jaccard": 0.2051,
       "shared_terms": [
+        "affair",
+        "smuggling",
         "huang",
         "jensen",
-        "smuggling",
-        "affair",
         "megaspeed",
-        "singapore",
-        "alleged",
-        "nvidia",
         "scrutiny",
+        "nvidia",
         "executive",
+        "alleged",
+        "singapore",
         "charge",
         "firm"
       ],
@@ -1260,18 +1276,18 @@
       "delta_hours": 11.0
     },
     {
-      "article_index": 200,
-      "matched_index": 132,
-      "score": 0.319,
+      "article_index": 201,
+      "matched_index": 133,
+      "score": 0.3189,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.0625,
       "shared_terms": [
         "scandal",
         "megaspeed",
-        "singapore",
-        "alleged",
         "nvidia",
+        "alleged",
+        "singapore",
         "charge",
         "chip"
       ],
@@ -1290,16 +1306,16 @@
       "delta_hours": 17.8
     },
     {
-      "article_index": 201,
-      "matched_index": 79,
-      "score": 0.2683,
+      "article_index": 202,
+      "matched_index": 81,
+      "score": 0.2684,
       "title_jaccard": 0.2,
       "title_overlap": 0.375,
       "description_jaccard": 0.1064,
       "shared_terms": [
         "donald",
-        "guerre",
         "militaire",
+        "guerre",
         "president",
         "trump",
         "cuba"
@@ -1320,8 +1336,8 @@
       "delta_hours": 30.9
     },
     {
-      "article_index": 201,
-      "matched_index": 121,
+      "article_index": 202,
+      "matched_index": 122,
       "score": 0.2723,
       "title_jaccard": 0.2143,
       "title_overlap": 0.375,
@@ -1346,8 +1362,8 @@
       "delta_hours": 22.6
     },
     {
-      "article_index": 202,
-      "matched_index": 160,
+      "article_index": 203,
+      "matched_index": 161,
       "score": 0.3666,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
@@ -1355,11 +1371,11 @@
       "shared_terms": [
         "tougher",
         "refuse",
-        "sign",
         "won",
+        "sign",
         "bill",
-        "law",
         "advanced",
+        "law",
         "export",
         "control",
         "chip",
@@ -1387,9 +1403,9 @@
       "delta_hours": 14.8
     },
     {
-      "article_index": 202,
-      "matched_index": 194,
-      "score": 0.3472,
+      "article_index": 203,
+      "matched_index": 195,
+      "score": 0.3473,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.125,
