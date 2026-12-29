@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-29T16:30:17.264489+00:00",
+  "generated_at": "2026-12-29T16:45:08.017054+00:00",
   "input_article_count": 270,
   "valid_unique_article_count": 270,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 12,
-  "grouped_article_count": 42,
-  "unmatched_article_count": 228,
+  "grouped_article_count": 41,
+  "unmatched_article_count": 229,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
@@ -50,7 +50,7 @@
         "cuba"
       ],
       "match_score": 0.2701,
-      "match_floor": 0.2409,
+      "match_floor": 0.2407,
       "match_label": "À vérifier"
     },
     {
@@ -75,24 +75,27 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "791aca72f356",
-      "title": "Frappes américaines à Cuba : Vladimir Poutine affiche sa «ferme solidarité» avec La Havane",
-      "article_count": 4,
-      "source_count": 4,
+      "id": "39fa59d71695",
+      "title": "Google dit que les pirates ont volé du code lié aux modèles Gemini AI à Noël",
+      "article_count": 3,
+      "source_count": 3,
       "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Le Figaro",
-        "NPR"
+        "CNBC",
+        "Engadget",
+        "The Guardian"
       ],
       "keywords": [
-        "havane",
-        "frappe",
-        "americaine"
+        "gemini",
+        "vole",
+        "google",
+        "modele",
+        "code",
+        "dit",
+        "deux"
       ],
-      "match_score": 0.2664,
-      "match_floor": 0.2413,
-      "match_label": "À vérifier"
+      "match_score": 0.4721,
+      "match_floor": 0.4332,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "47dc0a1398ce",
@@ -110,32 +113,9 @@
         "declare",
         "chine"
       ],
-      "match_score": 0.2865,
+      "match_score": 0.2864,
       "match_floor": 0.2462,
       "match_label": "À vérifier"
-    },
-    {
-      "id": "a39204e76e95",
-      "title": "Google dit que les pirates ont volé du code lié aux modèles Gemini AI à Noël",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Engadget",
-        "The Guardian"
-      ],
-      "keywords": [
-        "gemini",
-        "pirate",
-        "google",
-        "vole",
-        "modele",
-        "obtenu",
-        "code",
-        "dit"
-      ],
-      "match_score": 0.5418,
-      "match_floor": 0.5418,
-      "match_label": "Signal textuel fort"
     },
     {
       "id": "3d0806b1c329",
@@ -148,16 +128,16 @@
       ],
       "keywords": [
         "mondiaux",
-        "soutenir",
         "britannique",
+        "soutenir",
         "dirigeant",
+        "peut",
         "ministre",
         "declare",
-        "peut",
         "attaque"
       ],
-      "match_score": 0.3494,
-      "match_floor": 0.3494,
+      "match_score": 0.3492,
+      "match_floor": 0.3492,
       "match_label": "À vérifier"
     },
     {
@@ -188,17 +168,17 @@
         "Sky News"
       ],
       "keywords": [
+        "entrer",
         "sheikh",
         "hasina",
         "bangladesh",
-        "inde",
-        "entrer",
         "tentative",
+        "inde",
         "ministre",
         "premier"
       ],
-      "match_score": 0.2729,
-      "match_floor": 0.2729,
+      "match_score": 0.2724,
+      "match_floor": 0.2724,
       "match_label": "À vérifier"
     },
     {
@@ -232,17 +212,37 @@
         "Le Monde"
       ],
       "keywords": [
+        "feijoo",
+        "alberto",
+        "droite",
         "vox",
         "nunez",
-        "feijoo",
-        "droite",
-        "alberto",
         "espagne",
         "extreme",
         "parti"
       ],
-      "match_score": 0.3416,
-      "match_floor": 0.3416,
+      "match_score": 0.3415,
+      "match_floor": 0.3415,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "1bf4b9136e84",
+      "title": "Qu’est-ce qui motive Marco Rubio, le cerveau de la frappe américaine sur Cuba ?",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "NPR"
+      ],
+      "keywords": [
+        "havane",
+        "americain",
+        "frappe",
+        "americaine",
+        "cuba"
+      ],
+      "match_score": 0.2823,
+      "match_floor": 0.2823,
       "match_label": "À vérifier"
     },
     {
@@ -269,16 +269,16 @@
   ],
   "review_candidates": [
     {
-      "article_index": 11,
-      "matched_index": 4,
-      "score": 0.2653,
+      "article_index": 9,
+      "matched_index": 0,
+      "score": 0.2651,
       "title_jaccard": 0.087,
       "title_overlap": 0.2,
       "description_jaccard": 0.2857,
       "shared_terms": [
         "debattre",
-        "conseil",
         "demande",
+        "conseil",
         "heure",
         "russie",
         "onu",
@@ -301,22 +301,66 @@
         "onu",
         "russie"
       ],
-      "delta_hours": 0.1
+      "delta_hours": 0.2
     },
     {
-      "article_index": 16,
-      "matched_index": 13,
-      "score": 0.5418,
+      "article_index": 21,
+      "matched_index": 20,
+      "score": 0.4332,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.2093,
+      "shared_terms": [
+        "employee",
+        "credential",
+        "testing",
+        "environment",
+        "gemini",
+        "google",
+        "stole",
+        "cyber",
+        "code",
+        "model",
+        "said",
+        "two"
+      ],
+      "shared_title_terms": [
+        "code",
+        "gemini",
+        "google",
+        "model",
+        "says",
+        "stole"
+      ],
+      "anchor_terms": [
+        "code",
+        "credential",
+        "employee",
+        "environment",
+        "gemini",
+        "google",
+        "model",
+        "said",
+        "says",
+        "stole",
+        "testing"
+      ],
+      "delta_hours": 0.0
+    },
+    {
+      "article_index": 24,
+      "matched_index": 20,
+      "score": 0.5411,
       "title_jaccard": 0.7,
       "title_overlap": 0.875,
       "description_jaccard": 0.0263,
       "shared_terms": [
-        "gemini",
         "pirate",
-        "google",
+        "gemini",
         "vole",
-        "modele",
+        "google",
         "obtenu",
+        "modele",
         "code",
         "dit",
         "deux"
@@ -342,15 +386,51 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 27,
-      "matched_index": 4,
+      "article_index": 24,
+      "matched_index": 21,
+      "score": 0.4419,
+      "title_jaccard": 0.5455,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0556,
+      "shared_terms": [
+        "attacker",
+        "gemini",
+        "google",
+        "stole",
+        "code",
+        "model",
+        "two",
+        "says"
+      ],
+      "shared_title_terms": [
+        "code",
+        "gemini",
+        "google",
+        "model",
+        "says",
+        "stole"
+      ],
+      "anchor_terms": [
+        "attacker",
+        "code",
+        "gemini",
+        "google",
+        "model",
+        "says",
+        "stole"
+      ],
+      "delta_hours": 0.0
+    },
+    {
+      "article_index": 32,
+      "matched_index": 0,
       "score": 0.2724,
       "title_jaccard": 0.0909,
       "title_overlap": 0.2,
       "description_jaccard": 0.3684,
       "shared_terms": [
-        "conseil",
         "urgence",
+        "conseil",
         "russie",
         "onu",
         "securite",
@@ -373,12 +453,12 @@
         "securite",
         "urgence"
       ],
-      "delta_hours": 0.4
+      "delta_hours": 0.8
     },
     {
-      "article_index": 27,
-      "matched_index": 11,
-      "score": 0.2409,
+      "article_index": 32,
+      "matched_index": 9,
+      "score": 0.2408,
       "title_jaccard": 0.16,
       "title_overlap": 0.2857,
       "description_jaccard": 0.0455,
@@ -403,24 +483,24 @@
         "frappe",
         "onu"
       ],
-      "delta_hours": 0.3
+      "delta_hours": 0.6
     },
     {
-      "article_index": 43,
-      "matched_index": 4,
+      "article_index": 47,
+      "matched_index": 0,
       "score": 0.2819,
       "title_jaccard": 0.1364,
       "title_overlap": 0.3,
       "description_jaccard": 0.25,
       "shared_terms": [
-        "conseil",
         "urgence",
         "demande",
+        "conseil",
         "russie",
         "onu",
         "securite",
-        "americain",
         "chine",
+        "americain",
         "contre",
         "cuba"
       ],
@@ -440,12 +520,12 @@
         "russie",
         "securite"
       ],
-      "delta_hours": 0.6
+      "delta_hours": 1.0
     },
     {
-      "article_index": 43,
-      "matched_index": 27,
-      "score": 0.241,
+      "article_index": 47,
+      "matched_index": 32,
+      "score": 0.2407,
       "title_jaccard": 0.0741,
       "title_overlap": 0.1429,
       "description_jaccard": 0.1481,
@@ -453,15 +533,15 @@
         "souverain",
         "diktat",
         "imposer",
-        "accuse",
         "devant",
-        "conseil",
+        "accuse",
         "urgence",
+        "conseil",
         "russie",
         "onu",
         "securite",
-        "contre",
-        "etat"
+        "etat",
+        "contre"
       ],
       "shared_title_terms": [
         "cuba",
@@ -477,20 +557,20 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 53,
-      "matched_index": 17,
-      "score": 0.3494,
+      "article_index": 57,
+      "matched_index": 6,
+      "score": 0.3492,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
       "description_jaccard": 0.28,
       "shared_terms": [
         "mondiaux",
-        "soutenir",
         "britannique",
+        "soutenir",
         "dirigeant",
+        "peut",
         "ministre",
         "declare",
-        "peut",
         "attaque",
         "americaine",
         "cuba",
@@ -514,12 +594,12 @@
         "peut",
         "soutenir"
       ],
-      "delta_hours": 0.9
+      "delta_hours": 1.4
     },
     {
-      "article_index": 62,
-      "matched_index": 59,
-      "score": 0.2765,
+      "article_index": 65,
+      "matched_index": 63,
+      "score": 0.2766,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -540,9 +620,9 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 69,
-      "matched_index": 62,
-      "score": 0.2805,
+      "article_index": 71,
+      "matched_index": 65,
+      "score": 0.2806,
       "title_jaccard": 0.2308,
       "title_overlap": 0.5,
       "description_jaccard": 0.02,
@@ -565,8 +645,8 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 69,
-      "matched_index": 59,
+      "article_index": 71,
+      "matched_index": 63,
       "score": 0.2709,
       "title_jaccard": 0.2,
       "title_overlap": 0.375,
@@ -574,8 +654,8 @@
       "shared_terms": [
         "attaque",
         "unis",
-        "contre",
         "etat",
+        "contre",
         "cuba"
       ],
       "shared_title_terms": [
@@ -592,18 +672,18 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 77,
-      "matched_index": 60,
-      "score": 0.3416,
+      "article_index": 79,
+      "matched_index": 64,
+      "score": 0.3415,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5714,
       "description_jaccard": 0.2069,
       "shared_terms": [
+        "feijoo",
+        "alberto",
+        "droite",
         "vox",
         "nunez",
-        "feijoo",
-        "droite",
-        "alberto",
         "espagne",
         "extreme",
         "parti",
@@ -629,32 +709,8 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 93,
-      "matched_index": 39,
-      "score": 0.2893,
-      "title_jaccard": 0.3,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "havane",
-        "frappe",
-        "americaine"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "frappe",
-        "havane"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "frappe",
-        "havane"
-      ],
-      "delta_hours": 2.2
-    },
-    {
-      "article_index": 97,
-      "matched_index": 14,
+      "article_index": 98,
+      "matched_index": 22,
       "score": 0.3026,
       "title_jaccard": 0.2941,
       "title_overlap": 0.4545,
@@ -687,8 +743,8 @@
       "delta_hours": 3.2
     },
     {
-      "article_index": 98,
-      "matched_index": 37,
+      "article_index": 99,
+      "matched_index": 42,
       "score": 0.2669,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
@@ -711,8 +767,8 @@
       "delta_hours": 2.8
     },
     {
-      "article_index": 98,
-      "matched_index": 42,
+      "article_index": 99,
+      "matched_index": 46,
       "score": 0.2722,
       "title_jaccard": 0.2727,
       "title_overlap": 0.4286,
@@ -742,8 +798,8 @@
     },
     {
       "article_index": 106,
-      "matched_index": 73,
-      "score": 0.2822,
+      "matched_index": 75,
+      "score": 0.2823,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0645,
@@ -770,7 +826,7 @@
     },
     {
       "article_index": 115,
-      "matched_index": 97,
+      "matched_index": 98,
       "score": 0.3041,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
@@ -804,7 +860,7 @@
     },
     {
       "article_index": 115,
-      "matched_index": 14,
+      "matched_index": 22,
       "score": 0.2748,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
@@ -831,14 +887,14 @@
     },
     {
       "article_index": 120,
-      "matched_index": 4,
-      "score": 0.2656,
+      "matched_index": 0,
+      "score": 0.2655,
       "title_jaccard": 0.1875,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1739,
       "shared_terms": [
-        "conseil",
         "urgence",
+        "conseil",
         "onu",
         "securite",
         "trump",
@@ -860,20 +916,20 @@
         "onu",
         "trump"
       ],
-      "delta_hours": 5.0
+      "delta_hours": 5.4
     },
     {
       "article_index": 120,
-      "matched_index": 43,
-      "score": 0.2618,
+      "matched_index": 47,
+      "score": 0.262,
       "title_jaccard": 0.2,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0667,
       "shared_terms": [
         "reunion",
-        "conseil",
         "urgence",
         "action",
+        "conseil",
         "onu",
         "securite",
         "contre",
@@ -896,8 +952,8 @@
     },
     {
       "article_index": 120,
-      "matched_index": 11,
-      "score": 0.2556,
+      "matched_index": 9,
+      "score": 0.2554,
       "title_jaccard": 0.2,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0435,
@@ -922,12 +978,12 @@
         "onu",
         "securite"
       ],
-      "delta_hours": 4.9
+      "delta_hours": 5.2
     },
     {
       "article_index": 165,
-      "matched_index": 27,
-      "score": 0.2735,
+      "matched_index": 32,
+      "score": 0.2736,
       "title_jaccard": 0.2,
       "title_overlap": 0.75,
       "description_jaccard": 0.1111,
@@ -950,7 +1006,7 @@
     },
     {
       "article_index": 165,
-      "matched_index": 11,
+      "matched_index": 9,
       "score": 0.2559,
       "title_jaccard": 0.1875,
       "title_overlap": 0.75,
@@ -970,11 +1026,11 @@
         "cuba",
         "frappe"
       ],
-      "delta_hours": 19.9
+      "delta_hours": 20.2
     },
     {
       "article_index": 165,
-      "matched_index": 42,
+      "matched_index": 46,
       "score": 0.2742,
       "title_jaccard": 0.2,
       "title_overlap": 0.4,
@@ -1001,8 +1057,8 @@
     },
     {
       "article_index": 165,
-      "matched_index": 98,
-      "score": 0.2594,
+      "matched_index": 99,
+      "score": 0.2595,
       "title_jaccard": 0.2222,
       "title_overlap": 0.5,
       "description_jaccard": 0.0769,
@@ -1026,7 +1082,7 @@
     },
     {
       "article_index": 165,
-      "matched_index": 50,
+      "matched_index": 54,
       "score": 0.291,
       "title_jaccard": 0.3,
       "title_overlap": 0.75,
@@ -1050,7 +1106,7 @@
     },
     {
       "article_index": 165,
-      "matched_index": 73,
+      "matched_index": 75,
       "score": 0.3429,
       "title_jaccard": 0.375,
       "title_overlap": 0.75,
@@ -1157,7 +1213,7 @@
     },
     {
       "article_index": 171,
-      "matched_index": 30,
+      "matched_index": 35,
       "score": 0.3132,
       "title_jaccard": 0.3,
       "title_overlap": 0.6,
@@ -1181,7 +1237,7 @@
     },
     {
       "article_index": 183,
-      "matched_index": 59,
+      "matched_index": 63,
       "score": 0.3352,
       "title_jaccard": 0.3571,
       "title_overlap": 0.625,
@@ -1189,8 +1245,8 @@
       "shared_terms": [
         "attaque",
         "unis",
-        "contre",
         "etat",
+        "contre",
         "cuba"
       ],
       "shared_title_terms": [
@@ -1210,8 +1266,8 @@
     },
     {
       "article_index": 183,
-      "matched_index": 69,
-      "score": 0.2548,
+      "matched_index": 71,
+      "score": 0.2547,
       "title_jaccard": 0.2353,
       "title_overlap": 0.4,
       "description_jaccard": 0.0408,
@@ -1222,8 +1278,8 @@
         "unis",
         "trump",
         "frappe",
-        "contre",
         "etat",
+        "contre",
         "cuba"
       ],
       "shared_title_terms": [
@@ -1243,7 +1299,7 @@
     },
     {
       "article_index": 183,
-      "matched_index": 62,
+      "matched_index": 65,
       "score": 0.2526,
       "title_jaccard": 0.2143,
       "title_overlap": 0.5,
@@ -1267,7 +1323,7 @@
     },
     {
       "article_index": 193,
-      "matched_index": 62,
+      "matched_index": 65,
       "score": 0.274,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
@@ -1292,7 +1348,7 @@
     },
     {
       "article_index": 193,
-      "matched_index": 69,
+      "matched_index": 71,
       "score": 0.2597,
       "title_jaccard": 0.2,
       "title_overlap": 0.375,
@@ -1335,8 +1391,8 @@
         "trump",
         "frappe",
         "etat",
-        "cuba",
-        "ete"
+        "ete",
+        "cuba"
       ],
       "shared_title_terms": [
         "cuba",
@@ -1361,8 +1417,8 @@
         "unis",
         "frappe",
         "etat",
-        "cuba",
-        "ete"
+        "ete",
+        "cuba"
       ],
       "shared_title_terms": [
         "cuba",
@@ -1379,19 +1435,19 @@
     },
     {
       "article_index": 199,
-      "matched_index": 34,
-      "score": 0.2729,
+      "matched_index": 39,
+      "score": 0.2724,
       "title_jaccard": 0.0769,
       "title_overlap": 0.2,
       "description_jaccard": 0.2692,
       "shared_terms": [
         "sheikh",
+        "india",
         "hasina",
         "bangladesh",
-        "india",
         "enter",
-        "attempt",
         "trying",
+        "attempt",
         "return",
         "minister",
         "prime"
@@ -1439,13 +1495,13 @@
     {
       "article_index": 203,
       "matched_index": 196,
-      "score": 0.3477,
+      "score": 0.3476,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.125,
       "shared_terms": [
-        "sign",
         "bill",
+        "sign",
         "chip",
         "export",
         "china",
