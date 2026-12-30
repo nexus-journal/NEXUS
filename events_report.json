@@ -1,19 +1,39 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T12:30:17.342157+00:00",
+  "generated_at": "2026-12-30T12:45:13.234487+00:00",
   "input_article_count": 272,
   "valid_unique_article_count": 272,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 16,
-  "grouped_article_count": 34,
-  "unmatched_article_count": 238,
+  "event_count": 13,
+  "grouped_article_count": 30,
+  "unmatched_article_count": 242,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "c6f1d9b78595",
-      "title": "Russie : une frappe ukrainienne fait 10 morts et 27 blessés dans la région de Koursk",
+      "id": "a5f0dfdf72f5",
+      "title": "Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature",
+      "article_count": 4,
+      "source_count": 3,
+      "sources": [
+        "France 24",
+        "franceinfo",
+        "Libération"
+      ],
+      "keywords": [
+        "assemblee",
+        "nuit",
+        "site",
+        "nationale"
+      ],
+      "match_score": 0.3125,
+      "match_floor": 0.2767,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "7ce3c5ab13c2",
+      "title": "La Russie frappe de nouveau les villes ukrainiennes quelques heures avant la trêve",
       "article_count": 3,
       "source_count": 3,
       "sources": [
@@ -27,7 +47,7 @@
         "russie",
         "frappe"
       ],
-      "match_score": 0.2838,
+      "match_score": 0.2857,
       "match_floor": 0.2537,
       "match_label": "À vérifier"
     },
@@ -69,29 +89,6 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "d55675331768",
-      "title": "\"Une ampleur et une intensité sans précédent\" : face à la \"vague de cyberattaques\" en France, Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l'État\"",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "franceinfo",
-        "Le Figaro"
-      ],
-      "keywords": [
-        "sebastien",
-        "accelerer",
-        "securisation",
-        "lecornu",
-        "desormai",
-        "informatique",
-        "ministre",
-        "cyberattaque"
-      ],
-      "match_score": 0.4387,
-      "match_floor": 0.4387,
-      "match_label": "Signal textuel modéré"
-    },
-    {
       "id": "d2d8f6246ac2",
       "title": "Mort d’Alain Jérôme, l’homme des «Dossiers de l’écran»",
       "article_count": 2,
@@ -101,9 +98,9 @@
         "Le Monde"
       ],
       "keywords": [
+        "alain",
         "dossier",
         "jerome",
-        "alain",
         "ecran",
         "emission",
         "age",
@@ -127,11 +124,11 @@
         "lee",
         "meurt",
         "fils",
-        "forcee",
         "philomena",
+        "forcee",
+        "film",
         "inspire",
-        "enfant",
-        "film"
+        "enfant"
       ],
       "match_score": 0.3265,
       "match_floor": 0.3265,
@@ -150,38 +147,15 @@
         "letton",
         "criminel",
         "demande",
-        "accuse",
         "moscou",
+        "accuse",
         "allemagne",
         "incendie",
         "russie"
       ],
-      "match_score": 0.3143,
-      "match_floor": 0.3143,
+      "match_score": 0.3144,
+      "match_floor": 0.3144,
       "match_label": "À vérifier"
-    },
-    {
-      "id": "63e29124b032",
-      "title": "Les sites de l'Assemblée nationale et des élections législatives piratés",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "France 24",
-        "franceinfo"
-      ],
-      "keywords": [
-        "legislative",
-        "inaccessible",
-        "assemblee",
-        "pirate",
-        "election",
-        "nuit",
-        "site",
-        "nationale"
-      ],
-      "match_score": 0.5648,
-      "match_floor": 0.5648,
-      "match_label": "Signal textuel fort"
     },
     {
       "id": "e709b3236fec",
@@ -215,41 +189,18 @@
         "Sky News"
       ],
       "keywords": [
+        "disparu",
         "santo",
         "bateau",
-        "disparu",
         "diogene",
         "gardien",
         "accident",
         "troi",
         "personne"
       ],
-      "match_score": 0.4554,
-      "match_floor": 0.4554,
+      "match_score": 0.4555,
+      "match_floor": 0.4555,
       "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "3ed8b4db8042",
-      "title": "Le Bangladesh lance une répression sécuritaire après le retour raté de Sheikh Hasina",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "Sky News"
-      ],
-      "keywords": [
-        "sheikh",
-        "hasina",
-        "bangladesh",
-        "tentative",
-        "retour",
-        "ministre",
-        "apre",
-        "premier"
-      ],
-      "match_score": 0.3043,
-      "match_floor": 0.3043,
-      "match_label": "À vérifier"
     },
     {
       "id": "49d243f59405",
@@ -268,29 +219,6 @@
       ],
       "match_score": 0.2835,
       "match_floor": 0.2835,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "f8e45ff63de3",
-      "title": "Des maisons évacuées à Hawaï alors que les incendies menacent les quartiers",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Sky News",
-        "The Guardian"
-      ],
-      "keywords": [
-        "broussaille",
-        "hawai",
-        "ordre",
-        "evacuation",
-        "rapide",
-        "feu",
-        "incendie",
-        "maison"
-      ],
-      "match_score": 0.3124,
-      "match_floor": 0.3124,
       "match_label": "À vérifier"
     },
     {
@@ -356,49 +284,35 @@
   "review_candidates": [
     {
       "article_index": 10,
-      "matched_index": 3,
-      "score": 0.4387,
-      "title_jaccard": 0.4444,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.0345,
+      "matched_index": 7,
+      "score": 0.2798,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.0645,
       "shared_terms": [
-        "sebastien",
-        "accelerer",
-        "securisation",
-        "lecornu",
-        "desormai",
-        "informatique",
-        "ministre",
-        "cyberattaque",
-        "systeme",
-        "etat"
+        "treve",
+        "ukraine",
+        "heure",
+        "region",
+        "quelque",
+        "russie",
+        "frappe"
       ],
       "shared_title_terms": [
-        "accelerer",
-        "cyberattaque",
-        "etat",
-        "informatique",
-        "lecornu",
-        "sebastien",
-        "securisation",
-        "systeme"
+        "frappe",
+        "russie",
+        "ukraine"
       ],
       "anchor_terms": [
-        "accelerer",
-        "cyberattaque",
-        "desormai",
-        "etat",
-        "informatique",
-        "lecornu",
-        "sebastien",
-        "securisation",
-        "systeme"
+        "frappe",
+        "russie",
+        "ukraine"
       ],
-      "delta_hours": 0.2
+      "delta_hours": 0.1
     },
     {
-      "article_index": 17,
-      "matched_index": 8,
+      "article_index": 23,
+      "matched_index": 16,
       "score": 0.2867,
       "title_jaccard": 0.2667,
       "title_overlap": 0.6667,
@@ -426,16 +340,47 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 33,
-      "matched_index": 5,
+      "article_index": 32,
+      "matched_index": 2,
+      "score": 0.2767,
+      "title_jaccard": 0.1875,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.1,
+      "shared_terms": [
+        "ouverte",
+        "hacker",
+        "piratage",
+        "assemblee",
+        "nuit",
+        "enquete",
+        "site",
+        "nationale"
+      ],
+      "shared_title_terms": [
+        "assemblee",
+        "nationale",
+        "site"
+      ],
+      "anchor_terms": [
+        "assemblee",
+        "hacker",
+        "nationale",
+        "nuit",
+        "site"
+      ],
+      "delta_hours": 0.7
+    },
+    {
+      "article_index": 40,
+      "matched_index": 9,
       "score": 0.5601,
       "title_jaccard": 0.625,
       "title_overlap": 0.8333,
       "description_jaccard": 0.2,
       "shared_terms": [
+        "alain",
         "dossier",
         "jerome",
-        "alain",
         "ecran",
         "emission",
         "age",
@@ -459,12 +404,12 @@
         "jerome",
         "mort"
       ],
-      "delta_hours": 0.6
+      "delta_hours": 0.8
     },
     {
-      "article_index": 44,
-      "matched_index": 27,
-      "score": 0.3143,
+      "article_index": 50,
+      "matched_index": 34,
+      "score": 0.3144,
       "title_jaccard": 0.25,
       "title_overlap": 0.4,
       "description_jaccard": 0.2,
@@ -472,8 +417,8 @@
         "letton",
         "criminel",
         "demande",
-        "accuse",
         "moscou",
+        "accuse",
         "allemagne",
         "incendie",
         "russie",
@@ -499,8 +444,60 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 57,
-      "matched_index": 25,
+      "article_index": 51,
+      "matched_index": 7,
+      "score": 0.3235,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "treve",
+        "ukraine",
+        "russie",
+        "frappe"
+      ],
+      "shared_title_terms": [
+        "frappe",
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "frappe",
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 1.0
+    },
+    {
+      "article_index": 51,
+      "matched_index": 10,
+      "score": 0.2537,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "treve",
+        "ukraine",
+        "russie",
+        "frappe"
+      ],
+      "shared_title_terms": [
+        "frappe",
+        "russie",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "frappe",
+        "russie",
+        "ukraine"
+      ],
+      "delta_hours": 1.0
+    },
+    {
+      "article_index": 62,
+      "matched_index": 31,
       "score": 0.3265,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
@@ -509,11 +506,11 @@
         "lee",
         "meurt",
         "fils",
-        "forcee",
         "philomena",
+        "forcee",
+        "film",
         "inspire",
         "enfant",
-        "film",
         "ans",
         "ete"
       ],
@@ -534,16 +531,16 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 62,
-      "matched_index": 53,
-      "score": 0.4554,
+      "article_index": 66,
+      "matched_index": 59,
+      "score": 0.4555,
       "title_jaccard": 0.5,
       "title_overlap": 0.8333,
       "description_jaccard": 0.2353,
       "shared_terms": [
+        "disparu",
         "santo",
         "bateau",
-        "disparu",
         "diogene",
         "gardien",
         "accident",
@@ -572,8 +569,8 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 89,
-      "matched_index": 77,
+      "article_index": 91,
+      "matched_index": 79,
       "score": 0.2835,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
@@ -598,101 +595,77 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 90,
-      "matched_index": 0,
-      "score": 0.2744,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.0312,
-      "shared_terms": [
-        "treve",
-        "ukraine",
-        "region",
-        "heure",
-        "quelque",
-        "russie",
-        "frappe"
-      ],
-      "shared_title_terms": [
-        "frappe",
-        "russie",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "frappe",
-        "russie",
-        "ukraine"
-      ],
-      "delta_hours": 2.4
-    },
-    {
-      "article_index": 90,
-      "matched_index": 45,
-      "score": 0.3234,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "treve",
-        "ukraine",
-        "russie",
-        "frappe"
-      ],
-      "shared_title_terms": [
-        "frappe",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "frappe",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 1.4
-    },
-    {
       "article_index": 108,
       "matched_index": 32,
-      "score": 0.5648,
-      "title_jaccard": 0.625,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.2,
+      "score": 0.3546,
+      "title_jaccard": 0.3077,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1,
       "shared_terms": [
         "legislative",
-        "inaccessible",
+        "piratage",
         "assemblee",
-        "pirate",
         "election",
         "nuit",
         "site",
         "nationale",
+        "attaque",
+        "apre"
+      ],
+      "shared_title_terms": [
+        "apre",
+        "assemblee",
+        "piratage",
+        "site"
+      ],
+      "anchor_terms": [
+        "apre",
+        "assemblee",
+        "attaque",
+        "nuit",
+        "piratage",
+        "site"
+      ],
+      "delta_hours": 4.4
+    },
+    {
+      "article_index": 108,
+      "matched_index": 2,
+      "score": 0.3027,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.1351,
+      "shared_terms": [
+        "frenchbreache",
+        "specialise",
+        "piratage",
+        "assemblee",
+        "nuit",
+        "vise",
+        "site",
+        "nationale",
         "cyberattaque",
+        "donnee",
         "ete"
       ],
       "shared_title_terms": [
         "assemblee",
-        "legislative",
-        "nationale",
-        "pirate",
+        "cyberattaque",
         "site"
       ],
       "anchor_terms": [
         "assemblee",
         "cyberattaque",
-        "inaccessible",
-        "legislative",
-        "nationale",
+        "frenchbreache",
         "nuit",
-        "pirate",
-        "site"
+        "site",
+        "specialise"
       ],
-      "delta_hours": 4.3
+      "delta_hours": 5.1
     },
     {
       "article_index": 111,
-      "matched_index": 40,
+      "matched_index": 46,
       "score": 0.2907,
       "title_jaccard": 0.2308,
       "title_overlap": 0.375,
@@ -720,7 +693,7 @@
     },
     {
       "article_index": 123,
-      "matched_index": 17,
+      "matched_index": 23,
       "score": 0.2909,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
@@ -744,7 +717,7 @@
     },
     {
       "article_index": 123,
-      "matched_index": 8,
+      "matched_index": 16,
       "score": 0.2454,
       "title_jaccard": 0.1765,
       "title_overlap": 0.5,
@@ -754,8 +727,8 @@
         "americain",
         "cuba",
         "trump",
-        "contre",
-        "etat"
+        "etat",
+        "contre"
       ],
       "shared_title_terms": [
         "cuba",
@@ -803,46 +776,6 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 173,
-      "matched_index": 127,
-      "score": 0.3124,
-      "title_jaccard": 0.3077,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.1343,
-      "shared_terms": [
-        "brush",
-        "hawaii",
-        "acre",
-        "evacuation",
-        "fire",
-        "threaten",
-        "moving",
-        "order",
-        "000",
-        "home",
-        "fast"
-      ],
-      "shared_title_terms": [
-        "fire",
-        "hawaii",
-        "home",
-        "threaten"
-      ],
-      "anchor_terms": [
-        "acre",
-        "brush",
-        "evacuation",
-        "fast",
-        "fire",
-        "hawaii",
-        "home",
-        "moving",
-        "order",
-        "threaten"
-      ],
-      "delta_hours": 11.9
-    },
-    {
       "article_index": 208,
       "matched_index": 160,
       "score": 0.2889,
@@ -869,7 +802,7 @@
     },
     {
       "article_index": 210,
-      "matched_index": 1,
+      "matched_index": 0,
       "score": 0.285,
       "title_jaccard": 0.25,
       "title_overlap": 0.75,
@@ -889,7 +822,7 @@
         "cuba",
         "frappe"
       ],
-      "delta_hours": 40.0
+      "delta_hours": 40.3
     },
     {
       "article_index": 223,
@@ -918,35 +851,6 @@
         "strike"
       ],
       "delta_hours": 30.2
-    },
-    {
-      "article_index": 228,
-      "matched_index": 73,
-      "score": 0.3043,
-      "title_jaccard": 0.2857,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.0769,
-      "shared_terms": [
-        "sheikh",
-        "hasina",
-        "failed",
-        "bangladesh",
-        "return",
-        "after"
-      ],
-      "shared_title_terms": [
-        "after",
-        "bangladesh",
-        "failed",
-        "return"
-      ],
-      "anchor_terms": [
-        "after",
-        "bangladesh",
-        "failed",
-        "return"
-      ],
-      "delta_hours": 52.5
     }
   ],
   "notes": [
