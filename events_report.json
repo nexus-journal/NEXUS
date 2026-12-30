@@ -1,38 +1,39 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T08:30:12.448400+00:00",
+  "generated_at": "2026-12-30T08:45:08.655084+00:00",
   "input_article_count": 274,
   "valid_unique_article_count": 274,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 15,
-  "grouped_article_count": 36,
-  "unmatched_article_count": 238,
+  "grouped_article_count": 34,
+  "unmatched_article_count": 240,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "81a6ad1597a8",
+      "id": "9f8791d66ad2",
       "title": "France: le site de l'Assemblée nationale inaccessible après une cyberattaque",
-      "article_count": 5,
-      "source_count": 5,
+      "article_count": 4,
+      "source_count": 4,
       "sources": [
         "France 24",
-        "Le Figaro",
         "Le Monde",
         "Libération",
         "RFI"
       ],
       "keywords": [
-        "assemblee",
-        "pirate",
-        "inaccessible",
         "specialise",
+        "pirate",
+        "assemblee",
+        "inaccessible",
         "nationale",
+        "nuit",
+        "cyberattaque",
         "site"
       ],
-      "match_score": 0.4231,
-      "match_floor": 0.324,
+      "match_score": 0.4246,
+      "match_floor": 0.3423,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -55,29 +56,6 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "0ea1f1858270",
-      "title": "Guerre en Ukraine : Kyiv attaqué quelques heures avant la trêve du nouvel an",
-      "article_count": 3,
-      "source_count": 3,
-      "sources": [
-        "Deutsche Welle",
-        "franceinfo",
-        "Libération"
-      ],
-      "keywords": [
-        "treve",
-        "capitale",
-        "ukraine",
-        "quelque",
-        "nouvel",
-        "heure",
-        "ete"
-      ],
-      "match_score": 0.3559,
-      "match_floor": 0.3175,
-      "match_label": "À vérifier"
-    },
-    {
       "id": "7af858234fe2",
       "title": "Évasions, meurtre d’un légionnaire, braquages : Joseph Menconi, la fin d’une insondable figure du grand banditisme corse",
       "article_count": 2,
@@ -87,18 +65,41 @@
         "Le Figaro"
       ],
       "keywords": [
-        "menconi",
-        "corse",
-        "figure",
         "banditisme",
         "joseph",
+        "corse",
+        "figure",
         "assassine",
-        "volant",
-        "canne"
+        "menconi",
+        "canne",
+        "volant"
       ],
       "match_score": 0.4508,
       "match_floor": 0.4508,
       "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "a3f066b7f92e",
+      "title": "Guerre en Ukraine : Kyiv attaqué quelques heures avant la trêve du nouvel an",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Deutsche Welle",
+        "Libération"
+      ],
+      "keywords": [
+        "treve",
+        "capitale",
+        "ukraine",
+        "quelque",
+        "nouvel",
+        "heure",
+        "attaque",
+        "ete"
+      ],
+      "match_score": 0.318,
+      "match_floor": 0.318,
+      "match_label": "À vérifier"
     },
     {
       "id": "8232e94ac998",
@@ -110,17 +111,17 @@
         "The Guardian"
       ],
       "keywords": [
-        "dalai",
-        "lama",
-        "dune",
-        "costumier",
-        "annulee",
         "annulation",
+        "lama",
+        "annulee",
+        "dalai",
+        "costumier",
+        "dune",
         "film",
         "chine"
       ],
-      "match_score": 0.3834,
-      "match_floor": 0.3834,
+      "match_score": 0.3833,
+      "match_floor": 0.3833,
       "match_label": "À vérifier"
     },
     {
@@ -134,8 +135,8 @@
       ],
       "keywords": [
         "leverkusen",
-        "effondrement",
         "police",
+        "effondrement",
         "resident",
         "explosion",
         "huit",
@@ -161,8 +162,8 @@
         "contre",
         "cuba"
       ],
-      "match_score": 0.2704,
-      "match_floor": 0.2704,
+      "match_score": 0.2703,
+      "match_floor": 0.2703,
       "match_label": "À vérifier"
     },
     {
@@ -177,9 +178,9 @@
       "keywords": [
         "justifier",
         "urgence",
-        "reunion",
-        "bombardement",
         "conseil",
+        "bombardement",
+        "reunion",
         "onu",
         "securite",
         "unis"
@@ -201,8 +202,8 @@
         "peril",
         "trump",
         "contre",
-        "etat",
-        "cuba"
+        "cuba",
+        "etat"
       ],
       "match_score": 0.2671,
       "match_floor": 0.2671,
@@ -220,15 +221,15 @@
       "keywords": [
         "broussaille",
         "hawai",
-        "ordre",
         "evacuation",
+        "ordre",
         "incendie",
         "feu",
         "rapide",
         "maison"
       ],
-      "match_score": 0.3128,
-      "match_floor": 0.3128,
+      "match_score": 0.3127,
+      "match_floor": 0.3127,
       "match_label": "À vérifier"
     },
     {
@@ -262,17 +263,17 @@
         "The Guardian"
       ],
       "keywords": [
-        "iss",
         "refroidissement",
-        "effectue",
+        "iss",
         "astronaute",
-        "station",
+        "effectue",
         "sortie",
         "reparation",
+        "station",
         "exterieur"
       ],
-      "match_score": 0.4039,
-      "match_floor": 0.4039,
+      "match_score": 0.404,
+      "match_floor": 0.404,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -337,50 +338,18 @@
   ],
   "review_candidates": [
     {
-      "article_index": 21,
-      "matched_index": 9,
-      "score": 0.4022,
-      "title_jaccard": 0.4545,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.0312,
-      "shared_terms": [
-        "treve",
-        "capitale",
-        "ukraine",
-        "quelque",
-        "nouvel",
-        "heure",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "heure",
-        "nouvel",
-        "quelque",
-        "treve",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "heure",
-        "nouvel",
-        "quelque",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 25,
-      "matched_index": 0,
-      "score": 0.4598,
+      "article_index": 29,
+      "matched_index": 4,
+      "score": 0.4603,
       "title_jaccard": 0.4545,
       "title_overlap": 0.7143,
       "description_jaccard": 0.1707,
       "shared_terms": [
         "agirait",
-        "assemblee",
-        "pirate",
-        "inaccessible",
         "specialise",
+        "pirate",
+        "assemblee",
+        "inaccessible",
         "nationale",
         "nuit",
         "cyberattaque",
@@ -412,18 +381,18 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 32,
-      "matched_index": 0,
-      "score": 0.4878,
+      "article_index": 36,
+      "matched_index": 4,
+      "score": 0.4883,
       "title_jaccard": 0.5556,
       "title_overlap": 0.7143,
       "description_jaccard": 0.1591,
       "shared_terms": [
         "agirait",
-        "assemblee",
-        "pirate",
-        "inaccessible",
         "specialise",
+        "pirate",
+        "assemblee",
+        "inaccessible",
         "nationale",
         "nuit",
         "cyberattaque",
@@ -454,21 +423,21 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 32,
-      "matched_index": 25,
-      "score": 0.4391,
+      "article_index": 36,
+      "matched_index": 29,
+      "score": 0.4401,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.2759,
       "shared_terms": [
         "agirait",
-        "vise",
         "legislative",
         "frenchbreache",
-        "assemblee",
-        "pirate",
-        "inaccessible",
         "specialise",
+        "pirate",
+        "vise",
+        "assemblee",
+        "inaccessible",
         "nationale",
         "nuit",
         "cyberattaque",
@@ -496,24 +465,24 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 34,
-      "matched_index": 32,
-      "score": 0.4726,
+      "article_index": 37,
+      "matched_index": 36,
+      "score": 0.4738,
       "title_jaccard": 0.4,
       "title_overlap": 0.5714,
       "description_jaccard": 0.2647,
       "shared_terms": [
         "fuite",
-        "repere",
-        "vise",
         "legislative",
         "frenchbreache",
-        "assemblee",
-        "pirate",
-        "inaccessible",
-        "specialise",
-        "nationale",
+        "repere",
         "election",
+        "specialise",
+        "pirate",
+        "vise",
+        "assemblee",
+        "inaccessible",
+        "nationale",
         "nuit"
       ],
       "shared_title_terms": [
@@ -539,18 +508,18 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 34,
-      "matched_index": 0,
-      "score": 0.3425,
+      "article_index": 37,
+      "matched_index": 4,
+      "score": 0.343,
       "title_jaccard": 0.2727,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1739,
       "shared_terms": [
-        "internet",
-        "assemblee",
-        "pirate",
-        "inaccessible",
         "specialise",
+        "pirate",
+        "assemblee",
+        "inaccessible",
+        "internet",
         "nationale",
         "france",
         "nuit",
@@ -575,20 +544,20 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 34,
-      "matched_index": 25,
-      "score": 0.3414,
+      "article_index": 37,
+      "matched_index": 29,
+      "score": 0.3423,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1765,
       "shared_terms": [
-        "vise",
         "legislative",
         "frenchbreache",
-        "assemblee",
-        "pirate",
-        "inaccessible",
         "specialise",
+        "pirate",
+        "vise",
+        "assemblee",
+        "inaccessible",
         "nationale",
         "nuit",
         "cyberattaque",
@@ -612,16 +581,16 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 39,
-      "matched_index": 29,
+      "article_index": 42,
+      "matched_index": 33,
       "score": 0.2664,
       "title_jaccard": 0.2143,
       "title_overlap": 0.375,
       "description_jaccard": 0.1034,
       "shared_terms": [
         "leverkusen",
-        "effondrement",
         "police",
+        "effondrement",
         "resident",
         "explosion",
         "huit",
@@ -643,123 +612,8 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 43,
-      "matched_index": 32,
-      "score": 0.5163,
-      "title_jaccard": 0.5556,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.2143,
-      "shared_terms": [
-        "legislative",
-        "frenchbreache",
-        "assemblee",
-        "pirate",
-        "inaccessible",
-        "specialise",
-        "nationale",
-        "election",
-        "site",
-        "meme",
-        "donnee"
-      ],
-      "shared_title_terms": [
-        "assemblee",
-        "election",
-        "legislative",
-        "nationale",
-        "site"
-      ],
-      "anchor_terms": [
-        "assemblee",
-        "donnee",
-        "election",
-        "frenchbreache",
-        "legislative",
-        "meme",
-        "nationale",
-        "pirate",
-        "site",
-        "specialise"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 43,
-      "matched_index": 34,
-      "score": 0.4991,
-      "title_jaccard": 0.5556,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.1562,
-      "shared_terms": [
-        "legislative",
-        "frenchbreache",
-        "assemblee",
-        "pirate",
-        "inaccessible",
-        "specialise",
-        "nationale",
-        "election",
-        "site",
-        "donnee"
-      ],
-      "shared_title_terms": [
-        "assemblee",
-        "legislative",
-        "nationale",
-        "pirate",
-        "site"
-      ],
-      "anchor_terms": [
-        "assemblee",
-        "donnee",
-        "frenchbreache",
-        "inaccessible",
-        "legislative",
-        "nationale",
-        "pirate",
-        "site",
-        "specialise"
-      ],
-      "delta_hours": 0.4
-    },
-    {
-      "article_index": 43,
-      "matched_index": 25,
-      "score": 0.3482,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.24,
-      "shared_terms": [
-        "legislative",
-        "frenchbreache",
-        "assemblee",
-        "pirate",
-        "inaccessible",
-        "specialise",
-        "nationale",
-        "site",
-        "meme"
-      ],
-      "shared_title_terms": [
-        "assemblee",
-        "nationale",
-        "site"
-      ],
-      "anchor_terms": [
-        "assemblee",
-        "frenchbreache",
-        "inaccessible",
-        "meme",
-        "nationale",
-        "pirate",
-        "site",
-        "specialise"
-      ],
-      "delta_hours": 0.7
-    },
-    {
-      "article_index": 49,
-      "matched_index": 31,
+      "article_index": 51,
+      "matched_index": 35,
       "score": 0.2794,
       "title_jaccard": 0.1818,
       "title_overlap": 0.5,
@@ -769,8 +623,8 @@
         "greve",
         "trump",
         "unis",
-        "etat",
-        "cuba"
+        "cuba",
+        "etat"
       ],
       "shared_title_terms": [
         "cuba",
@@ -784,19 +638,19 @@
       "delta_hours": 1.1
     },
     {
-      "article_index": 65,
-      "matched_index": 12,
-      "score": 0.3834,
+      "article_index": 67,
+      "matched_index": 17,
+      "score": 0.3833,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5556,
       "description_jaccard": 0.1731,
       "shared_terms": [
-        "dalai",
-        "lama",
-        "cancelled",
         "dune",
-        "costume",
+        "cancelled",
+        "lama",
         "designer",
+        "costume",
+        "dalai",
         "row",
         "inspired",
         "film",
@@ -826,8 +680,8 @@
       "delta_hours": 2.4
     },
     {
-      "article_index": 76,
-      "matched_index": 61,
+      "article_index": 77,
+      "matched_index": 63,
       "score": 0.3116,
       "title_jaccard": 0.3158,
       "title_overlap": 0.5455,
@@ -835,15 +689,15 @@
       "shared_terms": [
         "justifier",
         "urgence",
-        "reunion",
-        "bombardement",
         "conseil",
+        "bombardement",
+        "reunion",
         "onu",
         "securite",
         "unis",
         "contre",
-        "etat",
-        "cuba"
+        "cuba",
+        "etat"
       ],
       "shared_title_terms": [
         "conseil",
@@ -867,44 +721,9 @@
       "delta_hours": 1.1
     },
     {
-      "article_index": 89,
-      "matched_index": 21,
-      "score": 0.348,
-      "title_jaccard": 0.3,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.1471,
-      "shared_terms": [
-        "kiev",
-        "treve",
-        "capitale",
-        "ville",
-        "ukraine",
-        "quelque",
-        "nouvel",
-        "heure",
-        "deux",
-        "apre",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "kiev",
-        "nouvel",
-        "treve"
-      ],
-      "anchor_terms": [
-        "apre",
-        "deux",
-        "kiev",
-        "nouvel",
-        "treve",
-        "ville"
-      ],
-      "delta_hours": 4.4
-    },
-    {
-      "article_index": 89,
-      "matched_index": 9,
-      "score": 0.3175,
+      "article_index": 90,
+      "matched_index": 14,
+      "score": 0.318,
       "title_jaccard": 0.3,
       "title_overlap": 0.6,
       "description_jaccard": 0.0732,
@@ -933,8 +752,8 @@
       "delta_hours": 4.7
     },
     {
-      "article_index": 100,
-      "matched_index": 75,
+      "article_index": 101,
+      "matched_index": 76,
       "score": 0.2671,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
@@ -943,8 +762,8 @@
         "peril",
         "trump",
         "contre",
-        "etat",
-        "cuba"
+        "cuba",
+        "etat"
       ],
       "shared_title_terms": [
         "cuba",
@@ -961,8 +780,8 @@
       "delta_hours": 5.6
     },
     {
-      "article_index": 107,
-      "matched_index": 106,
+      "article_index": 108,
+      "matched_index": 107,
       "score": 0.3438,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
@@ -992,20 +811,20 @@
     },
     {
       "article_index": 131,
-      "matched_index": 6,
+      "matched_index": 12,
       "score": 0.4508,
       "title_jaccard": 0.4286,
       "title_overlap": 0.75,
       "description_jaccard": 0.1176,
       "shared_terms": [
-        "menconi",
-        "corse",
-        "figure",
         "banditisme",
         "joseph",
+        "corse",
+        "figure",
         "assassine",
-        "volant",
+        "menconi",
         "canne",
+        "volant",
         "voiture",
         "grand",
         "ete"
@@ -1033,8 +852,8 @@
     },
     {
       "article_index": 149,
-      "matched_index": 90,
-      "score": 0.3128,
+      "matched_index": 91,
+      "score": 0.3127,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.1343,
@@ -1042,12 +861,12 @@
         "hawaii",
         "acre",
         "brush",
-        "moving",
         "fire",
         "evacuation",
+        "moving",
         "threaten",
-        "order",
         "fast",
+        "order",
         "home",
         "000"
       ],
@@ -1072,20 +891,20 @@
       "delta_hours": 11.9
     },
     {
-      "article_index": 178,
+      "article_index": 179,
       "matched_index": 121,
-      "score": 0.4039,
+      "score": 0.404,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.2326,
       "shared_terms": [
-        "iss",
         "refroidissement",
-        "effectue",
+        "iss",
         "astronaute",
-        "station",
+        "effectue",
         "sortie",
         "reparation",
+        "station",
         "exterieur",
         "troisieme",
         "espace",
@@ -1191,8 +1010,8 @@
     },
     {
       "article_index": 205,
-      "matched_index": 37,
-      "score": 0.2704,
+      "matched_index": 40,
+      "score": 0.2703,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
       "description_jaccard": 0.0222,
@@ -1218,8 +1037,8 @@
     },
     {
       "article_index": 215,
-      "matched_index": 31,
-      "score": 0.2856,
+      "matched_index": 35,
+      "score": 0.2857,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0278,
@@ -1227,8 +1046,8 @@
         "greve",
         "trump",
         "unis",
-        "etat",
-        "cuba"
+        "cuba",
+        "etat"
       ],
       "shared_title_terms": [
         "cuba",
@@ -1245,7 +1064,7 @@
     },
     {
       "article_index": 215,
-      "matched_index": 49,
+      "matched_index": 51,
       "score": 0.284,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
