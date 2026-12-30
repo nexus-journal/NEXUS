@@ -1,13 +1,13 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T18:45:06.820968+00:00",
-  "input_article_count": 267,
-  "valid_unique_article_count": 267,
+  "generated_at": "2026-12-30T19:00:06.954843+00:00",
+  "input_article_count": 272,
+  "valid_unique_article_count": 272,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 11,
-  "grouped_article_count": 34,
-  "unmatched_article_count": 233,
-  "source_count": 38,
+  "event_count": 12,
+  "grouped_article_count": 38,
+  "unmatched_article_count": 234,
+  "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
@@ -29,7 +29,7 @@
         "russie"
       ],
       "match_score": 0.3115,
-      "match_floor": 0.2538,
+      "match_floor": 0.2539,
       "match_label": "À vérifier"
     },
     {
@@ -47,9 +47,30 @@
         "gucci",
         "apre"
       ],
-      "match_score": 0.3164,
+      "match_score": 0.3165,
       "match_floor": 0.2467,
       "match_label": "À vérifier"
+    },
+    {
+      "id": "0eee6979852b",
+      "title": "Le Conseil constitutionnel valide l'essentiel du budget de l'Etat et de la Sécu pour 2027, mais censure la taxe sur les rendez-vous médicaux non honorés",
+      "article_count": 4,
+      "source_count": 4,
+      "sources": [
+        "France 24",
+        "franceinfo",
+        "Le Figaro",
+        "Le Monde"
+      ],
+      "keywords": [
+        "valide",
+        "constitutionnel",
+        "budget",
+        "conseil"
+      ],
+      "match_score": 0.3575,
+      "match_floor": 0.2729,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "0e3efd9bdb9b",
@@ -66,29 +87,29 @@
         "cubain",
         "drone"
       ],
-      "match_score": 0.2858,
+      "match_score": 0.2859,
       "match_floor": 0.2506,
       "match_label": "À vérifier"
     },
     {
-      "id": "7cd2ca9097b2",
-      "title": "L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
+      "id": "fffff4b139ee",
+      "title": "Snap accepte de payer jusqu'à 500 millions de dollars en règlement avec les AG de l'État sur l'utilisation des médias sociaux pour enfants",
       "article_count": 3,
       "source_count": 3,
       "sources": [
-        "France 24",
-        "Le Figaro",
-        "Le Monde"
+        "BBC News",
+        "CNBC",
+        "Engadget"
       ],
       "keywords": [
-        "valide",
-        "constitutionnel",
-        "budget",
-        "conseil"
+        "accepte",
+        "payer",
+        "dollar",
+        "million"
       ],
-      "match_score": 0.3705,
-      "match_floor": 0.3303,
-      "match_label": "Signal textuel modéré"
+      "match_score": 0.3162,
+      "match_floor": 0.2521,
+      "match_label": "À vérifier"
     },
     {
       "id": "f577eb7472a0",
@@ -101,8 +122,8 @@
         "The New York Times"
       ],
       "keywords": [
-        "philomena",
         "lee",
+        "philomena",
         "fils",
         "film",
         "inspire",
@@ -113,27 +134,27 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "7d3a518b347a",
-      "title": "Snap accepte de payer jusqu'à 500 millions de dollars en règlement avec les AG de l'État sur l'utilisation des médias sociaux pour enfants",
+      "id": "5889b06697d8",
+      "title": "L'armée américaine accepte le premier prototype M1E3 Abrams",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "BBC News",
-        "CNBC"
+        "Defense News",
+        "The War Zone"
       ],
       "keywords": [
-        "500",
-        "accepte",
-        "jusqu",
-        "payer",
-        "enfant",
-        "dollar",
-        "million",
-        "etat"
+        "m1e3",
+        "prototype",
+        "dynamic",
+        "char",
+        "abram",
+        "land",
+        "generation",
+        "general"
       ],
-      "match_score": 0.3805,
-      "match_floor": 0.3805,
-      "match_label": "À vérifier"
+      "match_score": 0.4148,
+      "match_floor": 0.4148,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "da6fb2d36a55",
@@ -149,8 +170,8 @@
         "jeux",
         "marche"
       ],
-      "match_score": 0.276,
-      "match_floor": 0.276,
+      "match_score": 0.2758,
+      "match_floor": 0.2758,
       "match_label": "À vérifier"
     },
     {
@@ -164,13 +185,13 @@
       ],
       "keywords": [
         "turc",
-        "quitte",
         "turquie",
+        "quitte",
         "aerienne",
         "400",
         "ministere",
         "systeme",
-        "annonce"
+        "defense"
       ],
       "match_score": 0.2978,
       "match_floor": 0.2978,
@@ -209,8 +230,8 @@
         "The War Zone"
       ],
       "keywords": [
-        "americaine",
         "frappe",
+        "americaine",
         "cuba"
       ],
       "match_score": 0.331,
@@ -239,12 +260,45 @@
   ],
   "review_candidates": [
     {
-      "article_index": 4,
-      "matched_index": 0,
-      "score": 0.3323,
+      "article_index": 8,
+      "matched_index": 4,
+      "score": 0.461,
+      "title_jaccard": 0.4615,
+      "title_overlap": 1.0,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "essentiel",
+        "valide",
+        "constitutionnel",
+        "budget",
+        "conseil",
+        "etat"
+      ],
+      "shared_title_terms": [
+        "budget",
+        "conseil",
+        "constitutionnel",
+        "essentiel",
+        "etat",
+        "valide"
+      ],
+      "anchor_terms": [
+        "budget",
+        "conseil",
+        "constitutionnel",
+        "essentiel",
+        "etat",
+        "valide"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 12,
+      "matched_index": 8,
+      "score": 0.3334,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
-      "description_jaccard": 0.0968,
+      "description_jaccard": 0.1,
       "shared_terms": [
         "saisine",
         "prononce",
@@ -269,20 +323,48 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 10,
-      "matched_index": 0,
-      "score": 0.4488,
-      "title_jaccard": 0.4545,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.0541,
+      "article_index": 12,
+      "matched_index": 4,
+      "score": 0.2729,
+      "title_jaccard": 0.1667,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.0952,
       "shared_terms": [
-        "essentiel",
-        "onze",
+        "lapin",
+        "taxe",
         "valide",
         "constitutionnel",
         "budget",
+        "conseil"
+      ],
+      "shared_title_terms": [
         "conseil",
+        "constitutionnel",
+        "valide"
+      ],
+      "anchor_terms": [
+        "conseil",
+        "constitutionnel",
+        "lapin",
+        "taxe",
+        "valide"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 18,
+      "matched_index": 8,
+      "score": 0.4427,
+      "title_jaccard": 0.4545,
+      "title_overlap": 0.8333,
+      "description_jaccard": 0.0556,
+      "shared_terms": [
+        "essentiel",
+        "valide",
+        "constitutionnel",
+        "budget",
         "fin",
+        "conseil",
         "apre"
       ],
       "shared_title_terms": [
@@ -303,9 +385,9 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 10,
-      "matched_index": 4,
-      "score": 0.3303,
+      "article_index": 18,
+      "matched_index": 12,
+      "score": 0.3298,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
       "description_jaccard": 0.08,
@@ -333,17 +415,47 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 17,
-      "matched_index": 3,
-      "score": 0.3805,
+      "article_index": 18,
+      "matched_index": 4,
+      "score": 0.305,
+      "title_jaccard": 0.2778,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "essentiel",
+        "valide",
+        "constitutionnel",
+        "budget",
+        "conseil"
+      ],
+      "shared_title_terms": [
+        "budget",
+        "conseil",
+        "constitutionnel",
+        "essentiel",
+        "valide"
+      ],
+      "anchor_terms": [
+        "budget",
+        "conseil",
+        "constitutionnel",
+        "essentiel",
+        "valide"
+      ],
+      "delta_hours": 0.4
+    },
+    {
+      "article_index": 24,
+      "matched_index": 11,
+      "score": 0.3798,
       "title_jaccard": 0.4706,
       "title_overlap": 0.6667,
       "description_jaccard": 0.04,
       "shared_terms": [
         "500",
         "accepte",
-        "jusqu",
         "payer",
+        "jusqu",
         "enfant",
         "dollar",
         "million",
@@ -371,9 +483,74 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 50,
-      "matched_index": 26,
-      "score": 0.2857,
+      "article_index": 48,
+      "matched_index": 11,
+      "score": 0.3166,
+      "title_jaccard": 0.3684,
+      "title_overlap": 0.5385,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "snap",
+        "sociaux",
+        "accepte",
+        "payer",
+        "media",
+        "dollar",
+        "million"
+      ],
+      "shared_title_terms": [
+        "accepte",
+        "dollar",
+        "media",
+        "million",
+        "payer",
+        "snap",
+        "sociaux"
+      ],
+      "anchor_terms": [
+        "accepte",
+        "dollar",
+        "media",
+        "million",
+        "payer",
+        "snap",
+        "sociaux"
+      ],
+      "delta_hours": 1.1
+    },
+    {
+      "article_index": 48,
+      "matched_index": 24,
+      "score": 0.2521,
+      "title_jaccard": 0.1905,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.0435,
+      "shared_terms": [
+        "accepte",
+        "adolescent",
+        "payer",
+        "dollar",
+        "million"
+      ],
+      "shared_title_terms": [
+        "accepte",
+        "dollar",
+        "million",
+        "payer"
+      ],
+      "anchor_terms": [
+        "accepte",
+        "adolescent",
+        "dollar",
+        "million",
+        "payer"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 54,
+      "matched_index": 33,
+      "score": 0.2859,
       "title_jaccard": 0.1667,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1373,
@@ -381,12 +558,12 @@
         "veritable",
         "kiev",
         "moscou",
-        "heure",
         "paix",
+        "heure",
         "treve",
         "ukraine",
-        "guerre",
         "quelque",
+        "guerre",
         "russie"
       ],
       "shared_title_terms": [
@@ -408,17 +585,17 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 55,
-      "matched_index": 27,
+      "article_index": 58,
+      "matched_index": 34,
       "score": 0.2822,
       "title_jaccard": 0.1875,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1333,
       "shared_terms": [
         "forcee",
-        "adoption",
         "philomena",
         "lee",
+        "adoption",
         "fils",
         "film",
         "inspire",
@@ -439,8 +616,8 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 71,
-      "matched_index": 23,
+      "article_index": 74,
+      "matched_index": 30,
       "score": 0.2814,
       "title_jaccard": 0.2941,
       "title_overlap": 0.4545,
@@ -448,10 +625,10 @@
       "shared_terms": [
         "spender",
         "milk",
-        "boss",
         "owner",
-        "cows",
+        "boss",
         "kering",
+        "cows",
         "gucci",
         "like",
         "comment",
@@ -476,9 +653,9 @@
       "delta_hours": 1.5
     },
     {
-      "article_index": 72,
-      "matched_index": 50,
-      "score": 0.2769,
+      "article_index": 75,
+      "matched_index": 54,
+      "score": 0.277,
       "title_jaccard": 0.2105,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1053,
@@ -487,8 +664,8 @@
         "electricite",
         "kiev",
         "ville",
-        "heure",
         "region",
+        "heure",
         "treve",
         "ukraine",
         "quelque",
@@ -511,9 +688,9 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 72,
-      "matched_index": 26,
-      "score": 0.2553,
+      "article_index": 75,
+      "matched_index": 33,
+      "score": 0.2554,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0476,
@@ -539,16 +716,16 @@
       "delta_hours": 1.4
     },
     {
-      "article_index": 74,
-      "matched_index": 18,
-      "score": 0.3492,
+      "article_index": 77,
+      "matched_index": 25,
+      "score": 0.3493,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0725,
       "shared_terms": [
         "parent",
-        "brand",
         "fashion",
+        "brand",
         "leaked",
         "company",
         "gucci",
@@ -577,9 +754,9 @@
       "delta_hours": 1.7
     },
     {
-      "article_index": 87,
-      "matched_index": 74,
-      "score": 0.3759,
+      "article_index": 90,
+      "matched_index": 77,
+      "score": 0.376,
       "title_jaccard": 0.3636,
       "title_overlap": 0.8,
       "description_jaccard": 0.08,
@@ -587,8 +764,8 @@
         "marque",
         "pdg",
         "excuse",
-        "vache",
         "gucci",
+        "vache",
         "client",
         "apre"
       ],
@@ -609,15 +786,15 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 87,
-      "matched_index": 18,
+      "article_index": 90,
+      "matched_index": 25,
       "score": 0.2467,
       "title_jaccard": 0.2,
       "title_overlap": 0.375,
       "description_jaccard": 0.0851,
       "shared_terms": [
-        "luca",
         "marque",
+        "luca",
         "meo",
         "luxe",
         "kering",
@@ -641,23 +818,23 @@
       "delta_hours": 2.4
     },
     {
-      "article_index": 87,
-      "matched_index": 57,
+      "article_index": 90,
+      "matched_index": 60,
       "score": 0.4309,
       "title_jaccard": 0.4706,
       "title_overlap": 0.8,
       "description_jaccard": 0.0323,
       "shared_terms": [
-        "sorry",
         "truly",
+        "sorry",
         "milked",
-        "luxury",
         "crazie",
+        "luxury",
         "ceo",
-        "cows",
         "kering",
-        "top",
+        "cows",
         "gucci",
+        "top",
         "customer",
         "says"
       ],
@@ -684,9 +861,9 @@
       "delta_hours": 1.4
     },
     {
-      "article_index": 114,
-      "matched_index": 1,
-      "score": 0.4303,
+      "article_index": 117,
+      "matched_index": 10,
+      "score": 0.4305,
       "title_jaccard": 0.4444,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1667,
@@ -712,9 +889,9 @@
       "delta_hours": 5.0
     },
     {
-      "article_index": 114,
-      "matched_index": 30,
-      "score": 0.45,
+      "article_index": 117,
+      "matched_index": 37,
+      "score": 0.4501,
       "title_jaccard": 0.5,
       "title_overlap": 0.7143,
       "description_jaccard": 0.04,
@@ -744,9 +921,9 @@
       "delta_hours": 4.2
     },
     {
-      "article_index": 125,
-      "matched_index": 60,
-      "score": 0.2818,
+      "article_index": 128,
+      "matched_index": 63,
+      "score": 0.2819,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.04,
@@ -770,22 +947,22 @@
       "delta_hours": 4.2
     },
     {
-      "article_index": 129,
-      "matched_index": 43,
+      "article_index": 132,
+      "matched_index": 49,
       "score": 0.2978,
       "title_jaccard": 0.2308,
       "title_overlap": 0.375,
       "description_jaccard": 0.2432,
       "shared_terms": [
         "turc",
-        "quitte",
         "turquie",
+        "quitte",
         "aerienne",
         "400",
         "ministere",
         "systeme",
-        "annonce",
         "defense",
+        "annonce",
         "russie"
       ],
       "shared_title_terms": [
@@ -807,16 +984,16 @@
       "delta_hours": 5.4
     },
     {
-      "article_index": 132,
-      "matched_index": 5,
-      "score": 0.276,
+      "article_index": 135,
+      "matched_index": 13,
+      "score": 0.2758,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0227,
       "shared_terms": [
         "gambling",
-        "contract",
         "prediction",
+        "contract",
         "offer",
         "market"
       ],
@@ -834,17 +1011,17 @@
       "delta_hours": 6.4
     },
     {
-      "article_index": 138,
-      "matched_index": 55,
+      "article_index": 141,
+      "matched_index": 58,
       "score": 0.2838,
       "title_jaccard": 0.2,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1154,
       "shared_terms": [
         "dies",
-        "philomena",
         "mother",
         "lee",
+        "philomena",
         "film",
         "inspired",
         "home"
@@ -863,19 +1040,19 @@
       "delta_hours": 5.3
     },
     {
-      "article_index": 138,
-      "matched_index": 27,
+      "article_index": 141,
+      "matched_index": 34,
       "score": 0.2564,
       "title_jaccard": 0.1176,
       "title_overlap": 0.2222,
       "description_jaccard": 0.0741,
       "shared_terms": [
-        "oscar",
         "hommage",
         "militante",
+        "oscar",
         "nomine",
-        "philomena",
         "lee",
+        "philomena",
         "fils",
         "film",
         "inspire",
@@ -892,19 +1069,60 @@
       "delta_hours": 6.1
     },
     {
-      "article_index": 198,
-      "matched_index": 49,
+      "article_index": 183,
+      "matched_index": 1,
+      "score": 0.4148,
+      "title_jaccard": 0.3077,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.1842,
+      "shared_terms": [
+        "tank",
+        "m1e3",
+        "prototype",
+        "dynamic",
+        "abram",
+        "land",
+        "army",
+        "gen",
+        "general",
+        "next",
+        "system",
+        "first"
+      ],
+      "shared_title_terms": [
+        "abram",
+        "army",
+        "m1e3",
+        "prototype"
+      ],
+      "anchor_terms": [
+        "abram",
+        "army",
+        "dynamic",
+        "general",
+        "land",
+        "m1e3",
+        "next",
+        "prototype",
+        "system",
+        "tank"
+      ],
+      "delta_hours": 18.2
+    },
+    {
+      "article_index": 203,
+      "matched_index": 53,
       "score": 0.34,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.1707,
       "shared_terms": [
-        "credential",
         "attacker",
-        "steal",
+        "credential",
         "employee",
-        "hacker",
+        "steal",
         "cyber",
+        "hacker",
         "code",
         "gemini",
         "google",
@@ -932,15 +1150,15 @@
       "delta_hours": 23.4
     },
     {
-      "article_index": 223,
-      "matched_index": 125,
-      "score": 0.3471,
+      "article_index": 228,
+      "matched_index": 128,
+      "score": 0.3472,
       "title_jaccard": 0.375,
       "title_overlap": 0.75,
       "description_jaccard": 0.0541,
       "shared_terms": [
-        "cubain",
         "menace",
+        "cubain",
         "drone",
         "cuba"
       ],
@@ -958,9 +1176,9 @@
       "delta_hours": 38.8
     },
     {
-      "article_index": 223,
-      "matched_index": 60,
-      "score": 0.2948,
+      "article_index": 228,
+      "matched_index": 63,
+      "score": 0.2949,
       "title_jaccard": 0.3,
       "title_overlap": 0.75,
       "description_jaccard": 0.0333,
@@ -982,15 +1200,15 @@
       "delta_hours": 43.0
     },
     {
-      "article_index": 224,
-      "matched_index": 90,
+      "article_index": 229,
+      "matched_index": 93,
       "score": 0.331,
       "title_jaccard": 0.4286,
       "title_overlap": 0.75,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "americaine",
         "frappe",
+        "americaine",
         "cuba"
       ],
       "shared_title_terms": [
@@ -1006,8 +1224,8 @@
       "delta_hours": 43.1
     },
     {
-      "article_index": 231,
-      "matched_index": 202,
+      "article_index": 236,
+      "matched_index": 207,
       "score": 0.2865,
       "title_jaccard": 0.2,
       "title_overlap": 0.4,
