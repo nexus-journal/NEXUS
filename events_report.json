@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T18:15:08.369835+00:00",
+  "generated_at": "2026-12-30T18:30:07.616319+00:00",
   "input_article_count": 266,
   "valid_unique_article_count": 266,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 10,
-  "grouped_article_count": 30,
-  "unmatched_article_count": 236,
+  "event_count": 12,
+  "grouped_article_count": 33,
+  "unmatched_article_count": 233,
   "source_count": 38,
   "threshold": 0.265,
   "window_hours": 96,
@@ -28,8 +28,8 @@
         "ukraine",
         "russie"
       ],
-      "match_score": 0.3016,
-      "match_floor": 0.2556,
+      "match_score": 0.3014,
+      "match_floor": 0.2554,
       "match_label": "À vérifier"
     },
     {
@@ -68,27 +68,7 @@
         "drone"
       ],
       "match_score": 0.2857,
-      "match_floor": 0.2504,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "6101da4a618e",
-      "title": "Le propriétaire de Snapchat accepte de payer jusqu'à 500 millions de dollars pour la sécurité des enfants aux États-Unis",
-      "article_count": 3,
-      "source_count": 3,
-      "sources": [
-        "BBC News",
-        "CNBC",
-        "Engadget"
-      ],
-      "keywords": [
-        "accepte",
-        "payer",
-        "dollar",
-        "million"
-      ],
-      "match_score": 0.3166,
-      "match_floor": 0.2523,
+      "match_floor": 0.2505,
       "match_label": "À vérifier"
     },
     {
@@ -109,8 +89,47 @@
         "inspire",
         "ete"
       ],
-      "match_score": 0.2741,
-      "match_floor": 0.2563,
+      "match_score": 0.2742,
+      "match_floor": 0.2565,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "0847864788ea",
+      "title": "Fiscalité des indemnités de licenciement: le Conseil constitutionnel valide la mesure controversée",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Le Figaro",
+        "Le Monde"
+      ],
+      "keywords": [
+        "parlementaire",
+        "valide",
+        "constitutionnel",
+        "budget",
+        "conseil",
+        "mesure"
+      ],
+      "match_score": 0.3308,
+      "match_floor": 0.3308,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "da6fb2d36a55",
+      "title": "Trump signe une interdiction des jeux de hasard sur le marché de la prédiction impliquant la guerre et la mort",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Ars Technica",
+        "The Verge"
+      ],
+      "keywords": [
+        "contrat",
+        "jeux",
+        "marche"
+      ],
+      "match_score": 0.276,
+      "match_floor": 0.276,
       "match_label": "À vérifier"
     },
     {
@@ -123,18 +142,41 @@
         "Le Monde"
       ],
       "keywords": [
-        "stabilise",
         "syndrome",
+        "stabilise",
         "grippal",
-        "hopital",
         "diminue",
-        "recule",
+        "recour",
+        "soin",
         "covid",
-        "soin"
+        "hopital"
       ],
       "match_score": 0.7321,
       "match_floor": 0.7321,
       "match_label": "Signal textuel fort"
+    },
+    {
+      "id": "b92e1823bd88",
+      "title": "Le propriétaire de Snapchat accepte de payer jusqu'à 500 millions de dollars pour la sécurité des enfants aux États-Unis",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "BBC News",
+        "The Verge"
+      ],
+      "keywords": [
+        "snapchat",
+        "accepte",
+        "quotidienne",
+        "adolescent",
+        "temp",
+        "limite",
+        "enfant",
+        "securite"
+      ],
+      "match_score": 0.3617,
+      "match_floor": 0.3617,
+      "match_label": "À vérifier"
     },
     {
       "id": "db036940b148",
@@ -147,16 +189,16 @@
       ],
       "keywords": [
         "turc",
-        "quitte",
         "turquie",
+        "quitte",
         "400",
         "aerienne",
         "ministere",
         "systeme",
         "annonce"
       ],
-      "match_score": 0.2978,
-      "match_floor": 0.2978,
+      "match_score": 0.2979,
+      "match_floor": 0.2979,
       "match_label": "À vérifier"
     },
     {
@@ -178,8 +220,8 @@
         "cyberattaque",
         "apre"
       ],
-      "match_score": 0.3398,
-      "match_floor": 0.3398,
+      "match_score": 0.34,
+      "match_floor": 0.34,
       "match_label": "À vérifier"
     },
     {
@@ -192,12 +234,12 @@
         "The War Zone"
       ],
       "keywords": [
-        "americaine",
         "frappe",
+        "americaine",
         "cuba"
       ],
-      "match_score": 0.3309,
-      "match_floor": 0.3309,
+      "match_score": 0.331,
+      "match_floor": 0.331,
       "match_label": "À vérifier"
     },
     {
@@ -222,20 +264,50 @@
   ],
   "review_candidates": [
     {
-      "article_index": 41,
-      "matched_index": 15,
-      "score": 0.2861,
+      "article_index": 6,
+      "matched_index": 0,
+      "score": 0.3308,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.08,
+      "shared_terms": [
+        "parlementaire",
+        "valide",
+        "constitutionnel",
+        "budget",
+        "conseil",
+        "mesure"
+      ],
+      "shared_title_terms": [
+        "conseil",
+        "constitutionnel",
+        "mesure",
+        "valide"
+      ],
+      "anchor_terms": [
+        "conseil",
+        "constitutionnel",
+        "mesure",
+        "parlementaire",
+        "valide"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 45,
+      "matched_index": 21,
+      "score": 0.2857,
       "title_jaccard": 0.1667,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1373,
       "shared_terms": [
         "veritable",
         "kiev",
-        "paix",
-        "heure",
         "moscou",
-        "ukraine",
+        "heure",
         "treve",
+        "paix",
+        "ukraine",
         "guerre",
         "quelque",
         "russie"
@@ -259,16 +331,16 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 46,
-      "matched_index": 16,
-      "score": 0.2824,
+      "article_index": 50,
+      "matched_index": 22,
+      "score": 0.2822,
       "title_jaccard": 0.1875,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1333,
       "shared_terms": [
         "forcee",
-        "adoption",
         "philomena",
+        "adoption",
         "lee",
         "film",
         "fils",
@@ -290,23 +362,23 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 54,
-      "matched_index": 11,
+      "article_index": 58,
+      "matched_index": 5,
       "score": 0.7321,
       "title_jaccard": 0.6667,
       "title_overlap": 1.0,
       "description_jaccard": 0.5333,
       "shared_terms": [
-        "stabilise",
         "syndrome",
+        "stabilise",
         "grippal",
-        "hopital",
         "diminue",
-        "recule",
-        "covid",
         "recour",
-        "grippe",
         "soin",
+        "covid",
+        "hopital",
+        "recule",
+        "grippe",
         "epidemie",
         "marque"
       ],
@@ -334,11 +406,11 @@
         "syndrome",
         "ville"
       ],
-      "delta_hours": 1.2
+      "delta_hours": 1.6
     },
     {
-      "article_index": 66,
-      "matched_index": 10,
+      "article_index": 68,
+      "matched_index": 18,
       "score": 0.3127,
       "title_jaccard": 0.2941,
       "title_overlap": 0.4545,
@@ -347,8 +419,8 @@
         "spender",
         "boss",
         "milk",
-        "kering",
         "owner",
+        "kering",
         "gucci",
         "cows",
         "like",
@@ -374,9 +446,9 @@
       "delta_hours": 1.5
     },
     {
-      "article_index": 67,
-      "matched_index": 41,
-      "score": 0.2769,
+      "article_index": 69,
+      "matched_index": 45,
+      "score": 0.2768,
       "title_jaccard": 0.2105,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1053,
@@ -385,10 +457,10 @@
         "electricite",
         "kiev",
         "heure",
-        "region",
-        "ukraine",
         "treve",
         "ville",
+        "region",
+        "ukraine",
         "quelque",
         "russie"
       ],
@@ -409,17 +481,17 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 67,
-      "matched_index": 15,
-      "score": 0.2556,
+      "article_index": 69,
+      "matched_index": 21,
+      "score": 0.2554,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0476,
       "shared_terms": [
         "kiev",
         "heure",
-        "ukraine",
         "treve",
+        "ukraine",
         "quelque",
         "russie"
       ],
@@ -437,46 +509,8 @@
       "delta_hours": 1.4
     },
     {
-      "article_index": 68,
-      "matched_index": 3,
-      "score": 0.3806,
-      "title_jaccard": 0.4706,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.04,
-      "shared_terms": [
-        "500",
-        "accepte",
-        "jusqu",
-        "payer",
-        "enfant",
-        "dollar",
-        "million",
-        "etat"
-      ],
-      "shared_title_terms": [
-        "500",
-        "accepte",
-        "dollar",
-        "enfant",
-        "etat",
-        "jusqu",
-        "million",
-        "payer"
-      ],
-      "anchor_terms": [
-        "accepte",
-        "dollar",
-        "enfant",
-        "etat",
-        "jusqu",
-        "million",
-        "payer"
-      ],
-      "delta_hours": 1.6
-    },
-    {
-      "article_index": 70,
-      "matched_index": 66,
+      "article_index": 71,
+      "matched_index": 68,
       "score": 0.3274,
       "title_jaccard": 0.2727,
       "title_overlap": 0.6,
@@ -501,8 +535,8 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 70,
-      "matched_index": 10,
+      "article_index": 71,
+      "matched_index": 18,
       "score": 0.2951,
       "title_jaccard": 0.1765,
       "title_overlap": 0.6,
@@ -531,8 +565,8 @@
       "delta_hours": 1.6
     },
     {
-      "article_index": 84,
-      "matched_index": 70,
+      "article_index": 85,
+      "matched_index": 71,
       "score": 0.3759,
       "title_jaccard": 0.3636,
       "title_overlap": 0.8,
@@ -563,19 +597,19 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 84,
-      "matched_index": 10,
-      "score": 0.3601,
+      "article_index": 85,
+      "matched_index": 18,
+      "score": 0.3602,
       "title_jaccard": 0.4,
       "title_overlap": 0.6,
       "description_jaccard": 0.0984,
       "shared_terms": [
         "describing",
+        "luca",
         "crazie",
+        "meo",
         "milked",
         "luxury",
-        "luca",
-        "meo",
         "kering",
         "gucci",
         "top",
@@ -605,9 +639,9 @@
       "delta_hours": 2.4
     },
     {
-      "article_index": 84,
-      "matched_index": 66,
-      "score": 0.2711,
+      "article_index": 85,
+      "matched_index": 68,
+      "score": 0.2712,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0,
@@ -634,8 +668,8 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 84,
-      "matched_index": 48,
+      "article_index": 85,
+      "matched_index": 52,
       "score": 0.4311,
       "title_jaccard": 0.4706,
       "title_overlap": 0.8,
@@ -677,9 +711,47 @@
       "delta_hours": 1.4
     },
     {
-      "article_index": 111,
-      "matched_index": 19,
-      "score": 0.4506,
+      "article_index": 91,
+      "matched_index": 12,
+      "score": 0.3617,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1429,
+      "shared_terms": [
+        "snapchat",
+        "settlement",
+        "safety",
+        "limit",
+        "teen",
+        "child",
+        "daily",
+        "pay",
+        "state",
+        "time"
+      ],
+      "shared_title_terms": [
+        "child",
+        "safety",
+        "settlement",
+        "snapchat"
+      ],
+      "anchor_terms": [
+        "child",
+        "daily",
+        "limit",
+        "safety",
+        "settlement",
+        "snapchat",
+        "state",
+        "teen",
+        "time"
+      ],
+      "delta_hours": 2.6
+    },
+    {
+      "article_index": 112,
+      "matched_index": 25,
+      "score": 0.4505,
       "title_jaccard": 0.5,
       "title_overlap": 0.7143,
       "description_jaccard": 0.04,
@@ -687,8 +759,8 @@
         "prisoner",
         "exchange",
         "ahead",
-        "ukraine",
         "treve",
+        "ukraine",
         "russia",
         "new"
       ],
@@ -709,16 +781,16 @@
       "delta_hours": 4.2
     },
     {
-      "article_index": 122,
-      "matched_index": 51,
+      "article_index": 123,
+      "matched_index": 55,
       "score": 0.2816,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.04,
       "shared_terms": [
         "washington",
-        "menace",
         "cubain",
+        "menace",
         "drone"
       ],
       "shared_title_terms": [
@@ -735,16 +807,16 @@
       "delta_hours": 4.2
     },
     {
-      "article_index": 126,
-      "matched_index": 32,
-      "score": 0.2978,
+      "article_index": 127,
+      "matched_index": 38,
+      "score": 0.2979,
       "title_jaccard": 0.2308,
       "title_overlap": 0.375,
       "description_jaccard": 0.2432,
       "shared_terms": [
         "turc",
-        "quitte",
         "turquie",
+        "quitte",
         "400",
         "aerienne",
         "ministere",
@@ -772,9 +844,36 @@
       "delta_hours": 5.4
     },
     {
-      "article_index": 135,
-      "matched_index": 46,
-      "score": 0.2837,
+      "article_index": 130,
+      "matched_index": 1,
+      "score": 0.276,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.0227,
+      "shared_terms": [
+        "gambling",
+        "contract",
+        "prediction",
+        "offer",
+        "market"
+      ],
+      "shared_title_terms": [
+        "gambling",
+        "market",
+        "prediction"
+      ],
+      "anchor_terms": [
+        "contract",
+        "gambling",
+        "market",
+        "prediction"
+      ],
+      "delta_hours": 6.4
+    },
+    {
+      "article_index": 136,
+      "matched_index": 50,
+      "score": 0.2838,
       "title_jaccard": 0.2,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1154,
@@ -801,19 +900,19 @@
       "delta_hours": 5.3
     },
     {
-      "article_index": 135,
-      "matched_index": 16,
-      "score": 0.2563,
+      "article_index": 136,
+      "matched_index": 22,
+      "score": 0.2565,
       "title_jaccard": 0.1176,
       "title_overlap": 0.2222,
       "description_jaccard": 0.0741,
       "shared_terms": [
-        "hommage",
-        "oscar",
-        "militante",
         "nomine",
-        "lee",
+        "oscar",
+        "hommage",
+        "militante",
         "philomena",
+        "lee",
         "film",
         "fils",
         "inspire",
@@ -831,16 +930,16 @@
     },
     {
       "article_index": 196,
-      "matched_index": 40,
-      "score": 0.3398,
+      "matched_index": 44,
+      "score": 0.34,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.1707,
       "shared_terms": [
-        "attacker",
         "credential",
-        "steal",
+        "attacker",
         "employee",
+        "steal",
         "hacker",
         "cyber",
         "code",
@@ -871,14 +970,14 @@
     },
     {
       "article_index": 222,
-      "matched_index": 122,
+      "matched_index": 123,
       "score": 0.3469,
       "title_jaccard": 0.375,
       "title_overlap": 0.75,
       "description_jaccard": 0.0541,
       "shared_terms": [
-        "menace",
         "cubain",
+        "menace",
         "drone",
         "cuba"
       ],
@@ -897,14 +996,14 @@
     },
     {
       "article_index": 222,
-      "matched_index": 51,
+      "matched_index": 55,
       "score": 0.2947,
       "title_jaccard": 0.3,
       "title_overlap": 0.75,
       "description_jaccard": 0.0333,
       "shared_terms": [
-        "menace",
         "cubain",
+        "menace",
         "drone"
       ],
       "shared_title_terms": [
@@ -921,14 +1020,14 @@
     },
     {
       "article_index": 223,
-      "matched_index": 87,
-      "score": 0.3309,
+      "matched_index": 88,
+      "score": 0.331,
       "title_jaccard": 0.4286,
       "title_overlap": 0.75,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "americaine",
         "frappe",
+        "americaine",
         "cuba"
       ],
       "shared_title_terms": [
