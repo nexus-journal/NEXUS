@@ -1,16 +1,35 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T08:45:08.655084+00:00",
+  "generated_at": "2026-12-30T09:00:13.167876+00:00",
   "input_article_count": 274,
   "valid_unique_article_count": 274,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 15,
-  "grouped_article_count": 34,
-  "unmatched_article_count": 240,
+  "event_count": 17,
+  "grouped_article_count": 41,
+  "unmatched_article_count": 233,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
+    {
+      "id": "fae63b0b076a",
+      "title": "Le patron de l’IA de Meta, Alexandr Wang, s’excuse après avoir qualifié les humains d’« attardés »",
+      "article_count": 4,
+      "source_count": 4,
+      "sources": [
+        "Engadget",
+        "Le Monde",
+        "Libération",
+        "The Verge"
+      ],
+      "keywords": [
+        "humain",
+        "meta"
+      ],
+      "match_score": 0.2978,
+      "match_floor": 0.2438,
+      "match_label": "À vérifier"
+    },
     {
       "id": "9f8791d66ad2",
       "title": "France: le site de l'Assemblée nationale inaccessible après une cyberattaque",
@@ -23,17 +42,17 @@
         "RFI"
       ],
       "keywords": [
-        "specialise",
-        "pirate",
-        "assemblee",
         "inaccessible",
+        "pirate",
+        "specialise",
+        "assemblee",
         "nationale",
         "nuit",
         "cyberattaque",
         "site"
       ],
-      "match_score": 0.4246,
-      "match_floor": 0.3423,
+      "match_score": 0.4245,
+      "match_floor": 0.3421,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -51,9 +70,76 @@
         "greve",
         "cuba"
       ],
-      "match_score": 0.2837,
-      "match_floor": 0.2794,
+      "match_score": 0.2838,
+      "match_floor": 0.2795,
       "match_label": "À vérifier"
+    },
+    {
+      "id": "e82b63aa486a",
+      "title": "Kiev, la capitale ukrainienne, de nouveau attaquée par la Russie à quelques heures de la trêve du Nouvel An",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Deutsche Welle",
+        "franceinfo",
+        "Libération"
+      ],
+      "keywords": [
+        "treve",
+        "capitale",
+        "ukraine",
+        "heure",
+        "nouvel",
+        "quelque",
+        "ete"
+      ],
+      "match_score": 0.3653,
+      "match_floor": 0.3176,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "f3094da93d56",
+      "title": "Turquie : les systèmes russes de défense aérienne S-400 ont quitté le pays",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "Le Figaro"
+      ],
+      "keywords": [
+        "ankara",
+        "400",
+        "avion",
+        "russie",
+        "defense",
+        "systeme",
+        "pays"
+      ],
+      "match_score": 0.3089,
+      "match_floor": 0.3089,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "c96980be1e17",
+      "title": "Deux avions de combat entrent en collision sur la piste de l'aéroport",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "Deutsche Welle"
+      ],
+      "keywords": [
+        "aeroport",
+        "entrent",
+        "arizona",
+        "collision",
+        "combat",
+        "avion",
+        "deux"
+      ],
+      "match_score": 0.4476,
+      "match_floor": 0.4476,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "7af858234fe2",
@@ -66,40 +152,17 @@
       ],
       "keywords": [
         "banditisme",
-        "joseph",
-        "corse",
         "figure",
-        "assassine",
+        "corse",
+        "joseph",
         "menconi",
+        "assassine",
         "canne",
         "volant"
       ],
-      "match_score": 0.4508,
-      "match_floor": 0.4508,
+      "match_score": 0.4507,
+      "match_floor": 0.4507,
       "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "a3f066b7f92e",
-      "title": "Guerre en Ukraine : Kyiv attaqué quelques heures avant la trêve du nouvel an",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Deutsche Welle",
-        "Libération"
-      ],
-      "keywords": [
-        "treve",
-        "capitale",
-        "ukraine",
-        "quelque",
-        "nouvel",
-        "heure",
-        "attaque",
-        "ete"
-      ],
-      "match_score": 0.318,
-      "match_floor": 0.318,
-      "match_label": "À vérifier"
     },
     {
       "id": "8232e94ac998",
@@ -113,15 +176,15 @@
       "keywords": [
         "annulation",
         "lama",
-        "annulee",
         "dalai",
         "costumier",
         "dune",
+        "annulee",
         "film",
         "chine"
       ],
-      "match_score": 0.3833,
-      "match_floor": 0.3833,
+      "match_score": 0.3832,
+      "match_floor": 0.3832,
       "match_label": "À vérifier"
     },
     {
@@ -138,12 +201,12 @@
         "police",
         "effondrement",
         "resident",
-        "explosion",
         "huit",
+        "explosion",
         "mort"
       ],
-      "match_score": 0.2664,
-      "match_floor": 0.2664,
+      "match_score": 0.266,
+      "match_floor": 0.266,
       "match_label": "À vérifier"
     },
     {
@@ -157,13 +220,13 @@
       ],
       "keywords": [
         "condamnee",
-        "attaque",
         "americaine",
+        "attaque",
         "contre",
         "cuba"
       ],
-      "match_score": 0.2703,
-      "match_floor": 0.2703,
+      "match_score": 0.2704,
+      "match_floor": 0.2704,
       "match_label": "À vérifier"
     },
     {
@@ -202,11 +265,11 @@
         "peril",
         "trump",
         "contre",
-        "cuba",
-        "etat"
+        "etat",
+        "cuba"
       ],
-      "match_score": 0.2671,
-      "match_floor": 0.2671,
+      "match_score": 0.2672,
+      "match_floor": 0.2672,
       "match_label": "À vérifier"
     },
     {
@@ -219,8 +282,8 @@
         "The Guardian"
       ],
       "keywords": [
-        "broussaille",
         "hawai",
+        "broussaille",
         "evacuation",
         "ordre",
         "incendie",
@@ -230,27 +293,6 @@
       ],
       "match_score": 0.3127,
       "match_floor": 0.3127,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "1a41a5f1259f",
-      "title": "Le chef de Meta AI dit que «les humains sont si stupides» dans les commentaires divulgués",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Engadget",
-        "The Verge"
-      ],
-      "keywords": [
-        "stupide",
-        "humain",
-        "meta",
-        "chef",
-        "societe",
-        "dit"
-      ],
-      "match_score": 0.3438,
-      "match_floor": 0.3438,
       "match_label": "À vérifier"
     },
     {
@@ -265,15 +307,15 @@
       "keywords": [
         "refroidissement",
         "iss",
-        "astronaute",
-        "effectue",
         "sortie",
-        "reparation",
         "station",
+        "astronaute",
+        "reparation",
+        "effectue",
         "exterieur"
       ],
-      "match_score": 0.404,
-      "match_floor": 0.404,
+      "match_score": 0.4039,
+      "match_floor": 0.4039,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -291,8 +333,8 @@
         "drone",
         "cuba"
       ],
-      "match_score": 0.2881,
-      "match_floor": 0.2881,
+      "match_score": 0.2882,
+      "match_floor": 0.2882,
       "match_label": "À vérifier"
     },
     {
@@ -338,18 +380,142 @@
   ],
   "review_candidates": [
     {
-      "article_index": 29,
-      "matched_index": 4,
-      "score": 0.4603,
+      "article_index": 18,
+      "matched_index": 0,
+      "score": 0.3583,
+      "title_jaccard": 0.3846,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "patron",
+        "attarde",
+        "qualifie",
+        "wang",
+        "alexandr",
+        "humain",
+        "meta"
+      ],
+      "shared_title_terms": [
+        "attarde",
+        "humain",
+        "meta",
+        "patron",
+        "qualifie"
+      ],
+      "anchor_terms": [
+        "attarde",
+        "humain",
+        "meta",
+        "patron",
+        "qualifie"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 21,
+      "matched_index": 1,
+      "score": 0.28,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.1143,
+      "shared_terms": [
+        "entendue",
+        "capitale",
+        "ukraine",
+        "explosion",
+        "guerre",
+        "attaque",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "attaque",
+        "guerre",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "attaque",
+        "entendue",
+        "explosion",
+        "guerre",
+        "ukraine"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 21,
+      "matched_index": 2,
+      "score": 0.3767,
+      "title_jaccard": 0.3846,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.0312,
+      "shared_terms": [
+        "treve",
+        "capitale",
+        "ukraine",
+        "heure",
+        "nouvel",
+        "quelque",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "heure",
+        "nouvel",
+        "quelque",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "heure",
+        "nouvel",
+        "quelque",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 25,
+      "matched_index": 3,
+      "score": 0.3089,
+      "title_jaccard": 0.3077,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1,
+      "shared_terms": [
+        "ankara",
+        "400",
+        "avion",
+        "russie",
+        "defense",
+        "systeme",
+        "pays"
+      ],
+      "shared_title_terms": [
+        "400",
+        "pays",
+        "russie",
+        "systeme"
+      ],
+      "anchor_terms": [
+        "ankara",
+        "avion",
+        "russie",
+        "systeme"
+      ],
+      "delta_hours": 0.7
+    },
+    {
+      "article_index": 34,
+      "matched_index": 11,
+      "score": 0.4602,
       "title_jaccard": 0.4545,
       "title_overlap": 0.7143,
       "description_jaccard": 0.1707,
       "shared_terms": [
         "agirait",
-        "specialise",
-        "pirate",
-        "assemblee",
         "inaccessible",
+        "pirate",
+        "specialise",
+        "assemblee",
         "nationale",
         "nuit",
         "cyberattaque",
@@ -381,18 +547,18 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 36,
-      "matched_index": 4,
-      "score": 0.4883,
+      "article_index": 40,
+      "matched_index": 11,
+      "score": 0.4882,
       "title_jaccard": 0.5556,
       "title_overlap": 0.7143,
       "description_jaccard": 0.1591,
       "shared_terms": [
         "agirait",
-        "specialise",
-        "pirate",
-        "assemblee",
         "inaccessible",
+        "pirate",
+        "specialise",
+        "assemblee",
         "nationale",
         "nuit",
         "cyberattaque",
@@ -423,21 +589,21 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 36,
-      "matched_index": 29,
-      "score": 0.4401,
+      "article_index": 40,
+      "matched_index": 34,
+      "score": 0.4399,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.2759,
       "shared_terms": [
         "agirait",
-        "legislative",
         "frenchbreache",
-        "specialise",
-        "pirate",
+        "legislative",
         "vise",
-        "assemblee",
         "inaccessible",
+        "pirate",
+        "specialise",
+        "assemblee",
         "nationale",
         "nuit",
         "cyberattaque",
@@ -465,23 +631,23 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 37,
-      "matched_index": 36,
+      "article_index": 41,
+      "matched_index": 40,
       "score": 0.4738,
       "title_jaccard": 0.4,
       "title_overlap": 0.5714,
       "description_jaccard": 0.2647,
       "shared_terms": [
         "fuite",
-        "legislative",
-        "frenchbreache",
         "repere",
+        "frenchbreache",
+        "legislative",
         "election",
-        "specialise",
-        "pirate",
         "vise",
-        "assemblee",
         "inaccessible",
+        "pirate",
+        "specialise",
+        "assemblee",
         "nationale",
         "nuit"
       ],
@@ -508,18 +674,18 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 37,
-      "matched_index": 4,
-      "score": 0.343,
+      "article_index": 41,
+      "matched_index": 11,
+      "score": 0.3428,
       "title_jaccard": 0.2727,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1739,
       "shared_terms": [
-        "specialise",
-        "pirate",
-        "assemblee",
-        "inaccessible",
         "internet",
+        "inaccessible",
+        "pirate",
+        "specialise",
+        "assemblee",
         "nationale",
         "france",
         "nuit",
@@ -544,20 +710,20 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 37,
-      "matched_index": 29,
-      "score": 0.3423,
+      "article_index": 41,
+      "matched_index": 34,
+      "score": 0.3421,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1765,
       "shared_terms": [
-        "legislative",
         "frenchbreache",
-        "specialise",
-        "pirate",
+        "legislative",
         "vise",
-        "assemblee",
         "inaccessible",
+        "pirate",
+        "specialise",
+        "assemblee",
         "nationale",
         "nuit",
         "cyberattaque",
@@ -581,9 +747,9 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 42,
-      "matched_index": 33,
-      "score": 0.2664,
+      "article_index": 46,
+      "matched_index": 37,
+      "score": 0.266,
       "title_jaccard": 0.2143,
       "title_overlap": 0.375,
       "description_jaccard": 0.1034,
@@ -592,8 +758,8 @@
         "police",
         "effondrement",
         "resident",
-        "explosion",
         "huit",
+        "explosion",
         "mort"
       ],
       "shared_title_terms": [
@@ -612,9 +778,9 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 51,
-      "matched_index": 35,
-      "score": 0.2794,
+      "article_index": 55,
+      "matched_index": 39,
+      "score": 0.2795,
       "title_jaccard": 0.1818,
       "title_overlap": 0.5,
       "description_jaccard": 0.0323,
@@ -623,8 +789,8 @@
         "greve",
         "trump",
         "unis",
-        "cuba",
-        "etat"
+        "etat",
+        "cuba"
       ],
       "shared_title_terms": [
         "cuba",
@@ -638,19 +804,19 @@
       "delta_hours": 1.1
     },
     {
-      "article_index": 67,
-      "matched_index": 17,
-      "score": 0.3833,
+      "article_index": 70,
+      "matched_index": 24,
+      "score": 0.3832,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5556,
       "description_jaccard": 0.1731,
       "shared_terms": [
-        "dune",
-        "cancelled",
         "lama",
         "designer",
-        "costume",
+        "cancelled",
         "dalai",
+        "costume",
+        "dune",
         "row",
         "inspired",
         "film",
@@ -680,8 +846,8 @@
       "delta_hours": 2.4
     },
     {
-      "article_index": 77,
-      "matched_index": 63,
+      "article_index": 80,
+      "matched_index": 67,
       "score": 0.3116,
       "title_jaccard": 0.3158,
       "title_overlap": 0.5455,
@@ -696,8 +862,8 @@
         "securite",
         "unis",
         "contre",
-        "cuba",
-        "etat"
+        "etat",
+        "cuba"
       ],
       "shared_title_terms": [
         "conseil",
@@ -721,9 +887,47 @@
       "delta_hours": 1.1
     },
     {
-      "article_index": 90,
-      "matched_index": 14,
-      "score": 0.318,
+      "article_index": 91,
+      "matched_index": 2,
+      "score": 0.4015,
+      "title_jaccard": 0.3636,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.1471,
+      "shared_terms": [
+        "treve",
+        "kiev",
+        "capitale",
+        "ville",
+        "ukraine",
+        "nouvel",
+        "heure",
+        "quelque",
+        "russie",
+        "deux",
+        "apre",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "kiev",
+        "nouvel",
+        "russie",
+        "treve"
+      ],
+      "anchor_terms": [
+        "apre",
+        "deux",
+        "kiev",
+        "nouvel",
+        "russie",
+        "treve",
+        "ville"
+      ],
+      "delta_hours": 5.3
+    },
+    {
+      "article_index": 91,
+      "matched_index": 21,
+      "score": 0.3176,
       "title_jaccard": 0.3,
       "title_overlap": 0.6,
       "description_jaccard": 0.0732,
@@ -731,9 +935,9 @@
         "treve",
         "capitale",
         "ukraine",
-        "quelque",
-        "nouvel",
         "heure",
+        "nouvel",
+        "quelque",
         "attaque",
         "ete"
       ],
@@ -752,9 +956,43 @@
       "delta_hours": 4.7
     },
     {
-      "article_index": 101,
-      "matched_index": 76,
-      "score": 0.2671,
+      "article_index": 98,
+      "matched_index": 6,
+      "score": 0.4476,
+      "title_jaccard": 0.4545,
+      "title_overlap": 0.7143,
+      "description_jaccard": 0.0952,
+      "shared_terms": [
+        "aeroport",
+        "entrent",
+        "arizona",
+        "collision",
+        "combat",
+        "avion",
+        "deux"
+      ],
+      "shared_title_terms": [
+        "aeroport",
+        "avion",
+        "collision",
+        "combat",
+        "entrent"
+      ],
+      "anchor_terms": [
+        "aeroport",
+        "arizona",
+        "avion",
+        "collision",
+        "combat",
+        "deux",
+        "entrent"
+      ],
+      "delta_hours": 7.7
+    },
+    {
+      "article_index": 102,
+      "matched_index": 79,
+      "score": 0.2672,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.0476,
@@ -762,8 +1000,8 @@
         "peril",
         "trump",
         "contre",
-        "cuba",
-        "etat"
+        "etat",
+        "cuba"
       ],
       "shared_title_terms": [
         "cuba",
@@ -780,19 +1018,19 @@
       "delta_hours": 5.6
     },
     {
-      "article_index": 108,
-      "matched_index": 107,
-      "score": 0.3438,
+      "article_index": 109,
+      "matched_index": 108,
+      "score": 0.3435,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0263,
       "shared_terms": [
         "stupide",
         "humain",
-        "meta",
         "chef",
-        "societe",
-        "dit"
+        "meta",
+        "dit",
+        "societe"
       ],
       "shared_title_terms": [
         "chef",
@@ -810,19 +1048,19 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 131,
-      "matched_index": 12,
-      "score": 0.4508,
+      "article_index": 132,
+      "matched_index": 19,
+      "score": 0.4507,
       "title_jaccard": 0.4286,
       "title_overlap": 0.75,
       "description_jaccard": 0.1176,
       "shared_terms": [
         "banditisme",
-        "joseph",
-        "corse",
         "figure",
-        "assassine",
+        "corse",
+        "joseph",
         "menconi",
+        "assassine",
         "canne",
         "volant",
         "voiture",
@@ -851,16 +1089,16 @@
       "delta_hours": 12.7
     },
     {
-      "article_index": 149,
-      "matched_index": 91,
+      "article_index": 150,
+      "matched_index": 92,
       "score": 0.3127,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.1343,
       "shared_terms": [
-        "hawaii",
-        "acre",
         "brush",
+        "acre",
+        "hawaii",
         "fire",
         "evacuation",
         "moving",
@@ -892,19 +1130,19 @@
     },
     {
       "article_index": 179,
-      "matched_index": 121,
-      "score": 0.404,
+      "matched_index": 122,
+      "score": 0.4039,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.2326,
       "shared_terms": [
         "refroidissement",
         "iss",
-        "astronaute",
-        "effectue",
         "sortie",
-        "reparation",
         "station",
+        "astronaute",
+        "reparation",
+        "effectue",
         "exterieur",
         "troisieme",
         "espace",
@@ -936,9 +1174,9 @@
       "delta_hours": 10.1
     },
     {
-      "article_index": 196,
-      "matched_index": 136,
-      "score": 0.2881,
+      "article_index": 197,
+      "matched_index": 137,
+      "score": 0.2882,
       "title_jaccard": 0.1818,
       "title_overlap": 0.5,
       "description_jaccard": 0.1071,
@@ -961,17 +1199,17 @@
       "delta_hours": 19.9
     },
     {
-      "article_index": 199,
-      "matched_index": 148,
-      "score": 0.2804,
+      "article_index": 200,
+      "matched_index": 149,
+      "score": 0.2805,
       "title_jaccard": 0.2,
       "title_overlap": 0.5,
       "description_jaccard": 0.0714,
       "shared_terms": [
         "americaine",
         "frappe",
-        "cuba",
-        "premier"
+        "premier",
+        "cuba"
       ],
       "shared_title_terms": [
         "americaine",
@@ -985,8 +1223,8 @@
       "delta_hours": 19.3
     },
     {
-      "article_index": 199,
-      "matched_index": 197,
+      "article_index": 200,
+      "matched_index": 198,
       "score": 0.3617,
       "title_jaccard": 0.375,
       "title_overlap": 0.75,
@@ -1009,16 +1247,16 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 205,
-      "matched_index": 40,
-      "score": 0.2703,
+      "article_index": 206,
+      "matched_index": 44,
+      "score": 0.2704,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
       "description_jaccard": 0.0222,
       "shared_terms": [
         "condamnee",
-        "attaque",
         "americaine",
+        "attaque",
         "contre",
         "cuba"
       ],
@@ -1036,8 +1274,8 @@
       "delta_hours": 36.9
     },
     {
-      "article_index": 215,
-      "matched_index": 35,
+      "article_index": 216,
+      "matched_index": 39,
       "score": 0.2857,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
@@ -1046,8 +1284,8 @@
         "greve",
         "trump",
         "unis",
-        "cuba",
-        "etat"
+        "etat",
+        "cuba"
       ],
       "shared_title_terms": [
         "cuba",
@@ -1063,9 +1301,9 @@
       "delta_hours": 46.1
     },
     {
-      "article_index": 215,
-      "matched_index": 51,
-      "score": 0.284,
+      "article_index": 216,
+      "matched_index": 55,
+      "score": 0.2841,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
       "description_jaccard": 0.0645,
@@ -1088,8 +1326,8 @@
       "delta_hours": 44.9
     },
     {
-      "article_index": 215,
-      "matched_index": 148,
+      "article_index": 216,
+      "matched_index": 149,
       "score": 0.2858,
       "title_jaccard": 0.2,
       "title_overlap": 0.4,
@@ -1116,15 +1354,15 @@
       "delta_hours": 30.2
     },
     {
-      "article_index": 223,
-      "matched_index": 218,
+      "article_index": 224,
+      "matched_index": 219,
       "score": 0.3492,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.125,
       "shared_terms": [
-        "bill",
         "export",
+        "bill",
         "sign",
         "chip",
         "donald",
