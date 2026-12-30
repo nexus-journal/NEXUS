@@ -1,45 +1,24 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T10:15:20.817670+00:00",
+  "generated_at": "2026-12-30T10:30:09.592269+00:00",
   "input_article_count": 273,
   "valid_unique_article_count": 273,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 16,
-  "grouped_article_count": 38,
-  "unmatched_article_count": 235,
+  "event_count": 15,
+  "grouped_article_count": 35,
+  "unmatched_article_count": 238,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "ee1c62b5e724",
-      "title": "L'effondrement d'un immeuble en Allemagne a fait huit morts",
-      "article_count": 5,
-      "source_count": 5,
-      "sources": [
-        "Deutsche Welle",
-        "franceinfo",
-        "Le Figaro",
-        "Le Monde",
-        "Sky News"
-      ],
-      "keywords": [
-        "provoque",
-        "effondrement",
-        "police",
-        "huit"
-      ],
-      "match_score": 0.3901,
-      "match_floor": 0.2442,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "9617ed9fe204",
-      "title": "EN DIRECT - Frappes américaines à Cuba : le pape Léon XIV appelle à un «dialogue constructif» entre La Havane et Washington",
-      "article_count": 3,
-      "source_count": 3,
+      "id": "dffade8a9735",
+      "title": "Frappes américaines à Cuba : le pape appelle à un \"dialogue constructif\" entre les deux pays",
+      "article_count": 4,
+      "source_count": 4,
       "sources": [
         "Defense News",
+        "franceinfo",
         "Le Figaro",
         "The War Zone"
       ],
@@ -48,32 +27,54 @@
         "frappe",
         "cuba"
       ],
-      "match_score": 0.2992,
-      "match_floor": 0.2509,
-      "match_label": "À vérifier"
+      "match_score": 0.3548,
+      "match_floor": 0.251,
+      "match_label": "Signal textuel modéré"
     },
     {
-      "id": "78144df529da",
-      "title": "« Dune. Troisième partie » sortira en Chine malgré la polémique autour du dalaï-lama et l’annulation de son avant-première",
+      "id": "55995f0075a0",
+      "title": "Dune: Troisième partie à l'écran en Chine après le retard dû à la rangée Dali Lama",
       "article_count": 3,
       "source_count": 3,
       "sources": [
+        "Deutsche Welle",
         "Le Monde",
-        "Libération",
         "The Guardian"
       ],
       "keywords": [
-        "dalai",
-        "chalamet",
         "lama",
-        "spirituel",
-        "tibetain",
-        "robe",
         "dune",
-        "timothee"
+        "film",
+        "troisieme",
+        "chine",
+        "partie"
       ],
-      "match_score": 0.4552,
-      "match_floor": 0.3638,
+      "match_score": 0.3639,
+      "match_floor": 0.2939,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "c6092dcb7c3d",
+      "title": "L'effondrement d'un immeuble en Allemagne a fait huit morts",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "franceinfo",
+        "Le Figaro",
+        "Le Monde"
+      ],
+      "keywords": [
+        "habitant",
+        "provoque",
+        "allemagne",
+        "immeuble",
+        "soupconne",
+        "police",
+        "enquete",
+        "effondrement"
+      ],
+      "match_score": 0.5827,
+      "match_floor": 0.5442,
       "match_label": "Signal textuel fort"
     },
     {
@@ -91,11 +92,34 @@
         "assemblee",
         "nationale",
         "nuit",
-        "cyberattaque",
-        "site"
+        "site",
+        "cyberattaque"
       ],
-      "match_score": 0.3373,
-      "match_floor": 0.3122,
+      "match_score": 0.3374,
+      "match_floor": 0.312,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "b47b801b3d60",
+      "title": "Guerre en Ukraine : plus de 50 missiles et 350 drones lancés par Moscou, affirme Zelensky",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Le Figaro",
+        "Le Monde"
+      ],
+      "keywords": [
+        "350",
+        "zelensky",
+        "ukraine",
+        "russie",
+        "heure",
+        "president",
+        "guerre",
+        "lance"
+      ],
+      "match_score": 0.343,
+      "match_floor": 0.343,
       "match_label": "À vérifier"
     },
     {
@@ -108,8 +132,8 @@
         "Deutsche Welle"
       ],
       "keywords": [
-        "google",
         "vole",
+        "google",
         "code",
         "cyberattaque"
       ],
@@ -127,62 +151,17 @@
         "The New York Times"
       ],
       "keywords": [
-        "treve",
         "electricite",
+        "treve",
         "ukraine",
-        "heure",
         "russie",
+        "heure",
         "quelque",
         "pays",
         "frappe"
       ],
-      "match_score": 0.3949,
-      "match_floor": 0.3949,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "6cbf3d946a00",
-      "title": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Figaro",
-        "Le Monde"
-      ],
-      "keywords": [
-        "recyclage",
-        "textile",
-        "cahier",
-        "collecte",
-        "vetement",
-        "secteur",
-        "charge",
-        "gouvernement"
-      ],
-      "match_score": 0.3252,
-      "match_floor": 0.3252,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "544b5f260b23",
-      "title": "Un lot de saumon fumé vendu par Intermarché fait l’objet d’un rappel en raison de la présence possible de Listériose",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "franceinfo",
-        "Le Monde"
-      ],
-      "keywords": [
-        "intermarche",
-        "saumon",
-        "listeriose",
-        "fume",
-        "rappel",
-        "lot",
-        "vendu"
-      ],
-      "match_score": 0.4288,
-      "match_floor": 0.4288,
+      "match_score": 0.3945,
+      "match_floor": 0.3945,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -195,15 +174,15 @@
         "Sky News"
       ],
       "keywords": [
-        "mongolie",
         "garcon",
+        "mongolie",
         "bouddhiste",
         "haut",
         "dirigeant",
         "ans"
       ],
-      "match_score": 0.5524,
-      "match_floor": 0.5524,
+      "match_score": 0.553,
+      "match_floor": 0.553,
       "match_label": "Signal textuel fort"
     },
     {
@@ -222,8 +201,8 @@
         "cuba",
         "etat"
       ],
-      "match_score": 0.2862,
-      "match_floor": 0.2862,
+      "match_score": 0.2861,
+      "match_floor": 0.2861,
       "match_label": "À vérifier"
     },
     {
@@ -239,11 +218,11 @@
         "peril",
         "trump",
         "cuba",
-        "etat",
-        "contre"
+        "contre",
+        "etat"
       ],
-      "match_score": 0.2674,
-      "match_floor": 0.2674,
+      "match_score": 0.2673,
+      "match_floor": 0.2673,
       "match_label": "À vérifier"
     },
     {
@@ -256,9 +235,9 @@
         "The Guardian"
       ],
       "keywords": [
-        "ordre",
-        "broussaille",
         "hawai",
+        "broussaille",
+        "ordre",
         "evacuation",
         "incendie",
         "feu",
@@ -286,8 +265,8 @@
         "chef",
         "societe"
       ],
-      "match_score": 0.3434,
-      "match_floor": 0.3434,
+      "match_score": 0.3433,
+      "match_floor": 0.3433,
       "match_label": "À vérifier"
     },
     {
@@ -300,13 +279,13 @@
         "The Guardian"
       ],
       "keywords": [
-        "refroidissement",
         "iss",
+        "refroidissement",
         "effectue",
         "reparation",
-        "astronaute",
-        "sortie",
         "station",
+        "sortie",
+        "astronaute",
         "exterieur"
       ],
       "match_score": 0.4043,
@@ -328,8 +307,8 @@
         "drone",
         "cuba"
       ],
-      "match_score": 0.2887,
-      "match_floor": 0.2887,
+      "match_score": 0.2886,
+      "match_floor": 0.2886,
       "match_label": "À vérifier"
     },
     {
@@ -350,30 +329,111 @@
         "declare",
         "trump"
       ],
-      "match_score": 0.3499,
-      "match_floor": 0.3499,
+      "match_score": 0.3498,
+      "match_floor": 0.3498,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 31,
-      "matched_index": 26,
-      "score": 0.603,
+      "article_index": 13,
+      "matched_index": 5,
+      "score": 0.5785,
+      "title_jaccard": 0.5385,
+      "title_overlap": 0.7778,
+      "description_jaccard": 0.3704,
+      "shared_terms": [
+        "constructif",
+        "respect",
+        "pape",
+        "souverainete",
+        "dialogue",
+        "appele",
+        "appelle",
+        "ile",
+        "nationale",
+        "americaine",
+        "frappe",
+        "unis"
+      ],
+      "shared_title_terms": [
+        "americaine",
+        "appelle",
+        "constructif",
+        "cuba",
+        "dialogue",
+        "frappe",
+        "pape"
+      ],
+      "anchor_terms": [
+        "americaine",
+        "appele",
+        "appelle",
+        "apre",
+        "constructif",
+        "cuba",
+        "dialogue",
+        "etat",
+        "frappe",
+        "nationale",
+        "pape",
+        "respect",
+        "souverainete"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 14,
+      "matched_index": 1,
+      "score": 0.2939,
+      "title_jaccard": 0.2941,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0606,
+      "shared_terms": [
+        "lama",
+        "costume",
+        "dune",
+        "film",
+        "troisieme",
+        "chine",
+        "partie"
+      ],
+      "shared_title_terms": [
+        "chine",
+        "dune",
+        "lama",
+        "partie",
+        "troisieme"
+      ],
+      "anchor_terms": [
+        "chine",
+        "costume",
+        "dune",
+        "film",
+        "lama",
+        "partie",
+        "troisieme"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 37,
+      "matched_index": 33,
+      "score": 0.6035,
       "title_jaccard": 0.5,
       "title_overlap": 1.0,
       "description_jaccard": 0.35,
       "shared_terms": [
         "ouvert",
-        "habitant",
         "parquet",
-        "soupconne",
-        "immeuble",
+        "habitant",
         "allemagne",
         "provoque",
+        "immeuble",
+        "soupconne",
         "police",
-        "effondrement",
         "enquete",
+        "effondrement",
         "huit",
         "mort"
       ],
@@ -401,54 +461,18 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 32,
-      "matched_index": 9,
-      "score": 0.3252,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.5714,
-      "description_jaccard": 0.1429,
-      "shared_terms": [
-        "recyclage",
-        "textile",
-        "cahier",
-        "collecte",
-        "vetement",
-        "secteur",
-        "charge",
-        "gouvernement",
-        "nouveau"
-      ],
-      "shared_title_terms": [
-        "gouvernement",
-        "recyclage",
-        "secteur",
-        "vetement"
-      ],
-      "anchor_terms": [
-        "cahier",
-        "charge",
-        "collecte",
-        "gouvernement",
-        "recyclage",
-        "secteur",
-        "textile",
-        "vetement"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 33,
-      "matched_index": 4,
-      "score": 0.3949,
+      "article_index": 39,
+      "matched_index": 16,
+      "score": 0.3945,
       "title_jaccard": 0.4615,
       "title_overlap": 0.75,
       "description_jaccard": 0.04,
       "shared_terms": [
-        "treve",
         "electricite",
+        "treve",
         "ukraine",
-        "heure",
         "russie",
+        "heure",
         "quelque",
         "pays",
         "frappe"
@@ -472,42 +496,9 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 36,
-      "matched_index": 19,
-      "score": 0.4288,
-      "title_jaccard": 0.4615,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0312,
-      "shared_terms": [
-        "intermarche",
-        "saumon",
-        "listeriose",
-        "fume",
-        "rappel",
-        "lot",
-        "vendu"
-      ],
-      "shared_title_terms": [
-        "fume",
-        "intermarche",
-        "listeriose",
-        "lot",
-        "saumon",
-        "vendu"
-      ],
-      "anchor_terms": [
-        "fume",
-        "intermarche",
-        "listeriose",
-        "saumon",
-        "vendu"
-      ],
-      "delta_hours": 0.6
-    },
-    {
-      "article_index": 43,
-      "matched_index": 31,
-      "score": 0.6004,
+      "article_index": 46,
+      "matched_index": 37,
+      "score": 0.6005,
       "title_jaccard": 0.6923,
       "title_overlap": 0.9,
       "description_jaccard": 0.1852,
@@ -515,13 +506,13 @@
         "ouverte",
         "circonstance",
         "habitant",
-        "soupconne",
-        "immeuble",
         "allemagne",
         "provoque",
+        "immeuble",
+        "soupconne",
         "police",
-        "effondrement",
         "enquete",
+        "effondrement",
         "huit",
         "mort"
       ],
@@ -554,21 +545,21 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 43,
-      "matched_index": 26,
-      "score": 0.5438,
+      "article_index": 46,
+      "matched_index": 33,
+      "score": 0.5442,
       "title_jaccard": 0.4167,
       "title_overlap": 1.0,
       "description_jaccard": 0.25,
       "shared_terms": [
         "habitant",
-        "soupconne",
-        "immeuble",
-        "allemagne",
         "provoque",
+        "allemagne",
+        "immeuble",
+        "soupconne",
         "police",
-        "effondrement",
         "enquete",
+        "effondrement",
         "explosion",
         "huit",
         "mort",
@@ -595,70 +586,57 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 46,
-      "matched_index": 2,
-      "score": 0.5774,
-      "title_jaccard": 0.5385,
-      "title_overlap": 0.875,
-      "description_jaccard": 0.3226,
+      "article_index": 54,
+      "matched_index": 10,
+      "score": 0.343,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.1282,
       "shared_terms": [
-        "polemique",
-        "sortira",
-        "creatrice",
-        "dalai",
-        "chalamet",
-        "lama",
-        "spirituel",
-        "tibetain",
-        "robe",
-        "dune",
-        "timothee",
-        "costume"
+        "350",
+        "zelensky",
+        "ukraine",
+        "russie",
+        "heure",
+        "president",
+        "guerre",
+        "lance",
+        "missile",
+        "drone",
+        "attaque"
       ],
       "shared_title_terms": [
-        "chine",
-        "dalai",
-        "dune",
-        "lama",
-        "malgre",
-        "polemique",
-        "sortira"
+        "guerre",
+        "missile",
+        "ukraine",
+        "zelensky"
       ],
       "anchor_terms": [
-        "chalamet",
-        "chef",
-        "chine",
-        "costume",
-        "creatrice",
-        "dalai",
-        "dune",
-        "film",
-        "lama",
-        "lien",
-        "malgre",
-        "polemique",
-        "robe",
-        "sortira",
-        "spirituel",
-        "tibetain",
-        "timothee"
+        "attaque",
+        "guerre",
+        "heure",
+        "missile",
+        "president",
+        "russie",
+        "ukraine",
+        "zelensky"
       ],
-      "delta_hours": 1.1
+      "delta_hours": 1.4
     },
     {
-      "article_index": 54,
-      "matched_index": 35,
-      "score": 0.357,
+      "article_index": 57,
+      "matched_index": 41,
+      "score": 0.3571,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5714,
       "description_jaccard": 0.125,
       "shared_terms": [
         "specialise",
         "assemblee",
-        "nationale",
         "nuit",
-        "cyberattaque",
         "site",
+        "nationale",
+        "cyberattaque",
         "meme",
         "decembre"
       ],
@@ -681,23 +659,23 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 69,
-      "matched_index": 54,
-      "score": 0.3426,
+      "article_index": 71,
+      "matched_index": 57,
+      "score": 0.343,
       "title_jaccard": 0.2727,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1739,
       "shared_terms": [
-        "pirate",
+        "inaccessible",
         "specialise",
         "assemblee",
-        "inaccessible",
+        "pirate",
         "internet",
         "france",
         "nationale",
         "nuit",
-        "cyberattaque",
         "site",
+        "cyberattaque",
         "ete"
       ],
       "shared_title_terms": [
@@ -717,9 +695,9 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 69,
-      "matched_index": 35,
-      "score": 0.3122,
+      "article_index": 71,
+      "matched_index": 41,
+      "score": 0.312,
       "title_jaccard": 0.2143,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1212,
@@ -728,10 +706,10 @@
         "specialise",
         "assemblee",
         "vise",
-        "nationale",
         "nuit",
-        "cyberattaque",
         "site",
+        "nationale",
+        "cyberattaque",
         "donnee"
       ],
       "shared_title_terms": [
@@ -750,109 +728,17 @@
       "delta_hours": 1.9
     },
     {
-      "article_index": 72,
-      "matched_index": 43,
-      "score": 0.3083,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.1481,
-      "shared_terms": [
-        "leverkusen",
-        "provoque",
-        "police",
-        "effondrement",
-        "enquete",
-        "explosion",
-        "huit",
-        "mort"
-      ],
-      "shared_title_terms": [
-        "effondrement",
-        "enquete",
-        "huit",
-        "leverkusen"
-      ],
-      "anchor_terms": [
-        "effondrement",
-        "enquete",
-        "explosion",
-        "huit",
-        "leverkusen",
-        "police",
-        "provoque"
-      ],
-      "delta_hours": 1.7
-    },
-    {
-      "article_index": 72,
-      "matched_index": 26,
-      "score": 0.2773,
-      "title_jaccard": 0.1818,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.1304,
-      "shared_terms": [
-        "provoque",
-        "police",
-        "effondrement",
-        "enquete",
-        "explosion",
-        "huit",
-        "mort"
-      ],
-      "shared_title_terms": [
-        "effondrement",
-        "huit"
-      ],
-      "anchor_terms": [
-        "effondrement",
-        "explosion",
-        "huit",
-        "police",
-        "provoque"
-      ],
-      "delta_hours": 2.5
-    },
-    {
-      "article_index": 72,
-      "matched_index": 31,
-      "score": 0.2477,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.0645,
-      "shared_terms": [
-        "provoque",
-        "police",
-        "effondrement",
-        "enquete",
-        "huit",
-        "mort"
-      ],
-      "shared_title_terms": [
-        "effondrement",
-        "enquete",
-        "huit"
-      ],
-      "anchor_terms": [
-        "effondrement",
-        "enquete",
-        "huit",
-        "police",
-        "provoque"
-      ],
-      "delta_hours": 2.4
-    },
-    {
-      "article_index": 73,
-      "matched_index": 45,
-      "score": 0.5524,
+      "article_index": 74,
+      "matched_index": 48,
+      "score": 0.553,
       "title_jaccard": 0.4545,
       "title_overlap": 0.7143,
       "description_jaccard": 0.5,
       "shared_terms": [
         "highest",
         "mongolia",
-        "buddhist",
         "boy",
+        "buddhist",
         "leader",
         "old"
       ],
@@ -871,84 +757,23 @@
       "delta_hours": 1.8
     },
     {
-      "article_index": 75,
-      "matched_index": 72,
-      "score": 0.2962,
-      "title_jaccard": 0.1429,
-      "title_overlap": 0.25,
-      "description_jaccard": 0.2727,
-      "shared_terms": [
-        "deliberement",
-        "resident",
-        "provoque",
-        "police",
-        "effondrement",
-        "explosion",
-        "huit",
-        "personne"
-      ],
-      "shared_title_terms": [
-        "effondrement",
-        "explosion"
-      ],
-      "anchor_terms": [
-        "deliberement",
-        "effondrement",
-        "explosion",
-        "huit",
-        "police",
-        "provoque",
-        "resident"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 75,
-      "matched_index": 26,
-      "score": 0.2442,
-      "title_jaccard": 0.0833,
-      "title_overlap": 0.2,
-      "description_jaccard": 0.2941,
-      "shared_terms": [
-        "soupconne",
-        "immeuble",
-        "provoque",
-        "police",
-        "effondrement",
-        "explosion",
-        "huit"
-      ],
-      "shared_title_terms": [
-        "effondrement"
-      ],
-      "anchor_terms": [
-        "effondrement",
-        "explosion",
-        "immeuble",
-        "police",
-        "provoque",
-        "soupconne"
-      ],
-      "delta_hours": 2.8
-    },
-    {
-      "article_index": 90,
-      "matched_index": 2,
-      "score": 0.4245,
+      "article_index": 91,
+      "matched_index": 14,
+      "score": 0.4249,
       "title_jaccard": 0.4667,
       "title_overlap": 0.7,
       "description_jaccard": 0.1818,
       "shared_terms": [
-        "annulation",
-        "dalai",
-        "robe",
-        "portee",
         "chalamet",
+        "robe",
         "spirituel",
-        "lama",
+        "annulation",
+        "timothee",
         "tibetain",
         "dune",
-        "timothee",
+        "lama",
+        "portee",
+        "dalai",
         "principal",
         "acteur"
       ],
@@ -983,59 +808,56 @@
       "delta_hours": 4.4
     },
     {
-      "article_index": 90,
-      "matched_index": 46,
-      "score": 0.3638,
-      "title_jaccard": 0.3846,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.1429,
+      "article_index": 91,
+      "matched_index": 1,
+      "score": 0.373,
+      "title_jaccard": 0.375,
+      "title_overlap": 0.5455,
+      "description_jaccard": 0.1034,
       "shared_terms": [
-        "dalai",
-        "chalamet",
         "lama",
-        "spirituel",
-        "tibetain",
-        "robe",
+        "row",
+        "involving",
+        "costume",
+        "dalai",
         "dune",
-        "timothee",
         "film",
-        "malgre",
-        "chine",
-        "chef"
+        "china",
+        "three",
+        "part",
+        "after"
       ],
       "shared_title_terms": [
-        "chine",
-        "dalai",
+        "china",
         "dune",
         "lama",
-        "malgre"
+        "part",
+        "row",
+        "three"
       ],
       "anchor_terms": [
-        "chalamet",
-        "chef",
-        "chine",
+        "china",
+        "costume",
         "dalai",
         "dune",
         "film",
+        "involving",
         "lama",
-        "malgre",
-        "robe",
-        "spirituel",
-        "tibetain",
-        "timothee"
+        "part",
+        "three"
       ],
-      "delta_hours": 3.3
+      "delta_hours": 4.7
     },
     {
-      "article_index": 99,
-      "matched_index": 3,
+      "article_index": 100,
+      "matched_index": 15,
       "score": 0.2838,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
       "description_jaccard": 0.0323,
       "shared_terms": [
-        "google",
         "vole",
+        "google",
         "code",
         "cyberattaque"
       ],
@@ -1053,9 +875,9 @@
       "delta_hours": 6.4
     },
     {
-      "article_index": 109,
-      "matched_index": 94,
-      "score": 0.2674,
+      "article_index": 110,
+      "matched_index": 95,
+      "score": 0.2673,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.0476,
@@ -1063,8 +885,8 @@
         "peril",
         "trump",
         "cuba",
-        "etat",
-        "contre"
+        "contre",
+        "etat"
       ],
       "shared_title_terms": [
         "cuba",
@@ -1081,9 +903,9 @@
       "delta_hours": 5.6
     },
     {
-      "article_index": 116,
-      "matched_index": 115,
-      "score": 0.3434,
+      "article_index": 117,
+      "matched_index": 116,
+      "score": 0.3433,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0263,
@@ -1112,15 +934,15 @@
     },
     {
       "article_index": 152,
-      "matched_index": 100,
+      "matched_index": 101,
       "score": 0.3125,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.1343,
       "shared_terms": [
         "hawaii",
-        "acre",
         "brush",
+        "acre",
         "moving",
         "evacuation",
         "fire",
@@ -1152,19 +974,19 @@
     },
     {
       "article_index": 181,
-      "matched_index": 124,
+      "matched_index": 125,
       "score": 0.4043,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.2326,
       "shared_terms": [
-        "refroidissement",
         "iss",
+        "refroidissement",
         "effectue",
         "reparation",
-        "astronaute",
-        "sortie",
         "station",
+        "sortie",
+        "astronaute",
         "exterieur",
         "internationale",
         "troisieme",
@@ -1198,7 +1020,7 @@
     {
       "article_index": 198,
       "matched_index": 139,
-      "score": 0.2887,
+      "score": 0.2886,
       "title_jaccard": 0.1818,
       "title_overlap": 0.5,
       "description_jaccard": 0.1071,
@@ -1222,7 +1044,31 @@
     },
     {
       "article_index": 201,
-      "matched_index": 1,
+      "matched_index": 5,
+      "score": 0.2978,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0606,
+      "shared_terms": [
+        "americaine",
+        "frappe",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "americaine",
+        "cuba",
+        "frappe"
+      ],
+      "anchor_terms": [
+        "americaine",
+        "cuba",
+        "frappe"
+      ],
+      "delta_hours": 37.9
+    },
+    {
+      "article_index": 201,
+      "matched_index": 13,
       "score": 0.2845,
       "title_jaccard": 0.25,
       "title_overlap": 0.75,
@@ -1247,7 +1093,7 @@
     {
       "article_index": 201,
       "matched_index": 199,
-      "score": 0.3622,
+      "score": 0.362,
       "title_jaccard": 0.375,
       "title_overlap": 0.75,
       "description_jaccard": 0.0882,
@@ -1270,8 +1116,8 @@
     },
     {
       "article_index": 217,
-      "matched_index": 68,
-      "score": 0.2862,
+      "matched_index": 70,
+      "score": 0.2861,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0278,
@@ -1298,13 +1144,13 @@
     {
       "article_index": 224,
       "matched_index": 220,
-      "score": 0.3499,
+      "score": 0.3498,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.125,
       "shared_terms": [
-        "export",
         "bill",
+        "export",
         "sign",
         "donald",
         "chip",
