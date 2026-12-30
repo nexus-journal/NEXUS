@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T02:30:09.030236+00:00",
+  "generated_at": "2026-12-30T02:45:07.681414+00:00",
   "input_article_count": 273,
   "valid_unique_article_count": 273,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 13,
-  "grouped_article_count": 37,
-  "unmatched_article_count": 236,
+  "event_count": 14,
+  "grouped_article_count": 38,
+  "unmatched_article_count": 235,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
@@ -29,34 +29,9 @@
         "etat",
         "cuba"
       ],
-      "match_score": 0.2774,
-      "match_floor": 0.2425,
+      "match_score": 0.2794,
+      "match_floor": 0.2431,
       "match_label": "À vérifier"
-    },
-    {
-      "id": "700d965767bd",
-      "title": "Les astronautes terminent leur sortie dans l'espace pour réparer le système de refroidissement de l'ISS",
-      "article_count": 4,
-      "source_count": 4,
-      "sources": [
-        "Al Jazeera",
-        "NPR",
-        "Space.com",
-        "The Guardian"
-      ],
-      "keywords": [
-        "effectue",
-        "refroidissement",
-        "iss",
-        "astronaute",
-        "sortie",
-        "espace",
-        "spatiale",
-        "systeme"
-      ],
-      "match_score": 0.3784,
-      "match_floor": 0.2566,
-      "match_label": "Signal textuel modéré"
     },
     {
       "id": "b0be6f4e0014",
@@ -79,6 +54,30 @@
       "match_label": "À vérifier"
     },
     {
+      "id": "40a3e14b1bfc",
+      "title": "Les astronautes restaurent la fonctionnalité de l'ISS lors de la troisième sortie dans l'espace vers le système de refroidissement de la station de réparation",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "NPR",
+        "Space.com",
+        "The Guardian"
+      ],
+      "keywords": [
+        "iss",
+        "refroidissement",
+        "effectue",
+        "astronaute",
+        "station",
+        "troisieme",
+        "sortie",
+        "internationale"
+      ],
+      "match_score": 0.3154,
+      "match_floor": 0.2575,
+      "match_label": "À vérifier"
+    },
+    {
       "id": "edd92c88b77a",
       "title": "Google dit que le code de l'IA de pointe volé dans le piratage de Noël",
       "article_count": 2,
@@ -94,8 +93,27 @@
         "code",
         "dit"
       ],
-      "match_score": 0.309,
-      "match_floor": 0.309,
+      "match_score": 0.3091,
+      "match_floor": 0.3091,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "4b990ea25b6d",
+      "title": "Le marché boursier japonais souffre de la pire année pour les inscriptions en plus d'une décennie",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "CNBC",
+        "Financial Times"
+      ],
+      "keywords": [
+        "pire",
+        "boursier",
+        "marche",
+        "annee"
+      ],
+      "match_score": 0.3242,
+      "match_floor": 0.3242,
       "match_label": "À vérifier"
     },
     {
@@ -135,8 +153,8 @@
         "dit",
         "societe"
       ],
-      "match_score": 0.3439,
-      "match_floor": 0.3439,
+      "match_score": 0.344,
+      "match_floor": 0.344,
       "match_label": "À vérifier"
     },
     {
@@ -149,17 +167,17 @@
         "RFI"
       ],
       "keywords": [
+        "zelensky",
+        "alerte",
         "volodymyr",
         "treve",
-        "zelensky",
-        "entree",
-        "alerte",
-        "ukraine",
         "vigueur",
+        "entree",
+        "ukraine",
         "massive"
       ],
-      "match_score": 0.3681,
-      "match_floor": 0.3681,
+      "match_score": 0.3678,
+      "match_floor": 0.3678,
       "match_label": "À vérifier"
     },
     {
@@ -213,14 +231,14 @@
         "Libération"
       ],
       "keywords": [
-        "gerante",
-        "montpellier",
-        "motte",
         "conjoint",
-        "manege",
         "mineure",
         "judiciaire",
-        "fillette"
+        "manege",
+        "motte",
+        "montpellier",
+        "gerante",
+        "parquet"
       ],
       "match_score": 0.6924,
       "match_floor": 0.6924,
@@ -274,8 +292,8 @@
         "Sky News"
       ],
       "keywords": [
-        "exportation",
         "puce",
+        "exportation",
         "loi",
         "donald",
         "chine",
@@ -289,19 +307,20 @@
   ],
   "review_candidates": [
     {
-      "article_index": 4,
-      "matched_index": 2,
-      "score": 0.2847,
+      "article_index": 5,
+      "matched_index": 3,
+      "score": 0.2977,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
-      "description_jaccard": 0.04,
+      "description_jaccard": 0.087,
       "shared_terms": [
         "bonne",
         "discussion",
+        "president",
         "americain",
         "frappe",
-        "etat",
         "trump",
+        "etat",
         "cuba"
       ],
       "shared_title_terms": [
@@ -315,21 +334,22 @@
         "bonne",
         "cuba",
         "discussion",
+        "president",
         "trump"
       ],
       "delta_hours": 0.1
     },
     {
-      "article_index": 12,
-      "matched_index": 1,
-      "score": 0.3293,
+      "article_index": 14,
+      "matched_index": 0,
+      "score": 0.3292,
       "title_jaccard": 0.2778,
       "title_overlap": 0.625,
       "description_jaccard": 0.0286,
       "shared_terms": [
         "reunion",
-        "onu",
         "greve",
+        "onu",
         "unis",
         "etat",
         "cuba"
@@ -348,7 +368,33 @@
         "onu",
         "reunion"
       ],
-      "delta_hours": 1.1
+      "delta_hours": 1.2
+    },
+    {
+      "article_index": 33,
+      "matched_index": 12,
+      "score": 0.3242,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "pire",
+        "boursier",
+        "marche",
+        "annee"
+      ],
+      "shared_title_terms": [
+        "annee",
+        "boursier",
+        "marche",
+        "pire"
+      ],
+      "anchor_terms": [
+        "boursier",
+        "marche",
+        "pire"
+      ],
+      "delta_hours": 1.6
     },
     {
       "article_index": 46,
@@ -379,7 +425,7 @@
     {
       "article_index": 50,
       "matched_index": 48,
-      "score": 0.3439,
+      "score": 0.344,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0263,
@@ -409,23 +455,23 @@
     {
       "article_index": 54,
       "matched_index": 49,
-      "score": 0.3681,
+      "score": 0.3678,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1667,
       "shared_terms": [
+        "zelensky",
+        "alerte",
         "volodymyr",
         "treve",
-        "zelensky",
-        "entree",
-        "alerte",
-        "ukraine",
         "vigueur",
+        "entree",
+        "ukraine",
         "massive",
         "russie",
         "missile",
         "guerre",
-        "president"
+        "attaque"
       ],
       "shared_title_terms": [
         "alerte",
@@ -448,15 +494,15 @@
     },
     {
       "article_index": 69,
-      "matched_index": 12,
-      "score": 0.3523,
+      "matched_index": 14,
+      "score": 0.3522,
       "title_jaccard": 0.3,
       "title_overlap": 0.5455,
       "description_jaccard": 0.1087,
       "shared_terms": [
         "urgence",
-        "reunion",
         "droit",
+        "reunion",
         "onu",
         "international",
         "lors",
@@ -487,7 +533,7 @@
     },
     {
       "article_index": 69,
-      "matched_index": 1,
+      "matched_index": 0,
       "score": 0.3116,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
@@ -516,12 +562,12 @@
         "internationale",
         "onu"
       ],
-      "delta_hours": 4.7
+      "delta_hours": 4.8
     },
     {
       "article_index": 75,
-      "matched_index": 5,
-      "score": 0.309,
+      "matched_index": 6,
+      "score": 0.3091,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0,
@@ -546,53 +592,8 @@
       "delta_hours": 5.0
     },
     {
-      "article_index": 79,
-      "matched_index": 32,
-      "score": 0.4667,
-      "title_jaccard": 0.5455,
-      "title_overlap": 0.8571,
-      "description_jaccard": 0.2063,
-      "shared_terms": [
-        "csa",
-        "kutryk",
-        "joshua",
-        "menon",
-        "anil",
-        "repair",
-        "cooling",
-        "pump",
-        "spacewalk",
-        "iss",
-        "astronaut",
-        "hour"
-      ],
-      "shared_title_terms": [
-        "astronaut",
-        "cooling",
-        "iss",
-        "repair",
-        "spacewalk",
-        "system"
-      ],
-      "anchor_terms": [
-        "anil",
-        "astronaut",
-        "cooling",
-        "hour",
-        "joshua",
-        "kutryk",
-        "menon",
-        "nasa",
-        "pump",
-        "repair",
-        "spacewalk",
-        "system"
-      ],
-      "delta_hours": 2.9
-    },
-    {
       "article_index": 82,
-      "matched_index": 1,
+      "matched_index": 0,
       "score": 0.2673,
       "title_jaccard": 0.2353,
       "title_overlap": 0.5,
@@ -602,8 +603,8 @@
         "onu",
         "havane",
         "unis",
-        "etat",
         "trump",
+        "etat",
         "cuba"
       ],
       "shared_title_terms": [
@@ -618,19 +619,19 @@
         "havane",
         "onu"
       ],
-      "delta_hours": 5.7
+      "delta_hours": 5.8
     },
     {
       "article_index": 82,
       "matched_index": 69,
-      "score": 0.2623,
+      "score": 0.2622,
       "title_jaccard": 0.2,
       "title_overlap": 0.3636,
       "description_jaccard": 0.1569,
       "shared_terms": [
         "conseil",
-        "reunion",
         "bombardement",
+        "reunion",
         "onu",
         "havane",
         "securite",
@@ -660,7 +661,7 @@
     },
     {
       "article_index": 82,
-      "matched_index": 2,
+      "matched_index": 3,
       "score": 0.2933,
       "title_jaccard": 0.2632,
       "title_overlap": 0.4545,
@@ -669,8 +670,8 @@
         "havane",
         "frappe",
         "americaine",
-        "etat",
         "trump",
+        "etat",
         "cuba"
       ],
       "shared_title_terms": [
@@ -692,16 +693,16 @@
     },
     {
       "article_index": 82,
-      "matched_index": 4,
-      "score": 0.255,
+      "matched_index": 5,
+      "score": 0.2553,
       "title_jaccard": 0.2353,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
       "shared_terms": [
         "frappe",
         "unis",
-        "etat",
         "trump",
+        "etat",
         "cuba"
       ],
       "shared_title_terms": [
@@ -746,86 +747,6 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 85,
-      "matched_index": 32,
-      "score": 0.395,
-      "title_jaccard": 0.1818,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.4091,
-      "shared_terms": [
-        "faulty",
-        "kutryk",
-        "joshua",
-        "menon",
-        "anil",
-        "repair",
-        "cooling",
-        "completed",
-        "spacewalk",
-        "pump",
-        "iss",
-        "astronaut"
-      ],
-      "shared_title_terms": [
-        "iss",
-        "spacewalk"
-      ],
-      "anchor_terms": [
-        "anil",
-        "astronaut",
-        "completed",
-        "cooling",
-        "joshua",
-        "kutryk",
-        "menon",
-        "repair",
-        "spacewalk"
-      ],
-      "delta_hours": 3.3
-    },
-    {
-      "article_index": 85,
-      "matched_index": 79,
-      "score": 0.2566,
-      "title_jaccard": 0.1429,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.2031,
-      "shared_terms": [
-        "kutryk",
-        "joshua",
-        "menon",
-        "anil",
-        "repair",
-        "cooling",
-        "station",
-        "spacewalk",
-        "pump",
-        "iss",
-        "astronaut",
-        "third"
-      ],
-      "shared_title_terms": [
-        "iss",
-        "spacewalk"
-      ],
-      "anchor_terms": [
-        "anil",
-        "astronaut",
-        "cooling",
-        "international",
-        "joshua",
-        "kutryk",
-        "menon",
-        "repair",
-        "space",
-        "spacewalk",
-        "station",
-        "system",
-        "third"
-      ],
-      "delta_hours": 0.4
-    },
-    {
       "article_index": 95,
       "matched_index": 57,
       "score": 0.3531,
@@ -860,16 +781,16 @@
       "title_overlap": 0.8182,
       "description_jaccard": 0.5909,
       "shared_terms": [
-        "gerante",
-        "montpellier",
-        "motte",
         "conjoint",
-        "manege",
         "mineure",
         "judiciaire",
+        "manege",
+        "motte",
+        "montpellier",
+        "gerante",
+        "parquet",
         "fillette",
         "examen",
-        "parquet",
         "employee",
         "place"
       ],
@@ -908,64 +829,25 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 167,
-      "matched_index": 32,
-      "score": 0.4641,
-      "title_jaccard": 0.5455,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.2143,
-      "shared_terms": [
-        "terminent",
-        "pompe",
-        "effectue",
-        "refroidissement",
-        "iss",
-        "astronaute",
-        "sortie",
-        "espace",
-        "spatiale",
-        "systeme"
-      ],
-      "shared_title_terms": [
-        "astronaute",
-        "iss",
-        "refroidissement",
-        "sortie",
-        "systeme",
-        "terminent"
-      ],
-      "anchor_terms": [
-        "astronaute",
-        "effectue",
-        "pompe",
-        "refroidissement",
-        "sortie",
-        "spatiale",
-        "systeme",
-        "terminent"
-      ],
-      "delta_hours": 13.0
-    },
-    {
-      "article_index": 167,
+      "article_index": 166,
       "matched_index": 79,
-      "score": 0.4037,
+      "score": 0.4039,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.2326,
       "shared_terms": [
-        "reparation",
-        "station",
-        "effectue",
         "refroidissement",
-        "exterieur",
+        "reparation",
         "iss",
-        "troisieme",
+        "effectue",
         "astronaute",
+        "exterieur",
+        "station",
+        "troisieme",
         "sortie",
         "internationale",
-        "espace",
-        "spatiale"
+        "spatiale",
+        "espace"
       ],
       "shared_title_terms": [
         "astronaute",
@@ -990,41 +872,6 @@
         "troisieme"
       ],
       "delta_hours": 10.1
-    },
-    {
-      "article_index": 167,
-      "matched_index": 85,
-      "score": 0.2845,
-      "title_jaccard": 0.1538,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.2593,
-      "shared_terms": [
-        "failed",
-        "cooling",
-        "station",
-        "spacewalk",
-        "pump",
-        "iss",
-        "astronaut",
-        "third",
-        "international",
-        "system",
-        "space"
-      ],
-      "shared_title_terms": [
-        "iss",
-        "spacewalk"
-      ],
-      "anchor_terms": [
-        "astronaut",
-        "failed",
-        "international",
-        "space",
-        "spacewalk",
-        "station",
-        "third"
-      ],
-      "delta_hours": 9.7
     },
     {
       "article_index": 168,
@@ -1083,8 +930,8 @@
     },
     {
       "article_index": 192,
-      "matched_index": 2,
-      "score": 0.3127,
+      "matched_index": 3,
+      "score": 0.3126,
       "title_jaccard": 0.25,
       "title_overlap": 0.75,
       "description_jaccard": 0.0667,
@@ -1112,7 +959,7 @@
     {
       "article_index": 192,
       "matched_index": 82,
-      "score": 0.2627,
+      "score": 0.2628,
       "title_jaccard": 0.2143,
       "title_overlap": 0.75,
       "description_jaccard": 0.0263,
@@ -1236,7 +1083,7 @@
     {
       "article_index": 219,
       "matched_index": 71,
-      "score": 0.274,
+      "score": 0.2741,
       "title_jaccard": 0.2143,
       "title_overlap": 0.4286,
       "description_jaccard": 0.12,
