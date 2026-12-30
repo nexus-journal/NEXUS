@@ -1,24 +1,42 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T12:00:13.922507+00:00",
-  "input_article_count": 262,
-  "valid_unique_article_count": 262,
+  "generated_at": "2026-12-30T12:15:18.862030+00:00",
+  "input_article_count": 272,
+  "valid_unique_article_count": 272,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 14,
-  "grouped_article_count": 32,
-  "unmatched_article_count": 230,
-  "source_count": 37,
+  "event_count": 17,
+  "grouped_article_count": 36,
+  "unmatched_article_count": 236,
+  "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "fdd8b663acdb",
-      "title": "EN DIRECT - Frappes américaines à Cuba : le pape Léon XIV appelle à un «dialogue constructif» entre La Havane et Washington",
-      "article_count": 5,
-      "source_count": 4,
+      "id": "438042715f99",
+      "title": "Les grèves de Trump à Cuba augmentent les enjeux pour Rubio en 2028",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "CNBC",
+        "Financial Times",
+        "The Guardian"
+      ],
+      "keywords": [
+        "rubio",
+        "trump",
+        "cuba"
+      ],
+      "match_score": 0.2748,
+      "match_floor": 0.2477,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "ae16fdf56877",
+      "title": "Frappes américaines à Cuba: qu’est-ce que le «Bouclier des Amériques», qui s’est réuni en soutien autour de Donald Trump ?",
+      "article_count": 3,
+      "source_count": 3,
       "sources": [
         "Al Jazeera",
-        "Defense News",
         "Le Figaro",
         "The War Zone"
       ],
@@ -27,56 +45,78 @@
         "frappe",
         "cuba"
       ],
-      "match_score": 0.2958,
-      "match_floor": 0.2512,
+      "match_score": 0.2982,
+      "match_floor": 0.2526,
       "match_label": "À vérifier"
     },
     {
-      "id": "429a561998aa",
+      "id": "b07e7f5fad04",
       "title": "Philomena Lee, qui a aidé à gérer les adoptions forcées en Irlande, meurt à 93 ans",
-      "article_count": 3,
-      "source_count": 3,
+      "article_count": 2,
+      "source_count": 2,
       "sources": [
-        "BBC News",
         "The Guardian",
         "The New York Times"
       ],
       "keywords": [
-        "lee",
         "forcee",
+        "lee",
         "philomena",
         "fils",
-        "inspire",
         "meurt",
-        "film",
-        "ete"
+        "enfant",
+        "inspire",
+        "film"
       ],
-      "match_score": 0.3699,
-      "match_floor": 0.3255,
-      "match_label": "Signal textuel modéré"
+      "match_score": 0.3264,
+      "match_floor": 0.3264,
+      "match_label": "À vérifier"
     },
     {
-      "id": "81bad0c73cdc",
-      "title": "Maroc : l'archevêque de Rabat, accusé de violences sexuelles, démissionne",
+      "id": "123aef4f2834",
+      "title": "L'Allemagne accuse la Russie d'avoir déjoué un incendie criminel contre un fournisseur de défense clé",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "Le Figaro",
-        "Libération"
+        "Deutsche Welle",
+        "Financial Times"
       ],
       "keywords": [
-        "rabat",
-        "archeveque",
-        "sexuelle",
-        "cristobal",
-        "lopez",
-        "accusation",
-        "romero",
-        "demissionne"
+        "letton",
+        "criminel",
+        "demande",
+        "moscou",
+        "accuse",
+        "allemagne",
+        "incendie",
+        "russie"
       ],
-      "match_score": 0.5168,
-      "match_floor": 0.5168,
-      "match_label": "Signal textuel modéré"
+      "match_score": 0.3082,
+      "match_floor": 0.3082,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "63e29124b032",
+      "title": "Les sites de l'Assemblée nationale et des élections législatives piratés",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "France 24",
+        "franceinfo"
+      ],
+      "keywords": [
+        "inaccessible",
+        "assemblee",
+        "legislative",
+        "pirate",
+        "election",
+        "nuit",
+        "site",
+        "cyberattaque"
+      ],
+      "match_score": 0.5646,
+      "match_floor": 0.5646,
+      "match_label": "Signal textuel fort"
     },
     {
       "id": "e709b3236fec",
@@ -88,16 +128,16 @@
         "Sky News"
       ],
       "keywords": [
-        "immeuble",
         "batiment",
+        "immeuble",
         "effondrement",
-        "huit",
         "resident",
+        "huit",
         "police",
         "personne"
       ],
-      "match_score": 0.2904,
-      "match_floor": 0.2904,
+      "match_score": 0.2907,
+      "match_floor": 0.2907,
       "match_label": "À vérifier"
     },
     {
@@ -115,8 +155,8 @@
         "russie",
         "frappe"
       ],
-      "match_score": 0.3236,
-      "match_floor": 0.3236,
+      "match_score": 0.3242,
+      "match_floor": 0.3242,
       "match_label": "À vérifier"
     },
     {
@@ -129,18 +169,40 @@
         "Sky News"
       ],
       "keywords": [
+        "santo",
         "diogene",
         "disparu",
         "bateau",
-        "santo",
         "gardien",
         "accident",
         "troi",
         "personne"
       ],
-      "match_score": 0.4552,
-      "match_floor": 0.4552,
+      "match_score": 0.4553,
+      "match_floor": 0.4553,
       "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "9c0b73780102",
+      "title": "Qui était Joseph Menconi, visage du grand banditisme corse assassiné à Cannes ?",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "France 24",
+        "franceinfo"
+      ],
+      "keywords": [
+        "banditisme",
+        "assassine",
+        "canne",
+        "menconi",
+        "joseph",
+        "corse",
+        "grand"
+      ],
+      "match_score": 0.5253,
+      "match_floor": 0.5253,
+      "match_label": "Signal textuel fort"
     },
     {
       "id": "3ed8b4db8042",
@@ -158,11 +220,11 @@
         "bangladesh",
         "retour",
         "ministre",
-        "premier",
-        "apre"
+        "apre",
+        "premier"
       ],
-      "match_score": 0.3043,
-      "match_floor": 0.3043,
+      "match_score": 0.3039,
+      "match_floor": 0.3039,
       "match_label": "À vérifier"
     },
     {
@@ -180,8 +242,8 @@
         "code",
         "cyberattaque"
       ],
-      "match_score": 0.2835,
-      "match_floor": 0.2835,
+      "match_score": 0.2836,
+      "match_floor": 0.2836,
       "match_label": "À vérifier"
     },
     {
@@ -194,36 +256,16 @@
         "Le Monde"
       ],
       "keywords": [
-        "costume",
-        "dune",
         "lama",
-        "troisieme",
+        "dune",
+        "costume",
         "film",
+        "troisieme",
         "chine",
         "partie"
       ],
       "match_score": 0.2942,
       "match_floor": 0.2942,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "dd5779b7db2f",
-      "title": "Rubio et les périls politiques de l’offensive de Trump à Cuba",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Financial Times",
-        "The Verge"
-      ],
-      "keywords": [
-        "peril",
-        "trump",
-        "cuba",
-        "contre",
-        "etat"
-      ],
-      "match_score": 0.2675,
-      "match_floor": 0.2675,
       "match_label": "À vérifier"
     },
     {
@@ -237,16 +279,16 @@
       ],
       "keywords": [
         "hawai",
-        "ordre",
         "broussaille",
+        "ordre",
         "evacuation",
-        "incendie",
         "rapide",
         "feu",
+        "incendie",
         "maison"
       ],
-      "match_score": 0.3126,
-      "match_floor": 0.3126,
+      "match_score": 0.3125,
+      "match_floor": 0.3125,
       "match_label": "À vérifier"
     },
     {
@@ -261,14 +303,37 @@
       "keywords": [
         "stupide",
         "meta",
-        "humain",
         "chef",
+        "humain",
         "dit",
         "societe"
       ],
-      "match_score": 0.3437,
-      "match_floor": 0.3437,
+      "match_score": 0.3436,
+      "match_floor": 0.3436,
       "match_label": "À vérifier"
+    },
+    {
+      "id": "c5b421e7f325",
+      "title": "Les astronautes restaurent la fonctionnalité de l'ISS lors de la troisième sortie dans l'espace vers le système de refroidissement de la station de réparation",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Space.com",
+        "The Guardian"
+      ],
+      "keywords": [
+        "iss",
+        "refroidissement",
+        "reparation",
+        "effectue",
+        "station",
+        "sortie",
+        "astronaute",
+        "exterieur"
+      ],
+      "match_score": 0.4045,
+      "match_floor": 0.4045,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "b42c78f60e4a",
@@ -285,8 +350,8 @@
         "drone",
         "cuba"
       ],
-      "match_score": 0.2889,
-      "match_floor": 0.2889,
+      "match_score": 0.2887,
+      "match_floor": 0.2887,
       "match_label": "À vérifier"
     },
     {
@@ -304,67 +369,93 @@
         "cuba",
         "premier"
       ],
-      "match_score": 0.2866,
-      "match_floor": 0.2866,
+      "match_score": 0.2863,
+      "match_floor": 0.2863,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 16,
+      "article_index": 20,
       "matched_index": 9,
-      "score": 0.5168,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.7143,
-      "description_jaccard": 0.24,
+      "score": 0.286,
+      "title_jaccard": 0.2667,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0125,
       "shared_terms": [
-        "rabat",
-        "archeveque",
-        "sexuelle",
-        "cristobal",
-        "lopez",
-        "accusation",
-        "romero",
-        "demissionne",
-        "accuse",
-        "femme",
-        "violence"
+        "rubio",
+        "iran",
+        "strike",
+        "trump",
+        "cuba"
       ],
       "shared_title_terms": [
-        "archeveque",
-        "demissionne",
-        "rabat",
-        "sexuelle",
-        "violence"
+        "cuba",
+        "rubio",
+        "strike",
+        "trump"
       ],
       "anchor_terms": [
-        "archeveque",
-        "cristobal",
-        "demissionne",
-        "femme",
-        "lopez",
-        "rabat",
-        "romero",
-        "sexuelle",
-        "violence"
+        "cuba",
+        "iran",
+        "rubio",
+        "strike",
+        "trump"
       ],
       "delta_hours": 0.2
     },
     {
-      "article_index": 35,
-      "matched_index": 2,
-      "score": 0.3255,
+      "article_index": 36,
+      "matched_index": 18,
+      "score": 0.3082,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.1818,
+      "shared_terms": [
+        "letton",
+        "criminel",
+        "demande",
+        "moscou",
+        "accuse",
+        "allemagne",
+        "incendie",
+        "russie",
+        "defense",
+        "deux"
+      ],
+      "shared_title_terms": [
+        "allemagne",
+        "criminel",
+        "incendie",
+        "russie"
+      ],
+      "anchor_terms": [
+        "allemagne",
+        "criminel",
+        "demande",
+        "deux",
+        "incendie",
+        "letton",
+        "moscou",
+        "russie"
+      ],
+      "delta_hours": 0.4
+    },
+    {
+      "article_index": 48,
+      "matched_index": 16,
+      "score": 0.3264,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.125,
       "shared_terms": [
-        "lee",
         "forcee",
+        "lee",
         "philomena",
         "fils",
-        "inspire",
-        "enfant",
         "meurt",
+        "enfant",
+        "inspire",
         "film",
         "ans",
         "ete"
@@ -386,17 +477,17 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 42,
-      "matched_index": 31,
-      "score": 0.4552,
+      "article_index": 55,
+      "matched_index": 44,
+      "score": 0.4553,
       "title_jaccard": 0.5,
       "title_overlap": 0.8333,
       "description_jaccard": 0.2353,
       "shared_terms": [
+        "santo",
         "diogene",
         "disparu",
         "bateau",
-        "santo",
         "gardien",
         "accident",
         "troi",
@@ -424,18 +515,18 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 70,
-      "matched_index": 64,
+      "article_index": 82,
+      "matched_index": 76,
       "score": 0.2942,
       "title_jaccard": 0.2941,
       "title_overlap": 0.5,
       "description_jaccard": 0.0606,
       "shared_terms": [
-        "costume",
-        "dune",
         "lama",
-        "troisieme",
+        "dune",
+        "costume",
         "film",
+        "troisieme",
         "chine",
         "partie"
       ],
@@ -458,9 +549,9 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 71,
-      "matched_index": 56,
-      "score": 0.2835,
+      "article_index": 83,
+      "matched_index": 69,
+      "score": 0.2836,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
       "description_jaccard": 0.0323,
@@ -484,9 +575,9 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 72,
-      "matched_index": 23,
-      "score": 0.3236,
+      "article_index": 84,
+      "matched_index": 37,
+      "score": 0.3242,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -511,83 +602,47 @@
       "delta_hours": 1.4
     },
     {
-      "article_index": 83,
-      "matched_index": 2,
-      "score": 0.4105,
-      "title_jaccard": 0.3636,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.1333,
+      "article_index": 105,
+      "matched_index": 23,
+      "score": 0.5646,
+      "title_jaccard": 0.625,
+      "title_overlap": 0.8333,
+      "description_jaccard": 0.2,
       "shared_terms": [
-        "lee",
-        "forcee",
-        "adoption",
-        "philomena",
-        "fils",
-        "inspire",
-        "meurt",
-        "film",
+        "inaccessible",
+        "assemblee",
+        "legislative",
+        "pirate",
+        "election",
+        "nuit",
+        "site",
+        "cyberattaque",
+        "nationale",
         "ete"
       ],
       "shared_title_terms": [
-        "adoption",
-        "lee",
-        "meurt",
-        "philomena"
+        "assemblee",
+        "legislative",
+        "nationale",
+        "pirate",
+        "site"
       ],
       "anchor_terms": [
-        "adoption",
-        "film",
-        "fils",
-        "inspire",
-        "meurt",
-        "philomena"
+        "assemblee",
+        "cyberattaque",
+        "inaccessible",
+        "legislative",
+        "nationale",
+        "nuit",
+        "pirate",
+        "site"
       ],
-      "delta_hours": 2.0
+      "delta_hours": 4.3
     },
     {
-      "article_index": 83,
-      "matched_index": 35,
-      "score": 0.3737,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.25,
-      "shared_terms": [
-        "oscar",
-        "nominated",
-        "give",
-        "lee",
-        "philomena",
-        "campaigner",
-        "forced",
-        "dies",
-        "inspired",
-        "search",
-        "lead",
-        "film"
-      ],
-      "shared_title_terms": [
-        "dies",
-        "lee",
-        "philomena"
-      ],
-      "anchor_terms": [
-        "dies",
-        "film",
-        "forced",
-        "give",
-        "inspired",
-        "lead",
-        "nominated",
-        "oscar",
-        "philomena",
-        "search"
-      ],
-      "delta_hours": 1.2
-    },
-    {
-      "article_index": 100,
-      "matched_index": 18,
-      "score": 0.2904,
+      "article_index": 108,
+      "matched_index": 32,
+      "score": 0.2907,
       "title_jaccard": 0.2308,
       "title_overlap": 0.375,
       "description_jaccard": 0.0714,
@@ -613,45 +668,71 @@
       "delta_hours": 4.4
     },
     {
-      "article_index": 129,
-      "matched_index": 115,
-      "score": 0.2675,
-      "title_jaccard": 0.25,
+      "article_index": 122,
+      "matched_index": 9,
+      "score": 0.2907,
+      "title_jaccard": 0.3333,
       "title_overlap": 0.5,
-      "description_jaccard": 0.0476,
+      "description_jaccard": 0.0,
       "shared_terms": [
-        "peril",
+        "rubio",
         "trump",
-        "cuba",
-        "contre",
-        "etat"
+        "cuba"
       ],
       "shared_title_terms": [
         "cuba",
-        "peril",
+        "rubio",
         "trump"
       ],
       "anchor_terms": [
+        "cuba",
+        "rubio",
+        "trump"
+      ],
+      "delta_hours": 7.0
+    },
+    {
+      "article_index": 122,
+      "matched_index": 20,
+      "score": 0.2477,
+      "title_jaccard": 0.1765,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0682,
+      "shared_terms": [
+        "rubio",
+        "americain",
+        "trump",
+        "cuba",
+        "etat",
+        "contre"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "rubio",
+        "trump"
+      ],
+      "anchor_terms": [
+        "americain",
         "contre",
         "cuba",
         "etat",
-        "peril",
+        "rubio",
         "trump"
       ],
-      "delta_hours": 5.6
+      "delta_hours": 6.8
     },
     {
-      "article_index": 136,
-      "matched_index": 135,
-      "score": 0.3437,
+      "article_index": 141,
+      "matched_index": 140,
+      "score": 0.3436,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0263,
       "shared_terms": [
         "stupide",
         "meta",
-        "humain",
         "chef",
+        "humain",
         "dit",
         "societe"
       ],
@@ -671,24 +752,60 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 166,
-      "matched_index": 120,
-      "score": 0.3126,
+      "article_index": 157,
+      "matched_index": 52,
+      "score": 0.5253,
+      "title_jaccard": 0.7,
+      "title_overlap": 0.875,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "banditisme",
+        "assassine",
+        "canne",
+        "menconi",
+        "joseph",
+        "corse",
+        "grand"
+      ],
+      "shared_title_terms": [
+        "assassine",
+        "banditisme",
+        "canne",
+        "corse",
+        "grand",
+        "joseph",
+        "menconi"
+      ],
+      "anchor_terms": [
+        "assassine",
+        "banditisme",
+        "canne",
+        "corse",
+        "grand",
+        "joseph",
+        "menconi"
+      ],
+      "delta_hours": 15.4
+    },
+    {
+      "article_index": 173,
+      "matched_index": 126,
+      "score": 0.3125,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.1343,
       "shared_terms": [
         "acre",
-        "hawaii",
         "brush",
+        "hawaii",
         "evacuation",
+        "threaten",
         "fire",
         "order",
-        "threaten",
         "moving",
-        "fast",
+        "000",
         "home",
-        "000"
+        "fast"
       ],
       "shared_title_terms": [
         "fire",
@@ -711,9 +828,54 @@
       "delta_hours": 11.9
     },
     {
-      "article_index": 202,
-      "matched_index": 155,
-      "score": 0.2889,
+      "article_index": 191,
+      "matched_index": 147,
+      "score": 0.4045,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.2326,
+      "shared_terms": [
+        "iss",
+        "refroidissement",
+        "reparation",
+        "effectue",
+        "station",
+        "sortie",
+        "astronaute",
+        "exterieur",
+        "internationale",
+        "troisieme",
+        "espace",
+        "spatiale"
+      ],
+      "shared_title_terms": [
+        "astronaute",
+        "iss",
+        "refroidissement",
+        "reparation",
+        "sortie",
+        "systeme"
+      ],
+      "anchor_terms": [
+        "astronaute",
+        "deux",
+        "effectue",
+        "exterieur",
+        "internationale",
+        "refroidissement",
+        "reparation",
+        "sortie",
+        "spatiale",
+        "station",
+        "systeme",
+        "troisieme"
+      ],
+      "delta_hours": 10.1
+    },
+    {
+      "article_index": 208,
+      "matched_index": 160,
+      "score": 0.2887,
       "title_jaccard": 0.1818,
       "title_overlap": 0.5,
       "description_jaccard": 0.1071,
@@ -736,35 +898,9 @@
       "delta_hours": 19.9
     },
     {
-      "article_index": 203,
-      "matched_index": 67,
-      "score": 0.2789,
-      "title_jaccard": 0.2727,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.1154,
-      "shared_terms": [
-        "militaire",
-        "americaine",
-        "frappe",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "cuba",
-        "frappe",
-        "militaire"
-      ],
-      "delta_hours": 37.0
-    },
-    {
-      "article_index": 205,
-      "matched_index": 3,
-      "score": 0.2845,
+      "article_index": 210,
+      "matched_index": 2,
+      "score": 0.2847,
       "title_jaccard": 0.25,
       "title_overlap": 0.75,
       "description_jaccard": 0.0811,
@@ -783,18 +919,18 @@
         "cuba",
         "frappe"
       ],
-      "delta_hours": 39.5
+      "delta_hours": 39.8
     },
     {
-      "article_index": 205,
-      "matched_index": 12,
-      "score": 0.3155,
+      "article_index": 210,
+      "matched_index": 25,
+      "score": 0.3157,
       "title_jaccard": 0.2727,
       "title_overlap": 0.75,
       "description_jaccard": 0.0625,
       "shared_terms": [
-        "americain",
         "americaine",
+        "americain",
         "frappe",
         "cuba"
       ],
@@ -812,33 +948,9 @@
       "delta_hours": 39.3
     },
     {
-      "article_index": 205,
-      "matched_index": 203,
-      "score": 0.3623,
-      "title_jaccard": 0.375,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0882,
-      "shared_terms": [
-        "americaine",
-        "frappe",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "delta_hours": 0.8
-    },
-    {
-      "article_index": 205,
-      "matched_index": 67,
-      "score": 0.3261,
+      "article_index": 210,
+      "matched_index": 79,
+      "score": 0.3264,
       "title_jaccard": 0.375,
       "title_overlap": 0.75,
       "description_jaccard": 0.0714,
@@ -860,9 +972,9 @@
       "delta_hours": 37.9
     },
     {
-      "article_index": 218,
-      "matched_index": 165,
-      "score": 0.2866,
+      "article_index": 223,
+      "matched_index": 172,
+      "score": 0.2863,
       "title_jaccard": 0.2,
       "title_overlap": 0.4,
       "description_jaccard": 0.1429,
@@ -888,17 +1000,17 @@
       "delta_hours": 30.2
     },
     {
-      "article_index": 222,
-      "matched_index": 52,
-      "score": 0.3043,
+      "article_index": 228,
+      "matched_index": 65,
+      "score": 0.3039,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0769,
       "shared_terms": [
         "hasina",
         "sheikh",
-        "failed",
         "bangladesh",
+        "failed",
         "return",
         "after"
       ],
