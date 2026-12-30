@@ -1,26 +1,27 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T02:45:07.681414+00:00",
+  "generated_at": "2026-12-30T03:00:07.782912+00:00",
   "input_article_count": 273,
   "valid_unique_article_count": 273,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 14,
-  "grouped_article_count": 38,
-  "unmatched_article_count": 235,
+  "grouped_article_count": 39,
+  "unmatched_article_count": 234,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "9ea05b8c2c1d",
+      "id": "da9f9c8cbd21",
       "title": "Mises à jour en direct: les États-Unis et Cuba Spar à la réunion de l'ONU",
-      "article_count": 9,
-      "source_count": 7,
+      "article_count": 10,
+      "source_count": 8,
       "sources": [
         "BBC News",
         "Defense News",
         "Financial Times",
         "Le Figaro",
+        "Le Monde",
         "Libération",
         "The Guardian",
         "The New York Times"
@@ -29,7 +30,7 @@
         "etat",
         "cuba"
       ],
-      "match_score": 0.2794,
+      "match_score": 0.2953,
       "match_floor": 0.2431,
       "match_label": "À vérifier"
     },
@@ -64,13 +65,13 @@
         "The Guardian"
       ],
       "keywords": [
-        "iss",
         "refroidissement",
+        "iss",
         "effectue",
         "astronaute",
         "station",
-        "troisieme",
         "sortie",
+        "troisieme",
         "internationale"
       ],
       "match_score": 0.3154,
@@ -167,13 +168,13 @@
         "RFI"
       ],
       "keywords": [
-        "zelensky",
         "alerte",
         "volodymyr",
         "treve",
-        "vigueur",
+        "zelensky",
         "entree",
         "ukraine",
+        "vigueur",
         "massive"
       ],
       "match_score": 0.3678,
@@ -190,9 +191,9 @@
         "franceinfo"
       ],
       "keywords": [
-        "animaux",
-        "douane",
         "trafic",
+        "douane",
+        "animaux",
         "sauvage",
         "expansion",
         "reseaux"
@@ -231,14 +232,14 @@
         "Libération"
       ],
       "keywords": [
-        "conjoint",
-        "mineure",
         "judiciaire",
+        "mineure",
         "manege",
-        "motte",
-        "montpellier",
         "gerante",
-        "parquet"
+        "conjoint",
+        "montpellier",
+        "motte",
+        "examen"
       ],
       "match_score": 0.6924,
       "match_floor": 0.6924,
@@ -259,8 +260,8 @@
         "drone",
         "cuba"
       ],
-      "match_score": 0.2888,
-      "match_floor": 0.2888,
+      "match_score": 0.2886,
+      "match_floor": 0.2886,
       "match_label": "À vérifier"
     },
     {
@@ -278,8 +279,8 @@
         "cuba",
         "premier"
       ],
-      "match_score": 0.2858,
-      "match_floor": 0.2858,
+      "match_score": 0.2857,
+      "match_floor": 0.2857,
       "match_label": "À vérifier"
     },
     {
@@ -307,9 +308,9 @@
   ],
   "review_candidates": [
     {
-      "article_index": 5,
-      "matched_index": 3,
-      "score": 0.2977,
+      "article_index": 6,
+      "matched_index": 4,
+      "score": 0.2976,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
       "description_jaccard": 0.087,
@@ -341,15 +342,15 @@
     },
     {
       "article_index": 14,
-      "matched_index": 0,
+      "matched_index": 1,
       "score": 0.3292,
       "title_jaccard": 0.2778,
       "title_overlap": 0.625,
       "description_jaccard": 0.0286,
       "shared_terms": [
         "reunion",
-        "greve",
         "onu",
+        "greve",
         "unis",
         "etat",
         "cuba"
@@ -371,7 +372,91 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 33,
+      "article_index": 25,
+      "matched_index": 4,
+      "score": 0.553,
+      "title_jaccard": 0.4667,
+      "title_overlap": 0.6364,
+      "description_jaccard": 0.4762,
+      "shared_terms": [
+        "assure",
+        "rubio",
+        "echangeait",
+        "bonne",
+        "expose",
+        "extremement",
+        "secretaire",
+        "discussion",
+        "cubain",
+        "condition",
+        "responsable",
+        "havane"
+      ],
+      "shared_title_terms": [
+        "bonne",
+        "cuba",
+        "discussion",
+        "extremement",
+        "havane",
+        "rubio",
+        "trump"
+      ],
+      "anchor_terms": [
+        "americain",
+        "assure",
+        "bonne",
+        "condition",
+        "cuba",
+        "cubain",
+        "discussion",
+        "echangeait",
+        "etat",
+        "expose",
+        "extremement",
+        "havane",
+        "president",
+        "responsable",
+        "rubio",
+        "secretaire",
+        "trump"
+      ],
+      "delta_hours": 1.5
+    },
+    {
+      "article_index": 25,
+      "matched_index": 6,
+      "score": 0.2925,
+      "title_jaccard": 0.2667,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0714,
+      "shared_terms": [
+        "bonne",
+        "discussion",
+        "president",
+        "americain",
+        "unis",
+        "trump",
+        "etat",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "bonne",
+        "cuba",
+        "discussion",
+        "trump"
+      ],
+      "anchor_terms": [
+        "americain",
+        "bonne",
+        "cuba",
+        "discussion",
+        "president",
+        "trump"
+      ],
+      "delta_hours": 1.4
+    },
+    {
+      "article_index": 34,
       "matched_index": 12,
       "score": 0.3242,
       "title_jaccard": 0.3333,
@@ -397,8 +482,8 @@
       "delta_hours": 1.6
     },
     {
-      "article_index": 46,
-      "matched_index": 45,
+      "article_index": 47,
+      "matched_index": 46,
       "score": 0.3117,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
@@ -423,8 +508,8 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 50,
-      "matched_index": 48,
+      "article_index": 51,
+      "matched_index": 49,
       "score": 0.344,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
@@ -453,20 +538,20 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 54,
-      "matched_index": 49,
+      "article_index": 55,
+      "matched_index": 50,
       "score": 0.3678,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1667,
       "shared_terms": [
-        "zelensky",
         "alerte",
         "volodymyr",
         "treve",
-        "vigueur",
+        "zelensky",
         "entree",
         "ukraine",
+        "vigueur",
         "massive",
         "russie",
         "missile",
@@ -493,7 +578,7 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 69,
+      "article_index": 70,
       "matched_index": 14,
       "score": 0.3522,
       "title_jaccard": 0.3,
@@ -501,8 +586,8 @@
       "description_jaccard": 0.1087,
       "shared_terms": [
         "urgence",
-        "droit",
         "reunion",
+        "droit",
         "onu",
         "international",
         "lors",
@@ -532,19 +617,19 @@
       "delta_hours": 3.6
     },
     {
-      "article_index": 69,
-      "matched_index": 0,
-      "score": 0.3116,
+      "article_index": 70,
+      "matched_index": 1,
+      "score": 0.3114,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
       "description_jaccard": 0.05,
       "shared_terms": [
         "reunion",
-        "internationale",
         "onu",
+        "internationale",
         "mise",
-        "havane",
         "jour",
+        "havane",
         "unis",
         "etat",
         "cuba"
@@ -565,8 +650,8 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 75,
-      "matched_index": 6,
+      "article_index": 76,
+      "matched_index": 0,
       "score": 0.3091,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
@@ -589,12 +674,12 @@
         "google",
         "vole"
       ],
-      "delta_hours": 5.0
+      "delta_hours": 5.8
     },
     {
-      "article_index": 82,
-      "matched_index": 0,
-      "score": 0.2673,
+      "article_index": 83,
+      "matched_index": 1,
+      "score": 0.2672,
       "title_jaccard": 0.2353,
       "title_overlap": 0.5,
       "description_jaccard": 0.0476,
@@ -622,8 +707,8 @@
       "delta_hours": 5.8
     },
     {
-      "article_index": 82,
-      "matched_index": 69,
+      "article_index": 83,
+      "matched_index": 70,
       "score": 0.2622,
       "title_jaccard": 0.2,
       "title_overlap": 0.3636,
@@ -660,9 +745,9 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 82,
-      "matched_index": 3,
-      "score": 0.2933,
+      "article_index": 83,
+      "matched_index": 4,
+      "score": 0.2935,
       "title_jaccard": 0.2632,
       "title_overlap": 0.4545,
       "description_jaccard": 0.0312,
@@ -692,8 +777,8 @@
       "delta_hours": 5.5
     },
     {
-      "article_index": 82,
-      "matched_index": 5,
+      "article_index": 83,
+      "matched_index": 6,
       "score": 0.2553,
       "title_jaccard": 0.2353,
       "title_overlap": 0.5,
@@ -719,8 +804,8 @@
       "delta_hours": 5.4
     },
     {
-      "article_index": 83,
-      "matched_index": 77,
+      "article_index": 84,
+      "matched_index": 78,
       "score": 0.3213,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5714,
@@ -747,8 +832,8 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 95,
-      "matched_index": 57,
+      "article_index": 96,
+      "matched_index": 58,
       "score": 0.3531,
       "title_jaccard": 0.3636,
       "title_overlap": 0.6667,
@@ -774,23 +859,23 @@
       "delta_hours": 2.3
     },
     {
-      "article_index": 103,
-      "matched_index": 97,
+      "article_index": 104,
+      "matched_index": 98,
       "score": 0.6924,
       "title_jaccard": 0.6429,
       "title_overlap": 0.8182,
       "description_jaccard": 0.5909,
       "shared_terms": [
-        "conjoint",
-        "mineure",
         "judiciaire",
+        "mineure",
         "manege",
-        "motte",
-        "montpellier",
         "gerante",
-        "parquet",
-        "fillette",
+        "conjoint",
+        "montpellier",
+        "motte",
         "examen",
+        "fillette",
+        "parquet",
         "employee",
         "place"
       ],
@@ -830,21 +915,21 @@
     },
     {
       "article_index": 166,
-      "matched_index": 79,
+      "matched_index": 80,
       "score": 0.4039,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.2326,
       "shared_terms": [
         "refroidissement",
-        "reparation",
-        "iss",
         "effectue",
+        "iss",
+        "reparation",
         "astronaute",
-        "exterieur",
         "station",
-        "troisieme",
+        "exterieur",
         "sortie",
+        "troisieme",
         "internationale",
         "spatiale",
         "espace"
@@ -875,15 +960,15 @@
     },
     {
       "article_index": 168,
-      "matched_index": 55,
+      "matched_index": 56,
       "score": 0.2936,
       "title_jaccard": 0.2308,
       "title_overlap": 0.375,
       "description_jaccard": 0.122,
       "shared_terms": [
-        "animaux",
-        "douane",
         "trafic",
+        "douane",
+        "animaux",
         "sauvage",
         "expansion",
         "reseaux"
@@ -906,7 +991,7 @@
     {
       "article_index": 188,
       "matched_index": 111,
-      "score": 0.2888,
+      "score": 0.2886,
       "title_jaccard": 0.1818,
       "title_overlap": 0.5,
       "description_jaccard": 0.1071,
@@ -930,8 +1015,8 @@
     },
     {
       "article_index": 192,
-      "matched_index": 3,
-      "score": 0.3126,
+      "matched_index": 4,
+      "score": 0.3129,
       "title_jaccard": 0.25,
       "title_overlap": 0.75,
       "description_jaccard": 0.0667,
@@ -958,7 +1043,7 @@
     },
     {
       "article_index": 192,
-      "matched_index": 82,
+      "matched_index": 83,
       "score": 0.2628,
       "title_jaccard": 0.2143,
       "title_overlap": 0.75,
@@ -982,7 +1067,7 @@
     },
     {
       "article_index": 192,
-      "matched_index": 57,
+      "matched_index": 58,
       "score": 0.3347,
       "title_jaccard": 0.4286,
       "title_overlap": 0.75,
@@ -1006,7 +1091,7 @@
     },
     {
       "article_index": 192,
-      "matched_index": 95,
+      "matched_index": 96,
       "score": 0.2873,
       "title_jaccard": 0.3,
       "title_overlap": 0.75,
@@ -1055,7 +1140,7 @@
     {
       "article_index": 210,
       "matched_index": 130,
-      "score": 0.2858,
+      "score": 0.2857,
       "title_jaccard": 0.2,
       "title_overlap": 0.4,
       "description_jaccard": 0.1429,
@@ -1082,14 +1167,14 @@
     },
     {
       "article_index": 219,
-      "matched_index": 71,
+      "matched_index": 72,
       "score": 0.2741,
       "title_jaccard": 0.2143,
       "title_overlap": 0.4286,
       "description_jaccard": 0.12,
       "shared_terms": [
-        "taiwan",
         "bill",
+        "taiwan",
         "export",
         "control",
         "china",
