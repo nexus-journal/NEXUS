@@ -1,19 +1,19 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T21:41:33.207522+00:00",
+  "generated_at": "2026-12-30T21:45:11.740855+00:00",
   "input_article_count": 272,
   "valid_unique_article_count": 272,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 16,
-  "grouped_article_count": 48,
-  "unmatched_article_count": 224,
+  "grouped_article_count": 47,
+  "unmatched_article_count": 225,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "a492c0104ac0",
-      "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An entre en vigueur ; des morts signalés juste avant dans l’oblast occupé de Louhansk",
+      "id": "a7247011e0fb",
+      "title": "Guerre en Ukraine : la trêve du Nouvel an a commencé",
       "article_count": 7,
       "source_count": 6,
       "sources": [
@@ -52,25 +52,6 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "6bb46c131730",
-      "title": "Snap accepte de payer jusqu'à 500 millions de dollars en règlement avec les AG de l'État sur l'utilisation des médias sociaux pour enfants",
-      "article_count": 4,
-      "source_count": 4,
-      "sources": [
-        "BBC News",
-        "CNBC",
-        "Deutsche Welle",
-        "Engadget"
-      ],
-      "keywords": [
-        "dollar",
-        "million"
-      ],
-      "match_score": 0.3055,
-      "match_floor": 0.2517,
-      "match_label": "À vérifier"
-    },
-    {
       "id": "c2a18d48d2d4",
       "title": "Le Conseil constitutionnel valide l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français",
       "article_count": 4,
@@ -82,8 +63,8 @@
         "Libération"
       ],
       "keywords": [
-        "valide",
         "constitutionnel",
+        "valide",
         "conseil"
       ],
       "match_score": 0.3172,
@@ -102,12 +83,32 @@
       ],
       "keywords": [
         "hausse",
-        "fed",
         "taux",
+        "fed",
         "minute"
       ],
       "match_score": 0.3352,
       "match_floor": 0.2801,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "fffff4b139ee",
+      "title": "Snap accepte de payer jusqu'à 500 millions de dollars en règlement avec les AG de l'État sur l'utilisation des médias sociaux pour enfants",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "BBC News",
+        "CNBC",
+        "Engadget"
+      ],
+      "keywords": [
+        "payer",
+        "accepte",
+        "dollar",
+        "million"
+      ],
+      "match_score": 0.3161,
+      "match_floor": 0.2522,
       "match_label": "À vérifier"
     },
     {
@@ -121,8 +122,8 @@
         "franceinfo"
       ],
       "keywords": [
-        "cargaison",
         "liban",
+        "cargaison",
         "hezbollah",
         "israelienne",
         "arme",
@@ -144,12 +145,12 @@
         "Libération"
       ],
       "keywords": [
+        "reclamait",
         "puech",
+        "lvmh",
         "herme",
         "nicola",
         "procedure",
-        "lvmh",
-        "reclamait",
         "judiciaire",
         "euro"
       ],
@@ -187,10 +188,10 @@
       ],
       "keywords": [
         "semble",
+        "cuba",
         "americaine",
         "frappe",
-        "trump",
-        "cuba"
+        "trump"
       ],
       "match_score": 0.3115,
       "match_floor": 0.3115,
@@ -206,13 +207,13 @@
         "Libération"
       ],
       "keywords": [
-        "farm",
-        "appellation",
         "bill",
         "offensive",
-        "geographique",
         "tier",
+        "appellation",
         "agriculture",
+        "farm",
+        "geographique",
         "indication"
       ],
       "match_score": 0.2965,
@@ -273,10 +274,10 @@
         "The War Zone"
       ],
       "keywords": [
-        "m1e3",
         "abram",
-        "dynamic",
         "char",
+        "m1e3",
+        "dynamic",
         "prototype",
         "land",
         "generation",
@@ -316,8 +317,8 @@
       "keywords": [
         "turc",
         "quitte",
-        "turquie",
         "400",
+        "turquie",
         "aerienne",
         "ministere",
         "systeme",
@@ -339,8 +340,8 @@
       "keywords": [
         "attaquant",
         "employe",
-        "code",
         "vole",
+        "code",
         "gemini",
         "google",
         "cyberattaque",
@@ -353,8 +354,8 @@
   ],
   "review_candidates": [
     {
-      "article_index": 6,
-      "matched_index": 2,
+      "article_index": 3,
+      "matched_index": 0,
       "score": 0.3811,
       "title_jaccard": 0.3333,
       "title_overlap": 0.8,
@@ -362,8 +363,8 @@
       "shared_terms": [
         "ukraine",
         "treve",
-        "guerre",
-        "nouvel"
+        "nouvel",
+        "guerre"
       ],
       "shared_title_terms": [
         "guerre",
@@ -377,19 +378,19 @@
         "treve",
         "ukraine"
       ],
-      "delta_hours": 0.1
+      "delta_hours": 0.2
     },
     {
       "article_index": 9,
-      "matched_index": 5,
+      "matched_index": 6,
       "score": 0.321,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
       "description_jaccard": 0.0213,
       "shared_terms": [
         "hausse",
-        "fed",
         "taux",
+        "fed",
         "minute",
         "eleve",
         "americaine",
@@ -446,11 +447,11 @@
       "description_jaccard": 0.3043,
       "shared_terms": [
         "libanaise",
-        "visait",
-        "cargaison",
         "liban",
-        "hezbollah",
         "aucune",
+        "cargaison",
+        "hezbollah",
+        "visait",
         "israelienne",
         "arme",
         "armee",
@@ -481,8 +482,8 @@
       "title_overlap": 0.7143,
       "description_jaccard": 0.1562,
       "shared_terms": [
-        "cargaison",
         "liban",
+        "cargaison",
         "hezbollah",
         "israelienne",
         "vehicule",
@@ -519,8 +520,8 @@
       "title_overlap": 0.4286,
       "description_jaccard": 0.1923,
       "shared_terms": [
-        "cargaison",
         "liban",
+        "cargaison",
         "hezbollah",
         "israelienne",
         "nord",
@@ -554,13 +555,13 @@
       "title_overlap": 0.3333,
       "description_jaccard": 0.1111,
       "shared_terms": [
-        "farm",
-        "appellation",
         "bill",
         "offensive",
-        "geographique",
         "tier",
+        "appellation",
         "agriculture",
+        "farm",
+        "geographique",
         "indication",
         "loi",
         "ministre",
@@ -585,7 +586,7 @@
     },
     {
       "article_index": 54,
-      "matched_index": 5,
+      "matched_index": 6,
       "score": 0.4044,
       "title_jaccard": 0.4375,
       "title_overlap": 0.6364,
@@ -593,10 +594,10 @@
       "shared_terms": [
         "hike",
         "reserve",
-        "open",
         "official",
-        "fed",
+        "open",
         "rate",
+        "fed",
         "meeting",
         "minute",
         "federal",
@@ -660,17 +661,17 @@
       "description_jaccard": 0.375,
       "shared_terms": [
         "arriere",
-        "fondateur",
         "puech",
+        "lvmh",
         "herme",
+        "fondateur",
         "nicola",
         "procedure",
-        "lvmh",
         "reclamait",
         "judiciaire",
         "euro",
         "petit",
-        "luxe"
+        "affaire"
       ],
       "shared_title_terms": [
         "action",
@@ -714,16 +715,16 @@
       "shared_terms": [
         "heritier",
         "puech",
+        "lvmh",
         "herme",
         "nicola",
         "procedure",
-        "lvmh",
         "reclamait",
         "judiciaire",
         "euro",
         "affaire",
         "milliard",
-        "action"
+        "groupe"
       ],
       "shared_title_terms": [
         "action",
@@ -764,11 +765,11 @@
       "shared_terms": [
         "arnault",
         "bernard",
-        "herme",
         "puech",
+        "lvmh",
+        "herme",
         "nicola",
         "procedure",
-        "lvmh",
         "reclamait",
         "judiciaire",
         "euro",
@@ -815,8 +816,8 @@
         "sage",
         "texte",
         "essentiel",
-        "valide",
         "constitutionnel",
+        "valide",
         "conseil"
       ],
       "shared_title_terms": [
@@ -842,11 +843,11 @@
       "title_overlap": 0.8333,
       "description_jaccard": 0.0652,
       "shared_terms": [
-        "essentiel",
         "sociale",
-        "budget",
-        "valide",
+        "essentiel",
         "constitutionnel",
+        "valide",
+        "budget",
         "conseil",
         "securite"
       ],
@@ -877,8 +878,8 @@
       "description_jaccard": 0.0238,
       "shared_terms": [
         "essentiel",
-        "valide",
         "constitutionnel",
+        "valide",
         "conseil",
         "etait"
       ],
@@ -934,8 +935,8 @@
       "description_jaccard": 0.04,
       "shared_terms": [
         "500",
-        "payer",
         "enfant",
+        "payer",
         "accepte",
         "jusqu",
         "dollar",
@@ -965,7 +966,7 @@
     },
     {
       "article_index": 89,
-      "matched_index": 6,
+      "matched_index": 0,
       "score": 0.356,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6,
@@ -989,11 +990,11 @@
         "treve",
         "ukraine"
       ],
-      "delta_hours": 3.5
+      "delta_hours": 3.8
     },
     {
       "article_index": 89,
-      "matched_index": 2,
+      "matched_index": 3,
       "score": 0.2664,
       "title_jaccard": 0.2,
       "title_overlap": 0.4286,
@@ -1019,35 +1020,68 @@
     },
     {
       "article_index": 94,
-      "matched_index": 52,
-      "score": 0.2741,
-      "title_jaccard": 0.2353,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0278,
+      "matched_index": 15,
+      "score": 0.3161,
+      "title_jaccard": 0.3684,
+      "title_overlap": 0.5385,
+      "description_jaccard": 0.0,
       "shared_terms": [
-        "regler",
-        "dependance",
         "snap",
-        "adolescent",
+        "payer",
         "sociaux",
+        "accepte",
         "media",
         "dollar",
         "million"
       ],
       "shared_title_terms": [
-        "dependance",
+        "accepte",
         "dollar",
+        "media",
         "million",
-        "snap"
+        "payer",
+        "snap",
+        "sociaux"
       ],
       "anchor_terms": [
+        "accepte",
+        "dollar",
+        "media",
+        "million",
+        "payer",
+        "snap",
+        "sociaux"
+      ],
+      "delta_hours": 3.6
+    },
+    {
+      "article_index": 94,
+      "matched_index": 83,
+      "score": 0.2522,
+      "title_jaccard": 0.1905,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.0435,
+      "shared_terms": [
+        "payer",
         "adolescent",
-        "dependance",
+        "accepte",
+        "dollar",
+        "million"
+      ],
+      "shared_title_terms": [
+        "accepte",
         "dollar",
         "million",
-        "snap"
+        "payer"
       ],
-      "delta_hours": 2.4
+      "anchor_terms": [
+        "accepte",
+        "adolescent",
+        "dollar",
+        "million",
+        "payer"
+      ],
+      "delta_hours": 0.6
     },
     {
       "article_index": 103,
@@ -1059,10 +1093,10 @@
       "shared_terms": [
         "spender",
         "owner",
-        "milk",
         "boss",
-        "cows",
+        "milk",
         "kering",
+        "cows",
         "gucci",
         "like",
         "comment",
@@ -1134,8 +1168,8 @@
       "shared_terms": [
         "pdg",
         "marque",
-        "excuse",
         "vache",
+        "excuse",
         "gucci",
         "client",
         "apre"
@@ -1164,8 +1198,8 @@
       "title_overlap": 0.375,
       "description_jaccard": 0.0851,
       "shared_terms": [
-        "marque",
         "meo",
+        "marque",
         "luca",
         "kering",
         "luxe",
@@ -1196,15 +1230,15 @@
       "title_overlap": 0.5556,
       "description_jaccard": 0.0784,
       "shared_terms": [
-        "wang",
         "slur",
+        "wang",
         "alexandr",
         "stupid",
         "language",
         "meta",
         "using",
-        "said",
-        "human"
+        "human",
+        "said"
       ],
       "shared_title_terms": [
         "human",
@@ -1235,10 +1269,10 @@
       "description_jaccard": 0.1333,
       "shared_terms": [
         "semble",
+        "cuba",
         "americaine",
         "frappe",
-        "trump",
-        "cuba"
+        "trump"
       ],
       "shared_title_terms": [
         "americaine",
@@ -1256,7 +1290,7 @@
     },
     {
       "article_index": 136,
-      "matched_index": 6,
+      "matched_index": 0,
       "score": 0.3549,
       "title_jaccard": 0.375,
       "title_overlap": 0.6,
@@ -1279,11 +1313,11 @@
         "treve",
         "ukraine"
       ],
-      "delta_hours": 7.8
+      "delta_hours": 8.1
     },
     {
       "article_index": 136,
-      "matched_index": 2,
+      "matched_index": 3,
       "score": 0.261,
       "title_jaccard": 0.2143,
       "title_overlap": 0.5,
@@ -1291,8 +1325,8 @@
       "shared_terms": [
         "ukraine",
         "treve",
-        "guerre",
-        "nouvel"
+        "nouvel",
+        "guerre"
       ],
       "shared_title_terms": [
         "nouvel",
@@ -1394,8 +1428,8 @@
       "shared_terms": [
         "turc",
         "quitte",
-        "turquie",
         "400",
+        "turquie",
         "aerienne",
         "ministere",
         "systeme",
@@ -1456,10 +1490,10 @@
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
-        "tank",
-        "m1e3",
         "abram",
+        "m1e3",
         "dynamic",
+        "tank",
         "prototype",
         "land",
         "army",
@@ -1501,8 +1535,8 @@
         "attacker",
         "steal",
         "employee",
-        "hacker",
         "cyber",
+        "hacker",
         "code",
         "gemini",
         "google",
