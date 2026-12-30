@@ -1,78 +1,63 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T05:00:08.836704+00:00",
-  "input_article_count": 273,
-  "valid_unique_article_count": 273,
+  "generated_at": "2026-12-30T05:15:12.923345+00:00",
+  "input_article_count": 272,
+  "valid_unique_article_count": 272,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 15,
-  "grouped_article_count": 46,
-  "unmatched_article_count": 227,
+  "grouped_article_count": 42,
+  "unmatched_article_count": 230,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "781c8a7443d9",
-      "title": "Trump dit que la patience avec \"la dictature cubaine n'est pas illimitée\" alors que le chef de l'ONU condamne les frappes américaines",
-      "article_count": 14,
+      "id": "00b0c8e58435",
+      "title": "Trump suggère que l’Iran aurait pu fournir des armes à Cuba après que les États-Unis aient été critiqués par l’ONU",
+      "article_count": 12,
       "source_count": 10,
       "sources": [
         "Al Jazeera",
+        "BBC News",
         "CNBC",
         "Defense News",
         "Financial Times",
         "franceinfo",
         "Le Figaro",
         "Libération",
-        "NPR",
         "The New York Times",
         "The War Zone"
       ],
       "keywords": [
+        "frappe",
         "cuba"
       ],
-      "match_score": 0.2838,
+      "match_score": 0.2823,
       "match_floor": 0.2403,
       "match_label": "À vérifier"
     },
     {
-      "id": "cb2ceb09cbe2",
-      "title": "EN DIRECT, guerre en Ukraine : un mort et un blessé dans de nouvelles attaques contre Kiev",
-      "article_count": 4,
-      "source_count": 4,
-      "sources": [
-        "Deutsche Welle",
-        "franceinfo",
-        "Le Monde",
-        "RFI"
-      ],
-      "keywords": [
-        "treve",
-        "ukraine",
-        "nouvel"
-      ],
-      "match_score": 0.2985,
-      "match_floor": 0.2799,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "af534f3057d6",
-      "title": "Cuba : les Nations unies s’expriment sur l’attaque américaine contre La Havane",
+      "id": "093bc32f28d8",
+      "title": "José Menconi, figure du banditisme et « roi de l’évasion », abattu dans le centre de Cannes, un suspect interpellé",
       "article_count": 3,
       "source_count": 3,
       "sources": [
-        "BBC News",
-        "The Guardian",
-        "The New York Times"
+        "France 24",
+        "Le Figaro",
+        "Le Monde"
       ],
       "keywords": [
-        "attaque",
-        "contre",
-        "cuba"
+        "menconi",
+        "canne",
+        "banditisme",
+        "figure",
+        "volant",
+        "voiture",
+        "ete"
       ],
-      "match_score": 0.2895,
-      "match_floor": 0.2483,
-      "match_label": "À vérifier"
+      "match_score": 0.3723,
+      "match_floor": 0.3301,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "40a3e14b1bfc",
@@ -85,17 +70,60 @@
         "The Guardian"
       ],
       "keywords": [
-        "iss",
         "effectue",
         "refroidissement",
-        "station",
+        "iss",
         "astronaute",
-        "sortie",
+        "station",
         "troisieme",
+        "sortie",
         "internationale"
       ],
-      "match_score": 0.3154,
-      "match_floor": 0.2575,
+      "match_score": 0.3152,
+      "match_floor": 0.2574,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "db5ecc5a2825",
+      "title": "Cuba : les Nations unies s’expriment sur l’attaque américaine contre La Havane",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "France 24",
+        "The New York Times"
+      ],
+      "keywords": [
+        "condamnee",
+        "attaque",
+        "americaine",
+        "contre",
+        "cuba"
+      ],
+      "match_score": 0.27,
+      "match_floor": 0.27,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "445d0b60431a",
+      "title": "Philomena Lee, militante des droits à l'adoption, meurt",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "BBC News",
+        "The Guardian"
+      ],
+      "keywords": [
+        "oscar",
+        "philomena",
+        "nomine",
+        "abandonner",
+        "lee",
+        "meurt",
+        "inspire",
+        "fils"
+      ],
+      "match_score": 0.3647,
+      "match_floor": 0.3647,
       "match_label": "À vérifier"
     },
     {
@@ -113,8 +141,31 @@
         "marche",
         "annee"
       ],
-      "match_score": 0.3242,
-      "match_floor": 0.3242,
+      "match_score": 0.324,
+      "match_floor": 0.324,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "3f4db87bf6ea",
+      "title": "EN DIRECT, guerre en Ukraine : un mort et un blessé dans de nouvelles attaques contre Kiev",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Deutsche Welle",
+        "Le Monde"
+      ],
+      "keywords": [
+        "kiev",
+        "negociee",
+        "treve",
+        "ukraine",
+        "nouvel",
+        "troi",
+        "heure",
+        "attaque"
+      ],
+      "match_score": 0.2828,
+      "match_floor": 0.2828,
       "match_label": "À vérifier"
     },
     {
@@ -128,40 +179,17 @@
       ],
       "keywords": [
         "aeroport",
-        "apparente",
         "tarmac",
+        "apparente",
         "echappe",
+        "pilote",
         "entrent",
-        "arizona",
         "blessure",
-        "pilote"
+        "arizona"
       ],
-      "match_score": 0.7312,
-      "match_floor": 0.7312,
+      "match_score": 0.7314,
+      "match_floor": 0.7314,
       "match_label": "Signal textuel fort"
-    },
-    {
-      "id": "dcee69bc45a3",
-      "title": "José Menconi, figure du banditisme et « roi de l’évasion », abattu dans le centre de Cannes, un suspect interpellé",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "France 24",
-        "Le Monde"
-      ],
-      "keywords": [
-        "abattu",
-        "canne",
-        "menconi",
-        "banditisme",
-        "figure",
-        "volant",
-        "voiture",
-        "ete"
-      ],
-      "match_score": 0.3313,
-      "match_floor": 0.3313,
-      "match_label": "À vérifier"
     },
     {
       "id": "edd92c88b77a",
@@ -173,14 +201,14 @@
         "CNBC"
       ],
       "keywords": [
-        "vole",
         "violation",
         "google",
+        "vole",
         "code",
         "dit"
       ],
-      "match_score": 0.3093,
-      "match_floor": 0.3093,
+      "match_score": 0.3095,
+      "match_floor": 0.3095,
       "match_label": "À vérifier"
     },
     {
@@ -198,12 +226,12 @@
         "hawai",
         "evacuation",
         "feu",
-        "incendie",
+        "maison",
         "rapide",
-        "maison"
+        "incendie"
       ],
-      "match_score": 0.3128,
-      "match_floor": 0.3128,
+      "match_score": 0.3127,
+      "match_floor": 0.3127,
       "match_label": "À vérifier"
     },
     {
@@ -228,27 +256,6 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "b22865d0d225",
-      "title": "Geckos, perroquets, félins... Le trafic d'espèces sauvage est en pleine expansion",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "France 24",
-        "franceinfo"
-      ],
-      "keywords": [
-        "trafic",
-        "douane",
-        "animaux",
-        "sauvage",
-        "expansion",
-        "reseaux"
-      ],
-      "match_score": 0.2935,
-      "match_floor": 0.2935,
-      "match_label": "À vérifier"
-    },
-    {
       "id": "ae9f183a7f10",
       "title": "Trente-cinq millions de propriétaires pourraient avoir été piratés après la cyberattaque des services du cadastre",
       "article_count": 2,
@@ -264,8 +271,8 @@
         "service",
         "million"
       ],
-      "match_score": 0.3214,
-      "match_floor": 0.3214,
+      "match_score": 0.3213,
+      "match_floor": 0.3213,
       "match_label": "À vérifier"
     },
     {
@@ -299,11 +306,11 @@
       "keywords": [
         "greve",
         "frappe",
-        "premier",
-        "cuba"
+        "cuba",
+        "premier"
       ],
-      "match_score": 0.2855,
-      "match_floor": 0.2855,
+      "match_score": 0.2856,
+      "match_floor": 0.2856,
       "match_label": "À vérifier"
     },
     {
@@ -324,16 +331,16 @@
         "declare",
         "trump"
       ],
-      "match_score": 0.3491,
-      "match_floor": 0.3491,
+      "match_score": 0.3494,
+      "match_floor": 0.3494,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 22,
-      "matched_index": 6,
-      "score": 0.2821,
+      "article_index": 37,
+      "matched_index": 22,
+      "score": 0.2828,
       "title_jaccard": 0.1818,
       "title_overlap": 0.4,
       "description_jaccard": 0.1818,
@@ -365,23 +372,23 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 27,
-      "matched_index": 12,
-      "score": 0.4054,
+      "article_index": 41,
+      "matched_index": 28,
+      "score": 0.4059,
       "title_jaccard": 0.4,
       "title_overlap": 0.6,
       "description_jaccard": 0.2609,
       "shared_terms": [
         "rubio",
-        "discussion",
         "secretaire",
+        "discussion",
         "condition",
         "responsable",
         "cubain",
         "americain",
         "trump",
-        "frappe",
         "americaine",
+        "frappe",
         "etat",
         "cuba"
       ],
@@ -410,9 +417,44 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 34,
-      "matched_index": 27,
-      "score": 0.3287,
+      "article_index": 45,
+      "matched_index": 1,
+      "score": 0.3057,
+      "title_jaccard": 0.2222,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.2,
+      "shared_terms": [
+        "critique",
+        "president",
+        "americain",
+        "unis",
+        "trump",
+        "frappe",
+        "etat",
+        "contre",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "cuba",
+        "etat",
+        "trump",
+        "unis"
+      ],
+      "anchor_terms": [
+        "americain",
+        "contre",
+        "cuba",
+        "etat",
+        "frappe",
+        "president",
+        "trump"
+      ],
+      "delta_hours": 3.0
+    },
+    {
+      "article_index": 45,
+      "matched_index": 41,
+      "score": 0.3288,
       "title_jaccard": 0.3636,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0,
@@ -438,9 +480,9 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 34,
-      "matched_index": 12,
-      "score": 0.2974,
+      "article_index": 45,
+      "matched_index": 28,
+      "score": 0.2977,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
       "description_jaccard": 0.087,
@@ -471,9 +513,9 @@
       "delta_hours": 1.9
     },
     {
-      "article_index": 37,
-      "matched_index": 0,
-      "score": 0.3242,
+      "article_index": 48,
+      "matched_index": 16,
+      "score": 0.324,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -497,47 +539,21 @@
       "delta_hours": 3.2
     },
     {
-      "article_index": 39,
-      "matched_index": 19,
-      "score": 0.2688,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.0333,
-      "shared_terms": [
-        "meeting",
-        "attack",
-        "strike",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "attack",
-        "cuba",
-        "meeting"
-      ],
-      "anchor_terms": [
-        "attack",
-        "cuba",
-        "meeting",
-        "strike"
-      ],
-      "delta_hours": 2.6
-    },
-    {
-      "article_index": 45,
-      "matched_index": 11,
-      "score": 0.7312,
+      "article_index": 52,
+      "matched_index": 27,
+      "score": 0.7314,
       "title_jaccard": 0.8571,
       "title_overlap": 1.0,
       "description_jaccard": 0.3333,
       "shared_terms": [
-        "escaped",
+        "airport",
         "pilot",
         "injurie",
-        "airport",
         "tarmac",
+        "escaped",
         "apparent",
-        "arizona",
         "jets",
+        "arizona",
         "collide",
         "fighter",
         "both",
@@ -568,8 +584,85 @@
       "delta_hours": 3.0
     },
     {
-      "article_index": 65,
-      "matched_index": 63,
+      "article_index": 54,
+      "matched_index": 2,
+      "score": 0.3647,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.2353,
+      "shared_terms": [
+        "give",
+        "forced",
+        "oscar",
+        "philomena",
+        "nominated",
+        "lee",
+        "dies",
+        "inspired",
+        "film",
+        "search"
+      ],
+      "shared_title_terms": [
+        "dies",
+        "lee",
+        "philomena"
+      ],
+      "anchor_terms": [
+        "dies",
+        "film",
+        "forced",
+        "give",
+        "inspired",
+        "nominated",
+        "oscar",
+        "philomena",
+        "search"
+      ],
+      "delta_hours": 5.0
+    },
+    {
+      "article_index": 58,
+      "matched_index": 32,
+      "score": 0.3377,
+      "title_jaccard": 0.2105,
+      "title_overlap": 0.3636,
+      "description_jaccard": 0.28,
+      "shared_terms": [
+        "criminelle",
+        "bande",
+        "brise",
+        "evasion",
+        "menconi",
+        "canne",
+        "banditisme",
+        "figure",
+        "volant",
+        "mer",
+        "voiture",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "banditisme",
+        "evasion",
+        "figure",
+        "menconi"
+      ],
+      "anchor_terms": [
+        "bande",
+        "banditisme",
+        "brise",
+        "criminelle",
+        "evasion",
+        "figure",
+        "menconi",
+        "voiture",
+        "volant"
+      ],
+      "delta_hours": 4.4
+    },
+    {
+      "article_index": 73,
+      "matched_index": 71,
       "score": 0.344,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
@@ -598,258 +691,16 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 69,
-      "matched_index": 22,
-      "score": 0.3544,
-      "title_jaccard": 0.3636,
-      "title_overlap": 0.8,
-      "description_jaccard": 0.0513,
-      "shared_terms": [
-        "treve",
-        "ukraine",
-        "russie",
-        "nouvel",
-        "attaque"
-      ],
-      "shared_title_terms": [
-        "attaque",
-        "nouvel",
-        "russie",
-        "treve"
-      ],
-      "anchor_terms": [
-        "attaque",
-        "nouvel",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 5.3
-    },
-    {
-      "article_index": 69,
-      "matched_index": 6,
-      "score": 0.2828,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.1111,
-      "shared_terms": [
-        "treve",
-        "ukraine",
-        "vigueur",
-        "nouvel",
-        "guerre",
-        "attaque"
-      ],
-      "shared_title_terms": [
-        "attaque",
-        "guerre",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "attaque",
-        "guerre",
-        "nouvel",
-        "treve",
-        "ukraine",
-        "vigueur"
-      ],
-      "delta_hours": 5.9
-    },
-    {
-      "article_index": 71,
-      "matched_index": 10,
-      "score": 0.303,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0952,
-      "shared_terms": [
-        "capitale",
-        "cubaine",
-        "havane",
-        "frappe",
-        "americaine",
-        "cuba",
-        "apre"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "apre",
-        "capitale",
-        "cuba",
-        "cubaine",
-        "frappe",
-        "havane"
-      ],
-      "delta_hours": 5.9
-    },
-    {
-      "article_index": 71,
-      "matched_index": 27,
-      "score": 0.3125,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.027,
-      "shared_terms": [
-        "frappe",
-        "americaine",
-        "cuba",
-        "apre"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "apre",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "apre",
-        "cuba",
-        "frappe"
-      ],
-      "delta_hours": 4.8
-    },
-    {
-      "article_index": 71,
-      "matched_index": 12,
-      "score": 0.2725,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "havane",
-        "frappe",
-        "americaine",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "delta_hours": 5.8
-    },
-    {
-      "article_index": 72,
-      "matched_index": 28,
-      "score": 0.2652,
-      "title_jaccard": 0.1667,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.0938,
-      "shared_terms": [
-        "condemn",
-        "havana",
-        "while",
-        "strike",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "condemn",
-        "strike"
-      ],
-      "anchor_terms": [
-        "condemn",
-        "cuba",
-        "havana",
-        "strike",
-        "while"
-      ],
-      "delta_hours": 4.8
-    },
-    {
-      "article_index": 83,
-      "matched_index": 39,
-      "score": 0.3515,
-      "title_jaccard": 0.3,
-      "title_overlap": 0.5455,
-      "description_jaccard": 0.119,
-      "shared_terms": [
-        "droit",
-        "reunion",
-        "urgence",
-        "onu",
-        "international",
-        "attaque",
-        "unis",
-        "contre",
-        "etat",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "attaque",
-        "contre",
-        "cuba",
-        "etat",
-        "onu",
-        "unis"
-      ],
-      "anchor_terms": [
-        "attaque",
-        "contre",
-        "cuba",
-        "droit",
-        "etat",
-        "international",
-        "onu"
-      ],
-      "delta_hours": 3.6
-    },
-    {
-      "article_index": 83,
-      "matched_index": 19,
-      "score": 0.2483,
-      "title_jaccard": 0.1667,
-      "title_overlap": 0.2857,
-      "description_jaccard": 0.1094,
-      "shared_terms": [
-        "condemned",
-        "meeting",
-        "havana",
-        "while",
-        "american",
-        "attack",
-        "strike",
-        "trump",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "attack",
-        "cuba"
-      ],
-      "anchor_terms": [
-        "american",
-        "attack",
-        "condemned",
-        "cuba",
-        "havana",
-        "strike",
-        "trump",
-        "while"
-      ],
-      "delta_hours": 6.2
-    },
-    {
-      "article_index": 87,
-      "matched_index": 21,
-      "score": 0.3093,
+      "article_index": 89,
+      "matched_index": 36,
+      "score": 0.3095,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "vole",
         "violation",
         "google",
+        "vole",
         "code",
         "dit"
       ],
@@ -867,17 +718,17 @@
       "delta_hours": 6.6
     },
     {
-      "article_index": 94,
-      "matched_index": 12,
-      "score": 0.2933,
+      "article_index": 96,
+      "matched_index": 28,
+      "score": 0.2934,
       "title_jaccard": 0.2632,
       "title_overlap": 0.4545,
       "description_jaccard": 0.0312,
       "shared_terms": [
         "havane",
         "trump",
-        "frappe",
         "americaine",
+        "frappe",
         "etat",
         "cuba"
       ],
@@ -899,42 +750,16 @@
       "delta_hours": 7.3
     },
     {
-      "article_index": 94,
-      "matched_index": 71,
-      "score": 0.2663,
-      "title_jaccard": 0.1875,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0244,
-      "shared_terms": [
-        "havane",
-        "frappe",
-        "americaine",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "cuba",
-        "frappe",
-        "havane"
-      ],
-      "delta_hours": 1.5
-    },
-    {
-      "article_index": 94,
-      "matched_index": 34,
-      "score": 0.2551,
+      "article_index": 96,
+      "matched_index": 45,
+      "score": 0.2554,
       "title_jaccard": 0.2353,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
       "shared_terms": [
+        "unis",
         "trump",
         "frappe",
-        "unis",
         "etat",
         "cuba"
       ],
@@ -952,9 +777,9 @@
       "delta_hours": 5.4
     },
     {
-      "article_index": 95,
-      "matched_index": 89,
-      "score": 0.3214,
+      "article_index": 97,
+      "matched_index": 91,
+      "score": 0.3213,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0,
@@ -980,70 +805,57 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 105,
-      "matched_index": 71,
-      "score": 0.3527,
-      "title_jaccard": 0.3636,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.0,
+      "article_index": 109,
+      "matched_index": 58,
+      "score": 0.4492,
+      "title_jaccard": 0.4286,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.1176,
       "shared_terms": [
-        "frappe",
-        "americaine",
-        "cuba",
-        "apre"
+        "assassine",
+        "corse",
+        "joseph",
+        "menconi",
+        "canne",
+        "banditisme",
+        "figure",
+        "volant",
+        "voiture",
+        "grand",
+        "ete"
       ],
       "shared_title_terms": [
-        "americaine",
-        "apre",
-        "cuba",
-        "frappe"
+        "banditisme",
+        "corse",
+        "figure",
+        "grand",
+        "joseph",
+        "menconi"
       ],
       "anchor_terms": [
-        "americaine",
-        "apre",
-        "cuba",
-        "frappe"
+        "banditisme",
+        "canne",
+        "corse",
+        "figure",
+        "grand",
+        "joseph",
+        "menconi",
+        "voiture",
+        "volant"
       ],
-      "delta_hours": 2.3
+      "delta_hours": 3.9
     },
     {
-      "article_index": 105,
-      "matched_index": 27,
-      "score": 0.2548,
-      "title_jaccard": 0.2667,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "frappe",
-        "americaine",
-        "cuba",
-        "apre"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "apre",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "apre",
-        "cuba",
-        "frappe"
-      ],
-      "delta_hours": 7.0
-    },
-    {
-      "article_index": 108,
-      "matched_index": 16,
-      "score": 0.3313,
+      "article_index": 109,
+      "matched_index": 32,
+      "score": 0.3301,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
       "description_jaccard": 0.0909,
       "shared_terms": [
         "abattu",
-        "canne",
         "menconi",
+        "canne",
         "banditisme",
         "figure",
         "volant",
@@ -1067,105 +879,53 @@
       "delta_hours": 8.4
     },
     {
-      "article_index": 113,
-      "matched_index": 27,
-      "score": 0.2665,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0357,
-      "shared_terms": [
-        "tient",
-        "cubain",
-        "frappe",
-        "americaine",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "cuba",
-        "cubain",
-        "frappe"
-      ],
-      "delta_hours": 8.7
-    },
-    {
-      "article_index": 113,
-      "matched_index": 94,
-      "score": 0.2665,
-      "title_jaccard": 0.1875,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0645,
-      "shared_terms": [
-        "conseil",
-        "russie",
-        "onu",
-        "chine",
-        "securite",
-        "frappe",
-        "americaine",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "conseil",
-        "cuba",
-        "frappe",
-        "securite"
-      ],
-      "delta_hours": 2.5
-    },
-    {
-      "article_index": 113,
-      "matched_index": 71,
-      "score": 0.2578,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.5,
+      "article_index": 114,
+      "matched_index": 14,
+      "score": 0.3445,
+      "title_jaccard": 0.3571,
+      "title_overlap": 0.8333,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "frappe",
+        "russie",
+        "chine",
         "americaine",
+        "frappe",
         "cuba"
       ],
       "shared_title_terms": [
         "americaine",
+        "chine",
         "cuba",
-        "frappe"
+        "frappe",
+        "russie"
       ],
       "anchor_terms": [
         "americaine",
+        "chine",
         "cuba",
-        "frappe"
+        "frappe",
+        "russie"
       ],
-      "delta_hours": 3.9
+      "delta_hours": 10.7
     },
     {
       "article_index": 135,
-      "matched_index": 23,
-      "score": 0.3128,
+      "matched_index": 38,
+      "score": 0.3127,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.1343,
       "shared_terms": [
         "acre",
-        "brush",
         "hawaii",
-        "evacuation",
+        "brush",
         "moving",
-        "fire",
+        "evacuation",
         "fast",
         "order",
-        "threaten",
+        "fire",
         "000",
+        "threaten",
         "home"
       ],
       "shared_title_terms": [
@@ -1189,22 +949,22 @@
       "delta_hours": 11.9
     },
     {
-      "article_index": 169,
-      "matched_index": 91,
-      "score": 0.4038,
+      "article_index": 168,
+      "matched_index": 93,
+      "score": 0.4036,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.2326,
       "shared_terms": [
-        "iss",
         "effectue",
-        "reparation",
         "refroidissement",
-        "station",
-        "astronaute",
+        "iss",
+        "reparation",
         "exterieur",
-        "sortie",
+        "astronaute",
+        "station",
         "troisieme",
+        "sortie",
         "internationale",
         "espace",
         "spatiale"
@@ -1234,38 +994,8 @@
       "delta_hours": 10.1
     },
     {
-      "article_index": 170,
-      "matched_index": 70,
-      "score": 0.2935,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.122,
-      "shared_terms": [
-        "trafic",
-        "douane",
-        "animaux",
-        "sauvage",
-        "expansion",
-        "reseaux"
-      ],
-      "shared_title_terms": [
-        "expansion",
-        "sauvage",
-        "trafic"
-      ],
-      "anchor_terms": [
-        "animaux",
-        "douane",
-        "expansion",
-        "reseaux",
-        "sauvage",
-        "trafic"
-      ],
-      "delta_hours": 12.0
-    },
-    {
-      "article_index": 189,
-      "matched_index": 116,
+      "article_index": 188,
+      "matched_index": 117,
       "score": 0.288,
       "title_jaccard": 0.1818,
       "title_overlap": 0.5,
@@ -1289,63 +1019,42 @@
       "delta_hours": 19.9
     },
     {
-      "article_index": 193,
-      "matched_index": 10,
-      "score": 0.2757,
-      "title_jaccard": 0.2727,
-      "title_overlap": 0.75,
+      "article_index": 189,
+      "matched_index": 14,
+      "score": 0.2672,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.5714,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "frappe",
+        "place",
         "americaine",
+        "frappe",
         "cuba"
       ],
       "shared_title_terms": [
         "americaine",
         "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "delta_hours": 31.7
-    },
-    {
-      "article_index": 193,
-      "matched_index": 71,
-      "score": 0.3345,
-      "title_jaccard": 0.4286,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0513,
-      "shared_terms": [
         "frappe",
-        "americaine",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
+        "place"
       ],
       "anchor_terms": [
         "americaine",
         "cuba",
-        "frappe"
+        "frappe",
+        "place"
       ],
-      "delta_hours": 25.8
+      "delta_hours": 31.8
     },
     {
-      "article_index": 193,
-      "matched_index": 113,
-      "score": 0.3284,
-      "title_jaccard": 0.4286,
-      "title_overlap": 0.75,
+      "article_index": 189,
+      "matched_index": 114,
+      "score": 0.2485,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.5,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "frappe",
         "americaine",
+        "frappe",
         "cuba"
       ],
       "shared_title_terms": [
@@ -1358,46 +1067,18 @@
         "cuba",
         "frappe"
       ],
-      "delta_hours": 21.9
+      "delta_hours": 21.1
     },
     {
-      "article_index": 193,
-      "matched_index": 27,
-      "score": 0.326,
-      "title_jaccard": 0.2727,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0938,
-      "shared_terms": [
-        "responsable",
-        "americain",
-        "frappe",
-        "americaine",
-        "cuba"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "americain",
-        "americaine",
-        "cuba",
-        "frappe",
-        "responsable"
-      ],
-      "delta_hours": 30.6
-    },
-    {
-      "article_index": 193,
-      "matched_index": 190,
-      "score": 0.3612,
+      "article_index": 192,
+      "matched_index": 189,
+      "score": 0.3611,
       "title_jaccard": 0.375,
       "title_overlap": 0.75,
       "description_jaccard": 0.0882,
       "shared_terms": [
-        "frappe",
         "americaine",
+        "frappe",
         "cuba"
       ],
       "shared_title_terms": [
@@ -1413,9 +1094,84 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 211,
+      "article_index": 192,
+      "matched_index": 114,
+      "score": 0.3282,
+      "title_jaccard": 0.4286,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "americaine",
+        "frappe",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "americaine",
+        "cuba",
+        "frappe"
+      ],
+      "anchor_terms": [
+        "americaine",
+        "cuba",
+        "frappe"
+      ],
+      "delta_hours": 21.9
+    },
+    {
+      "article_index": 192,
+      "matched_index": 14,
+      "score": 0.2573,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "americaine",
+        "frappe",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "americaine",
+        "cuba",
+        "frappe"
+      ],
+      "anchor_terms": [
+        "americaine",
+        "cuba",
+        "frappe"
+      ],
+      "delta_hours": 32.6
+    },
+    {
+      "article_index": 198,
+      "matched_index": 0,
+      "score": 0.27,
+      "title_jaccard": 0.2727,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0222,
+      "shared_terms": [
+        "condamnee",
+        "attaque",
+        "americaine",
+        "contre",
+        "cuba"
+      ],
+      "shared_title_terms": [
+        "americaine",
+        "attaque",
+        "cuba"
+      ],
+      "anchor_terms": [
+        "americaine",
+        "attaque",
+        "condamnee",
+        "cuba"
+      ],
+      "delta_hours": 34.7
+    },
+    {
+      "article_index": 210,
       "matched_index": 134,
-      "score": 0.2855,
+      "score": 0.2856,
       "title_jaccard": 0.2,
       "title_overlap": 0.4,
       "description_jaccard": 0.1429,
@@ -1441,15 +1197,15 @@
       "delta_hours": 30.2
     },
     {
-      "article_index": 220,
-      "matched_index": 214,
-      "score": 0.3491,
+      "article_index": 219,
+      "matched_index": 213,
+      "score": 0.3494,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.125,
       "shared_terms": [
-        "bill",
         "export",
+        "bill",
         "sign",
         "chip",
         "donald",
