@@ -1,16 +1,40 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T13:45:09.051161+00:00",
+  "generated_at": "2026-12-31T14:00:08.091835+00:00",
   "input_article_count": 272,
   "valid_unique_article_count": 272,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 14,
-  "grouped_article_count": 39,
-  "unmatched_article_count": 233,
+  "grouped_article_count": 43,
+  "unmatched_article_count": 229,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
+    {
+      "id": "4f67be99ae4b",
+      "title": "Ukraine : un enfant tué à Kharkiv dans une frappe russe en pleine trêve du Nouvel An, selon le maire",
+      "article_count": 8,
+      "source_count": 8,
+      "sources": [
+        "BBC News",
+        "Deutsche Welle",
+        "franceinfo",
+        "Le Figaro",
+        "NPR",
+        "RFI",
+        "Sky News",
+        "The Guardian"
+      ],
+      "keywords": [
+        "treve",
+        "ukraine",
+        "russie"
+      ],
+      "match_score": 0.3607,
+      "match_floor": 0.2487,
+      "match_label": "Signal textuel modéré"
+    },
     {
       "id": "9caded6a30c2",
       "title": "Une avalanche mortelle étouffe un village au Cachemire, avec des dizaines de morts",
@@ -24,35 +48,13 @@
         "The New York Times"
       ],
       "keywords": [
-        "cachemire",
         "avalanche",
+        "cachemire",
         "village"
       ],
-      "match_score": 0.39,
+      "match_score": 0.3731,
       "match_floor": 0.264,
       "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "bf22ed7b7528",
-      "title": "Les Ukrainiens entreront dans la nouvelle année avec des coupures de courant et la menace d'attaques à la fin du cessez-le-feu",
-      "article_count": 5,
-      "source_count": 5,
-      "sources": [
-        "BBC News",
-        "Deutsche Welle",
-        "NPR",
-        "Sky News",
-        "The Guardian"
-      ],
-      "keywords": [
-        "prisonnier",
-        "treve",
-        "ukraine",
-        "russie"
-      ],
-      "match_score": 0.3322,
-      "match_floor": 0.2752,
-      "match_label": "À vérifier"
     },
     {
       "id": "e9840f75d242",
@@ -71,9 +73,9 @@
         "president",
         "trump"
       ],
-      "match_score": 0.315,
-      "match_floor": 0.2425,
-      "match_label": "À vérifier"
+      "match_score": 0.3165,
+      "match_floor": 0.2423,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "57aab1cd6393",
@@ -92,12 +94,30 @@
         "trump"
       ],
       "match_score": 0.352,
-      "match_floor": 0.3026,
+      "match_floor": 0.3025,
       "match_label": "À vérifier"
     },
     {
-      "id": "ba3a2d250e0d",
-      "title": "Après les frappes sur Cuba, Taiwan s’inquiète",
+      "id": "85ceef1eb247",
+      "title": "Irak-Soudan : 27 journalistes d’Al Jazeera tués depuis 1996",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "The New York Times"
+      ],
+      "keywords": [
+        "jazeera",
+        "soudan"
+      ],
+      "match_score": 0.4186,
+      "match_floor": 0.3015,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "b71fed8cfa63",
+      "title": "Cuba : l’opposant Manuel Cuesta, arrêté après les frappes américaines, remis en liberté",
       "article_count": 2,
       "source_count": 2,
       "sources": [
@@ -111,9 +131,55 @@
         "frappe",
         "apre"
       ],
-      "match_score": 0.3155,
-      "match_floor": 0.3155,
+      "match_score": 0.3153,
+      "match_floor": 0.3153,
       "match_label": "À vérifier"
+    },
+    {
+      "id": "f4f7daa24145",
+      "title": "Cuba : le président Miguel Díaz-Canel refuse de «s’agenouiller devant l’empire» américain",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Le Figaro",
+        "Libération"
+      ],
+      "keywords": [
+        "miguel",
+        "agenouiller",
+        "devant",
+        "diaz",
+        "empire",
+        "canel",
+        "discussion",
+        "havane"
+      ],
+      "match_score": 0.3669,
+      "match_floor": 0.3669,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "3e8e45b04809",
+      "title": "Hongrie: Un homme tue une fillette rom de 9 ans",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Deutsche Welle",
+        "The Guardian"
+      ],
+      "keywords": [
+        "hongrie",
+        "magyar",
+        "raciste",
+        "peter",
+        "rom",
+        "fillette",
+        "soupconne",
+        "homme"
+      ],
+      "match_score": 0.4262,
+      "match_floor": 0.4262,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "378f613d4c57",
@@ -131,8 +197,8 @@
         "trump",
         "apre"
       ],
-      "match_score": 0.3837,
-      "match_floor": 0.3837,
+      "match_score": 0.3836,
+      "match_floor": 0.3836,
       "match_label": "À vérifier"
     },
     {
@@ -145,87 +211,18 @@
         "The New York Times"
       ],
       "keywords": [
-        "metre",
-        "rendait",
-        "bus",
         "georgie",
+        "rendait",
+        "metre",
+        "bus",
         "turquie",
         "vehicule",
         "nouvel",
         "personne"
       ],
-      "match_score": 0.4427,
-      "match_floor": 0.4427,
+      "match_score": 0.4425,
+      "match_floor": 0.4425,
       "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "29847d71c86e",
-      "title": "Un journaliste d'Al Jazeera tué dans une grève contre un hôtel au Soudan",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "The New York Times"
-      ],
-      "keywords": [
-        "soudan",
-        "jazeera",
-        "cameraman",
-        "hassan",
-        "hotel",
-        "tue",
-        "drone",
-        "contre"
-      ],
-      "match_score": 0.5163,
-      "match_floor": 0.5163,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "f4f7daa24145",
-      "title": "Cuba : le président Miguel Díaz-Canel refuse de «s’agenouiller devant l’empire» américain",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Figaro",
-        "Libération"
-      ],
-      "keywords": [
-        "miguel",
-        "canel",
-        "diaz",
-        "agenouiller",
-        "empire",
-        "discussion",
-        "devant",
-        "cubain"
-      ],
-      "match_score": 0.3669,
-      "match_floor": 0.3669,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "65dd7e405cda",
-      "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Monde",
-        "RFI"
-      ],
-      "keywords": [
-        "unie",
-        "guterre",
-        "antonio",
-        "nation",
-        "mandat",
-        "secretaire",
-        "onu",
-        "general"
-      ],
-      "match_score": 0.2663,
-      "match_floor": 0.2663,
-      "match_label": "À vérifier"
     },
     {
       "id": "02591c64570a",
@@ -240,14 +237,14 @@
         "wang",
         "alexandr",
         "stupide",
-        "qualifie",
         "excuse",
         "utilise",
+        "qualifie",
         "langage",
         "meta"
       ],
-      "match_score": 0.3635,
-      "match_floor": 0.3635,
+      "match_score": 0.3634,
+      "match_floor": 0.3634,
       "match_label": "À vérifier"
     },
     {
@@ -260,17 +257,17 @@
         "The War Zone"
       ],
       "keywords": [
-        "dynamic",
         "m1e3",
         "char",
         "abram",
+        "dynamic",
         "prototype",
         "land",
         "generation",
         "general"
       ],
-      "match_score": 0.4146,
-      "match_floor": 0.4146,
+      "match_score": 0.4148,
+      "match_floor": 0.4148,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -283,17 +280,17 @@
         "The Verge"
       ],
       "keywords": [
+        "snapchat",
         "quotidienne",
         "adolescent",
-        "snapchat",
         "accepte",
-        "enfant",
         "limite",
+        "enfant",
         "temp",
         "dollar"
       ],
-      "match_score": 0.362,
-      "match_floor": 0.362,
+      "match_score": 0.3618,
+      "match_floor": 0.3618,
       "match_label": "À vérifier"
     },
     {
@@ -313,25 +310,134 @@
         "apparu",
         "premier"
       ],
-      "match_score": 0.2996,
-      "match_floor": 0.2996,
+      "match_score": 0.2991,
+      "match_floor": 0.2991,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 5,
-      "matched_index": 2,
-      "score": 0.463,
+      "article_index": 7,
+      "matched_index": 1,
+      "score": 0.4923,
+      "title_jaccard": 0.5385,
+      "title_overlap": 0.7,
+      "description_jaccard": 0.1724,
+      "shared_terms": [
+        "kharkiv",
+        "enfant",
+        "tue",
+        "treve",
+        "ukraine",
+        "drone",
+        "russie",
+        "nouvel",
+        "frappe"
+      ],
+      "shared_title_terms": [
+        "enfant",
+        "frappe",
+        "kharkiv",
+        "russie",
+        "treve",
+        "tue",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "drone",
+        "enfant",
+        "frappe",
+        "kharkiv",
+        "nouvel",
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 12,
+      "matched_index": 9,
+      "score": 0.4262,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.3191,
+      "shared_terms": [
+        "hongrie",
+        "magyar",
+        "raciste",
+        "peter",
+        "rom",
+        "fillette",
+        "soupconne",
+        "homme",
+        "publie",
+        "media",
+        "ministre",
+        "menace"
+      ],
+      "shared_title_terms": [
+        "ans",
+        "fillette",
+        "homme",
+        "rom"
+      ],
+      "anchor_terms": [
+        "attaque",
+        "fillette",
+        "homme",
+        "hongrie",
+        "magyar",
+        "media",
+        "menace",
+        "ministre",
+        "peter",
+        "publie",
+        "raciste",
+        "soupconne"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 14,
+      "matched_index": 6,
+      "score": 0.3153,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0465,
+      "shared_terms": [
+        "ile",
+        "havane",
+        "cuba",
+        "frappe",
+        "apre"
+      ],
+      "shared_title_terms": [
+        "apre",
+        "cuba",
+        "frappe"
+      ],
+      "anchor_terms": [
+        "apre",
+        "cuba",
+        "frappe",
+        "havane"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 15,
+      "matched_index": 13,
+      "score": 0.4166,
       "title_jaccard": 0.5,
       "title_overlap": 0.7143,
       "description_jaccard": 0.1304,
       "shared_terms": [
-        "cachemire",
         "avalanche",
+        "cachemire",
         "village",
-        "mort",
         "dizaine",
+        "mort",
         "frappe",
         "apre"
       ],
@@ -354,9 +460,9 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 6,
-      "matched_index": 5,
-      "score": 0.5904,
+      "article_index": 16,
+      "matched_index": 15,
+      "score": 0.532,
       "title_jaccard": 0.6,
       "title_overlap": 0.8571,
       "description_jaccard": 0.2941,
@@ -364,10 +470,10 @@
         "burie",
         "valley",
         "kashmir",
-        "avalanche",
         "remote",
-        "village",
+        "avalanche",
         "dozen",
+        "village",
         "least",
         "after"
       ],
@@ -392,17 +498,17 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 6,
-      "matched_index": 2,
-      "score": 0.4434,
+      "article_index": 16,
+      "matched_index": 13,
+      "score": 0.4433,
       "title_jaccard": 0.3636,
       "title_overlap": 0.5714,
       "description_jaccard": 0.2857,
       "shared_terms": [
         "tuee",
-        "cachemire",
-        "avalanche",
         "ait",
+        "avalanche",
+        "cachemire",
         "village",
         "dizaine",
         "personne",
@@ -427,44 +533,17 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 38,
-      "matched_index": 3,
-      "score": 0.3155,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.0465,
-      "shared_terms": [
-        "ile",
-        "havane",
-        "cuba",
-        "frappe",
-        "apre"
-      ],
-      "shared_title_terms": [
-        "apre",
-        "cuba",
-        "frappe"
-      ],
-      "anchor_terms": [
-        "apre",
-        "cuba",
-        "frappe",
-        "havane"
-      ],
-      "delta_hours": 0.8
-    },
-    {
-      "article_index": 42,
-      "matched_index": 24,
-      "score": 0.2715,
+      "article_index": 48,
+      "matched_index": 32,
+      "score": 0.2713,
       "title_jaccard": 0.2,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0741,
       "shared_terms": [
         "jump",
         "oil",
-        "major",
         "price",
+        "major",
         "iran",
         "report",
         "president",
@@ -487,15 +566,42 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 57,
-      "matched_index": 24,
-      "score": 0.3671,
+      "article_index": 54,
+      "matched_index": 5,
+      "score": 0.4392,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0909,
+      "shared_terms": [
+        "jazeera",
+        "sudan",
+        "journalist",
+        "killed"
+      ],
+      "shared_title_terms": [
+        "jazeera",
+        "journalist",
+        "killed",
+        "sudan"
+      ],
+      "anchor_terms": [
+        "jazeera",
+        "journalist",
+        "killed",
+        "sudan"
+      ],
+      "delta_hours": 1.5
+    },
+    {
+      "article_index": 60,
+      "matched_index": 32,
+      "score": 0.3668,
       "title_jaccard": 0.2941,
       "title_overlap": 0.7143,
       "description_jaccard": 0.0417,
       "shared_terms": [
-        "oil",
         "weighing",
+        "oil",
         "iran",
         "president",
         "strike",
@@ -518,9 +624,9 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 57,
-      "matched_index": 42,
-      "score": 0.263,
+      "article_index": 60,
+      "matched_index": 48,
+      "score": 0.2628,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0526,
@@ -545,52 +651,25 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 68,
-      "matched_index": 12,
-      "score": 0.27,
-      "title_jaccard": 0.2667,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0345,
-      "shared_terms": [
-        "cubain",
-        "havane",
-        "americaine",
-        "frappe"
-      ],
-      "shared_title_terms": [
-        "americaine",
-        "cubain",
-        "frappe",
-        "havane"
-      ],
-      "anchor_terms": [
-        "americaine",
-        "cubain",
-        "frappe",
-        "havane"
-      ],
-      "delta_hours": 1.4
-    },
-    {
-      "article_index": 68,
-      "matched_index": 54,
+      "article_index": 71,
+      "matched_index": 8,
       "score": 0.3669,
       "title_jaccard": 0.2353,
       "title_overlap": 0.4,
       "description_jaccard": 0.2353,
       "shared_terms": [
         "miguel",
-        "canel",
-        "diaz",
         "agenouiller",
-        "empire",
-        "discussion",
         "devant",
-        "cubain",
+        "diaz",
+        "empire",
+        "canel",
+        "discussion",
         "havane",
+        "cubain",
         "donald",
         "president",
-        "americaine"
+        "decembre"
       ],
       "shared_title_terms": [
         "agenouiller",
@@ -612,12 +691,12 @@
         "president",
         "trump"
       ],
-      "delta_hours": 0.2
+      "delta_hours": 1.9
     },
     {
-      "article_index": 74,
-      "matched_index": 18,
-      "score": 0.2752,
+      "article_index": 77,
+      "matched_index": 28,
+      "score": 0.2748,
       "title_jaccard": 0.25,
       "title_overlap": 0.4,
       "description_jaccard": 0.0192,
@@ -642,9 +721,9 @@
       "delta_hours": 1.8
     },
     {
-      "article_index": 74,
-      "matched_index": 46,
-      "score": 0.3069,
+      "article_index": 77,
+      "matched_index": 51,
+      "score": 0.3063,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0323,
@@ -673,19 +752,19 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 78,
-      "matched_index": 6,
-      "score": 0.4346,
+      "article_index": 81,
+      "matched_index": 16,
+      "score": 0.4344,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.5625,
       "shared_terms": [
         "buried",
         "kashmir",
-        "avalanche",
-        "killed",
         "remote",
+        "avalanche",
         "village",
+        "killed",
         "least",
         "people",
         "after"
@@ -709,19 +788,19 @@
       "delta_hours": 2.3
     },
     {
-      "article_index": 78,
-      "matched_index": 2,
-      "score": 0.304,
+      "article_index": 81,
+      "matched_index": 13,
+      "score": 0.3038,
       "title_jaccard": 0.1333,
       "title_overlap": 0.25,
       "description_jaccard": 0.3,
       "shared_terms": [
         "himalayan",
         "kashmir",
-        "killed",
-        "avalanche",
         "remote",
+        "avalanche",
         "village",
+        "killed",
         "least",
         "people",
         "after"
@@ -742,16 +821,16 @@
       "delta_hours": 2.4
     },
     {
-      "article_index": 78,
-      "matched_index": 5,
-      "score": 0.2998,
+      "article_index": 81,
+      "matched_index": 15,
+      "score": 0.2701,
       "title_jaccard": 0.2,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1905,
       "shared_terms": [
         "kashmir",
-        "avalanche",
         "remote",
+        "avalanche",
         "village",
         "least",
         "after"
@@ -771,17 +850,17 @@
       "delta_hours": 2.3
     },
     {
-      "article_index": 80,
-      "matched_index": 29,
-      "score": 0.4427,
+      "article_index": 83,
+      "matched_index": 37,
+      "score": 0.4425,
       "title_jaccard": 0.375,
       "title_overlap": 0.6,
       "description_jaccard": 0.2778,
       "shared_terms": [
-        "metre",
-        "rendait",
-        "bus",
         "georgie",
+        "rendait",
+        "metre",
+        "bus",
         "turquie",
         "vehicule",
         "nouvel",
@@ -804,18 +883,18 @@
       "delta_hours": 1.9
     },
     {
-      "article_index": 90,
-      "matched_index": 49,
-      "score": 0.5163,
+      "article_index": 93,
+      "matched_index": 54,
+      "score": 0.515,
       "title_jaccard": 0.625,
       "title_overlap": 0.8333,
       "description_jaccard": 0.0323,
       "shared_terms": [
-        "jazeera",
+        "hotel",
         "cameraman",
         "hassan",
+        "jazeera",
         "sudan",
-        "hotel",
         "killed",
         "drone",
         "strike"
@@ -838,23 +917,47 @@
       "delta_hours": 1.5
     },
     {
-      "article_index": 96,
-      "matched_index": 42,
-      "score": 0.3872,
+      "article_index": 93,
+      "matched_index": 5,
+      "score": 0.3015,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0526,
+      "shared_terms": [
+        "jazeera",
+        "sudan",
+        "killed"
+      ],
+      "shared_title_terms": [
+        "jazeera",
+        "killed",
+        "sudan"
+      ],
+      "anchor_terms": [
+        "jazeera",
+        "killed",
+        "sudan"
+      ],
+      "delta_hours": 2.9
+    },
+    {
+      "article_index": 99,
+      "matched_index": 48,
+      "score": 0.387,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.1176,
       "shared_terms": [
-        "verrouille",
         "reprendre",
-        "charge",
+        "verrouille",
         "combat",
+        "charge",
         "iran",
         "operation",
         "president",
         "americaine",
-        "frappe",
-        "trump"
+        "trump",
+        "frappe"
       ],
       "shared_title_terms": [
         "americaine",
@@ -877,9 +980,9 @@
       "delta_hours": 2.2
     },
     {
-      "article_index": 96,
-      "matched_index": 57,
-      "score": 0.2965,
+      "article_index": 99,
+      "matched_index": 60,
+      "score": 0.2962,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
       "description_jaccard": 0.0645,
@@ -888,8 +991,8 @@
         "iran",
         "president",
         "contre",
-        "frappe",
         "trump",
+        "frappe",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -908,22 +1011,22 @@
       "delta_hours": 1.7
     },
     {
-      "article_index": 96,
-      "matched_index": 24,
-      "score": 0.2425,
+      "article_index": 99,
+      "matched_index": 32,
+      "score": 0.2423,
       "title_jaccard": 0.1304,
       "title_overlap": 0.3,
       "description_jaccard": 0.2105,
       "shared_terms": [
         "majeure",
-        "information",
         "lesquelle",
-        "donald",
+        "information",
         "iran",
+        "donald",
         "president",
         "contre",
-        "frappe",
         "trump",
+        "frappe",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -944,53 +1047,151 @@
     },
     {
       "article_index": 99,
-      "matched_index": 84,
-      "score": 0.2663,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.3636,
-      "description_jaccard": 0.0556,
+      "matched_index": 56,
+      "score": 0.4199,
+      "title_jaccard": 0.3571,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.25,
       "shared_terms": [
-        "unie",
-        "guterre",
-        "antonio",
-        "nation",
-        "mandat",
-        "secretaire",
-        "onu",
-        "general"
+        "araghchi",
+        "renewed",
+        "abba",
+        "foreign",
+        "minister",
+        "iran",
+        "report",
+        "president",
+        "strike",
+        "trump"
       ],
       "shared_title_terms": [
-        "antonio",
-        "general",
-        "guterre",
-        "onu"
+        "foreign",
+        "iran",
+        "minister",
+        "renewed",
+        "strike"
       ],
       "anchor_terms": [
-        "antonio",
-        "general",
-        "guterre",
-        "mandat",
-        "nation",
-        "onu",
-        "unie"
+        "abba",
+        "araghchi",
+        "foreign",
+        "iran",
+        "minister",
+        "president",
+        "renewed",
+        "report",
+        "strike",
+        "trump"
       ],
-      "delta_hours": 0.8
+      "delta_hours": 1.9
     },
     {
-      "article_index": 104,
-      "matched_index": 18,
-      "score": 0.3138,
+      "article_index": 100,
+      "matched_index": 7,
+      "score": 0.6207,
+      "title_jaccard": 0.6364,
+      "title_overlap": 0.875,
+      "description_jaccard": 0.3784,
+      "shared_terms": [
+        "viole",
+        "artillerie",
+        "rapportant",
+        "entree",
+        "kharkiv",
+        "centaine",
+        "accuse",
+        "vigueur",
+        "treve",
+        "ukraine",
+        "drone",
+        "pendant"
+      ],
+      "shared_title_terms": [
+        "drone",
+        "frappe",
+        "kharkiv",
+        "pendant",
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "accuse",
+        "artillerie",
+        "attaque",
+        "centaine",
+        "drone",
+        "entree",
+        "force",
+        "frappe",
+        "kharkiv",
+        "nouvel",
+        "pendant",
+        "rapportant",
+        "russie",
+        "treve",
+        "ukraine",
+        "vigueur",
+        "viole"
+      ],
+      "delta_hours": 3.5
+    },
+    {
+      "article_index": 100,
+      "matched_index": 1,
+      "score": 0.4307,
+      "title_jaccard": 0.3846,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.2619,
+      "shared_terms": [
+        "kharkiv",
+        "ville",
+        "treve",
+        "ukraine",
+        "drone",
+        "russie",
+        "nouvel",
+        "deux",
+        "decembre",
+        "frappe",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "frappe",
+        "kharkiv",
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "decembre",
+        "deux",
+        "drone",
+        "frappe",
+        "kharkiv",
+        "nouvel",
+        "russie",
+        "treve",
+        "ukraine",
+        "ville"
+      ],
+      "delta_hours": 3.6
+    },
+    {
+      "article_index": 106,
+      "matched_index": 28,
+      "score": 0.3135,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0725,
       "shared_terms": [
-        "holiday",
         "moscow",
+        "holiday",
         "prisoner",
         "enter",
         "hour",
-        "treve",
         "day",
+        "treve",
         "ukraine",
         "russia",
         "new"
@@ -1012,9 +1213,9 @@
       "delta_hours": 3.3
     },
     {
-      "article_index": 104,
-      "matched_index": 74,
-      "score": 0.4269,
+      "article_index": 106,
+      "matched_index": 77,
+      "score": 0.4265,
       "title_jaccard": 0.5,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0333,
@@ -1046,9 +1247,9 @@
       "delta_hours": 1.5
     },
     {
-      "article_index": 104,
-      "matched_index": 46,
-      "score": 0.2761,
+      "article_index": 106,
+      "matched_index": 51,
+      "score": 0.2758,
       "title_jaccard": 0.2143,
       "title_overlap": 0.375,
       "description_jaccard": 0.0526,
@@ -1076,9 +1277,9 @@
       "delta_hours": 2.5
     },
     {
-      "article_index": 105,
-      "matched_index": 19,
-      "score": 0.3837,
+      "article_index": 107,
+      "matched_index": 29,
+      "score": 0.3836,
       "title_jaccard": 0.3636,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0588,
@@ -1106,17 +1307,17 @@
       "delta_hours": 3.4
     },
     {
-      "article_index": 118,
-      "matched_index": 94,
-      "score": 0.4048,
+      "article_index": 119,
+      "matched_index": 97,
+      "score": 0.4047,
       "title_jaccard": 0.4615,
       "title_overlap": 0.75,
       "description_jaccard": 0.0962,
       "shared_terms": [
         "automobile",
+        "interdisant",
         "preoccupation",
         "voiture",
-        "interdisant",
         "emploi",
         "loi",
         "signe",
@@ -1149,39 +1350,100 @@
       "delta_hours": 3.1
     },
     {
-      "article_index": 140,
-      "matched_index": 18,
-      "score": 0.2903,
-      "title_jaccard": 0.1667,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.1346,
+      "article_index": 141,
+      "matched_index": 100,
+      "score": 0.3669,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.1818,
       "shared_terms": [
         "echange",
-        "prisonnier",
+        "vigueur",
         "treve",
         "ukraine",
-        "guerre",
         "russie",
-        "jour"
+        "nouvel",
+        "deux",
+        "apre"
       ],
       "shared_title_terms": [
+        "russie",
         "treve",
         "ukraine"
       ],
       "anchor_terms": [
+        "apre",
+        "deux",
         "echange",
+        "nouvel",
+        "russie",
+        "treve",
+        "ukraine",
+        "vigueur"
+      ],
+      "delta_hours": 8.3
+    },
+    {
+      "article_index": 141,
+      "matched_index": 7,
+      "score": 0.3497,
+      "title_jaccard": 0.2727,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.1786,
+      "shared_terms": [
+        "vigueur",
+        "treve",
+        "ukraine",
         "guerre",
-        "prisonnier",
+        "russie",
+        "nouvel"
+      ],
+      "shared_title_terms": [
         "russie",
         "treve",
         "ukraine"
       ],
-      "delta_hours": 11.2
+      "anchor_terms": [
+        "nouvel",
+        "russie",
+        "treve",
+        "ukraine",
+        "vigueur"
+      ],
+      "delta_hours": 11.7
     },
     {
-      "article_index": 140,
-      "matched_index": 104,
-      "score": 0.4067,
+      "article_index": 141,
+      "matched_index": 1,
+      "score": 0.3442,
+      "title_jaccard": 0.2727,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.1667,
+      "shared_terms": [
+        "treve",
+        "ukraine",
+        "russie",
+        "nouvel",
+        "deux"
+      ],
+      "shared_title_terms": [
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "deux",
+        "nouvel",
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 11.9
+    },
+    {
+      "article_index": 141,
+      "matched_index": 106,
+      "score": 0.4062,
       "title_jaccard": 0.3,
       "title_overlap": 0.75,
       "description_jaccard": 0.1724,
@@ -1211,9 +1473,9 @@
       "delta_hours": 7.9
     },
     {
-      "article_index": 140,
-      "matched_index": 74,
-      "score": 0.3661,
+      "article_index": 141,
+      "matched_index": 77,
+      "score": 0.3655,
       "title_jaccard": 0.2727,
       "title_overlap": 0.75,
       "description_jaccard": 0.0769,
@@ -1238,16 +1500,16 @@
       "delta_hours": 9.4
     },
     {
-      "article_index": 140,
-      "matched_index": 46,
-      "score": 0.3281,
+      "article_index": 141,
+      "matched_index": 51,
+      "score": 0.3274,
       "title_jaccard": 0.1818,
       "title_overlap": 0.5,
       "description_jaccard": 0.2258,
       "shared_terms": [
         "echange",
-        "vigueur",
         "prisonnier",
+        "vigueur",
         "treve",
         "ukraine",
         "guerre",
@@ -1269,9 +1531,9 @@
       "delta_hours": 10.4
     },
     {
-      "article_index": 167,
-      "matched_index": 129,
-      "score": 0.371,
+      "article_index": 168,
+      "matched_index": 130,
+      "score": 0.3709,
       "title_jaccard": 0.4,
       "title_overlap": 0.6,
       "description_jaccard": 0.0,
@@ -1303,17 +1565,17 @@
       "delta_hours": 10.7
     },
     {
-      "article_index": 181,
-      "matched_index": 155,
-      "score": 0.3635,
+      "article_index": 182,
+      "matched_index": 156,
+      "score": 0.3634,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.0784,
       "shared_terms": [
-        "slur",
         "stupid",
         "wang",
         "alexandr",
+        "slur",
         "language",
         "using",
         "meta",
@@ -1341,21 +1603,21 @@
       "delta_hours": 4.4
     },
     {
-      "article_index": 183,
-      "matched_index": 169,
-      "score": 0.362,
+      "article_index": 184,
+      "matched_index": 170,
+      "score": 0.3618,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
       "description_jaccard": 0.1429,
       "shared_terms": [
-        "settlement",
         "snapchat",
         "teen",
-        "child",
-        "limit",
+        "settlement",
         "pay",
-        "safety",
+        "limit",
+        "child",
         "daily",
+        "safety",
         "state",
         "time"
       ],
@@ -1379,20 +1641,20 @@
       "delta_hours": 2.6
     },
     {
-      "article_index": 218,
-      "matched_index": 164,
-      "score": 0.4146,
+      "article_index": 219,
+      "matched_index": 165,
+      "score": 0.4148,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
-        "dynamic",
-        "m1e3",
         "tank",
+        "m1e3",
         "abram",
-        "army",
-        "prototype",
+        "dynamic",
         "gen",
+        "prototype",
+        "army",
         "land",
         "general",
         "next",
@@ -1420,9 +1682,9 @@
       "delta_hours": 18.2
     },
     {
-      "article_index": 238,
-      "matched_index": 237,
-      "score": 0.2996,
+      "article_index": 239,
+      "matched_index": 238,
+      "score": 0.2991,
       "title_jaccard": 0.2,
       "title_overlap": 0.5,
       "description_jaccard": 0.1296,
