@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T02:45:14.766514+00:00",
+  "generated_at": "2026-12-31T03:00:07.001803+00:00",
   "input_article_count": 271,
   "valid_unique_article_count": 271,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 15,
-  "grouped_article_count": 38,
-  "unmatched_article_count": 233,
+  "event_count": 16,
+  "grouped_article_count": 40,
+  "unmatched_article_count": 231,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
@@ -28,7 +28,7 @@
         "treve",
         "ukraine"
       ],
-      "match_score": 0.293,
+      "match_score": 0.2929,
       "match_floor": 0.244,
       "match_label": "À vérifier"
     },
@@ -44,8 +44,8 @@
         "RFI"
       ],
       "keywords": [
-        "constitutionnel",
         "valide",
+        "constitutionnel",
         "budget",
         "conseil"
       ],
@@ -90,7 +90,7 @@
         "apre"
       ],
       "match_score": 0.3389,
-      "match_floor": 0.3017,
+      "match_floor": 0.3016,
       "match_label": "À vérifier"
     },
     {
@@ -104,16 +104,16 @@
       ],
       "keywords": [
         "sebastien",
+        "legislative",
         "assemblee",
         "lecornu",
-        "legislative",
         "precedent",
         "election",
-        "internet",
-        "vague"
+        "vague",
+        "internet"
       ],
-      "match_score": 0.3569,
-      "match_floor": 0.3569,
+      "match_score": 0.357,
+      "match_floor": 0.357,
       "match_label": "À vérifier"
     },
     {
@@ -126,14 +126,14 @@
         "Deutsche Welle"
       ],
       "keywords": [
-        "hezbollah",
         "liban",
+        "hezbollah",
         "nord",
         "arme",
         "frappe"
       ],
-      "match_score": 0.3274,
-      "match_floor": 0.3274,
+      "match_score": 0.3276,
+      "match_floor": 0.3276,
       "match_label": "À vérifier"
     },
     {
@@ -149,11 +149,11 @@
         "truth",
         "100",
         "message",
+        "juge",
         "probablement",
         "acce",
-        "juge",
         "payer",
-        "000"
+        "federal"
       ],
       "match_score": 0.347,
       "match_floor": 0.347,
@@ -194,8 +194,8 @@
         "frappe",
         "apre"
       ],
-      "match_score": 0.3507,
-      "match_floor": 0.3507,
+      "match_score": 0.3506,
+      "match_floor": 0.3506,
       "match_label": "À vérifier"
     },
     {
@@ -232,16 +232,39 @@
       "keywords": [
         "alexandr",
         "wang",
-        "qualifie",
-        "langage",
         "stupide",
-        "utilise",
+        "langage",
+        "qualifie",
         "meta",
+        "utilise",
         "excuse"
       ],
       "match_score": 0.3632,
       "match_floor": 0.3632,
       "match_label": "À vérifier"
+    },
+    {
+      "id": "03b7264a3736",
+      "title": "Affaire des actions Hermès : fin des procédures judiciaires entre LVMH et l’hériter Nicolas Puech",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Le Monde",
+        "Libération"
+      ],
+      "keywords": [
+        "bernard",
+        "puech",
+        "procedure",
+        "arnault",
+        "herme",
+        "reclamait",
+        "lvmh",
+        "nicola"
+      ],
+      "match_score": 0.5918,
+      "match_floor": 0.5918,
+      "match_label": "Signal textuel fort"
     },
     {
       "id": "5889b06697d8",
@@ -253,12 +276,12 @@
         "The War Zone"
       ],
       "keywords": [
-        "abram",
-        "prototype",
-        "dynamic",
         "m1e3",
-        "char",
+        "dynamic",
+        "prototype",
+        "abram",
         "land",
+        "char",
         "generation",
         "general"
       ],
@@ -329,8 +352,8 @@
   ],
   "review_candidates": [
     {
-      "article_index": 57,
-      "matched_index": 50,
+      "article_index": 56,
+      "matched_index": 49,
       "score": 0.3665,
       "title_jaccard": 0.3571,
       "title_overlap": 0.625,
@@ -360,8 +383,8 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 61,
-      "matched_index": 59,
+      "article_index": 60,
+      "matched_index": 58,
       "score": 0.3214,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
@@ -391,8 +414,8 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 65,
-      "matched_index": 64,
+      "article_index": 64,
+      "matched_index": 63,
       "score": 0.3978,
       "title_jaccard": 0.4,
       "title_overlap": 0.8,
@@ -418,24 +441,24 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 67,
+      "article_index": 66,
       "matched_index": 10,
-      "score": 0.3569,
+      "score": 0.357,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.3143,
       "shared_terms": [
         "sebastien",
+        "legislative",
         "assemblee",
         "lecornu",
-        "legislative",
         "precedent",
         "election",
-        "internet",
         "vague",
+        "internet",
         "ministre",
-        "nationale",
         "site",
+        "nationale",
         "france"
       ],
       "shared_title_terms": [
@@ -458,15 +481,15 @@
       "delta_hours": 4.6
     },
     {
-      "article_index": 74,
-      "matched_index": 16,
-      "score": 0.3274,
+      "article_index": 73,
+      "matched_index": 15,
+      "score": 0.3276,
       "title_jaccard": 0.25,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1923,
       "shared_terms": [
-        "hezbollah",
         "liban",
+        "hezbollah",
         "nord",
         "arme",
         "frappe"
@@ -486,7 +509,7 @@
       "delta_hours": 4.4
     },
     {
-      "article_index": 83,
+      "article_index": 82,
       "matched_index": 8,
       "score": 0.2705,
       "title_jaccard": 0.2308,
@@ -512,8 +535,8 @@
       "delta_hours": 5.8
     },
     {
-      "article_index": 83,
-      "matched_index": 38,
+      "article_index": 82,
+      "matched_index": 37,
       "score": 0.2823,
       "title_jaccard": 0.1875,
       "title_overlap": 0.6,
@@ -543,9 +566,9 @@
       "delta_hours": 2.9
     },
     {
-      "article_index": 83,
-      "matched_index": 58,
-      "score": 0.3507,
+      "article_index": 82,
+      "matched_index": 57,
+      "score": 0.3506,
       "title_jaccard": 0.2667,
       "title_overlap": 0.8,
       "description_jaccard": 0.0294,
@@ -572,8 +595,8 @@
       "delta_hours": 1.4
     },
     {
-      "article_index": 90,
-      "matched_index": 53,
+      "article_index": 89,
+      "matched_index": 52,
       "score": 0.3289,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5714,
@@ -602,19 +625,69 @@
       "delta_hours": 2.4
     },
     {
+      "article_index": 94,
+      "matched_index": 88,
+      "score": 0.5918,
+      "title_jaccard": 0.6923,
+      "title_overlap": 0.9,
+      "description_jaccard": 0.1714,
+      "shared_terms": [
+        "bernard",
+        "puech",
+        "procedure",
+        "arnault",
+        "herme",
+        "reclamait",
+        "lvmh",
+        "nicola",
+        "judiciaire",
+        "affaire",
+        "euro",
+        "milliard"
+      ],
+      "shared_title_terms": [
+        "action",
+        "affaire",
+        "fin",
+        "herme",
+        "judiciaire",
+        "lvmh",
+        "nicola",
+        "procedure",
+        "puech"
+      ],
+      "anchor_terms": [
+        "action",
+        "affaire",
+        "arnault",
+        "bernard",
+        "euro",
+        "groupe",
+        "herme",
+        "judiciaire",
+        "lvmh",
+        "milliard",
+        "nicola",
+        "procedure",
+        "puech",
+        "reclamait"
+      ],
+      "delta_hours": 0.3
+    },
+    {
       "article_index": 97,
-      "matched_index": 53,
+      "matched_index": 52,
       "score": 0.4323,
       "title_jaccard": 0.4167,
       "title_overlap": 0.7143,
       "description_jaccard": 0.0976,
       "shared_terms": [
-        "penalite",
         "lapin",
-        "essentiel",
-        "taxe",
-        "rendez",
+        "penalite",
         "financiere",
+        "taxe",
+        "essentiel",
+        "rendez",
         "constitutionnel",
         "valide",
         "budget",
@@ -643,7 +716,7 @@
     },
     {
       "article_index": 97,
-      "matched_index": 90,
+      "matched_index": 89,
       "score": 0.2446,
       "title_jaccard": 0.1667,
       "title_overlap": 0.3,
@@ -675,7 +748,7 @@
     },
     {
       "article_index": 104,
-      "matched_index": 53,
+      "matched_index": 52,
       "score": 0.6213,
       "title_jaccard": 0.8571,
       "title_overlap": 1.0,
@@ -714,8 +787,8 @@
       "title_overlap": 0.8333,
       "description_jaccard": 0.0652,
       "shared_terms": [
-        "essentiel",
         "sociale",
+        "essentiel",
         "constitutionnel",
         "valide",
         "budget",
@@ -742,7 +815,7 @@
     },
     {
       "article_index": 104,
-      "matched_index": 90,
+      "matched_index": 89,
       "score": 0.2793,
       "title_jaccard": 0.2143,
       "title_overlap": 0.5,
@@ -767,16 +840,16 @@
     },
     {
       "article_index": 107,
-      "matched_index": 49,
-      "score": 0.3802,
+      "matched_index": 48,
+      "score": 0.3803,
       "title_jaccard": 0.4706,
       "title_overlap": 0.6667,
       "description_jaccard": 0.04,
       "shared_terms": [
-        "enfant",
         "500",
-        "payer",
+        "enfant",
         "accepte",
+        "payer",
         "jusqu",
         "dollar",
         "million",
@@ -805,16 +878,16 @@
     },
     {
       "article_index": 113,
-      "matched_index": 49,
-      "score": 0.3163,
+      "matched_index": 48,
+      "score": 0.3162,
       "title_jaccard": 0.3684,
       "title_overlap": 0.5385,
       "description_jaccard": 0.0,
       "shared_terms": [
         "sociaux",
         "snap",
-        "payer",
         "accepte",
+        "payer",
         "media",
         "dollar",
         "million"
@@ -848,8 +921,8 @@
       "description_jaccard": 0.0435,
       "shared_terms": [
         "adolescent",
-        "payer",
         "accepte",
+        "payer",
         "dollar",
         "million"
       ],
@@ -870,7 +943,7 @@
     },
     {
       "article_index": 115,
-      "matched_index": 44,
+      "matched_index": 43,
       "score": 0.2701,
       "title_jaccard": 0.2222,
       "title_overlap": 0.5,
@@ -878,8 +951,8 @@
       "shared_terms": [
         "hack",
         "cyberattack",
-        "data",
-        "security"
+        "security",
+        "data"
       ],
       "shared_title_terms": [
         "cyberattack",
@@ -896,18 +969,18 @@
     {
       "article_index": 120,
       "matched_index": 109,
-      "score": 0.3138,
+      "score": 0.3139,
       "title_jaccard": 0.2941,
       "title_overlap": 0.4545,
       "description_jaccard": 0.0328,
       "shared_terms": [
         "spender",
-        "boss",
-        "owner",
         "cows",
+        "owner",
         "milk",
-        "kering",
+        "boss",
         "gucci",
+        "kering",
         "like",
         "comment",
         "after"
@@ -933,20 +1006,20 @@
     {
       "article_index": 128,
       "matched_index": 109,
-      "score": 0.4012,
+      "score": 0.4013,
       "title_jaccard": 0.4,
       "title_overlap": 0.6,
       "description_jaccard": 0.0984,
       "shared_terms": [
-        "describing",
-        "luxury",
-        "milked",
         "crazie",
+        "luxury",
+        "describing",
+        "milked",
         "cows",
         "meo",
+        "gucci",
         "luca",
         "kering",
-        "gucci",
         "customer",
         "top",
         "client"
@@ -975,14 +1048,14 @@
     {
       "article_index": 128,
       "matched_index": 120,
-      "score": 0.3017,
+      "score": 0.3016,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "kering",
         "gucci",
         "vache",
+        "kering",
         "excuse",
         "dit",
         "apre"
@@ -1003,15 +1076,15 @@
     },
     {
       "article_index": 129,
-      "matched_index": 85,
+      "matched_index": 84,
       "score": 0.3632,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.0784,
       "shared_terms": [
         "alexandr",
-        "slur",
         "wang",
+        "slur",
         "language",
         "stupid",
         "meta",
@@ -1041,7 +1114,7 @@
     },
     {
       "article_index": 150,
-      "matched_index": 50,
+      "matched_index": 49,
       "score": 0.2974,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
@@ -1068,7 +1141,7 @@
     },
     {
       "article_index": 150,
-      "matched_index": 57,
+      "matched_index": 56,
       "score": 0.2607,
       "title_jaccard": 0.2143,
       "title_overlap": 0.5,
@@ -1093,8 +1166,8 @@
     },
     {
       "article_index": 150,
-      "matched_index": 65,
-      "score": 0.3784,
+      "matched_index": 64,
+      "score": 0.3783,
       "title_jaccard": 0.375,
       "title_overlap": 0.6,
       "description_jaccard": 0.0909,
@@ -1119,7 +1192,7 @@
     },
     {
       "article_index": 150,
-      "matched_index": 64,
+      "matched_index": 63,
       "score": 0.2797,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
@@ -1150,8 +1223,8 @@
       "description_jaccard": 0.0227,
       "shared_terms": [
         "gambling",
-        "prediction",
         "offer",
+        "prediction",
         "contract",
         "market"
       ],
@@ -1176,11 +1249,11 @@
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
-        "abram",
-        "prototype",
-        "tank",
-        "dynamic",
         "m1e3",
+        "dynamic",
+        "tank",
+        "prototype",
+        "abram",
         "land",
         "army",
         "gen",
@@ -1211,7 +1284,7 @@
     },
     {
       "article_index": 206,
-      "matched_index": 40,
+      "matched_index": 39,
       "score": 0.347,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5714,
@@ -1220,15 +1293,15 @@
         "truth",
         "100",
         "message",
+        "juge",
         "probablement",
         "acce",
-        "juge",
         "payer",
-        "000",
         "federal",
+        "000",
+        "donald",
         "public",
-        "social",
-        "donald"
+        "social"
       ],
       "shared_title_terms": [
         "juge",
@@ -1264,9 +1337,9 @@
         "steal",
         "employee",
         "gemini",
-        "hacker",
-        "code",
         "cyber",
+        "code",
+        "hacker",
         "google",
         "attack",
         "after"
