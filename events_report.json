@@ -1,39 +1,16 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T19:30:09.376272+00:00",
+  "generated_at": "2026-12-31T19:45:10.619463+00:00",
   "input_article_count": 262,
   "valid_unique_article_count": 262,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 17,
-  "grouped_article_count": 45,
-  "unmatched_article_count": 217,
+  "event_count": 15,
+  "grouped_article_count": 40,
+  "unmatched_article_count": 222,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
-    {
-      "id": "1a474733f1be",
-      "title": "EN DIRECT - «Nous n’avons pas tout réussi, j’en prends ma part», reconnaît Emmanuel Macron lors de ses derniers vœux aux Français",
-      "article_count": 5,
-      "source_count": 5,
-      "sources": [
-        "franceinfo",
-        "Le Figaro",
-        "Le Monde",
-        "Libération",
-        "RFI"
-      ],
-      "keywords": [
-        "emmanuel",
-        "macron",
-        "chef",
-        "dernier",
-        "etat"
-      ],
-      "match_score": 0.3235,
-      "match_floor": 0.2414,
-      "match_label": "À vérifier"
-    },
     {
       "id": "029b6a5cb43d",
       "title": "Trump signe une loi visant la technologie des véhicules chinois par crainte de la sécurité américaine",
@@ -48,15 +25,37 @@
       "keywords": [
         "interdisant",
         "washington",
-        "preoccupation",
         "emploi",
+        "preoccupation",
         "automobile",
-        "legislation",
         "voiture",
-        "signe"
+        "legislation",
+        "interdit"
       ],
-      "match_score": 0.3065,
+      "match_score": 0.3064,
       "match_floor": 0.254,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "9dcf27c69b9c",
+      "title": "EN DIRECT - «Le temps passera, l’Histoire jugera», estime Emmanuel Macron lors de ses derniers vœux aux Français",
+      "article_count": 4,
+      "source_count": 4,
+      "sources": [
+        "franceinfo",
+        "Le Figaro",
+        "Libération",
+        "RFI"
+      ],
+      "keywords": [
+        "macron",
+        "emmanuel",
+        "chef",
+        "dernier",
+        "etat"
+      ],
+      "match_score": 0.3246,
+      "match_floor": 0.2525,
       "match_label": "À vérifier"
     },
     {
@@ -75,7 +74,7 @@
         "americaine",
         "apre"
       ],
-      "match_score": 0.3121,
+      "match_score": 0.3122,
       "match_floor": 0.2558,
       "match_label": "À vérifier"
     },
@@ -95,8 +94,8 @@
         "frappe",
         "trump"
       ],
-      "match_score": 0.2868,
-      "match_floor": 0.2753,
+      "match_score": 0.2871,
+      "match_floor": 0.2756,
       "match_label": "À vérifier"
     },
     {
@@ -110,14 +109,14 @@
         "The New York Times"
       ],
       "keywords": [
-        "cachemire",
         "avalanche",
+        "cachemire",
         "village",
         "apre"
       ],
-      "match_score": 0.3312,
-      "match_floor": 0.2713,
-      "match_label": "À vérifier"
+      "match_score": 0.3567,
+      "match_floor": 0.3014,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "18e2c6111a50",
@@ -131,12 +130,12 @@
       ],
       "keywords": [
         "treve",
-        "ukraine",
         "russie",
+        "ukraine",
         "jour"
       ],
-      "match_score": 0.3306,
-      "match_floor": 0.2784,
+      "match_score": 0.3023,
+      "match_floor": 0.2565,
       "match_label": "À vérifier"
     },
     {
@@ -150,8 +149,8 @@
       ],
       "keywords": [
         "parade",
-        "californie",
         "rose",
+        "californie",
         "tempete",
         "etat"
       ],
@@ -172,8 +171,8 @@
         "celebration",
         "nouvel"
       ],
-      "match_score": 0.2876,
-      "match_floor": 0.2876,
+      "match_score": 0.2878,
+      "match_floor": 0.2878,
       "match_label": "À vérifier"
     },
     {
@@ -187,60 +186,17 @@
       ],
       "keywords": [
         "lyceen",
+        "ouverte",
         "combary",
         "nathanael",
-        "ouverte",
         "enquete",
         "mouvement",
         "mort",
         "menace"
       ],
-      "match_score": 0.5621,
-      "match_floor": 0.5621,
+      "match_score": 0.5619,
+      "match_floor": 0.5619,
       "match_label": "Signal textuel fort"
-    },
-    {
-      "id": "dd6b4de86819",
-      "title": "Parcoursup, Assemblée nationale, Beauvau... La semaine noire des services publics, criblés par les cyberattaques",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "France 24",
-        "Le Figaro"
-      ],
-      "keywords": [
-        "public",
-        "cyberattaque",
-        "site",
-        "service",
-        "ete"
-      ],
-      "match_score": 0.2844,
-      "match_floor": 0.2844,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "2e81b30f2768",
-      "title": "Paris : la préfecture de police annonce l’interdiction des rassemblements près de lycées et sites universitaires dès lundi",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Le Figaro",
-        "Libération"
-      ],
-      "keywords": [
-        "rassemblement",
-        "universitaire",
-        "prefecture",
-        "lycee",
-        "inclu",
-        "rentree",
-        "police",
-        "capitale"
-      ],
-      "match_score": 0.4721,
-      "match_floor": 0.4721,
-      "match_label": "Signal textuel modéré"
     },
     {
       "id": "6f1d6c434ef2",
@@ -252,17 +208,17 @@
         "Libération"
       ],
       "keywords": [
+        "akbar",
         "strasbourg",
+        "cathedrale",
         "crie",
         "interpelle",
-        "cathedrale",
-        "akbar",
         "laurent",
         "nunez",
         "homme"
       ],
-      "match_score": 0.4449,
-      "match_floor": 0.4449,
+      "match_score": 0.4447,
+      "match_floor": 0.4447,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -275,11 +231,11 @@
         "The Guardian"
       ],
       "keywords": [
+        "extinction",
         "reproduisent",
         "somerset",
-        "extinction",
-        "chat",
         "angleterre",
+        "chat",
         "sauvage",
         "siecle",
         "fois"
@@ -298,17 +254,17 @@
         "Le Monde"
       ],
       "keywords": [
-        "departement",
         "vigilance",
         "orange",
+        "departement",
         "importante",
-        "attendue",
-        "eric",
         "vent",
+        "eric",
+        "attendue",
         "france"
       ],
-      "match_score": 0.4536,
-      "match_floor": 0.4536,
+      "match_score": 0.4537,
+      "match_floor": 0.4537,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -340,17 +296,17 @@
         "The War Zone"
       ],
       "keywords": [
-        "dynamic",
-        "char",
-        "m1e3",
         "abram",
-        "prototype",
+        "char",
+        "dynamic",
+        "m1e3",
         "general",
+        "prototype",
         "land",
         "generation"
       ],
-      "match_score": 0.4142,
-      "match_floor": 0.4142,
+      "match_score": 0.4143,
+      "match_floor": 0.4143,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -374,49 +330,21 @@
   ],
   "review_candidates": [
     {
-      "article_index": 3,
-      "matched_index": 0,
-      "score": 0.2965,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.08,
+      "article_index": 16,
+      "matched_index": 1,
+      "score": 0.4,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.2273,
       "shared_terms": [
-        "emmanuel",
-        "macron",
-        "avon",
-        "chef",
-        "dernier",
-        "etat"
-      ],
-      "shared_title_terms": [
-        "avon",
-        "dernier",
-        "emmanuel",
-        "macron"
-      ],
-      "anchor_terms": [
-        "avon",
-        "chef",
-        "dernier",
-        "emmanuel",
-        "etat",
-        "macron"
-      ],
-      "delta_hours": 0.1
-    },
-    {
-      "article_index": 10,
-      "matched_index": 0,
-      "score": 0.3116,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.1111,
-      "shared_terms": [
-        "elysee",
+        "jugera",
         "francai",
-        "reussi",
-        "emmanuel",
+        "presidentielle",
+        "election",
         "macron",
+        "emmanuel",
+        "mois",
+        "histoire",
         "chef",
         "dernier",
         "etat"
@@ -424,63 +352,37 @@
       "shared_title_terms": [
         "emmanuel",
         "francai",
-        "macron",
-        "reussi"
+        "histoire",
+        "jugera",
+        "macron"
       ],
       "anchor_terms": [
         "chef",
-        "elysee",
+        "election",
         "emmanuel",
         "etat",
         "francai",
+        "histoire",
+        "jugera",
         "macron",
-        "reussi"
+        "mois",
+        "presidentielle"
       ],
-      "delta_hours": 0.4
+      "delta_hours": 0.5
     },
     {
-      "article_index": 10,
-      "matched_index": 3,
-      "score": 0.3009,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.0741,
-      "shared_terms": [
-        "dix",
-        "emmanuel",
-        "macron",
-        "chef",
-        "ans",
-        "dernier",
-        "etat"
-      ],
-      "shared_title_terms": [
-        "ans",
-        "dix",
-        "emmanuel",
-        "macron"
-      ],
-      "anchor_terms": [
-        "chef",
-        "emmanuel",
-        "etat",
-        "macron"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 11,
-      "matched_index": 2,
+      "article_index": 18,
+      "matched_index": 6,
       "score": 0.2784,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "postponed",
         "parade",
+        "postponed",
         "rose",
-        "storm",
-        "california"
+        "california",
+        "storm"
       ],
       "shared_title_terms": [
         "california",
@@ -497,17 +399,17 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 13,
-      "matched_index": 9,
-      "score": 0.2876,
+      "article_index": 20,
+      "matched_index": 15,
+      "score": 0.2878,
       "title_jaccard": 0.2222,
       "title_overlap": 0.5,
       "description_jaccard": 0.0566,
       "shared_terms": [
         "celebration",
         "around",
-        "see",
         "across",
+        "see",
         "new"
       ],
       "shared_title_terms": [
@@ -521,57 +423,18 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 21,
-      "matched_index": 0,
-      "score": 0.4863,
-      "title_jaccard": 0.5455,
-      "title_overlap": 0.8571,
-      "description_jaccard": 0.0811,
-      "shared_terms": [
-        "francai",
-        "reussi",
-        "emmanuel",
-        "macron",
-        "chef",
-        "avon",
-        "dernier",
-        "decembre",
-        "etat"
-      ],
-      "shared_title_terms": [
-        "avon",
-        "dernier",
-        "emmanuel",
-        "francai",
-        "macron",
-        "reussi"
-      ],
-      "anchor_terms": [
-        "avon",
-        "chef",
-        "decembre",
-        "dernier",
-        "emmanuel",
-        "etat",
-        "francai",
-        "macron",
-        "reussi"
-      ],
-      "delta_hours": 1.1
-    },
-    {
-      "article_index": 21,
-      "matched_index": 10,
-      "score": 0.3636,
-      "title_jaccard": 0.3077,
-      "title_overlap": 0.5714,
+      "article_index": 27,
+      "matched_index": 16,
+      "score": 0.3428,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5,
       "description_jaccard": 0.1351,
       "shared_terms": [
         "francai",
-        "dix",
         "reussi",
-        "emmanuel",
+        "dix",
         "macron",
+        "emmanuel",
         "chef",
         "dernier",
         "etat",
@@ -595,41 +458,42 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 21,
-      "matched_index": 3,
-      "score": 0.3435,
-      "title_jaccard": 0.3077,
-      "title_overlap": 0.5714,
-      "description_jaccard": 0.0541,
+      "article_index": 27,
+      "matched_index": 1,
+      "score": 0.3287,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0882,
       "shared_terms": [
-        "dix",
-        "emmanuel",
+        "francai",
+        "avenir",
         "macron",
+        "emmanuel",
         "chef",
-        "avon",
         "dernier",
         "etat"
       ],
       "shared_title_terms": [
-        "avon",
         "dernier",
         "emmanuel",
+        "francai",
         "macron"
       ],
       "anchor_terms": [
-        "avon",
+        "avenir",
         "chef",
         "dernier",
         "emmanuel",
         "etat",
+        "francai",
         "macron"
       ],
-      "delta_hours": 1.0
+      "delta_hours": 1.2
     },
     {
-      "article_index": 24,
-      "matched_index": 20,
-      "score": 0.2944,
+      "article_index": 30,
+      "matched_index": 26,
+      "score": 0.2945,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
       "description_jaccard": 0.0192,
@@ -655,15 +519,15 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 39,
-      "matched_index": 34,
-      "score": 0.4173,
+      "article_index": 41,
+      "matched_index": 38,
+      "score": 0.4637,
       "title_jaccard": 0.5,
       "title_overlap": 0.7143,
       "description_jaccard": 0.1304,
       "shared_terms": [
-        "avalanche",
         "cachemire",
+        "avalanche",
         "village",
         "mort",
         "dizaine",
@@ -689,17 +553,17 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 40,
-      "matched_index": 19,
-      "score": 0.5621,
+      "article_index": 42,
+      "matched_index": 25,
+      "score": 0.5619,
       "title_jaccard": 0.7273,
       "title_overlap": 0.8889,
       "description_jaccard": 0.0606,
       "shared_terms": [
         "lyceen",
+        "ouverte",
         "combary",
         "nathanael",
-        "ouverte",
         "enquete",
         "mouvement",
         "mort",
@@ -732,53 +596,8 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 41,
-      "matched_index": 38,
-      "score": 0.4721,
-      "title_jaccard": 0.2353,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.6667,
-      "shared_terms": [
-        "rassemblement",
-        "universitaire",
-        "prefecture",
-        "lycee",
-        "inclu",
-        "rentree",
-        "police",
-        "capitale",
-        "non",
-        "pari",
-        "interdit",
-        "site"
-      ],
-      "shared_title_terms": [
-        "lycee",
-        "pari",
-        "pres",
-        "rassemblement"
-      ],
-      "anchor_terms": [
-        "capitale",
-        "declare",
-        "inclu",
-        "interdit",
-        "jusqu",
-        "lycee",
-        "pari",
-        "police",
-        "prefecture",
-        "pres",
-        "rassemblement",
-        "rentree",
-        "site",
-        "universitaire"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 55,
-      "matched_index": 5,
+      "article_index": 56,
+      "matched_index": 9,
       "score": 0.2718,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
@@ -804,15 +623,15 @@
       "delta_hours": 2.3
     },
     {
-      "article_index": 55,
-      "matched_index": 30,
-      "score": 0.3028,
+      "article_index": 56,
+      "matched_index": 35,
+      "score": 0.303,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "fresh",
         "oil",
+        "fresh",
         "jump",
         "iran",
         "strike",
@@ -835,17 +654,17 @@
     },
     {
       "article_index": 63,
-      "matched_index": 45,
-      "score": 0.4449,
+      "matched_index": 47,
+      "score": 0.4447,
       "title_jaccard": 0.4667,
       "title_overlap": 0.7,
       "description_jaccard": 0.1212,
       "shared_terms": [
+        "akbar",
         "strasbourg",
+        "cathedrale",
         "crie",
         "interpelle",
-        "cathedrale",
-        "akbar",
         "laurent",
         "nunez",
         "homme",
@@ -876,8 +695,8 @@
     },
     {
       "article_index": 79,
-      "matched_index": 24,
-      "score": 0.363,
+      "matched_index": 30,
+      "score": 0.3631,
       "title_jaccard": 0.3636,
       "title_overlap": 0.5714,
       "description_jaccard": 0.1212,
@@ -903,7 +722,7 @@
     },
     {
       "article_index": 79,
-      "matched_index": 20,
+      "matched_index": 26,
       "score": 0.2558,
       "title_jaccard": 0.2,
       "title_overlap": 0.4286,
@@ -930,7 +749,7 @@
     {
       "article_index": 86,
       "matched_index": 75,
-      "score": 0.3227,
+      "score": 0.3223,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1458,
@@ -963,16 +782,16 @@
     },
     {
       "article_index": 109,
-      "matched_index": 55,
-      "score": 0.2824,
+      "matched_index": 56,
+      "score": 0.2827,
       "title_jaccard": 0.1875,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1373,
       "shared_terms": [
         "resuming",
-        "reportedly",
         "oil",
         "meeting",
+        "reportedly",
         "jump",
         "president",
         "iran",
@@ -1001,8 +820,8 @@
     },
     {
       "article_index": 109,
-      "matched_index": 30,
-      "score": 0.2753,
+      "matched_index": 35,
+      "score": 0.2756,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0,
@@ -1030,18 +849,18 @@
     },
     {
       "article_index": 121,
-      "matched_index": 15,
+      "matched_index": 21,
       "score": 0.3237,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.1176,
       "shared_terms": [
         "perturbation",
-        "perturbe",
         "transport",
+        "perturbe",
         "importante",
-        "attendue",
         "eric",
+        "attendue",
         "tempete"
       ],
       "shared_title_terms": [
@@ -1064,18 +883,18 @@
     {
       "article_index": 121,
       "matched_index": 66,
-      "score": 0.4536,
+      "score": 0.4537,
       "title_jaccard": 0.4,
       "title_overlap": 0.75,
       "description_jaccard": 0.1724,
       "shared_terms": [
-        "departement",
         "vigilance",
         "orange",
+        "departement",
         "importante",
-        "attendue",
-        "eric",
         "vent",
+        "eric",
+        "attendue",
         "france",
         "pluie",
         "tempete",
@@ -1104,7 +923,7 @@
     },
     {
       "article_index": 128,
-      "matched_index": 34,
+      "matched_index": 38,
       "score": 0.3051,
       "title_jaccard": 0.1333,
       "title_overlap": 0.25,
@@ -1113,10 +932,10 @@
         "himalayan",
         "kashmir",
         "avalanche",
-        "remote",
         "village",
-        "least",
+        "remote",
         "killed",
+        "least",
         "people",
         "after"
       ],
@@ -1137,16 +956,16 @@
     },
     {
       "article_index": 128,
-      "matched_index": 39,
-      "score": 0.2713,
+      "matched_index": 41,
+      "score": 0.3014,
       "title_jaccard": 0.2,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1905,
       "shared_terms": [
         "kashmir",
         "avalanche",
-        "remote",
         "village",
+        "remote",
         "least",
         "after"
       ],
@@ -1167,16 +986,16 @@
     {
       "article_index": 137,
       "matched_index": 69,
-      "score": 0.2982,
+      "score": 0.298,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5455,
       "description_jaccard": 0.0175,
       "shared_terms": [
         "signe",
-        "loi",
         "projet",
-        "unis",
+        "loi",
         "securite",
+        "unis",
         "trump",
         "etat"
       ],
@@ -1225,36 +1044,9 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 147,
-      "matched_index": 32,
-      "score": 0.2844,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.075,
-      "shared_terms": [
-        "public",
-        "cyberattaque",
-        "site",
-        "service",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "cyberattaque",
-        "public",
-        "service"
-      ],
-      "anchor_terms": [
-        "cyberattaque",
-        "public",
-        "service",
-        "site"
-      ],
-      "delta_hours": 9.1
-    },
-    {
       "article_index": 154,
-      "matched_index": 23,
-      "score": 0.3027,
+      "matched_index": 29,
+      "score": 0.3025,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
       "description_jaccard": 0.087,
@@ -1290,11 +1082,11 @@
       "title_overlap": 0.8571,
       "description_jaccard": 0.093,
       "shared_terms": [
+        "extinction",
         "reproduisent",
         "somerset",
-        "extinction",
-        "chat",
         "angleterre",
+        "chat",
         "sauvage",
         "siecle",
         "fois",
@@ -1325,15 +1117,15 @@
     {
       "article_index": 169,
       "matched_index": 86,
-      "score": 0.3907,
-      "title_jaccard": 0.3,
-      "title_overlap": 0.75,
+      "score": 0.3281,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.5,
       "description_jaccard": 0.1481,
       "shared_terms": [
         "prisonnier",
         "treve",
-        "ukraine",
         "russie",
+        "ukraine",
         "jour"
       ],
       "shared_title_terms": [
@@ -1351,15 +1143,17 @@
     {
       "article_index": 169,
       "matched_index": 75,
-      "score": 0.2784,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.4286,
+      "score": 0.2565,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.3333,
       "description_jaccard": 0.0725,
       "shared_terms": [
         "treve",
+        "violation",
+        "reported",
         "second",
-        "ukraine",
         "come",
+        "ukraine",
         "new"
       ],
       "shared_title_terms": [
@@ -1430,22 +1224,22 @@
     {
       "article_index": 221,
       "matched_index": 188,
-      "score": 0.4142,
+      "score": 0.4143,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
+        "abram",
         "dynamic",
         "gen",
         "tank",
         "m1e3",
-        "abram",
-        "prototype",
         "general",
+        "prototype",
         "army",
         "land",
-        "system",
         "next",
+        "system",
         "first"
       ],
       "shared_title_terms": [
