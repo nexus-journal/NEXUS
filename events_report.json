@@ -1,18 +1,18 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T04:15:09.809784+00:00",
+  "generated_at": "2026-12-31T04:30:07.014851+00:00",
   "input_article_count": 271,
   "valid_unique_article_count": 271,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 16,
-  "grouped_article_count": 40,
-  "unmatched_article_count": 231,
+  "grouped_article_count": 39,
+  "unmatched_article_count": 232,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "c225fbf51d9b",
+      "id": "ab8646e69e05",
       "title": "Un bref cessez-le-feu entre la Russie et l'Ukraine après l'échange de prisonniers",
       "article_count": 7,
       "source_count": 7,
@@ -29,9 +29,9 @@
         "treve",
         "ukraine"
       ],
-      "match_score": 0.3127,
+      "match_score": 0.3439,
       "match_floor": 0.2438,
-      "match_label": "À vérifier"
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "fffff4b139ee",
@@ -44,34 +44,14 @@
         "Engadget"
       ],
       "keywords": [
-        "accepte",
         "payer",
-        "dollar",
-        "million"
+        "accepte",
+        "million",
+        "dollar"
       ],
       "match_score": 0.3162,
       "match_floor": 0.2521,
       "match_label": "À vérifier"
-    },
-    {
-      "id": "b21109432383",
-      "title": "France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
-      "article_count": 3,
-      "source_count": 3,
-      "sources": [
-        "France 24",
-        "Le Monde",
-        "RFI"
-      ],
-      "keywords": [
-        "constitutionnel",
-        "valide",
-        "budget",
-        "conseil"
-      ],
-      "match_score": 0.4104,
-      "match_floor": 0.2798,
-      "match_label": "Signal textuel modéré"
     },
     {
       "id": "1b86e29873ed",
@@ -85,12 +65,12 @@
       ],
       "keywords": [
         "vache",
-        "kering",
         "gucci",
+        "kering",
         "apre"
       ],
       "match_score": 0.3389,
-      "match_floor": 0.3017,
+      "match_floor": 0.3018,
       "match_label": "À vérifier"
     },
     {
@@ -103,13 +83,13 @@
         "RFI"
       ],
       "keywords": [
-        "hassan",
+        "cameraman",
+        "tayeb",
+        "gedaref",
         "hotel",
         "jazeera",
-        "tayeb",
-        "cameraman",
         "soudan",
-        "gedaref",
+        "hassan",
         "tue"
       ],
       "match_score": 0.4478,
@@ -127,8 +107,8 @@
       ],
       "keywords": [
         "647",
-        "australien",
         "woolworth",
+        "australien",
         "geant",
         "cyberattaque",
         "dollar",
@@ -149,10 +129,10 @@
         "NPR"
       ],
       "keywords": [
-        "abus",
-        "mexique",
         "ranch",
         "epstein",
+        "abus",
+        "mexique",
         "echec",
         "examen",
         "commission",
@@ -173,16 +153,16 @@
       ],
       "keywords": [
         "sebastien",
-        "lecornu",
         "assemblee",
+        "lecornu",
         "legislative",
-        "vague",
         "election",
         "precedent",
-        "internet"
+        "internet",
+        "vague"
       ],
-      "match_score": 0.3568,
-      "match_floor": 0.3568,
+      "match_score": 0.3567,
+      "match_floor": 0.3567,
       "match_label": "À vérifier"
     },
     {
@@ -195,8 +175,8 @@
         "The Guardian"
       ],
       "keywords": [
-        "truth",
         "message",
+        "truth",
         "juge",
         "acce",
         "100",
@@ -226,6 +206,27 @@
       "match_score": 0.27,
       "match_floor": 0.27,
       "match_label": "À vérifier"
+    },
+    {
+      "id": "750678ff4b11",
+      "title": "France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "France 24",
+        "RFI"
+      ],
+      "keywords": [
+        "essentiel",
+        "valide",
+        "constitutionnel",
+        "budget",
+        "conseil",
+        "etat"
+      ],
+      "match_score": 0.6229,
+      "match_floor": 0.6229,
+      "match_label": "Signal textuel fort"
     },
     {
       "id": "5385ebe6ce7b",
@@ -282,10 +283,10 @@
         "The War Zone"
       ],
       "keywords": [
-        "dynamic",
-        "abram",
-        "prototype",
         "m1e3",
+        "abram",
+        "dynamic",
+        "prototype",
         "char",
         "land",
         "generation",
@@ -309,8 +310,8 @@
         "jeux",
         "marche"
       ],
-      "match_score": 0.2766,
-      "match_floor": 0.2766,
+      "match_score": 0.2764,
+      "match_floor": 0.2764,
       "match_label": "À vérifier"
     },
     {
@@ -365,13 +366,13 @@
       "title_overlap": 0.7143,
       "description_jaccard": 0.1556,
       "shared_terms": [
-        "hassan",
+        "cameraman",
+        "tayeb",
+        "gedaref",
         "hotel",
         "jazeera",
-        "tayeb",
-        "cameraman",
         "soudan",
-        "gedaref",
+        "hassan",
         "tue",
         "ville",
         "drone",
@@ -400,7 +401,37 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 26,
+      "article_index": 25,
+      "matched_index": 22,
+      "score": 0.5671,
+      "title_jaccard": 0.375,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.5455,
+      "shared_terms": [
+        "echange",
+        "prisonnier",
+        "treve",
+        "ukraine",
+        "russie",
+        "apre"
+      ],
+      "shared_title_terms": [
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "apre",
+        "echange",
+        "prisonnier",
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 0.4
+    },
+    {
+      "article_index": 27,
       "matched_index": 4,
       "score": 0.301,
       "title_jaccard": 0.3125,
@@ -408,8 +439,8 @@
       "description_jaccard": 0.0,
       "shared_terms": [
         "647",
-        "australien",
         "woolworth",
+        "australien",
         "geant",
         "cyberattaque",
         "dollar",
@@ -432,17 +463,17 @@
       "delta_hours": 1.8
     },
     {
-      "article_index": 51,
+      "article_index": 53,
       "matched_index": 20,
       "score": 0.4584,
       "title_jaccard": 0.5,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1471,
       "shared_terms": [
-        "abus",
-        "mexique",
         "ranch",
         "epstein",
+        "abus",
+        "mexique",
         "echec",
         "examen",
         "commission",
@@ -469,9 +500,9 @@
       "delta_hours": 3.7
     },
     {
-      "article_index": 66,
-      "matched_index": 60,
-      "score": 0.366,
+      "article_index": 68,
+      "matched_index": 62,
+      "score": 0.3659,
       "title_jaccard": 0.3571,
       "title_overlap": 0.625,
       "description_jaccard": 0.0526,
@@ -500,8 +531,8 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 70,
-      "matched_index": 68,
+      "article_index": 72,
+      "matched_index": 70,
       "score": 0.3213,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
@@ -531,7 +562,31 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 72,
+      "article_index": 74,
+      "matched_index": 25,
+      "score": 0.3432,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0909,
+      "shared_terms": [
+        "treve",
+        "ukraine",
+        "russie"
+      ],
+      "shared_title_terms": [
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "russie",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 4.9
+    },
+    {
+      "article_index": 74,
       "matched_index": 22,
       "score": 0.2685,
       "title_jaccard": 0.2308,
@@ -555,8 +610,42 @@
       "delta_hours": 5.3
     },
     {
-      "article_index": 73,
-      "matched_index": 72,
+      "article_index": 75,
+      "matched_index": 25,
+      "score": 0.5284,
+      "title_jaccard": 0.6667,
+      "title_overlap": 0.8571,
+      "description_jaccard": 0.0385,
+      "shared_terms": [
+        "effect",
+        "treve",
+        "between",
+        "ukraine",
+        "take",
+        "russia",
+        "new"
+      ],
+      "shared_title_terms": [
+        "between",
+        "effect",
+        "russia",
+        "take",
+        "treve",
+        "ukraine"
+      ],
+      "anchor_terms": [
+        "between",
+        "effect",
+        "russia",
+        "take",
+        "treve",
+        "ukraine"
+      ],
+      "delta_hours": 5.0
+    },
+    {
+      "article_index": 75,
+      "matched_index": 74,
       "score": 0.3977,
       "title_jaccard": 0.4,
       "title_overlap": 0.8,
@@ -582,9 +671,9 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 73,
+      "article_index": 75,
       "matched_index": 22,
-      "score": 0.3896,
+      "score": 0.3892,
       "title_jaccard": 0.4167,
       "title_overlap": 0.625,
       "description_jaccard": 0.0,
@@ -612,21 +701,21 @@
       "delta_hours": 5.4
     },
     {
-      "article_index": 75,
-      "matched_index": 28,
-      "score": 0.3568,
+      "article_index": 77,
+      "matched_index": 29,
+      "score": 0.3567,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.3143,
       "shared_terms": [
         "sebastien",
-        "lecornu",
         "assemblee",
+        "lecornu",
         "legislative",
-        "vague",
         "election",
         "precedent",
         "internet",
+        "vague",
         "ministre",
         "nationale",
         "france",
@@ -652,46 +741,16 @@
       "delta_hours": 4.6
     },
     {
-      "article_index": 93,
-      "matched_index": 62,
-      "score": 0.3292,
-      "title_jaccard": 0.2857,
-      "title_overlap": 0.5714,
-      "description_jaccard": 0.0513,
-      "shared_terms": [
-        "constitutionnel",
-        "valide",
-        "budget",
-        "conseil",
-        "france",
-        "decembre"
-      ],
-      "shared_title_terms": [
-        "budget",
-        "conseil",
-        "constitutionnel",
-        "france"
-      ],
-      "anchor_terms": [
-        "budget",
-        "conseil",
-        "constitutionnel",
-        "france",
-        "valide"
-      ],
-      "delta_hours": 2.4
-    },
-    {
-      "article_index": 106,
-      "matched_index": 62,
-      "score": 0.6221,
+      "article_index": 107,
+      "matched_index": 64,
+      "score": 0.6229,
       "title_jaccard": 0.8571,
       "title_overlap": 1.0,
       "description_jaccard": 0.1111,
       "shared_terms": [
         "essentiel",
-        "constitutionnel",
         "valide",
+        "constitutionnel",
         "budget",
         "conseil",
         "etat"
@@ -715,33 +774,8 @@
       "delta_hours": 3.4
     },
     {
-      "article_index": 106,
-      "matched_index": 93,
-      "score": 0.2798,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0227,
-      "shared_terms": [
-        "constitutionnel",
-        "valide",
-        "budget",
-        "conseil"
-      ],
-      "shared_title_terms": [
-        "budget",
-        "conseil",
-        "constitutionnel"
-      ],
-      "anchor_terms": [
-        "budget",
-        "conseil",
-        "constitutionnel"
-      ],
-      "delta_hours": 1.0
-    },
-    {
-      "article_index": 109,
-      "matched_index": 59,
+      "article_index": 110,
+      "matched_index": 61,
       "score": 0.3801,
       "title_jaccard": 0.4706,
       "title_overlap": 0.6667,
@@ -778,15 +812,15 @@
       "delta_hours": 4.3
     },
     {
-      "article_index": 115,
-      "matched_index": 59,
+      "article_index": 116,
+      "matched_index": 61,
       "score": 0.3163,
       "title_jaccard": 0.3684,
       "title_overlap": 0.5385,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "sociaux",
         "snap",
+        "sociaux",
         "payer",
         "accepte",
         "media",
@@ -814,8 +848,8 @@
       "delta_hours": 4.9
     },
     {
-      "article_index": 115,
-      "matched_index": 109,
+      "article_index": 116,
+      "matched_index": 110,
       "score": 0.2521,
       "title_jaccard": 0.1905,
       "title_overlap": 0.3333,
@@ -843,17 +877,17 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 117,
-      "matched_index": 54,
+      "article_index": 118,
+      "matched_index": 56,
       "score": 0.27,
       "title_jaccard": 0.2222,
       "title_overlap": 0.5,
       "description_jaccard": 0.0968,
       "shared_terms": [
-        "cyberattack",
         "hack",
-        "data",
-        "security"
+        "cyberattack",
+        "security",
+        "data"
       ],
       "shared_title_terms": [
         "cyberattack",
@@ -868,19 +902,19 @@
       "delta_hours": 5.4
     },
     {
-      "article_index": 122,
-      "matched_index": 111,
-      "score": 0.3139,
+      "article_index": 123,
+      "matched_index": 112,
+      "score": 0.3137,
       "title_jaccard": 0.2941,
       "title_overlap": 0.4545,
       "description_jaccard": 0.0328,
       "shared_terms": [
         "spender",
-        "owner",
         "cows",
         "milk",
-        "boss",
+        "owner",
         "gucci",
+        "boss",
         "kering",
         "like",
         "comment",
@@ -905,17 +939,17 @@
       "delta_hours": 1.5
     },
     {
-      "article_index": 130,
-      "matched_index": 111,
+      "article_index": 131,
+      "matched_index": 112,
       "score": 0.4011,
       "title_jaccard": 0.4,
       "title_overlap": 0.6,
       "description_jaccard": 0.0984,
       "shared_terms": [
+        "describing",
         "luxury",
         "crazie",
         "milked",
-        "describing",
         "cows",
         "meo",
         "gucci",
@@ -947,9 +981,9 @@
       "delta_hours": 2.4
     },
     {
-      "article_index": 130,
-      "matched_index": 122,
-      "score": 0.3017,
+      "article_index": 131,
+      "matched_index": 123,
+      "score": 0.3018,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.0,
@@ -976,16 +1010,16 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 131,
-      "matched_index": 90,
+      "article_index": 132,
+      "matched_index": 92,
       "score": 0.3632,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
       "description_jaccard": 0.0784,
       "shared_terms": [
-        "slur",
         "wang",
         "alexandr",
+        "slur",
         "language",
         "stupid",
         "meta",
@@ -1014,96 +1048,17 @@
       "delta_hours": 4.4
     },
     {
-      "article_index": 152,
-      "matched_index": 22,
-      "score": 0.5002,
-      "title_jaccard": 0.4444,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.3571,
-      "shared_terms": [
-        "echange",
-        "prisonnier",
-        "treve",
-        "ukraine",
-        "russie"
-      ],
-      "shared_title_terms": [
-        "prisonnier",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "echange",
-        "prisonnier",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 12.9
-    },
-    {
-      "article_index": 152,
-      "matched_index": 73,
-      "score": 0.3778,
-      "title_jaccard": 0.375,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.0909,
-      "shared_terms": [
-        "treve",
-        "ukraine",
-        "nouvel",
-        "russie"
-      ],
-      "shared_title_terms": [
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "nouvel",
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 7.5
-    },
-    {
-      "article_index": 152,
-      "matched_index": 72,
-      "score": 0.2794,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0833,
-      "shared_terms": [
-        "treve",
-        "ukraine",
-        "russie"
-      ],
-      "shared_title_terms": [
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "russie",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 7.6
-    },
-    {
       "article_index": 165,
-      "matched_index": 107,
-      "score": 0.2766,
+      "matched_index": 108,
+      "score": 0.2764,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0227,
       "shared_terms": [
         "gambling",
         "prediction",
-        "offer",
         "contract",
+        "offer",
         "market"
       ],
       "shared_title_terms": [
@@ -1121,17 +1076,17 @@
     },
     {
       "article_index": 201,
-      "matched_index": 104,
+      "matched_index": 105,
       "score": 0.4146,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
-        "dynamic",
-        "abram",
-        "prototype",
-        "tank",
         "m1e3",
+        "abram",
+        "tank",
+        "dynamic",
+        "prototype",
         "land",
         "army",
         "gen",
@@ -1162,22 +1117,22 @@
     },
     {
       "article_index": 206,
-      "matched_index": 50,
+      "matched_index": 52,
       "score": 0.3469,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5714,
       "description_jaccard": 0.1636,
       "shared_terms": [
-        "truth",
         "message",
+        "truth",
         "juge",
         "acce",
         "100",
         "000",
         "probablement",
         "payer",
-        "social",
         "federal",
+        "social",
         "public",
         "donald"
       ],
@@ -1204,20 +1159,20 @@
     },
     {
       "article_index": 218,
-      "matched_index": 116,
+      "matched_index": 117,
       "score": 0.3395,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.1707,
       "shared_terms": [
-        "attacker",
         "credential",
+        "attacker",
         "steal",
         "employee",
         "gemini",
         "hacker",
-        "cyber",
         "code",
+        "cyber",
         "google",
         "attack",
         "after"
