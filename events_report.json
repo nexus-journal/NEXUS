@@ -1,16 +1,36 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T06:30:18.264042+00:00",
-  "input_article_count": 268,
-  "valid_unique_article_count": 268,
+  "generated_at": "2026-12-31T06:45:09.387875+00:00",
+  "input_article_count": 269,
+  "valid_unique_article_count": 269,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 14,
-  "grouped_article_count": 29,
-  "unmatched_article_count": 239,
-  "source_count": 38,
+  "event_count": 13,
+  "grouped_article_count": 28,
+  "unmatched_article_count": 241,
+  "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
+    {
+      "id": "f6ef56e1b1d4",
+      "title": "Après la validation du Conseil constitutionnel, le budget 2027 promulgué au Journal officiel",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "franceinfo",
+        "Le Figaro",
+        "Le Monde"
+      ],
+      "keywords": [
+        "journal",
+        "officiel",
+        "budget",
+        "premiere"
+      ],
+      "match_score": 0.3985,
+      "match_floor": 0.2727,
+      "match_label": "Signal textuel modéré"
+    },
     {
       "id": "3c85b96ee7d9",
       "title": "Trump signe une loi interdisant les voitures chinoises sur le marché américain",
@@ -26,9 +46,32 @@
         "marche",
         "trump"
       ],
-      "match_score": 0.3352,
-      "match_floor": 0.3036,
+      "match_score": 0.3354,
+      "match_floor": 0.3039,
       "match_label": "À vérifier"
+    },
+    {
+      "id": "504287a6b4f0",
+      "title": "Un caméraman d'Al Jazeera tué dans une frappe de drone sur un hôtel au Soudan",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "BBC News",
+        "RFI"
+      ],
+      "keywords": [
+        "gedaref",
+        "hassan",
+        "tayeb",
+        "jazeera",
+        "soudan",
+        "cameraman",
+        "hotel",
+        "ville"
+      ],
+      "match_score": 0.4483,
+      "match_floor": 0.4483,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "3c7322d9e3c6",
@@ -45,58 +88,12 @@
         "rose",
         "californie",
         "tempete",
-        "fois",
+        "histoire",
         "nouvel",
-        "histoire"
+        "fois"
       ],
-      "match_score": 0.3976,
-      "match_floor": 0.3976,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "cd01df3d56a5",
-      "title": "Tempête Eric : six départements placés en vigilance orange vendredi pour le vent ou la pluie-inondation",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "franceinfo",
-        "Le Monde"
-      ],
-      "keywords": [
-        "lever",
-        "rafale",
-        "orange",
-        "vigilance",
-        "eric",
-        "attendue",
-        "departement",
-        "inondation"
-      ],
-      "match_score": 0.7521,
-      "match_floor": 0.7521,
-      "match_label": "Signal textuel fort"
-    },
-    {
-      "id": "d26a6a49496e",
-      "title": "\"On ne peut plus rien nous rendre\" : un an après la mort de Léo dans l'incendie de Crans-Montana, l'impossible deuil de ses parents",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "franceinfo",
-        "RFI"
-      ],
-      "keywords": [
-        "impossible",
-        "bar",
-        "cran",
-        "suisse",
-        "montana",
-        "constellation",
-        "incendie",
-        "reveillon"
-      ],
-      "match_score": 0.3123,
-      "match_floor": 0.3123,
+      "match_score": 0.3578,
+      "match_floor": 0.3578,
       "match_label": "À vérifier"
     },
     {
@@ -114,8 +111,8 @@
         "ukraine",
         "guerre"
       ],
-      "match_score": 0.3233,
-      "match_floor": 0.3233,
+      "match_score": 0.3235,
+      "match_floor": 0.3235,
       "match_label": "À vérifier"
     },
     {
@@ -128,41 +125,18 @@
         "Sky News"
       ],
       "keywords": [
-        "diogene",
-        "viniciu",
-        "mere",
-        "bateau",
         "bord",
+        "diogene",
+        "bateau",
         "decede",
+        "mere",
+        "viniciu",
         "gardien",
         "hors"
       ],
       "match_score": 0.322,
       "match_floor": 0.322,
       "match_label": "À vérifier"
-    },
-    {
-      "id": "504287a6b4f0",
-      "title": "Un caméraman d'Al Jazeera tué dans une frappe de drone sur un hôtel au Soudan",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "RFI"
-      ],
-      "keywords": [
-        "soudan",
-        "tayeb",
-        "gedaref",
-        "jazeera",
-        "hotel",
-        "cameraman",
-        "hassan",
-        "ville"
-      ],
-      "match_score": 0.4485,
-      "match_floor": 0.4485,
-      "match_label": "Signal textuel modéré"
     },
     {
       "id": "da12203cd103",
@@ -175,16 +149,16 @@
       ],
       "keywords": [
         "sebastien",
-        "assemblee",
         "lecornu",
+        "assemblee",
         "legislative",
         "precedent",
         "ministre",
-        "internet",
-        "site"
+        "site",
+        "internet"
       ],
-      "match_score": 0.3569,
-      "match_floor": 0.3569,
+      "match_score": 0.3568,
+      "match_floor": 0.3568,
       "match_label": "À vérifier"
     },
     {
@@ -197,13 +171,13 @@
         "The Guardian"
       ],
       "keywords": [
-        "wang",
-        "qualifie",
         "alexandr",
-        "langage",
+        "qualifie",
+        "wang",
         "stupide",
-        "excuse",
+        "langage",
         "meta",
+        "excuse",
         "utilise"
       ],
       "match_score": 0.3634,
@@ -220,11 +194,11 @@
         "The War Zone"
       ],
       "keywords": [
+        "m1e3",
         "dynamic",
         "abram",
-        "m1e3",
-        "prototype",
         "char",
+        "prototype",
         "land",
         "generation",
         "armee"
@@ -245,12 +219,12 @@
       "keywords": [
         "adolescent",
         "snapchat",
-        "enfant",
         "accepte",
+        "enfant",
         "quotidienne",
-        "temp",
         "limite",
-        "dollar"
+        "temp",
+        "unis"
       ],
       "match_score": 0.3612,
       "match_floor": 0.3612,
@@ -267,8 +241,8 @@
       ],
       "keywords": [
         "depensier",
-        "commentaire",
         "kering",
+        "commentaire",
         "gucci",
         "vache",
         "patron",
@@ -298,8 +272,8 @@
         "cyberattaque",
         "apre"
       ],
-      "match_score": 0.3397,
-      "match_floor": 0.3397,
+      "match_score": 0.3398,
+      "match_floor": 0.3398,
       "match_label": "À vérifier"
     },
     {
@@ -312,8 +286,8 @@
         "The War Zone"
       ],
       "keywords": [
-        "cubain",
         "menace",
+        "cubain",
         "drone",
         "cuba"
       ],
@@ -324,59 +298,112 @@
   ],
   "review_candidates": [
     {
-      "article_index": 29,
-      "matched_index": 5,
-      "score": 0.7521,
-      "title_jaccard": 1.0,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.25,
+      "article_index": 1,
+      "matched_index": 0,
+      "score": 0.3362,
+      "title_jaccard": 0.2667,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.04,
       "shared_terms": [
-        "lever",
-        "rafale",
-        "orange",
-        "vigilance",
-        "eric",
-        "attendue",
-        "departement",
-        "inondation",
-        "ouest",
-        "pluie",
-        "six",
-        "vent"
+        "dotee",
+        "1er",
+        "promulgue",
+        "journal",
+        "officiel",
+        "budget",
+        "france",
+        "fois",
+        "premiere"
       ],
       "shared_title_terms": [
-        "departement",
-        "eric",
-        "inondation",
-        "orange",
-        "place",
-        "pluie",
-        "six",
-        "tempete",
-        "vent",
-        "vigilance"
+        "budget",
+        "journal",
+        "officiel",
+        "promulgue"
       ],
       "anchor_terms": [
-        "attendue",
-        "departement",
-        "eric",
-        "inondation",
-        "lever",
-        "orange",
-        "ouest",
-        "place",
-        "pluie",
-        "rafale",
-        "tempete",
-        "vent",
-        "vigilance"
+        "budget",
+        "journal",
+        "officiel",
+        "promulgue"
       ],
-      "delta_hours": 0.4
+      "delta_hours": 0.0
     },
     {
-      "article_index": 44,
-      "matched_index": 40,
-      "score": 0.3036,
+      "article_index": 4,
+      "matched_index": 1,
+      "score": 0.5866,
+      "title_jaccard": 0.2667,
+      "title_overlap": 0.5,
+      "description_jaccard": 1.0,
+      "shared_terms": [
+        "promulguee",
+        "fevrier",
+        "faute",
+        "adopter",
+        "lois",
+        "speciale",
+        "vote",
+        "parlement",
+        "avaient",
+        "loi",
+        "journal",
+        "finance"
+      ],
+      "shared_title_terms": [
+        "budget",
+        "journal",
+        "officiel",
+        "premiere"
+      ],
+      "anchor_terms": [
+        "adopter",
+        "avaient",
+        "avait",
+        "budget",
+        "faute",
+        "fevrier",
+        "finance",
+        "journal",
+        "lois",
+        "officiel",
+        "parlement",
+        "promulguee",
+        "speciale",
+        "temp",
+        "vote"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 4,
+      "matched_index": 0,
+      "score": 0.2727,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.04,
+      "shared_terms": [
+        "journal",
+        "officiel",
+        "budget",
+        "premiere"
+      ],
+      "shared_title_terms": [
+        "budget",
+        "journal",
+        "officiel"
+      ],
+      "anchor_terms": [
+        "budget",
+        "journal",
+        "officiel"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 47,
+      "matched_index": 43,
+      "score": 0.3039,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -401,24 +428,24 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 70,
-      "matched_index": 68,
-      "score": 0.4485,
+      "article_index": 71,
+      "matched_index": 3,
+      "score": 0.4483,
       "title_jaccard": 0.5556,
       "title_overlap": 0.7143,
       "description_jaccard": 0.1556,
       "shared_terms": [
-        "soudan",
-        "tayeb",
         "gedaref",
-        "jazeera",
-        "hotel",
-        "cameraman",
         "hassan",
+        "tayeb",
+        "jazeera",
+        "soudan",
+        "cameraman",
+        "hotel",
         "ville",
         "tue",
-        "drone",
         "frappe",
+        "drone",
         "attaque"
       ],
       "shared_title_terms": [
@@ -440,12 +467,12 @@
         "tayeb",
         "ville"
       ],
-      "delta_hours": 0.4
+      "delta_hours": 2.9
     },
     {
-      "article_index": 77,
-      "matched_index": 3,
-      "score": 0.3976,
+      "article_index": 78,
+      "matched_index": 14,
+      "score": 0.3578,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.2222,
@@ -453,8 +480,8 @@
         "parade",
         "rose",
         "california",
-        "storm",
         "history",
+        "storm",
         "day",
         "time",
         "first",
@@ -478,9 +505,9 @@
       "delta_hours": 4.0
     },
     {
-      "article_index": 78,
-      "matched_index": 28,
-      "score": 0.3233,
+      "article_index": 79,
+      "matched_index": 31,
+      "score": 0.3235,
       "title_jaccard": 0.2727,
       "title_overlap": 0.75,
       "description_jaccard": 0.0714,
@@ -503,61 +530,25 @@
       "delta_hours": 4.0
     },
     {
-      "article_index": 91,
-      "matched_index": 18,
-      "score": 0.3123,
-      "title_jaccard": 0.2353,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.1042,
-      "shared_terms": [
-        "impossible",
-        "bar",
-        "cran",
-        "suisse",
-        "montana",
-        "constellation",
-        "incendie",
-        "reveillon",
-        "mort",
-        "apre"
-      ],
-      "shared_title_terms": [
-        "apre",
-        "cran",
-        "incendie",
-        "montana"
-      ],
-      "anchor_terms": [
-        "apre",
-        "constellation",
-        "cran",
-        "incendie",
-        "montana",
-        "reveillon",
-        "suisse"
-      ],
-      "delta_hours": 6.7
-    },
-    {
       "article_index": 103,
-      "matched_index": 82,
-      "score": 0.3569,
+      "matched_index": 83,
+      "score": 0.3568,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.3143,
       "shared_terms": [
         "sebastien",
-        "assemblee",
         "lecornu",
+        "assemblee",
         "legislative",
         "precedent",
         "ministre",
-        "internet",
         "site",
+        "internet",
         "vague",
-        "france",
         "election",
-        "nationale"
+        "nationale",
+        "france"
       ],
       "shared_title_terms": [
         "cyberattaque",
@@ -580,16 +571,16 @@
     },
     {
       "article_index": 123,
-      "matched_index": 44,
-      "score": 0.3719,
+      "matched_index": 47,
+      "score": 0.3721,
       "title_jaccard": 0.4,
       "title_overlap": 0.6,
       "description_jaccard": 0.0,
       "shared_terms": [
         "pari",
         "signe",
-        "prediction",
         "mort",
+        "prediction",
         "marche",
         "guerre",
         "trump"
@@ -614,8 +605,8 @@
     },
     {
       "article_index": 123,
-      "matched_index": 40,
-      "score": 0.3301,
+      "matched_index": 43,
+      "score": 0.3302,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0,
@@ -647,10 +638,10 @@
       "title_overlap": 0.4545,
       "description_jaccard": 0.0328,
       "shared_terms": [
-        "cows",
         "spender",
-        "owner",
+        "cows",
         "milk",
+        "owner",
         "kering",
         "gucci",
         "boss",
@@ -684,9 +675,9 @@
       "title_overlap": 0.5556,
       "description_jaccard": 0.0784,
       "shared_terms": [
-        "wang",
         "slur",
         "alexandr",
+        "wang",
         "language",
         "stupid",
         "meta",
@@ -723,8 +714,8 @@
       "description_jaccard": 0.1429,
       "shared_terms": [
         "settlement",
-        "snapchat",
         "teen",
+        "snapchat",
         "safety",
         "child",
         "limit",
@@ -754,20 +745,20 @@
     },
     {
       "article_index": 181,
-      "matched_index": 41,
+      "matched_index": 44,
       "score": 0.322,
       "title_jaccard": 0.1667,
       "title_overlap": 0.3333,
       "description_jaccard": 0.2917,
       "shared_terms": [
-        "diogene",
         "goalkeeper",
+        "diogene",
         "speedboat",
         "viniciu",
         "mother",
         "died",
-        "baby",
-        "accident"
+        "accident",
+        "baby"
       ],
       "shared_title_terms": [
         "accident",
@@ -793,10 +784,10 @@
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
-        "dynamic",
-        "abram",
         "m1e3",
+        "dynamic",
         "tank",
+        "abram",
         "army",
         "prototype",
         "land",
@@ -829,20 +820,20 @@
     {
       "article_index": 219,
       "matched_index": 130,
-      "score": 0.3397,
+      "score": 0.3398,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.1707,
       "shared_terms": [
-        "attacker",
         "credential",
+        "attacker",
         "steal",
         "employee",
-        "gemini",
         "hacker",
-        "code",
+        "gemini",
         "google",
         "cyber",
+        "code",
         "attack",
         "after"
       ],
@@ -874,8 +865,8 @@
       "title_overlap": 0.75,
       "description_jaccard": 0.0541,
       "shared_terms": [
-        "cubain",
         "menace",
+        "cubain",
         "drone",
         "cuba"
       ],
