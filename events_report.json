@@ -1,22 +1,23 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T20:00:18.591359+00:00",
-  "input_article_count": 262,
-  "valid_unique_article_count": 262,
+  "generated_at": "2027-01-01T20:15:12.472734+00:00",
+  "input_article_count": 263,
+  "valid_unique_article_count": 263,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 18,
-  "grouped_article_count": 52,
+  "grouped_article_count": 53,
   "unmatched_article_count": 210,
   "source_count": 38,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "03e58bd25d75",
-      "title": "Tempête Eric : \"Les premiers constats font état de dégâts significatifs sur le réseau ferroviaire\", prévient la SNCF",
-      "article_count": 9,
-      "source_count": 6,
+      "id": "b24b36899732",
+      "title": "La tempête Eric perturbe les voyages du Nouvel An et coupe le courant en France",
+      "article_count": 10,
+      "source_count": 7,
       "sources": [
+        "Deutsche Welle",
         "France 24",
         "franceinfo",
         "Le Figaro",
@@ -28,35 +29,8 @@
         "eric",
         "tempete"
       ],
-      "match_score": 0.3273,
-      "match_floor": 0.2437,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "a887ef52394b",
-      "title": "Gaza : 18 morts dont deux enfants dans les pires frappes israéliennes depuis l’arrivée au pouvoir d’Eisenkot",
-      "article_count": 7,
-      "source_count": 6,
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Deutsche Welle",
-        "Libération",
-        "The Guardian",
-        "The New York Times"
-      ],
-      "keywords": [
-        "gadi",
-        "gund",
-        "portee",
-        "sheikh",
-        "gul",
-        "sept",
-        "disparue",
-        "eisenkot"
-      ],
-      "match_score": 0.3193,
-      "match_floor": 0.2544,
+      "match_score": 0.3257,
+      "match_floor": 0.2435,
       "match_label": "À vérifier"
     },
     {
@@ -81,6 +55,86 @@
       "match_label": "Signal textuel modéré"
     },
     {
+      "id": "23c59148874e",
+      "title": "Les attaques israéliennes tuent 18 Palestiniens à Gaza, selon des médecins et des témoins",
+      "article_count": 5,
+      "source_count": 5,
+      "sources": [
+        "BBC News",
+        "Deutsche Welle",
+        "Libération",
+        "The Guardian",
+        "The New York Times"
+      ],
+      "keywords": [
+        "gaza",
+        "israelienne"
+      ],
+      "match_score": 0.3605,
+      "match_floor": 0.2541,
+      "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "e7b00175034c",
+      "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "BBC News",
+        "franceinfo",
+        "Sky News"
+      ],
+      "keywords": [
+        "personnel",
+        "iran"
+      ],
+      "match_score": 0.3273,
+      "match_floor": 0.2578,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "41c913017b4d",
+      "title": "Les avalanches au Cachemire tuent au moins 72 personnes",
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "The Guardian"
+      ],
+      "keywords": [
+        "indienne",
+        "administration",
+        "village",
+        "cachemire",
+        "avalanche",
+        "personne",
+        "sous"
+      ],
+      "match_score": 0.3193,
+      "match_floor": 0.3048,
+      "match_label": "À vérifier"
+    },
+    {
+      "id": "77a929682b45",
+      "title": "L’Iran accueillera des pourparlers avec les puissances régionales alors que Trump pèse",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "NPR",
+        "The New York Times"
+      ],
+      "keywords": [
+        "pourparler",
+        "attaque",
+        "iran",
+        "trump"
+      ],
+      "match_score": 0.2693,
+      "match_floor": 0.2693,
+      "match_label": "À vérifier"
+    },
+    {
       "id": "0114cb42f33d",
       "title": "Le cofondateur du groupe Los Lobos, auteur du tube La Bamba, est mort",
       "article_count": 2,
@@ -90,59 +144,16 @@
         "RFI"
       ],
       "keywords": [
-        "cofondateur",
         "lobo",
+        "cofondateur",
         "auteur",
         "los",
         "groupe",
         "mort"
       ],
-      "match_score": 0.3946,
-      "match_floor": 0.3946,
+      "match_score": 0.3947,
+      "match_floor": 0.3947,
       "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "0101714764d6",
-      "title": "Le personnel de l'ambassade du Royaume-Uni en Iran se retire temporairement, selon le ministère des Affaires étrangères",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "Financial Times"
-      ],
-      "keywords": [
-        "retire",
-        "uni",
-        "royaume",
-        "iran",
-        "donald",
-        "contre",
-        "frappe",
-        "trump"
-      ],
-      "match_score": 0.2929,
-      "match_floor": 0.2929,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "0423109be75e",
-      "title": "Avant l'avalanche mortelle du Cachemire, les villageois avertis du danger au-dessus d'eux",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "The New York Times"
-      ],
-      "keywords": [
-        "villageoi",
-        "survivant",
-        "cachemire",
-        "avalanche",
-        "jour"
-      ],
-      "match_score": 0.281,
-      "match_floor": 0.281,
-      "match_label": "À vérifier"
     },
     {
       "id": "afb55eff8905",
@@ -155,8 +166,8 @@
       ],
       "keywords": [
         "renseignement",
-        "havane",
         "cubain",
+        "havane",
         "agence",
         "drone",
         "americaine",
@@ -182,27 +193,8 @@
         "drone",
         "americaine"
       ],
-      "match_score": 0.2789,
-      "match_floor": 0.2789,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "77a929682b45",
-      "title": "L’Iran accueillera des pourparlers avec les puissances régionales alors que Trump pèse",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "NPR",
-        "The New York Times"
-      ],
-      "keywords": [
-        "pourparler",
-        "attaque",
-        "iran",
-        "trump"
-      ],
-      "match_score": 0.2694,
-      "match_floor": 0.2694,
+      "match_score": 0.2788,
+      "match_floor": 0.2788,
       "match_label": "À vérifier"
     },
     {
@@ -215,13 +207,13 @@
         "NPR"
       ],
       "keywords": [
-        "soif",
         "pape",
+        "soif",
         "leon",
-        "salut",
         "culte",
-        "progre",
+        "salut",
         "paix",
+        "progre",
         "pouvoir"
       ],
       "match_score": 0.3962,
@@ -295,17 +287,17 @@
         "The Guardian"
       ],
       "keywords": [
-        "consommation",
         "consecutive",
+        "consommation",
         "troisieme",
         "electrique",
-        "electricite",
         "vehicule",
+        "electricite",
         "augmente",
         "apre"
       ],
-      "match_score": 0.2809,
-      "match_floor": 0.2809,
+      "match_score": 0.2808,
+      "match_floor": 0.2808,
       "match_label": "À vérifier"
     },
     {
@@ -318,17 +310,17 @@
         "The Guardian"
       ],
       "keywords": [
-        "brut",
         "petrole",
+        "brut",
         "brent",
         "ait",
         "prix",
         "augmente",
-        "iran",
-        "donald"
+        "donald",
+        "iran"
       ],
-      "match_score": 0.3782,
-      "match_floor": 0.3782,
+      "match_score": 0.3781,
+      "match_floor": 0.3781,
       "match_label": "À vérifier"
     },
     {
@@ -366,8 +358,8 @@
         "pentagone",
         "chine"
       ],
-      "match_score": 0.2704,
-      "match_floor": 0.2704,
+      "match_score": 0.2706,
+      "match_floor": 0.2706,
       "match_label": "À vérifier"
     },
     {
@@ -380,13 +372,13 @@
         "The War Zone"
       ],
       "keywords": [
+        "char",
         "dynamic",
         "abram",
         "prototype",
-        "char",
         "m1e3",
-        "land",
         "general",
+        "land",
         "generation"
       ],
       "match_score": 0.4142,
@@ -396,9 +388,48 @@
   ],
   "review_candidates": [
     {
-      "article_index": 12,
-      "matched_index": 9,
-      "score": 0.4341,
+      "article_index": 5,
+      "matched_index": 1,
+      "score": 0.4059,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.25,
+      "shared_terms": [
+        "palestinian",
+        "prime",
+        "gadi",
+        "minister",
+        "eisenkot",
+        "israeli",
+        "office",
+        "kill",
+        "gaza",
+        "say",
+        "since"
+      ],
+      "shared_title_terms": [
+        "gaza",
+        "israeli",
+        "kill",
+        "say"
+      ],
+      "anchor_terms": [
+        "eisenkot",
+        "gadi",
+        "gaza",
+        "israeli",
+        "kill",
+        "minister",
+        "office",
+        "prime",
+        "since"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 18,
+      "matched_index": 15,
+      "score": 0.4339,
       "title_jaccard": 0.5,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0303,
@@ -407,8 +438,8 @@
         "rafale",
         "foyer",
         "prive",
-        "vigilance",
         "000",
+        "vigilance",
         "gironde",
         "electricite",
         "eric",
@@ -436,52 +467,47 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 26,
-      "matched_index": 18,
-      "score": 0.2929,
-      "title_jaccard": 0.2353,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.1818,
+      "article_index": 24,
+      "matched_index": 2,
+      "score": 0.3106,
+      "title_jaccard": 0.3077,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.0,
       "shared_terms": [
-        "retire",
-        "uni",
+        "etrangere",
+        "affaire",
+        "personnel",
+        "ministere",
         "royaume",
-        "iran",
-        "donald",
-        "contre",
-        "frappe",
-        "trump",
-        "nouvelle"
+        "uni",
+        "iran"
       ],
       "shared_title_terms": [
         "iran",
-        "retire",
+        "personnel",
         "royaume",
         "uni"
       ],
       "anchor_terms": [
-        "contre",
-        "donald",
         "iran",
-        "retire",
-        "royaume",
-        "trump"
+        "personnel",
+        "royaume"
       ],
-      "delta_hours": 0.4
+      "delta_hours": 0.9
     },
     {
-      "article_index": 29,
-      "matched_index": 9,
+      "article_index": 35,
+      "matched_index": 15,
       "score": 0.4037,
       "title_jaccard": 0.4444,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "manche",
         "grave",
+        "manche",
+        "blesse",
         "foyer",
         "prive",
-        "blesse",
         "electricite",
         "eric",
         "tempete",
@@ -510,9 +536,9 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 29,
-      "matched_index": 12,
-      "score": 0.2804,
+      "article_index": 35,
+      "matched_index": 18,
+      "score": 0.2802,
       "title_jaccard": 0.2381,
       "title_overlap": 0.4167,
       "description_jaccard": 0.0333,
@@ -542,33 +568,48 @@
     },
     {
       "article_index": 43,
-      "matched_index": 35,
-      "score": 0.2651,
-      "title_jaccard": 0.2222,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0645,
+      "matched_index": 3,
+      "score": 0.3436,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.1364,
       "shared_terms": [
-        "tuent",
-        "nombre",
-        "mort",
-        "personne"
+        "perturbe",
+        "courant",
+        "forte",
+        "violent",
+        "neige",
+        "pluie",
+        "eric",
+        "france",
+        "vent",
+        "tempete"
       ],
       "shared_title_terms": [
-        "personne",
-        "tuent"
+        "courant",
+        "eric",
+        "france",
+        "perturbe",
+        "tempete"
       ],
       "anchor_terms": [
-        "mort",
-        "nombre",
-        "personne",
-        "tuent"
+        "courant",
+        "eric",
+        "forte",
+        "france",
+        "neige",
+        "perturbe",
+        "pluie",
+        "tempete",
+        "vent",
+        "violent"
       ],
-      "delta_hours": 0.4
+      "delta_hours": 1.6
     },
     {
-      "article_index": 48,
-      "matched_index": 12,
-      "score": 0.4289,
+      "article_index": 51,
+      "matched_index": 18,
+      "score": 0.4287,
       "title_jaccard": 0.4444,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0,
@@ -576,11 +617,11 @@
         "550",
         "rouge",
         "lande",
-        "appelle",
         "foyer",
         "prive",
-        "vigilance",
+        "appelle",
         "000",
+        "vigilance",
         "gironde",
         "electricite",
         "eric",
@@ -607,25 +648,25 @@
       "delta_hours": 1.5
     },
     {
-      "article_index": 48,
-      "matched_index": 9,
-      "score": 0.4125,
+      "article_index": 51,
+      "matched_index": 15,
+      "score": 0.4123,
       "title_jaccard": 0.3684,
       "title_overlap": 0.5833,
       "description_jaccard": 0.1724,
       "shared_terms": [
         "550",
-        "orange",
         "foyer",
         "prive",
+        "orange",
+        "000",
         "departement",
         "vigilance",
-        "000",
         "gironde",
         "electricite",
+        "place",
         "eric",
-        "vent",
-        "place"
+        "vent"
       ],
       "shared_title_terms": [
         "000",
@@ -651,9 +692,9 @@
       "delta_hours": 1.5
     },
     {
-      "article_index": 48,
-      "matched_index": 29,
-      "score": 0.2541,
+      "article_index": 51,
+      "matched_index": 35,
+      "score": 0.2539,
       "title_jaccard": 0.2174,
       "title_overlap": 0.3571,
       "description_jaccard": 0.0,
@@ -681,9 +722,9 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 50,
-      "matched_index": 41,
-      "score": 0.2789,
+      "article_index": 53,
+      "matched_index": 46,
+      "score": 0.2788,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0385,
@@ -707,43 +748,44 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 51,
-      "matched_index": 32,
-      "score": 0.281,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.0714,
+      "article_index": 55,
+      "matched_index": 41,
+      "score": 0.335,
+      "title_jaccard": 0.2727,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.04,
       "shared_terms": [
-        "villager",
-        "survivor",
-        "kashmir",
-        "local",
-        "avalanche"
+        "indienne",
+        "administration",
+        "village",
+        "cachemire",
+        "avalanche",
+        "sous",
+        "personne"
       ],
       "shared_title_terms": [
         "avalanche",
-        "kashmir",
-        "villager"
+        "cachemire",
+        "personne"
       ],
       "anchor_terms": [
         "avalanche",
-        "kashmir",
-        "local",
-        "survivor",
-        "villager"
+        "cachemire",
+        "personne",
+        "village"
       ],
-      "delta_hours": 1.0
+      "delta_hours": 0.9
     },
     {
-      "article_index": 55,
-      "matched_index": 2,
-      "score": 0.3946,
+      "article_index": 58,
+      "matched_index": 8,
+      "score": 0.3947,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0556,
       "shared_terms": [
-        "cofondateur",
         "lobo",
+        "cofondateur",
         "auteur",
         "los",
         "groupe",
@@ -763,46 +805,143 @@
       "delta_hours": 2.4
     },
     {
-      "article_index": 73,
-      "matched_index": 20,
-      "score": 0.2927,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.0465,
+      "article_index": 71,
+      "matched_index": 24,
+      "score": 0.4135,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.1,
       "shared_terms": [
+        "staff",
+        "temporarily",
+        "foreign",
+        "office",
+        "iran",
+        "said"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "staff",
+        "temporarily"
+      ],
+      "anchor_terms": [
+        "iran",
+        "said",
+        "staff",
+        "temporarily"
+      ],
+      "delta_hours": 3.0
+    },
+    {
+      "article_index": 71,
+      "matched_index": 2,
+      "score": 0.2578,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.0625,
+      "shared_terms": [
+        "britannique",
+        "personnel",
+        "annonce",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "personnel"
+      ],
+      "anchor_terms": [
+        "britannique",
+        "iran",
+        "personnel"
+      ],
+      "delta_hours": 4.0
+    },
+    {
+      "article_index": 76,
+      "matched_index": 5,
+      "score": 0.4924,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.1875,
+      "shared_terms": [
+        "gadi",
+        "palestinien",
         "eisenkot",
-        "israel",
-        "tues",
-        "pouvoir",
-        "gaza",
+        "tuent",
+        "pris",
         "israelienne",
-        "frappe"
+        "tue",
+        "gaza",
+        "responsable",
+        "mois",
+        "dernier",
+        "declare"
       ],
       "shared_title_terms": [
         "frappe",
         "gaza",
-        "israelienne"
+        "israelienne",
+        "tuent"
       ],
       "anchor_terms": [
+        "declare",
+        "dernier",
+        "eisenkot",
         "frappe",
+        "gadi",
         "gaza",
-        "israel",
         "israelienne",
-        "tues"
+        "mois",
+        "palestinien",
+        "pris",
+        "tuent"
       ],
-      "delta_hours": 3.1
+      "delta_hours": 4.1
     },
     {
-      "article_index": 84,
-      "matched_index": 34,
+      "article_index": 76,
+      "matched_index": 1,
+      "score": 0.4484,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.8,
+      "description_jaccard": 0.0612,
+      "shared_terms": [
+        "gadi",
+        "palestinien",
+        "eisenkot",
+        "tuent",
+        "pris",
+        "israelienne",
+        "gaza"
+      ],
+      "shared_title_terms": [
+        "gaza",
+        "israelienne",
+        "palestinien",
+        "tuent"
+      ],
+      "anchor_terms": [
+        "eisenkot",
+        "gadi",
+        "gaza",
+        "israelienne",
+        "palestinien",
+        "pris",
+        "tuent"
+      ],
+      "delta_hours": 4.2
+    },
+    {
+      "article_index": 87,
+      "matched_index": 40,
       "score": 0.2855,
       "title_jaccard": 0.2222,
       "title_overlap": 0.3636,
       "description_jaccard": 0.2083,
       "shared_terms": [
         "renseignement",
-        "havane",
         "cubain",
+        "havane",
         "agence",
         "drone",
         "americaine",
@@ -828,8 +967,8 @@
       "delta_hours": 4.3
     },
     {
-      "article_index": 91,
-      "matched_index": 78,
+      "article_index": 94,
+      "matched_index": 81,
       "score": 0.3454,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
@@ -859,9 +998,9 @@
       "delta_hours": 1.9
     },
     {
-      "article_index": 93,
-      "matched_index": 9,
-      "score": 0.4596,
+      "article_index": 96,
+      "matched_index": 15,
+      "score": 0.4594,
       "title_jaccard": 0.4615,
       "title_overlap": 0.8571,
       "description_jaccard": 0.0882,
@@ -895,9 +1034,9 @@
       "delta_hours": 6.0
     },
     {
-      "article_index": 93,
-      "matched_index": 12,
-      "score": 0.4387,
+      "article_index": 96,
+      "matched_index": 18,
+      "score": 0.4384,
       "title_jaccard": 0.4615,
       "title_overlap": 0.8571,
       "description_jaccard": 0.0,
@@ -928,9 +1067,9 @@
       "delta_hours": 5.9
     },
     {
-      "article_index": 93,
-      "matched_index": 48,
-      "score": 0.4266,
+      "article_index": 96,
+      "matched_index": 51,
+      "score": 0.4263,
       "title_jaccard": 0.4,
       "title_overlap": 0.8571,
       "description_jaccard": 0.0294,
@@ -963,8 +1102,8 @@
       "delta_hours": 4.4
     },
     {
-      "article_index": 95,
-      "matched_index": 67,
+      "article_index": 98,
+      "matched_index": 70,
       "score": 0.3168,
       "title_jaccard": 0.25,
       "title_overlap": 1.0,
@@ -985,18 +1124,18 @@
       "delta_hours": 3.2
     },
     {
-      "article_index": 99,
-      "matched_index": 73,
-      "score": 0.3916,
+      "article_index": 102,
+      "matched_index": 76,
+      "score": 0.3915,
       "title_jaccard": 0.375,
       "title_overlap": 0.6,
       "description_jaccard": 0.1667,
       "shared_terms": [
         "sept",
+        "famille",
+        "israelienne",
         "tue",
         "gaza",
-        "israelienne",
-        "famille",
         "responsable",
         "declare",
         "frappe"
@@ -1018,16 +1157,20 @@
       "delta_hours": 3.1
     },
     {
-      "article_index": 99,
-      "matched_index": 20,
-      "score": 0.2578,
-      "title_jaccard": 0.2308,
+      "article_index": 102,
+      "matched_index": 5,
+      "score": 0.3419,
+      "title_jaccard": 0.3,
       "title_overlap": 0.5,
-      "description_jaccard": 0.0,
+      "description_jaccard": 0.0833,
       "shared_terms": [
-        "gaza",
+        "sante",
         "israelienne",
-        "enfant",
+        "tue",
+        "gaza",
+        "responsable",
+        "personne",
+        "declare",
         "frappe"
       ],
       "shared_title_terms": [
@@ -1036,16 +1179,17 @@
         "israelienne"
       ],
       "anchor_terms": [
+        "declare",
         "frappe",
         "gaza",
         "israelienne"
       ],
-      "delta_hours": 6.2
+      "delta_hours": 7.2
     },
     {
-      "article_index": 101,
-      "matched_index": 42,
-      "score": 0.2694,
+      "article_index": 104,
+      "matched_index": 0,
+      "score": 0.2693,
       "title_jaccard": 0.2308,
       "title_overlap": 0.375,
       "description_jaccard": 0.0278,
@@ -1066,23 +1210,23 @@
         "trump",
         "weigh"
       ],
-      "delta_hours": 5.9
+      "delta_hours": 7.8
     },
     {
-      "article_index": 105,
-      "matched_index": 65,
+      "article_index": 107,
+      "matched_index": 68,
       "score": 0.3962,
       "title_jaccard": 0.25,
       "title_overlap": 0.4286,
       "description_jaccard": 0.3462,
       "shared_terms": [
-        "leo",
-        "thirst",
-        "worship",
-        "peace",
-        "salvation",
-        "pope",
         "technological",
+        "leo",
+        "pope",
+        "worship",
+        "salvation",
+        "peace",
+        "thirst",
         "progress",
         "power",
         "world",
@@ -1107,111 +1251,9 @@
       "delta_hours": 4.6
     },
     {
-      "article_index": 110,
-      "matched_index": 9,
-      "score": 0.2922,
-      "title_jaccard": 0.1176,
-      "title_overlap": 0.2857,
-      "description_jaccard": 0.3226,
-      "shared_terms": [
-        "130",
-        "rafale",
-        "orange",
-        "departement",
-        "vigilance",
-        "ouest",
-        "eric",
-        "vent",
-        "jusqu",
-        "place",
-        "tempete"
-      ],
-      "shared_title_terms": [
-        "eric",
-        "tempete"
-      ],
-      "anchor_terms": [
-        "departement",
-        "eric",
-        "jusqu",
-        "orange",
-        "ouest",
-        "place",
-        "rafale",
-        "tempete",
-        "vent",
-        "vigilance"
-      ],
-      "delta_hours": 7.8
-    },
-    {
-      "article_index": 110,
-      "matched_index": 48,
-      "score": 0.2864,
-      "title_jaccard": 0.1667,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.1471,
-      "shared_terms": [
-        "orange",
-        "departement",
-        "vigilance",
-        "eric",
-        "france",
-        "vent",
-        "place",
-        "tempete"
-      ],
-      "shared_title_terms": [
-        "eric",
-        "france",
-        "tempete"
-      ],
-      "anchor_terms": [
-        "departement",
-        "eric",
-        "france",
-        "orange",
-        "place",
-        "tempete",
-        "vent",
-        "vigilance"
-      ],
-      "delta_hours": 6.3
-    },
-    {
-      "article_index": 110,
-      "matched_index": 12,
-      "score": 0.2754,
-      "title_jaccard": 0.1875,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.0541,
-      "shared_terms": [
-        "transport",
-        "cote",
-        "rafale",
-        "vigilance",
-        "eric",
-        "france",
-        "tempete"
-      ],
-      "shared_title_terms": [
-        "eric",
-        "france",
-        "tempete"
-      ],
-      "anchor_terms": [
-        "cote",
-        "eric",
-        "france",
-        "rafale",
-        "tempete"
-      ],
-      "delta_hours": 7.8
-    },
-    {
-      "article_index": 110,
-      "matched_index": 37,
-      "score": 0.3045,
+      "article_index": 111,
+      "matched_index": 43,
+      "score": 0.3042,
       "title_jaccard": 0.1875,
       "title_overlap": 0.4286,
       "description_jaccard": 0.2045,
@@ -1245,21 +1287,89 @@
       "delta_hours": 6.9
     },
     {
-      "article_index": 122,
-      "matched_index": 52,
-      "score": 0.3046,
+      "article_index": 111,
+      "matched_index": 3,
+      "score": 0.2792,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.1316,
+      "shared_terms": [
+        "forte",
+        "violent",
+        "neige",
+        "eric",
+        "france",
+        "vent",
+        "tempete"
+      ],
+      "shared_title_terms": [
+        "eric",
+        "france",
+        "tempete"
+      ],
+      "anchor_terms": [
+        "eric",
+        "forte",
+        "france",
+        "neige",
+        "tempete",
+        "vent",
+        "violent"
+      ],
+      "delta_hours": 8.5
+    },
+    {
+      "article_index": 123,
+      "matched_index": 41,
+      "score": 0.3181,
+      "title_jaccard": 0.1818,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1522,
+      "shared_terms": [
+        "sauvetage",
+        "indienne",
+        "nombre",
+        "tuent",
+        "administration",
+        "village",
+        "cachemire",
+        "avalanche",
+        "mort",
+        "sous",
+        "personne"
+      ],
+      "shared_title_terms": [
+        "avalanche",
+        "cachemire"
+      ],
+      "anchor_terms": [
+        "administration",
+        "avalanche",
+        "cachemire",
+        "indienne",
+        "mort",
+        "nombre",
+        "sous",
+        "village"
+      ],
+      "delta_hours": 8.7
+    },
+    {
+      "article_index": 123,
+      "matched_index": 55,
+      "score": 0.3048,
       "title_jaccard": 0.2143,
       "title_overlap": 0.375,
       "description_jaccard": 0.2391,
       "shared_terms": [
-        "cut",
         "gund",
+        "cut",
         "sheikh",
         "gul",
-        "administered",
         "missing",
-        "remain",
+        "administered",
         "rescue",
+        "remain",
         "indian",
         "kashmir",
         "village",
@@ -1285,8 +1395,8 @@
       "delta_hours": 7.8
     },
     {
-      "article_index": 126,
-      "matched_index": 106,
+      "article_index": 127,
+      "matched_index": 108,
       "score": 0.2697,
       "title_jaccard": 0.1818,
       "title_overlap": 0.6667,
@@ -1306,8 +1416,8 @@
       "delta_hours": 2.7
     },
     {
-      "article_index": 131,
-      "matched_index": 13,
+      "article_index": 132,
+      "matched_index": 19,
       "score": 0.2918,
       "title_jaccard": 0.1875,
       "title_overlap": 0.375,
@@ -1341,17 +1451,17 @@
       "delta_hours": 11.9
     },
     {
-      "article_index": 138,
-      "matched_index": 135,
-      "score": 0.2809,
+      "article_index": 139,
+      "matched_index": 136,
+      "score": 0.2808,
       "title_jaccard": 0.1875,
       "title_overlap": 0.3333,
       "description_jaccard": 0.15,
       "shared_terms": [
-        "electricity",
         "row",
-        "carbon",
         "evs",
+        "carbon",
+        "electricity",
         "brief",
         "electric",
         "third",
@@ -1376,17 +1486,17 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 143,
-      "matched_index": 131,
-      "score": 0.3332,
+      "article_index": 144,
+      "matched_index": 132,
+      "score": 0.3333,
       "title_jaccard": 0.3846,
       "title_overlap": 0.625,
       "description_jaccard": 0.0,
       "shared_terms": [
         "trade",
         "canada",
-        "auto",
         "tariff",
+        "auto",
         "war",
         "trump"
       ],
@@ -1406,18 +1516,18 @@
       "delta_hours": 3.3
     },
     {
-      "article_index": 143,
-      "matched_index": 13,
-      "score": 0.2993,
+      "article_index": 144,
+      "matched_index": 19,
+      "score": 0.2992,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.037,
       "shared_terms": [
         "trade",
         "canada",
-        "say",
-        "auto",
         "tariff",
+        "auto",
+        "say",
         "war",
         "trump"
       ],
@@ -1435,8 +1545,8 @@
       "delta_hours": 15.2
     },
     {
-      "article_index": 149,
-      "matched_index": 143,
+      "article_index": 150,
+      "matched_index": 144,
       "score": 0.4898,
       "title_jaccard": 0.5556,
       "title_overlap": 1.0,
@@ -1465,8 +1575,8 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 149,
-      "matched_index": 131,
+      "article_index": 150,
+      "matched_index": 132,
       "score": 0.3555,
       "title_jaccard": 0.25,
       "title_overlap": 0.6,
@@ -1475,9 +1585,9 @@
         "canadian",
         "canada",
         "latest",
+        "tariff",
         "auto",
         "against",
-        "tariff",
         "white",
         "house",
         "trump"
@@ -1500,8 +1610,8 @@
       "delta_hours": 8.1
     },
     {
-      "article_index": 149,
-      "matched_index": 13,
+      "article_index": 150,
+      "matched_index": 19,
       "score": 0.2619,
       "title_jaccard": 0.1667,
       "title_overlap": 0.4,
@@ -1509,8 +1619,8 @@
       "shared_terms": [
         "canadian",
         "canada",
-        "auto",
         "tariff",
+        "auto",
         "white",
         "house",
         "trump"
@@ -1530,8 +1640,8 @@
       "delta_hours": 20.0
     },
     {
-      "article_index": 150,
-      "matched_index": 131,
+      "article_index": 151,
+      "matched_index": 132,
       "score": 0.6152,
       "title_jaccard": 0.8333,
       "title_overlap": 0.9091,
@@ -1542,8 +1652,8 @@
         "canadienne",
         "douane",
         "canada",
-        "voiture",
         "commerciale",
+        "voiture",
         "blanche",
         "automobile",
         "droit",
@@ -1583,8 +1693,8 @@
       "delta_hours": 8.1
     },
     {
-      "article_index": 150,
-      "matched_index": 143,
+      "article_index": 151,
+      "matched_index": 144,
       "score": 0.4291,
       "title_jaccard": 0.5,
       "title_overlap": 0.75,
@@ -1594,8 +1704,8 @@
         "trade",
         "raise",
         "canada",
-        "auto",
         "tariff",
+        "auto",
         "war",
         "trump"
       ],
@@ -1618,8 +1728,8 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 150,
-      "matched_index": 149,
+      "article_index": 151,
+      "matched_index": 150,
       "score": 0.3508,
       "title_jaccard": 0.2308,
       "title_overlap": 0.6,
@@ -1653,9 +1763,9 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 151,
-      "matched_index": 149,
-      "score": 0.4028,
+      "article_index": 152,
+      "matched_index": 150,
+      "score": 0.4027,
       "title_jaccard": 0.375,
       "title_overlap": 0.6,
       "description_jaccard": 0.1579,
@@ -1663,8 +1773,8 @@
         "canadian",
         "canada",
         "latest",
-        "auto",
-        "tariff"
+        "tariff",
+        "auto"
       ],
       "shared_title_terms": [
         "auto",
@@ -1681,15 +1791,15 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 151,
-      "matched_index": 143,
+      "article_index": 152,
+      "matched_index": 144,
       "score": 0.3801,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "raise",
         "canada",
+        "raise",
         "tariff",
         "auto"
       ],
@@ -1708,8 +1818,8 @@
       "delta_hours": 5.3
     },
     {
-      "article_index": 151,
-      "matched_index": 150,
+      "article_index": 152,
+      "matched_index": 151,
       "score": 0.3692,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6667,
@@ -1719,9 +1829,9 @@
         "canadian",
         "raise",
         "canada",
+        "tariff",
         "auto",
         "vehicle",
-        "tariff",
         "part"
       ],
       "shared_title_terms": [
@@ -1741,24 +1851,24 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 169,
-      "matched_index": 158,
-      "score": 0.3782,
+      "article_index": 170,
+      "matched_index": 159,
+      "score": 0.3781,
       "title_jaccard": 0.3529,
       "title_overlap": 0.5455,
       "description_jaccard": 0.1455,
       "shared_terms": [
-        "brut",
         "petrole",
+        "brut",
         "brent",
         "ait",
         "prix",
         "augmente",
-        "iran",
         "donald",
+        "iran",
         "president",
-        "apre",
         "frappe",
+        "apre",
         "trump"
       ],
       "shared_title_terms": [
@@ -1785,8 +1895,8 @@
       "delta_hours": 3.0
     },
     {
-      "article_index": 194,
-      "matched_index": 176,
+      "article_index": 195,
+      "matched_index": 177,
       "score": 0.3536,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
@@ -1812,9 +1922,9 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 214,
-      "matched_index": 178,
-      "score": 0.2704,
+      "article_index": 215,
+      "matched_index": 179,
+      "score": 0.2706,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0,
@@ -1837,21 +1947,21 @@
       "delta_hours": 19.3
     },
     {
-      "article_index": 231,
-      "matched_index": 215,
+      "article_index": 232,
+      "matched_index": 216,
       "score": 0.4142,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
+        "gen",
+        "tank",
         "dynamic",
         "abram",
-        "tank",
         "prototype",
-        "gen",
         "m1e3",
-        "land",
         "general",
+        "land",
         "army",
         "system",
         "next",
