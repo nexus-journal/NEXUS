@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T07:00:08.319514+00:00",
-  "input_article_count": 261,
-  "valid_unique_article_count": 261,
+  "generated_at": "2027-01-01T07:15:10.852337+00:00",
+  "input_article_count": 262,
+  "valid_unique_article_count": 262,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 12,
-  "grouped_article_count": 33,
-  "unmatched_article_count": 228,
+  "event_count": 13,
+  "grouped_article_count": 35,
+  "unmatched_article_count": 227,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
@@ -27,9 +27,9 @@
         "eric",
         "tempete"
       ],
-      "match_score": 0.3175,
+      "match_score": 0.313,
       "match_floor": 0.2406,
-      "match_label": "À vérifier"
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "c6f0be1ed5c1",
@@ -46,9 +46,32 @@
       "keywords": [
         "automobile"
       ],
-      "match_score": 0.3504,
+      "match_score": 0.3505,
       "match_floor": 0.2559,
       "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "cdb1469a2777",
+      "title": "A Crans-Montana, un an après le drame, les proches des victimes se sont recueillis durant la nuit, avant une cérémonie officielle vendredi",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "franceinfo",
+        "Le Monde"
+      ],
+      "keywords": [
+        "drame",
+        "victime",
+        "cran",
+        "blesse",
+        "115",
+        "montana",
+        "hommage",
+        "incendie"
+      ],
+      "match_score": 0.3077,
+      "match_floor": 0.3077,
+      "match_label": "À vérifier"
     },
     {
       "id": "5bb839454412",
@@ -60,14 +83,14 @@
         "franceinfo"
       ],
       "keywords": [
-        "site",
         "public",
+        "site",
         "cyberattaque",
         "france",
         "ete"
       ],
-      "match_score": 0.2656,
-      "match_floor": 0.2656,
+      "match_score": 0.2657,
+      "match_floor": 0.2657,
       "match_label": "À vérifier"
     },
     {
@@ -81,16 +104,16 @@
       ],
       "keywords": [
         "expression",
+        "utilisee",
         "anticommuniste",
         "rarement",
-        "utilisee",
         "communiste",
         "liberte",
         "critique",
         "loi"
       ],
-      "match_score": 0.3397,
-      "match_floor": 0.3397,
+      "match_score": 0.3398,
+      "match_floor": 0.3398,
       "match_label": "À vérifier"
     },
     {
@@ -103,10 +126,10 @@
         "The Guardian"
       ],
       "keywords": [
-        "consommation",
         "consecutive",
-        "electricite",
+        "consommation",
         "troisieme",
+        "electricite",
         "electrique",
         "vehicule",
         "augmente",
@@ -127,11 +150,11 @@
       ],
       "keywords": [
         "celebration",
-        "nouvel",
-        "monde"
+        "monde",
+        "nouvel"
       ],
-      "match_score": 0.376,
-      "match_floor": 0.376,
+      "match_score": 0.3755,
+      "match_floor": 0.3755,
       "match_label": "À vérifier"
     },
     {
@@ -150,8 +173,8 @@
         "tempete",
         "etat"
       ],
-      "match_score": 0.2789,
-      "match_floor": 0.2789,
+      "match_score": 0.2788,
+      "match_floor": 0.2788,
       "match_label": "À vérifier"
     },
     {
@@ -193,8 +216,8 @@
         "unis",
         "etat"
       ],
-      "match_score": 0.3539,
-      "match_floor": 0.3539,
+      "match_score": 0.3541,
+      "match_floor": 0.3541,
       "match_label": "À vérifier"
     },
     {
@@ -245,11 +268,11 @@
         "The War Zone"
       ],
       "keywords": [
-        "dynamic",
-        "prototype",
         "char",
-        "abram",
+        "dynamic",
         "m1e3",
+        "abram",
+        "prototype",
         "general",
         "land",
         "generation"
@@ -261,18 +284,56 @@
   ],
   "review_candidates": [
     {
-      "article_index": 14,
-      "matched_index": 2,
+      "article_index": 20,
+      "matched_index": 12,
+      "score": 0.3077,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.3636,
+      "description_jaccard": 0.1714,
+      "shared_terms": [
+        "drame",
+        "victime",
+        "cran",
+        "blesse",
+        "115",
+        "montana",
+        "hommage",
+        "incendie",
+        "nuit",
+        "mort",
+        "apre"
+      ],
+      "shared_title_terms": [
+        "apre",
+        "cran",
+        "montana",
+        "nuit"
+      ],
+      "anchor_terms": [
+        "apre",
+        "blesse",
+        "cran",
+        "hommage",
+        "montana",
+        "mort",
+        "nuit",
+        "victime"
+      ],
+      "delta_hours": 0.3
+    },
+    {
+      "article_index": 21,
+      "matched_index": 6,
       "score": 0.2998,
       "title_jaccard": 0.1765,
       "title_overlap": 0.375,
       "description_jaccard": 0.2069,
       "shared_terms": [
         "orange",
-        "departement",
         "vigilance",
-        "vent",
+        "departement",
         "place",
+        "vent",
         "eric",
         "pluie",
         "tempete"
@@ -294,8 +355,8 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 14,
-      "matched_index": 6,
+      "article_index": 21,
+      "matched_index": 10,
       "score": 0.4213,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
@@ -303,8 +364,8 @@
       "shared_terms": [
         "journee",
         "orange",
-        "departement",
         "vigilance",
+        "departement",
         "place",
         "eric",
         "tempete",
@@ -329,19 +390,19 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 32,
-      "matched_index": 23,
+      "article_index": 41,
+      "matched_index": 31,
       "score": 0.2804,
       "title_jaccard": 0.1875,
       "title_overlap": 0.3333,
       "description_jaccard": 0.15,
       "shared_terms": [
         "evs",
-        "row",
+        "electric",
         "carbon",
+        "row",
         "electricity",
         "brief",
-        "electric",
         "third",
         "vehicle",
         "use",
@@ -364,45 +425,77 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 41,
-      "matched_index": 1,
-      "score": 0.321,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.5455,
-      "description_jaccard": 0.0769,
+      "article_index": 49,
+      "matched_index": 8,
+      "score": 0.2725,
+      "title_jaccard": 0.1765,
+      "title_overlap": 0.3,
+      "description_jaccard": 0.1613,
       "shared_terms": [
-        "fort",
-        "partie",
-        "neige",
-        "vent",
+        "orange",
+        "vigilance",
+        "departement",
+        "place",
         "eric",
         "tempete",
-        "jour"
+        "grande",
+        "ete"
       ],
       "shared_title_terms": [
         "eric",
-        "fort",
-        "jour",
-        "partie",
-        "tempete",
-        "vent"
+        "grande",
+        "tempete"
       ],
       "anchor_terms": [
+        "departement",
         "eric",
-        "fort",
-        "neige",
-        "partie",
+        "grande",
+        "orange",
+        "place",
         "tempete",
-        "vent"
+        "vigilance"
       ],
       "delta_hours": 1.4
     },
     {
-      "article_index": 41,
-      "matched_index": 14,
-      "score": 0.3429,
-      "title_jaccard": 0.2105,
-      "title_overlap": 0.3636,
+      "article_index": 49,
+      "matched_index": 10,
+      "score": 0.2784,
+      "title_jaccard": 0.1875,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.1316,
+      "shared_terms": [
+        "orange",
+        "forte",
+        "vigilance",
+        "departement",
+        "place",
+        "france",
+        "eric",
+        "tempete"
+      ],
+      "shared_title_terms": [
+        "eric",
+        "france",
+        "tempete"
+      ],
+      "anchor_terms": [
+        "departement",
+        "eric",
+        "france",
+        "orange",
+        "place",
+        "tempete",
+        "vigilance"
+      ],
+      "delta_hours": 1.4
+    },
+    {
+      "article_index": 49,
+      "matched_index": 21,
+      "score": 0.2747,
+      "title_jaccard": 0.1,
+      "title_overlap": 0.2,
       "description_jaccard": 0.2857,
       "shared_terms": [
         "vergla",
@@ -411,16 +504,14 @@
         "orange",
         "vigilance",
         "departement",
-        "vent",
         "place",
+        "vent",
         "eric",
         "pluie",
         "tempete"
       ],
       "shared_title_terms": [
         "eric",
-        "inondation",
-        "pluie",
         "tempete"
       ],
       "anchor_terms": [
@@ -438,41 +529,9 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 41,
-      "matched_index": 6,
-      "score": 0.2703,
-      "title_jaccard": 0.1765,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.1316,
-      "shared_terms": [
-        "orange",
-        "departement",
-        "vigilance",
-        "place",
-        "france",
-        "eric",
-        "tempete"
-      ],
-      "shared_title_terms": [
-        "eric",
-        "france",
-        "tempete"
-      ],
-      "anchor_terms": [
-        "departement",
-        "eric",
-        "france",
-        "orange",
-        "place",
-        "tempete",
-        "vigilance"
-      ],
-      "delta_hours": 1.4
-    },
-    {
-      "article_index": 48,
-      "matched_index": 6,
-      "score": 0.2898,
+      "article_index": 56,
+      "matched_index": 10,
+      "score": 0.2899,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0909,
@@ -498,16 +557,17 @@
       "delta_hours": 1.6
     },
     {
-      "article_index": 48,
-      "matched_index": 41,
-      "score": 0.2769,
-      "title_jaccard": 0.2,
+      "article_index": 56,
+      "matched_index": 49,
+      "score": 0.2855,
+      "title_jaccard": 0.2143,
       "title_overlap": 0.4286,
       "description_jaccard": 0.075,
       "shared_terms": [
         "bretagne",
-        "vent",
+        "forte",
         "france",
+        "vent",
         "eric",
         "pluie",
         "tempete"
@@ -528,9 +588,9 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 82,
-      "matched_index": 20,
-      "score": 0.3397,
+      "article_index": 85,
+      "matched_index": 28,
+      "score": 0.3398,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5714,
       "description_jaccard": 0.1127,
@@ -564,19 +624,19 @@
       "delta_hours": 5.1
     },
     {
-      "article_index": 83,
-      "matched_index": 2,
-      "score": 0.45,
+      "article_index": 86,
+      "matched_index": 6,
+      "score": 0.4498,
       "title_jaccard": 0.3636,
       "title_overlap": 0.5714,
       "description_jaccard": 0.3214,
       "shared_terms": [
-        "cumul",
         "130",
+        "cumul",
         "rafale",
         "appel",
-        "endroit",
         "100",
+        "endroit",
         "vigilance",
         "vent",
         "eric",
@@ -605,15 +665,15 @@
       "delta_hours": 6.1
     },
     {
-      "article_index": 90,
-      "matched_index": 67,
-      "score": 0.4896,
+      "article_index": 92,
+      "matched_index": 73,
+      "score": 0.4899,
       "title_jaccard": 0.5556,
       "title_overlap": 1.0,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "tarif",
         "canada",
+        "tarif",
         "automobile",
         "augmente",
         "trump"
@@ -635,17 +695,17 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 91,
-      "matched_index": 67,
-      "score": 0.4294,
+      "article_index": 93,
+      "matched_index": 73,
+      "score": 0.4295,
       "title_jaccard": 0.5,
       "title_overlap": 0.75,
       "description_jaccard": 0.0169,
       "shared_terms": [
         "trade",
         "automotive",
-        "raise",
         "canada",
+        "raise",
         "auto",
         "tariff",
         "war",
@@ -670,21 +730,21 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 91,
-      "matched_index": 90,
+      "article_index": 93,
+      "matched_index": 92,
       "score": 0.3546,
       "title_jaccard": 0.2308,
       "title_overlap": 0.6,
       "description_jaccard": 0.1628,
       "shared_terms": [
+        "canada",
         "canadienne",
         "tarif",
-        "canada",
         "automobile",
         "blanche",
         "augmente",
-        "maison",
         "avait",
+        "maison",
         "declare",
         "trump"
       ],
@@ -707,15 +767,15 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 94,
-      "matched_index": 90,
-      "score": 0.3628,
+      "article_index": 96,
+      "matched_index": 92,
+      "score": 0.3629,
       "title_jaccard": 0.375,
       "title_overlap": 0.6,
       "description_jaccard": 0.1579,
       "shared_terms": [
-        "canadian",
         "canada",
+        "canadian",
         "auto",
         "tariff",
         "latest"
@@ -735,9 +795,9 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 94,
-      "matched_index": 67,
-      "score": 0.3427,
+      "article_index": 96,
+      "matched_index": 73,
+      "score": 0.3429,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0,
@@ -762,21 +822,21 @@
       "delta_hours": 5.3
     },
     {
-      "article_index": 94,
-      "matched_index": 91,
-      "score": 0.3322,
+      "article_index": 96,
+      "matched_index": 93,
+      "score": 0.3324,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0588,
       "shared_terms": [
+        "canada",
+        "import",
         "canadian",
         "raise",
-        "import",
-        "canada",
         "auto",
         "tariff",
-        "vehicle",
-        "part"
+        "part",
+        "vehicle"
       ],
       "shared_title_terms": [
         "auto",
@@ -795,9 +855,9 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 96,
-      "matched_index": 34,
-      "score": 0.2663,
+      "article_index": 98,
+      "matched_index": 42,
+      "score": 0.2661,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -818,9 +878,9 @@
       "delta_hours": 8.0
     },
     {
-      "article_index": 96,
-      "matched_index": 45,
-      "score": 0.376,
+      "article_index": 98,
+      "matched_index": 53,
+      "score": 0.3755,
       "title_jaccard": 0.3333,
       "title_overlap": 0.75,
       "description_jaccard": 0.0,
@@ -842,18 +902,18 @@
       "delta_hours": 7.3
     },
     {
-      "article_index": 111,
-      "matched_index": 73,
-      "score": 0.2789,
+      "article_index": 112,
+      "matched_index": 78,
+      "score": 0.2788,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "postponed",
         "parade",
-        "storm",
+        "postponed",
         "california",
-        "rose"
+        "rose",
+        "storm"
       ],
       "shared_title_terms": [
         "california",
@@ -870,8 +930,8 @@
       "delta_hours": 7.3
     },
     {
-      "article_index": 121,
-      "matched_index": 107,
+      "article_index": 122,
+      "matched_index": 108,
       "score": 0.3784,
       "title_jaccard": 0.3529,
       "title_overlap": 0.5455,
@@ -914,8 +974,8 @@
       "delta_hours": 3.0
     },
     {
-      "article_index": 158,
-      "matched_index": 5,
+      "article_index": 159,
+      "matched_index": 9,
       "score": 0.3235,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
@@ -947,16 +1007,16 @@
       "delta_hours": 19.2
     },
     {
-      "article_index": 158,
-      "matched_index": 6,
-      "score": 0.4587,
+      "article_index": 159,
+      "matched_index": 10,
+      "score": 0.4588,
       "title_jaccard": 0.5455,
       "title_overlap": 0.75,
       "description_jaccard": 0.0769,
       "shared_terms": [
         "orange",
-        "departement",
         "vigilance",
+        "departement",
         "france",
         "eric",
         "tempete"
@@ -980,9 +1040,9 @@
       "delta_hours": 19.2
     },
     {
-      "article_index": 158,
-      "matched_index": 14,
-      "score": 0.409,
+      "article_index": 159,
+      "matched_index": 21,
+      "score": 0.4091,
       "title_jaccard": 0.3333,
       "title_overlap": 0.625,
       "description_jaccard": 0.2069,
@@ -990,8 +1050,8 @@
         "apprete",
         "neige",
         "orange",
-        "departement",
         "vigilance",
+        "departement",
         "vent",
         "eric",
         "pluie",
@@ -1018,16 +1078,20 @@
       "delta_hours": 18.8
     },
     {
-      "article_index": 158,
-      "matched_index": 48,
-      "score": 0.3017,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.1053,
+      "article_index": 159,
+      "matched_index": 49,
+      "score": 0.3029,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.1212,
       "shared_terms": [
-        "attendue",
-        "vent",
+        "violent",
+        "neige",
+        "orange",
+        "vigilance",
+        "departement",
         "france",
+        "vent",
         "eric",
         "pluie",
         "tempete"
@@ -1038,19 +1102,19 @@
         "tempete"
       ],
       "anchor_terms": [
-        "attendue",
         "eric",
         "france",
+        "neige",
         "pluie",
         "tempete",
         "vent"
       ],
-      "delta_hours": 17.6
+      "delta_hours": 17.8
     },
     {
-      "article_index": 163,
-      "matched_index": 133,
-      "score": 0.3539,
+      "article_index": 164,
+      "matched_index": 134,
+      "score": 0.3541,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.087,
@@ -1075,15 +1139,15 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 170,
-      "matched_index": 11,
-      "score": 0.2656,
+      "article_index": 171,
+      "matched_index": 18,
+      "score": 0.2657,
       "title_jaccard": 0.1579,
       "title_overlap": 0.4286,
       "description_jaccard": 0.1111,
       "shared_terms": [
-        "site",
         "public",
+        "site",
         "cyberattaque",
         "france",
         "ete"
@@ -1102,8 +1166,8 @@
       "delta_hours": 21.6
     },
     {
-      "article_index": 195,
-      "matched_index": 137,
+      "article_index": 196,
+      "matched_index": 138,
       "score": 0.2711,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
@@ -1127,8 +1191,8 @@
       "delta_hours": 19.3
     },
     {
-      "article_index": 198,
-      "matched_index": 176,
+      "article_index": 199,
+      "matched_index": 177,
       "score": 0.3298,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
@@ -1154,19 +1218,19 @@
       "delta_hours": 12.9
     },
     {
-      "article_index": 224,
-      "matched_index": 196,
+      "article_index": 225,
+      "matched_index": 197,
       "score": 0.4139,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
         "dynamic",
-        "prototype",
-        "tank",
+        "m1e3",
         "abram",
         "gen",
-        "m1e3",
+        "prototype",
+        "tank",
         "general",
         "army",
         "land",
