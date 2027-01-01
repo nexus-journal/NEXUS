@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T10:55:02.221558+00:00",
+  "generated_at": "2027-01-01T11:00:09.275030+00:00",
   "input_article_count": 262,
   "valid_unique_article_count": 262,
   "duplicate_or_invalid_article_count": 0,
   "event_count": 15,
-  "grouped_article_count": 41,
-  "unmatched_article_count": 221,
+  "grouped_article_count": 40,
+  "unmatched_article_count": 222,
   "source_count": 38,
   "threshold": 0.265,
   "window_hours": 96,
@@ -54,23 +54,23 @@
       "match_label": "Signal textuel modéré"
     },
     {
-      "id": "966e953937c1",
+      "id": "3322b7493879",
       "title": "L'Ukraine rapporte six civils tués lors de la trêve du Nouvel An avec la Russie",
-      "article_count": 4,
-      "source_count": 4,
+      "article_count": 3,
+      "source_count": 3,
       "sources": [
         "Al Jazeera",
-        "franceinfo",
         "Le Monde",
         "Sky News"
       ],
       "keywords": [
         "treve",
         "ukraine",
+        "russie",
         "nouvel"
       ],
-      "match_score": 0.3022,
-      "match_floor": 0.2694,
+      "match_score": 0.3078,
+      "match_floor": 0.2879,
       "match_label": "À vérifier"
     },
     {
@@ -84,8 +84,8 @@
         "Libération"
       ],
       "keywords": [
-        "raul",
         "castro",
+        "raul",
         "obstacle",
         "famille",
         "cuba"
@@ -104,17 +104,17 @@
         "Deutsche Welle"
       ],
       "keywords": [
-        "anticommuniste",
         "froide",
+        "anticommuniste",
         "utilisee",
-        "communiste",
         "rarement",
+        "communiste",
         "critique",
         "loi",
         "attaque"
       ],
-      "match_score": 0.4881,
-      "match_floor": 0.4881,
+      "match_score": 0.4882,
+      "match_floor": 0.4882,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -136,12 +136,12 @@
         "frappe",
         "deux"
       ],
-      "match_score": 0.2663,
-      "match_floor": 0.2663,
+      "match_score": 0.2662,
+      "match_floor": 0.2662,
       "match_label": "À vérifier"
     },
     {
-      "id": "dccff896319c",
+      "id": "dd58e5272898",
       "title": "Plus de 40 morts et des dizaines de disparus dans l'avalanche au Cachemire qui a enterré le village",
       "article_count": 2,
       "source_count": 2,
@@ -151,8 +151,8 @@
       ],
       "keywords": [
         "disparu",
-        "village",
         "cachemire",
+        "village",
         "avalanche",
         "mort"
       ],
@@ -235,9 +235,9 @@
         "The Guardian"
       ],
       "keywords": [
-        "petrole",
-        "brut",
         "brent",
+        "brut",
+        "petrole",
         "ait",
         "prix",
         "iran",
@@ -316,13 +316,13 @@
         "The War Zone"
       ],
       "keywords": [
-        "prototype",
-        "dynamic",
-        "abram",
         "m1e3",
+        "prototype",
         "char",
-        "general",
+        "abram",
+        "dynamic",
         "land",
+        "general",
         "generation"
       ],
       "match_score": 0.4146,
@@ -332,16 +332,16 @@
   ],
   "review_candidates": [
     {
-      "article_index": 2,
+      "article_index": 3,
       "matched_index": 1,
       "score": 0.4655,
       "title_jaccard": 0.5333,
       "title_overlap": 0.7273,
       "description_jaccard": 0.0303,
       "shared_terms": [
-        "gironde",
         "rafale",
         "lande",
+        "gironde",
         "enregistree",
         "rouge",
         "vigilance",
@@ -375,17 +375,17 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 11,
+      "article_index": 12,
       "matched_index": 1,
       "score": 0.5715,
       "title_jaccard": 0.7692,
       "title_overlap": 0.9091,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "gironde",
         "lande",
-        "rouge",
+        "gironde",
         "heure",
+        "rouge",
         "vigilance",
         "partir",
         "inondation",
@@ -420,18 +420,18 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 11,
-      "matched_index": 2,
+      "article_index": 12,
+      "matched_index": 3,
       "score": 0.4983,
       "title_jaccard": 0.5,
       "title_overlap": 0.6667,
       "description_jaccard": 0.2143,
       "shared_terms": [
-        "gironde",
         "orange",
         "lande",
-        "rouge",
+        "gironde",
         "departement",
+        "rouge",
         "vigilance",
         "place",
         "partir",
@@ -466,8 +466,8 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 15,
-      "matched_index": 9,
+      "article_index": 16,
+      "matched_index": 10,
       "score": 0.2879,
       "title_jaccard": 0.2353,
       "title_overlap": 0.4,
@@ -501,39 +501,9 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 20,
-      "matched_index": 6,
-      "score": 0.3172,
-      "title_jaccard": 0.3125,
-      "title_overlap": 0.5556,
-      "description_jaccard": 0.1154,
-      "shared_terms": [
-        "treve",
-        "ukraine",
-        "six",
-        "lors",
-        "nouvel",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "lors",
-        "nouvel",
-        "six",
-        "treve",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "lors",
-        "nouvel",
-        "treve",
-        "ukraine"
-      ],
-      "delta_hours": 0.3
-    },
-    {
       "article_index": 22,
-      "matched_index": 6,
-      "score": 0.322,
+      "matched_index": 7,
+      "score": 0.3221,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.2273,
@@ -563,57 +533,24 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 22,
-      "matched_index": 20,
-      "score": 0.3036,
-      "title_jaccard": 0.1579,
-      "title_overlap": 0.3,
-      "description_jaccard": 0.2727,
-      "shared_terms": [
-        "commise",
-        "violation",
-        "treve",
-        "ukraine",
-        "six",
-        "debut",
-        "armee",
-        "nouvel",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "nouvel",
-        "treve",
-        "ukraine"
-      ],
-      "anchor_terms": [
-        "commise",
-        "debut",
-        "nouvel",
-        "treve",
-        "ukraine",
-        "violation"
-      ],
-      "delta_hours": 0.1
-    },
-    {
       "article_index": 41,
-      "matched_index": 2,
+      "matched_index": 3,
       "score": 0.6133,
       "title_jaccard": 0.625,
       "title_overlap": 0.8333,
       "description_jaccard": 0.375,
       "shared_terms": [
         "cumul",
-        "orange",
-        "rafale",
         "lande",
         "enregistree",
+        "rafale",
+        "orange",
         "gironde",
         "departement",
         "endroit",
         "rouge",
-        "vigilance",
         "100",
+        "vigilance",
         "place"
       ],
       "shared_title_terms": [
@@ -651,17 +588,17 @@
     },
     {
       "article_index": 41,
-      "matched_index": 11,
+      "matched_index": 12,
       "score": 0.4535,
       "title_jaccard": 0.4444,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1667,
       "shared_terms": [
-        "gironde",
         "orange",
         "lande",
-        "rouge",
+        "gironde",
         "departement",
+        "rouge",
         "vigilance",
         "place",
         "partir",
@@ -704,9 +641,9 @@
       "description_jaccard": 0.0244,
       "shared_terms": [
         "bretonne",
-        "gironde",
         "rafale",
         "lande",
+        "gironde",
         "enregistree",
         "rouge",
         "vigilance",
@@ -741,7 +678,7 @@
     },
     {
       "article_index": 54,
-      "matched_index": 15,
+      "matched_index": 16,
       "score": 0.4874,
       "title_jaccard": 0.5714,
       "title_overlap": 0.7273,
@@ -783,7 +720,7 @@
     },
     {
       "article_index": 54,
-      "matched_index": 9,
+      "matched_index": 10,
       "score": 0.2826,
       "title_jaccard": 0.2353,
       "title_overlap": 0.4,
@@ -821,8 +758,8 @@
       "description_jaccard": 0.0,
       "shared_terms": [
         "disparu",
-        "village",
         "cachemire",
+        "village",
         "avalanche",
         "mort"
       ],
@@ -851,8 +788,8 @@
       "description_jaccard": 0.0577,
       "shared_terms": [
         "deadly",
-        "rescue",
         "kashmir",
+        "rescue",
         "remote",
         "avalanche",
         "snow",
@@ -880,7 +817,7 @@
     {
       "article_index": 61,
       "matched_index": 27,
-      "score": 0.2663,
+      "score": 0.2662,
       "title_jaccard": 0.1538,
       "title_overlap": 0.3333,
       "description_jaccard": 0.0667,
@@ -945,8 +882,8 @@
     },
     {
       "article_index": 76,
-      "matched_index": 17,
-      "score": 0.4881,
+      "matched_index": 18,
+      "score": 0.4882,
       "title_jaccard": 0.4615,
       "title_overlap": 0.8571,
       "description_jaccard": 0.1667,
@@ -990,11 +927,11 @@
       "description_jaccard": 0.15,
       "shared_terms": [
         "evs",
-        "carbon",
+        "row",
         "third",
         "electricity",
-        "row",
         "electric",
+        "carbon",
         "brief",
         "vehicle",
         "use",
@@ -1075,8 +1012,8 @@
     },
     {
       "article_index": 110,
-      "matched_index": 2,
-      "score": 0.3535,
+      "matched_index": 3,
+      "score": 0.3536,
       "title_jaccard": 0.1875,
       "title_overlap": 0.4286,
       "description_jaccard": 0.3214,
@@ -1089,8 +1026,8 @@
         "100",
         "eric",
         "vent",
-        "jusqu",
         "pluie",
+        "jusqu",
         "tempete"
       ],
       "shared_title_terms": [
@@ -1114,7 +1051,7 @@
     {
       "article_index": 110,
       "matched_index": 41,
-      "score": 0.3132,
+      "score": 0.3131,
       "title_jaccard": 0.1667,
       "title_overlap": 0.4286,
       "description_jaccard": 0.2162,
@@ -1124,11 +1061,11 @@
         "endroit",
         "vigilance",
         "100",
-        "france",
         "eric",
         "vent",
-        "jusqu",
+        "france",
         "pluie",
+        "jusqu",
         "tempete"
       ],
       "shared_title_terms": [
@@ -1151,7 +1088,7 @@
     },
     {
       "article_index": 110,
-      "matched_index": 11,
+      "matched_index": 12,
       "score": 0.2844,
       "title_jaccard": 0.1875,
       "title_overlap": 0.4286,
@@ -1272,7 +1209,7 @@
     {
       "article_index": 114,
       "matched_index": 68,
-      "score": 0.6037,
+      "score": 0.6036,
       "title_jaccard": 0.8333,
       "title_overlap": 0.9091,
       "description_jaccard": 0.3,
@@ -1281,8 +1218,8 @@
         "canadienne",
         "douane",
         "canada",
-        "voiture",
         "piece",
+        "voiture",
         "commerciale",
         "blanche",
         "automobile",
@@ -1403,7 +1340,7 @@
     {
       "article_index": 116,
       "matched_index": 59,
-      "score": 0.5098,
+      "score": 0.5099,
       "title_jaccard": 0.7273,
       "title_overlap": 0.8889,
       "description_jaccard": 0.08,
@@ -1569,9 +1506,9 @@
       "title_overlap": 0.5455,
       "description_jaccard": 0.1455,
       "shared_terms": [
-        "petrole",
-        "brut",
         "brent",
+        "brut",
+        "petrole",
         "ait",
         "prix",
         "iran",
@@ -1607,7 +1544,7 @@
     },
     {
       "article_index": 173,
-      "matched_index": 11,
+      "matched_index": 12,
       "score": 0.3445,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
@@ -1642,7 +1579,7 @@
     {
       "article_index": 173,
       "matched_index": 1,
-      "score": 0.2785,
+      "score": 0.2786,
       "title_jaccard": 0.1875,
       "title_overlap": 0.375,
       "description_jaccard": 0.0968,
@@ -1672,8 +1609,8 @@
     },
     {
       "article_index": 173,
-      "matched_index": 2,
-      "score": 0.2738,
+      "matched_index": 3,
+      "score": 0.2739,
       "title_jaccard": 0.1765,
       "title_overlap": 0.375,
       "description_jaccard": 0.0909,
@@ -1729,15 +1666,15 @@
     },
     {
       "article_index": 194,
-      "matched_index": 6,
-      "score": 0.3132,
+      "matched_index": 7,
+      "score": 0.3135,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.1071,
       "shared_terms": [
         "treve",
-        "russie",
         "ukraine",
+        "russie",
         "nouvel"
       ],
       "shared_title_terms": [
@@ -1755,17 +1692,17 @@
     {
       "article_index": 194,
       "matched_index": 22,
-      "score": 0.2876,
+      "score": 0.2879,
       "title_jaccard": 0.2308,
       "title_overlap": 0.5,
       "description_jaccard": 0.1111,
       "shared_terms": [
         "violation",
         "treve",
-        "russie",
         "ukraine",
-        "guerre",
-        "nouvel"
+        "russie",
+        "nouvel",
+        "guerre"
       ],
       "shared_title_terms": [
         "russie",
@@ -1778,33 +1715,6 @@
         "ukraine"
       ],
       "delta_hours": 32.3
-    },
-    {
-      "article_index": 194,
-      "matched_index": 20,
-      "score": 0.2694,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.1034,
-      "shared_terms": [
-        "violation",
-        "treve",
-        "deuxieme",
-        "ukraine",
-        "nouvel"
-      ],
-      "shared_title_terms": [
-        "treve",
-        "ukraine",
-        "violation"
-      ],
-      "anchor_terms": [
-        "deuxieme",
-        "treve",
-        "ukraine",
-        "violation"
-      ],
-      "delta_hours": 32.4
     },
     {
       "article_index": 205,
@@ -1866,14 +1776,14 @@
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
+        "m1e3",
         "prototype",
-        "dynamic",
+        "tank",
         "gen",
         "abram",
-        "m1e3",
-        "tank",
-        "general",
+        "dynamic",
         "land",
+        "general",
         "army",
         "system",
         "next",
