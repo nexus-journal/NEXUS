@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T12:30:08.700987+00:00",
+  "generated_at": "2027-01-01T12:45:06.273172+00:00",
   "input_article_count": 262,
   "valid_unique_article_count": 262,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 16,
-  "grouped_article_count": 46,
-  "unmatched_article_count": 216,
+  "event_count": 17,
+  "grouped_article_count": 48,
+  "unmatched_article_count": 214,
   "source_count": 38,
   "threshold": 0.265,
   "window_hours": 96,
@@ -47,8 +47,8 @@
         "eric",
         "tempete"
       ],
-      "match_score": 0.3314,
-      "match_floor": 0.2473,
+      "match_score": 0.3323,
+      "match_floor": 0.2543,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -102,13 +102,36 @@
       ],
       "keywords": [
         "gaza",
-        "hama",
         "israelienne",
+        "hama",
         "frappe"
       ],
-      "match_score": 0.3459,
+      "match_score": 0.346,
       "match_floor": 0.2899,
       "match_label": "Signal textuel modéré"
+    },
+    {
+      "id": "70cff32eb03f",
+      "title": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Le Monde",
+        "RFI"
+      ],
+      "keywords": [
+        "tabac",
+        "adulte",
+        "nees",
+        "auront",
+        "vente",
+        "generation",
+        "jeune",
+        "uni"
+      ],
+      "match_score": 0.3723,
+      "match_floor": 0.3723,
+      "match_label": "À vérifier"
     },
     {
       "id": "709653ca1723",
@@ -121,12 +144,12 @@
       ],
       "keywords": [
         "pourparler",
-        "attaque",
         "iran",
+        "attaque",
         "trump"
       ],
-      "match_score": 0.2695,
-      "match_floor": 0.2695,
+      "match_score": 0.2696,
+      "match_floor": 0.2696,
       "match_label": "À vérifier"
     },
     {
@@ -139,17 +162,17 @@
         "The New York Times"
       ],
       "keywords": [
-        "leon",
-        "xiv",
-        "pape",
-        "culte",
         "paix",
+        "xiv",
+        "culte",
+        "pape",
+        "leon",
         "pouvoir",
         "monde",
         "nouvelle"
       ],
-      "match_score": 0.3422,
-      "match_floor": 0.3422,
+      "match_score": 0.3425,
+      "match_floor": 0.3425,
       "match_label": "À vérifier"
     },
     {
@@ -162,14 +185,14 @@
         "BBC News"
       ],
       "keywords": [
-        "cachemire",
         "indienne",
+        "cachemire",
         "avalanche",
         "administration",
         "sous"
       ],
-      "match_score": 0.2768,
-      "match_floor": 0.2768,
+      "match_score": 0.3074,
+      "match_floor": 0.3074,
       "match_label": "À vérifier"
     },
     {
@@ -201,14 +224,14 @@
       ],
       "keywords": [
         "violation",
-        "ukraine",
         "treve",
+        "ukraine",
         "russie",
         "nouvel",
         "guerre"
       ],
-      "match_score": 0.2878,
-      "match_floor": 0.2878,
+      "match_score": 0.2876,
+      "match_floor": 0.2876,
       "match_label": "À vérifier"
     },
     {
@@ -244,14 +267,14 @@
         "The Guardian"
       ],
       "keywords": [
-        "petrole",
-        "brent",
         "brut",
+        "brent",
+        "petrole",
         "ait",
         "prix",
         "augmente",
-        "donald",
-        "iran"
+        "iran",
+        "donald"
       ],
       "match_score": 0.3784,
       "match_floor": 0.3784,
@@ -273,8 +296,8 @@
         "unis",
         "etat"
       ],
-      "match_score": 0.3535,
-      "match_floor": 0.3535,
+      "match_score": 0.3536,
+      "match_floor": 0.3536,
       "match_label": "À vérifier"
     },
     {
@@ -292,8 +315,8 @@
         "pentagone",
         "chine"
       ],
-      "match_score": 0.2707,
-      "match_floor": 0.2707,
+      "match_score": 0.2706,
+      "match_floor": 0.2706,
       "match_label": "À vérifier"
     },
     {
@@ -306,8 +329,8 @@
         "The Verge"
       ],
       "keywords": [
-        "loi",
         "signe",
+        "loi",
         "marche",
         "trump"
       ],
@@ -326,30 +349,72 @@
       ],
       "keywords": [
         "dynamic",
+        "char",
         "m1e3",
         "abram",
-        "char",
         "prototype",
         "land",
         "general",
         "generation"
       ],
-      "match_score": 0.4147,
-      "match_floor": 0.4147,
+      "match_score": 0.4146,
+      "match_floor": 0.4146,
       "match_label": "Signal textuel modéré"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 16,
-      "matched_index": 10,
-      "score": 0.2768,
+      "article_index": 4,
+      "matched_index": 1,
+      "score": 0.3723,
+      "title_jaccard": 0.2941,
+      "title_overlap": 0.4545,
+      "description_jaccard": 0.2121,
+      "shared_terms": [
+        "tabac",
+        "adulte",
+        "nees",
+        "auront",
+        "vente",
+        "generation",
+        "jeune",
+        "uni",
+        "royaume",
+        "meme",
+        "personne",
+        "ans"
+      ],
+      "shared_title_terms": [
+        "nees",
+        "personne",
+        "royaume",
+        "uni",
+        "vente"
+      ],
+      "anchor_terms": [
+        "adulte",
+        "auront",
+        "generation",
+        "jeune",
+        "meme",
+        "nees",
+        "personne",
+        "royaume",
+        "tabac",
+        "vente"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 18,
+      "matched_index": 12,
+      "score": 0.3074,
       "title_jaccard": 0.2,
       "title_overlap": 0.4,
       "description_jaccard": 0.1905,
       "shared_terms": [
-        "cachemire",
         "indienne",
+        "cachemire",
         "avalanche",
         "administration",
         "sous"
@@ -368,18 +433,18 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 18,
-      "matched_index": 3,
-      "score": 0.3422,
+      "article_index": 20,
+      "matched_index": 5,
+      "score": 0.3425,
       "title_jaccard": 0.2143,
       "title_overlap": 0.375,
       "description_jaccard": 0.2609,
       "shared_terms": [
-        "leon",
-        "xiv",
-        "pape",
-        "culte",
         "paix",
+        "xiv",
+        "culte",
+        "pape",
+        "leon",
         "pouvoir",
         "monde",
         "nouvelle",
@@ -399,19 +464,19 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 20,
-      "matched_index": 6,
-      "score": 0.2693,
+      "article_index": 22,
+      "matched_index": 8,
+      "score": 0.2691,
       "title_jaccard": 0.1176,
       "title_overlap": 0.2857,
       "description_jaccard": 0.1765,
       "shared_terms": [
-        "gironde",
         "orange",
         "lande",
+        "gironde",
         "rouge",
-        "vigilance",
         "departement",
+        "vigilance",
         "inondation",
         "vent",
         "eric",
@@ -434,8 +499,8 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 25,
-      "matched_index": 21,
+      "article_index": 27,
+      "matched_index": 23,
       "score": 0.3443,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
@@ -460,8 +525,8 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 28,
-      "matched_index": 21,
+      "article_index": 30,
+      "matched_index": 23,
       "score": 0.3262,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5,
@@ -482,8 +547,8 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 28,
-      "matched_index": 25,
+      "article_index": 30,
+      "matched_index": 27,
       "score": 0.3073,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
@@ -504,9 +569,9 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 33,
-      "matched_index": 20,
-      "score": 0.2797,
+      "article_index": 35,
+      "matched_index": 22,
+      "score": 0.2799,
       "title_jaccard": 0.1176,
       "title_overlap": 0.2857,
       "description_jaccard": 0.2727,
@@ -514,8 +579,8 @@
         "130",
         "orange",
         "rafale",
-        "vigilance",
         "departement",
+        "vigilance",
         "place",
         "vent",
         "eric",
@@ -540,8 +605,8 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 33,
-      "matched_index": 6,
+      "article_index": 35,
+      "matched_index": 8,
       "score": 0.2736,
       "title_jaccard": 0.1667,
       "title_overlap": 0.2857,
@@ -549,10 +614,10 @@
       "shared_terms": [
         "balaye",
         "orange",
-        "vigilance",
         "departement",
-        "neige",
+        "vigilance",
         "vent",
+        "neige",
         "eric",
         "tempete"
       ],
@@ -572,16 +637,16 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 35,
-      "matched_index": 6,
-      "score": 0.6181,
+      "article_index": 37,
+      "matched_index": 8,
+      "score": 0.6182,
       "title_jaccard": 0.875,
       "title_overlap": 1.0,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "enedi",
-        "foyer",
         "prive",
+        "foyer",
+        "enedi",
         "000",
         "electricite",
         "eric",
@@ -607,9 +672,9 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 35,
-      "matched_index": 33,
-      "score": 0.2544,
+      "article_index": 37,
+      "matched_index": 35,
+      "score": 0.2543,
       "title_jaccard": 0.25,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0345,
@@ -631,17 +696,17 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 36,
-      "matched_index": 0,
-      "score": 0.2695,
+      "article_index": 38,
+      "matched_index": 2,
+      "score": 0.2696,
       "title_jaccard": 0.2308,
       "title_overlap": 0.375,
       "description_jaccard": 0.0278,
       "shared_terms": [
-        "talk",
         "weigh",
-        "attack",
+        "talk",
         "iran",
+        "attack",
         "trump"
       ],
       "shared_title_terms": [
@@ -657,9 +722,9 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 41,
-      "matched_index": 4,
-      "score": 0.2678,
+      "article_index": 43,
+      "matched_index": 6,
+      "score": 0.2677,
       "title_jaccard": 0.1538,
       "title_overlap": 0.2857,
       "description_jaccard": 0.1667,
@@ -686,18 +751,18 @@
       "delta_hours": 1.1
     },
     {
-      "article_index": 41,
-      "matched_index": 37,
-      "score": 0.3064,
+      "article_index": 43,
+      "matched_index": 39,
+      "score": 0.3063,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0714,
       "shared_terms": [
         "cran",
-        "blesse",
         "montana",
-        "victime",
+        "blesse",
         "incendie",
+        "victime",
         "personne"
       ],
       "shared_title_terms": [
@@ -717,16 +782,16 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 44,
-      "matched_index": 32,
+      "article_index": 46,
+      "matched_index": 34,
       "score": 0.2899,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
       "description_jaccard": 0.0455,
       "shared_terms": [
         "gaza",
-        "hama",
         "israelienne",
+        "hama",
         "frappe"
       ],
       "shared_title_terms": [
@@ -743,8 +808,8 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 48,
-      "matched_index": 41,
+      "article_index": 50,
+      "matched_index": 43,
       "score": 0.3094,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5714,
@@ -772,8 +837,8 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 48,
-      "matched_index": 37,
+      "article_index": 50,
+      "matched_index": 39,
       "score": 0.2407,
       "title_jaccard": 0.1579,
       "title_overlap": 0.2727,
@@ -802,9 +867,9 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 50,
-      "matched_index": 37,
-      "score": 0.3147,
+      "article_index": 52,
+      "matched_index": 39,
+      "score": 0.3144,
       "title_jaccard": 0.2778,
       "title_overlap": 0.4545,
       "description_jaccard": 0.0645,
@@ -812,10 +877,10 @@
         "ceremonie",
         "hommage",
         "cran",
-        "blesse",
         "montana",
-        "victime",
-        "incendie"
+        "blesse",
+        "incendie",
+        "victime"
       ],
       "shared_title_terms": [
         "cran",
@@ -836,8 +901,8 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 50,
-      "matched_index": 41,
+      "article_index": 52,
+      "matched_index": 43,
       "score": 0.301,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5714,
@@ -845,10 +910,10 @@
       "shared_terms": [
         "suisse",
         "cran",
-        "blesse",
         "montana",
-        "victime",
+        "blesse",
         "incendie",
+        "victime",
         "vie"
       ],
       "shared_title_terms": [
@@ -868,8 +933,8 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 50,
-      "matched_index": 48,
+      "article_index": 52,
+      "matched_index": 50,
       "score": 0.2501,
       "title_jaccard": 0.15,
       "title_overlap": 0.2727,
@@ -902,9 +967,9 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 63,
-      "matched_index": 32,
-      "score": 0.44,
+      "article_index": 64,
+      "matched_index": 34,
+      "score": 0.4403,
       "title_jaccard": 0.4444,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1111,
@@ -914,8 +979,8 @@
         "hama",
         "israelienne",
         "enfant",
-        "frappe",
         "mort",
+        "frappe",
         "deux",
         "ete"
       ],
@@ -936,15 +1001,15 @@
       "delta_hours": 1.5
     },
     {
-      "article_index": 63,
-      "matched_index": 44,
-      "score": 0.3078,
+      "article_index": 64,
+      "matched_index": 46,
+      "score": 0.3079,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.0571,
       "shared_terms": [
-        "israelien",
         "palestinien",
+        "israelien",
         "gaza",
         "hama",
         "israelienne",
@@ -965,24 +1030,24 @@
       "delta_hours": 0.9
     },
     {
-      "article_index": 71,
-      "matched_index": 20,
-      "score": 0.5531,
+      "article_index": 73,
+      "matched_index": 22,
+      "score": 0.5532,
       "title_jaccard": 0.5294,
       "title_overlap": 0.75,
       "description_jaccard": 0.3636,
       "shared_terms": [
         "millimetre",
         "cumul",
-        "gironde",
         "orange",
-        "lande",
-        "rafale",
         "endroit",
-        "partir",
+        "rafale",
+        "lande",
+        "gironde",
         "rouge",
-        "vigilance",
         "departement",
+        "partir",
+        "vigilance",
         "place"
       ],
       "shared_title_terms": [
@@ -1018,9 +1083,9 @@
       "delta_hours": 2.2
     },
     {
-      "article_index": 71,
-      "matched_index": 33,
-      "score": 0.2639,
+      "article_index": 73,
+      "matched_index": 35,
+      "score": 0.264,
       "title_jaccard": 0.1053,
       "title_overlap": 0.2857,
       "description_jaccard": 0.225,
@@ -1028,8 +1093,8 @@
         "orange",
         "rafale",
         "forte",
-        "vigilance",
         "departement",
+        "vigilance",
         "place",
         "vent",
         "eric",
@@ -1056,21 +1121,21 @@
       "delta_hours": 2.0
     },
     {
-      "article_index": 71,
-      "matched_index": 6,
-      "score": 0.2616,
+      "article_index": 73,
+      "matched_index": 8,
+      "score": 0.2615,
       "title_jaccard": 0.1053,
       "title_overlap": 0.2857,
       "description_jaccard": 0.175,
       "shared_terms": [
-        "gironde",
         "orange",
         "lande",
+        "gironde",
         "rouge",
-        "vigilance",
         "departement",
-        "deja",
+        "vigilance",
         "inondation",
+        "deja",
         "vent",
         "eric",
         "pluie",
@@ -1094,7 +1159,7 @@
     },
     {
       "article_index": 81,
-      "matched_index": 23,
+      "matched_index": 25,
       "score": 0.2695,
       "title_jaccard": 0.1818,
       "title_overlap": 0.6667,
@@ -1158,15 +1223,15 @@
       "title_overlap": 0.3333,
       "description_jaccard": 0.15,
       "shared_terms": [
-        "electricity",
         "evs",
+        "electricity",
         "carbon",
+        "brief",
         "third",
         "row",
-        "brief",
         "electric",
-        "vehicle",
         "use",
+        "vehicle",
         "after"
       ],
       "shared_title_terms": [
@@ -1187,7 +1252,7 @@
     },
     {
       "article_index": 114,
-      "matched_index": 46,
+      "matched_index": 48,
       "score": 0.2869,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
@@ -1253,8 +1318,8 @@
         "trade",
         "raise",
         "canada",
-        "tariff",
         "auto",
+        "tariff",
         "trump"
       ],
       "shared_title_terms": [
@@ -1271,21 +1336,22 @@
     },
     {
       "article_index": 118,
-      "matched_index": 20,
-      "score": 0.3335,
+      "matched_index": 22,
+      "score": 0.3251,
       "title_jaccard": 0.1875,
       "title_overlap": 0.4286,
-      "description_jaccard": 0.2667,
+      "description_jaccard": 0.2059,
       "shared_terms": [
+        "150",
         "cumul",
-        "130",
         "rafale",
-        "endroit",
+        "lande",
+        "gironde",
         "vigilance",
         "vent",
         "eric",
-        "jusqu",
         "pluie",
+        "jusqu",
         "tempete"
       ],
       "shared_title_terms": [
@@ -1295,7 +1361,6 @@
       ],
       "anchor_terms": [
         "cumul",
-        "endroit",
         "eric",
         "jusqu",
         "pluie",
@@ -1308,23 +1373,24 @@
     },
     {
       "article_index": 118,
-      "matched_index": 71,
-      "score": 0.313,
+      "matched_index": 73,
+      "score": 0.3127,
       "title_jaccard": 0.1667,
       "title_overlap": 0.4286,
-      "description_jaccard": 0.2162,
+      "description_jaccard": 0.1707,
       "shared_terms": [
+        "140",
         "cumul",
         "rafale",
-        "100",
-        "endroit",
+        "atteindre",
+        "lande",
+        "gironde",
         "vigilance",
         "vent",
         "eric",
-        "jusqu",
         "pluie",
-        "tempete",
-        "france"
+        "jusqu",
+        "tempete"
       ],
       "shared_title_terms": [
         "eric",
@@ -1332,8 +1398,8 @@
         "vigilance"
       ],
       "anchor_terms": [
+        "atteindre",
         "cumul",
-        "endroit",
         "eric",
         "france",
         "pluie",
@@ -1346,31 +1412,37 @@
     },
     {
       "article_index": 118,
-      "matched_index": 35,
-      "score": 0.2577,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.04,
+      "matched_index": 8,
+      "score": 0.2647,
+      "title_jaccard": 0.1667,
+      "title_overlap": 0.2857,
+      "description_jaccard": 0.1622,
       "shared_terms": [
+        "gironde",
+        "lande",
+        "vigilance",
+        "vent",
         "eric",
-        "tempete",
-        "france"
+        "pluie",
+        "tempete"
       ],
       "shared_title_terms": [
         "eric",
-        "france",
         "tempete"
       ],
       "anchor_terms": [
         "eric",
-        "france",
-        "tempete"
+        "gironde",
+        "lande",
+        "pluie",
+        "tempete",
+        "vent"
       ],
-      "delta_hours": 10.8
+      "delta_hours": 11.5
     },
     {
       "article_index": 121,
-      "matched_index": 46,
+      "matched_index": 48,
       "score": 0.3279,
       "title_jaccard": 0.2727,
       "title_overlap": 0.6,
@@ -1397,15 +1469,15 @@
     {
       "article_index": 121,
       "matched_index": 114,
-      "score": 0.4892,
+      "score": 0.4891,
       "title_jaccard": 0.5556,
       "title_overlap": 1.0,
       "description_jaccard": 0.0,
       "shared_terms": [
         "tarif",
         "canada",
-        "augmente",
         "automobile",
+        "augmente",
         "trump"
       ],
       "shared_title_terms": [
@@ -1470,8 +1542,8 @@
         "hike",
         "canadian",
         "canada",
-        "tariff",
         "auto",
+        "tariff",
         "trump"
       ],
       "shared_title_terms": [
@@ -1500,12 +1572,12 @@
         "commerciale",
         "piece",
         "canada",
-        "droit",
         "blanche",
+        "droit",
         "voiture",
-        "augmente",
+        "avait",
         "automobile",
-        "avait"
+        "augmente"
       ],
       "shared_title_terms": [
         "automobile",
@@ -1620,7 +1692,7 @@
     {
       "article_index": 123,
       "matched_index": 83,
-      "score": 0.5099,
+      "score": 0.5101,
       "title_jaccard": 0.7273,
       "title_overlap": 0.8889,
       "description_jaccard": 0.08,
@@ -1665,8 +1737,8 @@
       "shared_terms": [
         "canadian",
         "canada",
-        "tariff",
         "auto",
+        "tariff",
         "latest"
       ],
       "shared_title_terms": [
@@ -1713,7 +1785,7 @@
     {
       "article_index": 143,
       "matched_index": 95,
-      "score": 0.2949,
+      "score": 0.295,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
       "description_jaccard": 0.0714,
@@ -1724,8 +1796,8 @@
         "strike",
         "said",
         "president",
-        "after",
-        "trump"
+        "trump",
+        "after"
       ],
       "shared_title_terms": [
         "after",
@@ -1752,14 +1824,14 @@
       "title_overlap": 0.5455,
       "description_jaccard": 0.1455,
       "shared_terms": [
-        "petrole",
-        "brent",
         "brut",
+        "brent",
+        "petrole",
         "ait",
         "prix",
         "augmente",
-        "donald",
         "iran",
+        "donald",
         "frappe",
         "president",
         "trump",
@@ -1791,7 +1863,7 @@
     {
       "article_index": 181,
       "matched_index": 154,
-      "score": 0.3535,
+      "score": 0.3536,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.087,
@@ -1817,15 +1889,15 @@
     },
     {
       "article_index": 197,
-      "matched_index": 59,
-      "score": 0.2878,
+      "matched_index": 60,
+      "score": 0.2876,
       "title_jaccard": 0.2308,
       "title_overlap": 0.5,
       "description_jaccard": 0.1111,
       "shared_terms": [
         "violation",
-        "ukraine",
         "treve",
+        "ukraine",
         "russie",
         "nouvel",
         "guerre"
@@ -1845,7 +1917,7 @@
     {
       "article_index": 208,
       "matched_index": 157,
-      "score": 0.2707,
+      "score": 0.2706,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0,
@@ -1876,8 +1948,8 @@
       "description_jaccard": 0.0,
       "shared_terms": [
         "ban",
-        "sign",
         "legislation",
+        "sign",
         "market",
         "trump"
       ],
@@ -1897,19 +1969,19 @@
     {
       "article_index": 230,
       "matched_index": 209,
-      "score": 0.4147,
+      "score": 0.4146,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
         "dynamic",
         "tank",
+        "gen",
         "m1e3",
         "abram",
-        "gen",
         "prototype",
-        "army",
         "land",
+        "army",
         "general",
         "system",
         "next",
