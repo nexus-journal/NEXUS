@@ -1,19 +1,19 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T04:00:07.648142+00:00",
+  "generated_at": "2027-01-01T04:15:08.695706+00:00",
   "input_article_count": 261,
   "valid_unique_article_count": 261,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 14,
-  "grouped_article_count": 41,
-  "unmatched_article_count": 220,
+  "event_count": 13,
+  "grouped_article_count": 39,
+  "unmatched_article_count": 222,
   "source_count": 39,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "ccdc435e3599",
-      "title": "Trump frappe les voitures canadiennes avec des droits de douane de 35% dans le cadre de l'escalade de la guerre commerciale",
+      "id": "089f87e0354a",
+      "title": "Trump augmente les tarifs automobiles américains sur le Canada dans une escalade de la guerre commerciale",
       "article_count": 9,
       "source_count": 8,
       "sources": [
@@ -32,13 +32,13 @@
         "vigueur",
         "cuivre",
         "escalade",
-        "tarif",
         "canadienne",
+        "tarif",
         "piece"
       ],
-      "match_score": 0.334,
+      "match_score": 0.33,
       "match_floor": 0.2477,
-      "match_label": "Signal textuel modéré"
+      "match_label": "À vérifier"
     },
     {
       "id": "45fd6d9f3f39",
@@ -108,12 +108,12 @@
       ],
       "keywords": [
         "havane",
-        "americaine",
         "frappe",
+        "americaine",
         "apre"
       ],
-      "match_score": 0.2842,
-      "match_floor": 0.2842,
+      "match_score": 0.2845,
+      "match_floor": 0.2845,
       "match_label": "À vérifier"
     },
     {
@@ -128,12 +128,12 @@
       "keywords": [
         "parade",
         "californie",
-        "tempete",
         "rose",
+        "tempete",
         "etat"
       ],
-      "match_score": 0.2784,
-      "match_floor": 0.2784,
+      "match_score": 0.2783,
+      "match_floor": 0.2783,
       "match_label": "À vérifier"
     },
     {
@@ -154,8 +154,8 @@
         "cuba",
         "trump"
       ],
-      "match_score": 0.308,
-      "match_floor": 0.308,
+      "match_score": 0.3081,
+      "match_floor": 0.3081,
       "match_label": "À vérifier"
     },
     {
@@ -168,16 +168,16 @@
         "Le Monde"
       ],
       "keywords": [
-        "esprit",
         "elysee",
+        "esprit",
         "resistance",
         "emmanuel",
         "macron",
         "reussi",
         "dernier"
       ],
-      "match_score": 0.2799,
-      "match_floor": 0.2799,
+      "match_score": 0.28,
+      "match_floor": 0.28,
       "match_label": "À vérifier"
     },
     {
@@ -190,41 +190,18 @@
         "Libération"
       ],
       "keywords": [
-        "ouverte",
-        "lyceen",
-        "nathanael",
         "combary",
+        "ouverte",
+        "nathanael",
+        "lyceen",
         "mouvement",
         "enquete",
         "mort",
         "menace"
       ],
-      "match_score": 0.5617,
-      "match_floor": 0.5617,
+      "match_score": 0.5616,
+      "match_floor": 0.5616,
       "match_label": "Signal textuel fort"
-    },
-    {
-      "id": "f2638476c2e5",
-      "title": "Les chats sauvages se reproduisent en Angleterre pour la première fois depuis un siècle",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "BBC News",
-        "The Guardian"
-      ],
-      "keywords": [
-        "chat",
-        "reproduisent",
-        "extinction",
-        "angleterre",
-        "somerset",
-        "sauvage",
-        "siecle",
-        "fois"
-      ],
-      "match_score": 0.4851,
-      "match_floor": 0.4851,
-      "match_label": "Signal textuel modéré"
     },
     {
       "id": "be6a1d97e802",
@@ -242,8 +219,8 @@
         "unis",
         "etat"
       ],
-      "match_score": 0.3536,
-      "match_floor": 0.3536,
+      "match_score": 0.3537,
+      "match_floor": 0.3537,
       "match_label": "À vérifier"
     },
     {
@@ -294,13 +271,13 @@
         "The War Zone"
       ],
       "keywords": [
+        "char",
         "abram",
         "dynamic",
         "m1e3",
-        "char",
         "prototype",
-        "land",
         "general",
+        "land",
         "generation"
       ],
       "match_score": 0.4139,
@@ -310,15 +287,44 @@
   ],
   "review_candidates": [
     {
-      "article_index": 14,
-      "matched_index": 7,
-      "score": 0.4285,
+      "article_index": 4,
+      "matched_index": 0,
+      "score": 0.3518,
+      "title_jaccard": 0.4545,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "trade",
+        "escalation",
+        "tariff",
+        "war",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "escalation",
+        "tariff",
+        "trade",
+        "trump",
+        "war"
+      ],
+      "anchor_terms": [
+        "escalation",
+        "tariff",
+        "trade",
+        "trump"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 16,
+      "matched_index": 9,
+      "score": 0.4286,
       "title_jaccard": 0.5,
       "title_overlap": 1.0,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "imminent",
         "rien",
+        "imminent",
         "iran",
         "dit",
         "trump"
@@ -339,17 +345,17 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 27,
-      "matched_index": 15,
-      "score": 0.308,
+      "article_index": 29,
+      "matched_index": 17,
+      "score": 0.3081,
       "title_jaccard": 0.2941,
       "title_overlap": 0.4545,
       "description_jaccard": 0.0476,
       "shared_terms": [
         "communist",
-        "law",
         "anti",
         "control",
+        "law",
         "act",
         "target",
         "cuba",
@@ -372,9 +378,9 @@
       "delta_hours": 1.3
     },
     {
-      "article_index": 31,
-      "matched_index": 21,
-      "score": 0.413,
+      "article_index": 33,
+      "matched_index": 23,
+      "score": 0.4131,
       "title_jaccard": 0.4615,
       "title_overlap": 0.75,
       "description_jaccard": 0.1071,
@@ -408,9 +414,9 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 36,
-      "matched_index": 24,
-      "score": 0.2812,
+      "article_index": 39,
+      "matched_index": 26,
+      "score": 0.2811,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
       "description_jaccard": 0.025,
@@ -435,37 +441,8 @@
       "delta_hours": 1.7
     },
     {
-      "article_index": 37,
-      "matched_index": 2,
-      "score": 0.3909,
-      "title_jaccard": 0.4545,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "trade",
-        "escalation",
-        "tariff",
-        "war",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "escalation",
-        "tariff",
-        "trade",
-        "trump",
-        "war"
-      ],
-      "anchor_terms": [
-        "escalation",
-        "tariff",
-        "trade",
-        "trump"
-      ],
-      "delta_hours": 3.5
-    },
-    {
-      "article_index": 39,
-      "matched_index": 3,
+      "article_index": 41,
+      "matched_index": 5,
       "score": 0.3735,
       "title_jaccard": 0.4286,
       "title_overlap": 0.75,
@@ -489,8 +466,8 @@
       "delta_hours": 3.5
     },
     {
-      "article_index": 42,
-      "matched_index": 33,
+      "article_index": 44,
+      "matched_index": 36,
       "score": 0.3091,
       "title_jaccard": 0.2727,
       "title_overlap": 0.6,
@@ -517,9 +494,44 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 43,
-      "matched_index": 2,
-      "score": 0.3864,
+      "article_index": 45,
+      "matched_index": 0,
+      "score": 0.4292,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0169,
+      "shared_terms": [
+        "trade",
+        "raise",
+        "automotive",
+        "auto",
+        "canada",
+        "tariff",
+        "war",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "auto",
+        "raise",
+        "tariff",
+        "trade",
+        "trump",
+        "war"
+      ],
+      "anchor_terms": [
+        "auto",
+        "automotive",
+        "raise",
+        "tariff",
+        "trade",
+        "trump"
+      ],
+      "delta_hours": 4.8
+    },
+    {
+      "article_index": 45,
+      "matched_index": 4,
+      "score": 0.3863,
       "title_jaccard": 0.5,
       "title_overlap": 0.7,
       "description_jaccard": 0.0244,
@@ -555,77 +567,9 @@
       "delta_hours": 4.0
     },
     {
-      "article_index": 43,
-      "matched_index": 37,
-      "score": 0.3863,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0169,
-      "shared_terms": [
-        "automotive",
-        "trade",
-        "raise",
-        "canada",
-        "auto",
-        "tariff",
-        "war",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "auto",
-        "raise",
-        "tariff",
-        "trade",
-        "trump",
-        "war"
-      ],
-      "anchor_terms": [
-        "auto",
-        "automotive",
-        "raise",
-        "tariff",
-        "trade",
-        "trump"
-      ],
-      "delta_hours": 0.5
-    },
-    {
-      "article_index": 49,
-      "matched_index": 43,
-      "score": 0.3693,
-      "title_jaccard": 0.3333,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.0588,
-      "shared_terms": [
-        "raise",
-        "vehicle",
-        "canadian",
-        "import",
-        "canada",
-        "auto",
-        "part",
-        "tariff"
-      ],
-      "shared_title_terms": [
-        "auto",
-        "part",
-        "raise",
-        "tariff"
-      ],
-      "anchor_terms": [
-        "auto",
-        "canadian",
-        "import",
-        "part",
-        "raise",
-        "tariff"
-      ],
-      "delta_hours": 0.5
-    },
-    {
-      "article_index": 49,
-      "matched_index": 37,
-      "score": 0.3428,
+      "article_index": 51,
+      "matched_index": 0,
+      "score": 0.3809,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0,
@@ -647,12 +591,45 @@
         "raise",
         "tariff"
       ],
-      "delta_hours": 1.0
+      "delta_hours": 5.3
     },
     {
-      "article_index": 53,
-      "matched_index": 3,
-      "score": 0.3748,
+      "article_index": 51,
+      "matched_index": 45,
+      "score": 0.3692,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0588,
+      "shared_terms": [
+        "raise",
+        "canadian",
+        "import",
+        "vehicle",
+        "auto",
+        "canada",
+        "tariff",
+        "part"
+      ],
+      "shared_title_terms": [
+        "auto",
+        "part",
+        "raise",
+        "tariff"
+      ],
+      "anchor_terms": [
+        "auto",
+        "canadian",
+        "import",
+        "part",
+        "raise",
+        "tariff"
+      ],
+      "delta_hours": 0.5
+    },
+    {
+      "article_index": 54,
+      "matched_index": 5,
+      "score": 0.3749,
       "title_jaccard": 0.3333,
       "title_overlap": 0.75,
       "description_jaccard": 0.0,
@@ -674,15 +651,15 @@
       "delta_hours": 5.1
     },
     {
-      "article_index": 53,
-      "matched_index": 39,
+      "article_index": 54,
+      "matched_index": 41,
       "score": 0.2648,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "feux",
         "artifice",
+        "feux",
         "celebration",
         "nouvel",
         "monde"
@@ -699,8 +676,8 @@
       "delta_hours": 1.6
     },
     {
-      "article_index": 69,
-      "matched_index": 46,
+      "article_index": 70,
+      "matched_index": 48,
       "score": 0.3858,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
@@ -731,15 +708,15 @@
       "delta_hours": 2.9
     },
     {
-      "article_index": 70,
-      "matched_index": 38,
-      "score": 0.2799,
+      "article_index": 71,
+      "matched_index": 40,
+      "score": 0.28,
       "title_jaccard": 0.2,
       "title_overlap": 0.375,
       "description_jaccard": 0.0625,
       "shared_terms": [
-        "esprit",
         "elysee",
+        "esprit",
         "resistance",
         "emmanuel",
         "macron",
@@ -761,17 +738,17 @@
       "delta_hours": 3.6
     },
     {
-      "article_index": 75,
-      "matched_index": 12,
-      "score": 0.2784,
+      "article_index": 76,
+      "matched_index": 14,
+      "score": 0.2783,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
       "shared_terms": [
         "parade",
         "postponed",
-        "storm",
         "california",
+        "storm",
         "rose"
       ],
       "shared_title_terms": [
@@ -789,8 +766,8 @@
       "delta_hours": 7.3
     },
     {
-      "article_index": 76,
-      "matched_index": 21,
+      "article_index": 77,
+      "matched_index": 23,
       "score": 0.2847,
       "title_jaccard": 0.2727,
       "title_overlap": 0.5,
@@ -814,8 +791,8 @@
       "delta_hours": 6.3
     },
     {
-      "article_index": 76,
-      "matched_index": 31,
+      "article_index": 77,
+      "matched_index": 33,
       "score": 0.2477,
       "title_jaccard": 0.1333,
       "title_overlap": 0.3333,
@@ -844,17 +821,17 @@
       "delta_hours": 5.1
     },
     {
-      "article_index": 88,
-      "matched_index": 80,
-      "score": 0.5617,
+      "article_index": 89,
+      "matched_index": 81,
+      "score": 0.5616,
       "title_jaccard": 0.7273,
       "title_overlap": 0.8889,
       "description_jaccard": 0.0606,
       "shared_terms": [
-        "ouverte",
-        "lyceen",
-        "nathanael",
         "combary",
+        "ouverte",
+        "nathanael",
+        "lyceen",
         "mouvement",
         "enquete",
         "mort",
@@ -887,21 +864,21 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 98,
-      "matched_index": 69,
+      "article_index": 99,
+      "matched_index": 70,
       "score": 0.3778,
       "title_jaccard": 0.3529,
       "title_overlap": 0.5455,
       "description_jaccard": 0.1455,
       "shared_terms": [
-        "brut",
         "brent",
+        "brut",
         "petrole",
         "ait",
         "augmente",
+        "president",
         "prix",
         "iran",
-        "president",
         "donald",
         "frappe",
         "trump",
@@ -931,8 +908,8 @@
       "delta_hours": 3.0
     },
     {
-      "article_index": 98,
-      "matched_index": 46,
+      "article_index": 99,
+      "matched_index": 48,
       "score": 0.3373,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
@@ -962,15 +939,15 @@
     },
     {
       "article_index": 109,
-      "matched_index": 9,
-      "score": 0.2842,
+      "matched_index": 11,
+      "score": 0.2845,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0882,
       "shared_terms": [
         "havane",
-        "americaine",
         "frappe",
+        "americaine",
         "apre"
       ],
       "shared_title_terms": [
@@ -1022,7 +999,7 @@
     {
       "article_index": 154,
       "matched_index": 114,
-      "score": 0.3536,
+      "score": 0.3537,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.087,
@@ -1048,17 +1025,17 @@
     },
     {
       "article_index": 161,
-      "matched_index": 36,
-      "score": 0.3356,
+      "matched_index": 39,
+      "score": 0.3357,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0882,
       "shared_terms": [
-        "france",
         "public",
+        "france",
         "site",
-        "service",
-        "cyberattaque"
+        "cyberattaque",
+        "service"
       ],
       "shared_title_terms": [
         "cyberattaque",
@@ -1076,7 +1053,7 @@
     },
     {
       "article_index": 161,
-      "matched_index": 24,
+      "matched_index": 26,
       "score": 0.2455,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
@@ -1097,46 +1074,6 @@
         "service"
       ],
       "delta_hours": 16.5
-    },
-    {
-      "article_index": 168,
-      "matched_index": 102,
-      "score": 0.4851,
-      "title_jaccard": 0.6667,
-      "title_overlap": 0.8571,
-      "description_jaccard": 0.093,
-      "shared_terms": [
-        "chat",
-        "reproduisent",
-        "extinction",
-        "angleterre",
-        "somerset",
-        "sauvage",
-        "siecle",
-        "fois",
-        "premiere",
-        "apre",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "chat",
-        "fois",
-        "premiere",
-        "reproduisent",
-        "sauvage",
-        "siecle"
-      ],
-      "anchor_terms": [
-        "apre",
-        "chat",
-        "extinction",
-        "fois",
-        "reproduisent",
-        "sauvage",
-        "siecle",
-        "somerset"
-      ],
-      "delta_hours": 9.5
     },
     {
       "article_index": 192,
@@ -1199,14 +1136,14 @@
       "description_jaccard": 0.1842,
       "shared_terms": [
         "gen",
+        "tank",
         "abram",
         "dynamic",
         "m1e3",
-        "tank",
         "prototype",
-        "army",
-        "land",
         "general",
+        "land",
+        "army",
         "system",
         "next",
         "first"
