@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T03:30:07.530926+00:00",
+  "generated_at": "2027-01-01T03:45:07.135723+00:00",
   "input_article_count": 261,
   "valid_unique_article_count": 261,
   "duplicate_or_invalid_article_count": 0,
@@ -28,17 +28,17 @@
       ],
       "keywords": [
         "raffine",
-        "vigueur",
         "impose",
+        "vigueur",
         "cuivre",
         "escalade",
         "tarif",
         "piece",
         "canadienne"
       ],
-      "match_score": 0.33,
+      "match_score": 0.334,
       "match_floor": 0.2477,
-      "match_label": "À vérifier"
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "45fd6d9f3f39",
@@ -210,10 +210,10 @@
         "Libération"
       ],
       "keywords": [
-        "ouverte",
         "combary",
-        "lyceen",
+        "ouverte",
         "nathanael",
+        "lyceen",
         "mouvement",
         "enquete",
         "mort",
@@ -224,7 +224,7 @@
       "match_label": "Signal textuel fort"
     },
     {
-      "id": "f29fa5480134",
+      "id": "f2638476c2e5",
       "title": "Les chats sauvages se reproduisent en Angleterre pour la première fois depuis un siècle",
       "article_count": 2,
       "source_count": 2,
@@ -233,18 +233,18 @@
         "The Guardian"
       ],
       "keywords": [
-        "somerset",
-        "reproduisent",
-        "chat",
-        "extinction",
         "angleterre",
+        "extinction",
+        "chat",
+        "reproduisent",
+        "somerset",
         "sauvage",
         "siecle",
         "fois"
       ],
-      "match_score": 0.539,
-      "match_floor": 0.539,
-      "match_label": "Signal textuel fort"
+      "match_score": 0.4851,
+      "match_floor": 0.4851,
+      "match_label": "Signal textuel modéré"
     },
     {
       "id": "be6a1d97e802",
@@ -277,8 +277,8 @@
       ],
       "keywords": [
         "nucleaire",
-        "rapport",
         "pentagone",
+        "rapport",
         "chine"
       ],
       "match_score": 0.2706,
@@ -314,10 +314,10 @@
         "The War Zone"
       ],
       "keywords": [
-        "abram",
         "m1e3",
         "char",
         "dynamic",
+        "abram",
         "prototype",
         "land",
         "general",
@@ -337,8 +337,8 @@
       "title_overlap": 1.0,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "imminent",
         "rien",
+        "imminent",
         "iran",
         "dit",
         "trump"
@@ -367,8 +367,8 @@
       "description_jaccard": 0.0476,
       "shared_terms": [
         "communist",
-        "anti",
         "control",
+        "anti",
         "act",
         "law",
         "target",
@@ -456,8 +456,8 @@
     },
     {
       "article_index": 36,
-      "matched_index": 0,
-      "score": 0.3518,
+      "matched_index": 1,
+      "score": 0.3908,
       "title_jaccard": 0.4545,
       "title_overlap": 0.625,
       "description_jaccard": 0.0,
@@ -538,42 +538,7 @@
     },
     {
       "article_index": 42,
-      "matched_index": 36,
-      "score": 0.4292,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0169,
-      "shared_terms": [
-        "raise",
-        "automotive",
-        "trade",
-        "auto",
-        "canada",
-        "tariff",
-        "war",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "auto",
-        "raise",
-        "tariff",
-        "trade",
-        "trump",
-        "war"
-      ],
-      "anchor_terms": [
-        "auto",
-        "automotive",
-        "raise",
-        "tariff",
-        "trade",
-        "trump"
-      ],
-      "delta_hours": 0.5
-    },
-    {
-      "article_index": 42,
-      "matched_index": 0,
+      "matched_index": 1,
       "score": 0.3864,
       "title_jaccard": 0.5,
       "title_overlap": 0.7,
@@ -610,31 +575,39 @@
       "delta_hours": 4.0
     },
     {
-      "article_index": 48,
+      "article_index": 42,
       "matched_index": 36,
-      "score": 0.3809,
-      "title_jaccard": 0.4,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.0,
+      "score": 0.3863,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.0169,
       "shared_terms": [
+        "automotive",
+        "trade",
         "raise",
         "auto",
         "canada",
-        "tariff"
+        "tariff",
+        "war",
+        "trump"
       ],
       "shared_title_terms": [
         "auto",
-        "canada",
         "raise",
-        "tariff"
+        "tariff",
+        "trade",
+        "trump",
+        "war"
       ],
       "anchor_terms": [
         "auto",
-        "canada",
+        "automotive",
         "raise",
-        "tariff"
+        "tariff",
+        "trade",
+        "trump"
       ],
-      "delta_hours": 1.0
+      "delta_hours": 0.5
     },
     {
       "article_index": 48,
@@ -645,11 +618,11 @@
       "description_jaccard": 0.0588,
       "shared_terms": [
         "raise",
+        "import",
         "vehicle",
         "canadian",
-        "import",
-        "auto",
         "canada",
+        "auto",
         "part",
         "tariff"
       ],
@@ -668,6 +641,33 @@
         "tariff"
       ],
       "delta_hours": 0.5
+    },
+    {
+      "article_index": 48,
+      "matched_index": 36,
+      "score": 0.3428,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "raise",
+        "canada",
+        "auto",
+        "tariff"
+      ],
+      "shared_title_terms": [
+        "auto",
+        "canada",
+        "raise",
+        "tariff"
+      ],
+      "anchor_terms": [
+        "auto",
+        "canada",
+        "raise",
+        "tariff"
+      ],
+      "delta_hours": 1.0
     },
     {
       "article_index": 52,
@@ -701,8 +701,8 @@
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "artifice",
         "feux",
+        "artifice",
         "celebration",
         "nouvel",
         "monde"
@@ -788,8 +788,8 @@
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "parade",
         "postponed",
+        "parade",
         "storm",
         "rose",
         "california"
@@ -871,10 +871,10 @@
       "title_overlap": 0.8889,
       "description_jaccard": 0.0606,
       "shared_terms": [
-        "ouverte",
         "combary",
-        "lyceen",
+        "ouverte",
         "nathanael",
+        "lyceen",
         "mouvement",
         "enquete",
         "mort",
@@ -914,14 +914,14 @@
       "title_overlap": 0.5455,
       "description_jaccard": 0.1455,
       "shared_terms": [
-        "brent",
         "brut",
+        "brent",
         "petrole",
         "ait",
         "augmente",
         "prix",
-        "iran",
         "president",
+        "iran",
         "donald",
         "frappe",
         "trump",
@@ -959,8 +959,8 @@
       "description_jaccard": 0.0,
       "shared_terms": [
         "jump",
-        "fresh",
         "oil",
+        "fresh",
         "iran",
         "strike",
         "trump"
@@ -1098,11 +1098,11 @@
       "title_overlap": 0.5714,
       "description_jaccard": 0.0882,
       "shared_terms": [
-        "france",
         "public",
-        "cyberattaque",
+        "france",
         "service",
-        "site"
+        "site",
+        "cyberattaque"
       ],
       "shared_title_terms": [
         "cyberattaque",
@@ -1145,16 +1145,16 @@
     {
       "article_index": 168,
       "matched_index": 101,
-      "score": 0.539,
+      "score": 0.4851,
       "title_jaccard": 0.6667,
       "title_overlap": 0.8571,
       "description_jaccard": 0.093,
       "shared_terms": [
-        "somerset",
-        "reproduisent",
-        "chat",
-        "extinction",
         "angleterre",
+        "extinction",
+        "chat",
+        "reproduisent",
+        "somerset",
         "sauvage",
         "siecle",
         "fois",
@@ -1191,8 +1191,8 @@
       "description_jaccard": 0.0,
       "shared_terms": [
         "nucleaire",
-        "rapport",
         "pentagone",
+        "rapport",
         "chine"
       ],
       "shared_title_terms": [
@@ -1242,14 +1242,14 @@
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
-        "gen",
-        "abram",
-        "tank",
         "m1e3",
+        "abram",
         "dynamic",
+        "tank",
+        "gen",
         "prototype",
-        "land",
         "army",
+        "land",
         "general",
         "system",
         "next",
