@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T05:45:10.020746+00:00",
+  "generated_at": "2027-01-01T06:00:07.707910+00:00",
   "input_article_count": 262,
   "valid_unique_article_count": 262,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 14,
+  "event_count": 13,
   "grouped_article_count": 35,
   "unmatched_article_count": 227,
   "source_count": 39,
@@ -31,6 +31,25 @@
       "match_label": "Signal textuel modéré"
     },
     {
+      "id": "86dfce490505",
+      "title": "Tempête Eric : vents forts, pluies et inondations attendus le jour de l’An sur une grande partie de la France",
+      "article_count": 5,
+      "source_count": 4,
+      "sources": [
+        "France 24",
+        "franceinfo",
+        "Le Monde",
+        "Libération"
+      ],
+      "keywords": [
+        "eric",
+        "tempete"
+      ],
+      "match_score": 0.2834,
+      "match_floor": 0.2423,
+      "match_label": "À vérifier"
+    },
+    {
       "id": "3eeea57e6944",
       "title": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
       "article_count": 4,
@@ -45,27 +64,8 @@
         "macron",
         "dernier"
       ],
-      "match_score": 0.264,
-      "match_floor": 0.2533,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "9781cae7f60c",
-      "title": "Nouvel An 2027: Célébrations dans le monde entier",
-      "article_count": 3,
-      "source_count": 3,
-      "sources": [
-        "BBC News",
-        "RFI",
-        "The New York Times"
-      ],
-      "keywords": [
-        "celebration",
-        "nouvel",
-        "monde"
-      ],
-      "match_score": 0.3377,
-      "match_floor": 0.2652,
+      "match_score": 0.2641,
+      "match_floor": 0.2534,
       "match_label": "À vérifier"
     },
     {
@@ -99,9 +99,9 @@
       "keywords": [
         "commuer",
         "548",
+        "condamnation",
         "gouverneur",
         "newsom",
-        "condamnation",
         "californie",
         "mort",
         "cour"
@@ -111,22 +111,21 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "dd718c94b24d",
-      "title": "Les tempêtes comme Eric, qui traverse la France pour le Nouvel an, sont-elles dopées par le réchauffement ?",
+      "id": "4b36a3eb86ba",
+      "title": "Nouvel An 2027: Célébrations dans le monde entier",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "franceinfo",
-        "Libération"
+        "BBC News",
+        "The New York Times"
       ],
       "keywords": [
-        "eric",
-        "notamment",
-        "tempete",
-        "nouvel"
+        "celebration",
+        "nouvel",
+        "monde"
       ],
-      "match_score": 0.2748,
-      "match_floor": 0.2748,
+      "match_score": 0.3749,
+      "match_floor": 0.3749,
       "match_label": "À vérifier"
     },
     {
@@ -149,7 +148,7 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "0634ea2b0ef7",
+      "id": "00963ef9de17",
       "title": "La parade des roses de Californie reportée pour la première fois en raison d'une tempête incessante",
       "article_count": 2,
       "source_count": 2,
@@ -169,28 +168,6 @@
       "match_label": "À vérifier"
     },
     {
-      "id": "76e27fbe4b3c",
-      "title": "Trump déclenche une loi anticommuniste de l'ère de la guerre froide pour cibler les liens avec Cuba",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "The Guardian"
-      ],
-      "keywords": [
-        "communiste",
-        "anticommuniste",
-        "cibler",
-        "controle",
-        "loi",
-        "cuba",
-        "trump"
-      ],
-      "match_score": 0.3083,
-      "match_floor": 0.3083,
-      "match_label": "À vérifier"
-    },
-    {
       "id": "e93781e3b9a1",
       "title": "Les prix du pétrole affichent le gain annuel le plus important en 5 ans alors que Trump pèse de nouvelles frappes iraniennes",
       "article_count": 2,
@@ -200,9 +177,9 @@
         "The Guardian"
       ],
       "keywords": [
-        "brut",
         "petrole",
         "brent",
+        "brut",
         "ait",
         "iran",
         "augmente",
@@ -282,23 +259,53 @@
       ],
       "keywords": [
         "dynamic",
+        "m1e3",
         "abram",
         "char",
-        "m1e3",
-        "prototype",
         "general",
+        "prototype",
         "land",
         "generation"
       ],
-      "match_score": 0.4136,
-      "match_floor": 0.4136,
+      "match_score": 0.4138,
+      "match_floor": 0.4138,
       "match_label": "Signal textuel modéré"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 27,
-      "matched_index": 6,
+      "article_index": 14,
+      "matched_index": 7,
+      "score": 0.2781,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.075,
+      "shared_terms": [
+        "bretagne",
+        "eric",
+        "vent",
+        "pluie",
+        "france",
+        "tempete"
+      ],
+      "shared_title_terms": [
+        "eric",
+        "france",
+        "tempete"
+      ],
+      "anchor_terms": [
+        "bretagne",
+        "eric",
+        "france",
+        "pluie",
+        "tempete",
+        "vent"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 31,
+      "matched_index": 10,
       "score": 0.3671,
       "title_jaccard": 0.3571,
       "title_overlap": 0.5556,
@@ -306,9 +313,9 @@
       "shared_terms": [
         "commuer",
         "548",
+        "condamnation",
         "gouverneur",
         "newsom",
-        "condamnation",
         "californie",
         "mort",
         "cour"
@@ -330,41 +337,59 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 49,
-      "matched_index": 41,
-      "score": 0.3083,
-      "title_jaccard": 0.2941,
-      "title_overlap": 0.4545,
-      "description_jaccard": 0.0476,
+      "article_index": 54,
+      "matched_index": 7,
+      "score": 0.3281,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.0,
       "shared_terms": [
-        "communist",
-        "law",
-        "control",
-        "anti",
-        "act",
-        "target",
-        "cuba",
-        "trump"
+        "vigilance",
+        "eric",
+        "france",
+        "tempete",
+        "jour"
       ],
       "shared_title_terms": [
-        "anti",
-        "communist",
-        "law",
-        "target",
-        "trump"
+        "eric",
+        "france",
+        "jour",
+        "tempete"
       ],
       "anchor_terms": [
-        "anti",
-        "communist",
-        "control",
-        "target",
-        "trump"
+        "eric",
+        "france",
+        "tempete"
       ],
-      "delta_hours": 1.3
+      "delta_hours": 4.8
     },
     {
-      "article_index": 56,
-      "matched_index": 28,
+      "article_index": 54,
+      "matched_index": 14,
+      "score": 0.2585,
+      "title_jaccard": 0.2727,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "eric",
+        "france",
+        "tempete"
+      ],
+      "shared_title_terms": [
+        "eric",
+        "france",
+        "tempete"
+      ],
+      "anchor_terms": [
+        "eric",
+        "france",
+        "tempete"
+      ],
+      "delta_hours": 4.5
+    },
+    {
+      "article_index": 60,
+      "matched_index": 32,
       "score": 0.265,
       "title_jaccard": 0.2143,
       "title_overlap": 0.375,
@@ -389,9 +414,9 @@
       "delta_hours": 3.8
     },
     {
-      "article_index": 58,
-      "matched_index": 47,
-      "score": 0.2813,
+      "article_index": 62,
+      "matched_index": 50,
+      "score": 0.2812,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
       "description_jaccard": 0.025,
@@ -416,40 +441,15 @@
       "delta_hours": 1.7
     },
     {
-      "article_index": 60,
-      "matched_index": 7,
-      "score": 0.3735,
-      "title_jaccard": 0.4286,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0938,
-      "shared_terms": [
-        "celebration",
-        "monde",
-        "nouvel",
-        "nouvelle",
-        "annee"
-      ],
-      "shared_title_terms": [
-        "celebration",
-        "monde",
-        "nouvel"
-      ],
-      "anchor_terms": [
-        "celebration",
-        "nouvel"
-      ],
-      "delta_hours": 5.8
-    },
-    {
-      "article_index": 62,
-      "matched_index": 28,
+      "article_index": 65,
+      "matched_index": 32,
       "score": 0.441,
       "title_jaccard": 0.5556,
       "title_overlap": 1.0,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "canada",
         "tarif",
+        "canada",
         "automobile",
         "augmente",
         "trump"
@@ -471,9 +471,9 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 62,
-      "matched_index": 56,
-      "score": 0.3095,
+      "article_index": 65,
+      "matched_index": 60,
+      "score": 0.3096,
       "title_jaccard": 0.2727,
       "title_overlap": 0.6,
       "description_jaccard": 0.1212,
@@ -499,8 +499,8 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 63,
-      "matched_index": 28,
+      "article_index": 66,
+      "matched_index": 32,
       "score": 0.3865,
       "title_jaccard": 0.5,
       "title_overlap": 0.75,
@@ -534,16 +534,16 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 63,
-      "matched_index": 62,
+      "article_index": 66,
+      "matched_index": 65,
       "score": 0.3547,
       "title_jaccard": 0.2308,
       "title_overlap": 0.6,
       "description_jaccard": 0.1628,
       "shared_terms": [
         "canadienne",
-        "canada",
         "tarif",
+        "canada",
         "automobile",
         "blanche",
         "augmente",
@@ -571,9 +571,9 @@
       "delta_hours": 0.0
     },
     {
-      "article_index": 63,
-      "matched_index": 56,
-      "score": 0.2767,
+      "article_index": 66,
+      "matched_index": 60,
+      "score": 0.2766,
       "title_jaccard": 0.2667,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1129,
@@ -604,9 +604,9 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 65,
-      "matched_index": 59,
-      "score": 0.2653,
+      "article_index": 68,
+      "matched_index": 63,
+      "score": 0.2652,
       "title_jaccard": 0.1875,
       "title_overlap": 0.375,
       "description_jaccard": 0.0714,
@@ -633,8 +633,8 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 67,
-      "matched_index": 28,
+      "article_index": 71,
+      "matched_index": 32,
       "score": 0.3808,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
@@ -660,9 +660,9 @@
       "delta_hours": 5.3
     },
     {
-      "article_index": 67,
-      "matched_index": 62,
-      "score": 0.3631,
+      "article_index": 71,
+      "matched_index": 65,
+      "score": 0.3632,
       "title_jaccard": 0.375,
       "title_overlap": 0.6,
       "description_jaccard": 0.1579,
@@ -688,18 +688,18 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 67,
-      "matched_index": 63,
-      "score": 0.3325,
+      "article_index": 71,
+      "matched_index": 66,
+      "score": 0.3324,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0588,
       "shared_terms": [
+        "import",
         "canadian",
         "raise",
-        "import",
-        "canada",
         "vehicle",
+        "canada",
         "auto",
         "tariff",
         "part"
@@ -721,9 +721,9 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 69,
-      "matched_index": 7,
-      "score": 0.3745,
+      "article_index": 73,
+      "matched_index": 11,
+      "score": 0.3749,
       "title_jaccard": 0.3333,
       "title_overlap": 0.75,
       "description_jaccard": 0.0,
@@ -745,40 +745,15 @@
       "delta_hours": 7.3
     },
     {
-      "article_index": 69,
-      "matched_index": 60,
-      "score": 0.2652,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "artifice",
-        "feux",
-        "celebration",
-        "monde",
-        "nouvel"
-      ],
-      "shared_title_terms": [
-        "celebration",
-        "monde",
-        "nouvel"
-      ],
-      "anchor_terms": [
-        "celebration",
-        "nouvel"
-      ],
-      "delta_hours": 1.6
-    },
-    {
-      "article_index": 70,
-      "matched_index": 10,
-      "score": 0.2748,
+      "article_index": 74,
+      "matched_index": 14,
+      "score": 0.2744,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0303,
       "shared_terms": [
-        "eric",
         "notamment",
+        "eric",
         "tempete",
         "nouvel"
       ],
@@ -796,16 +771,42 @@
       "delta_hours": 7.2
     },
     {
-      "article_index": 83,
-      "matched_index": 59,
-      "score": 0.28,
+      "article_index": 74,
+      "matched_index": 7,
+      "score": 0.2423,
+      "title_jaccard": 0.1765,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.0357,
+      "shared_terms": [
+        "vigilance",
+        "eric",
+        "tempete",
+        "grande"
+      ],
+      "shared_title_terms": [
+        "eric",
+        "grande",
+        "tempete"
+      ],
+      "anchor_terms": [
+        "eric",
+        "grande",
+        "tempete",
+        "vigilance"
+      ],
+      "delta_hours": 7.5
+    },
+    {
+      "article_index": 87,
+      "matched_index": 63,
+      "score": 0.2802,
       "title_jaccard": 0.2,
       "title_overlap": 0.375,
       "description_jaccard": 0.0625,
       "shared_terms": [
         "elysee",
-        "esprit",
         "resistance",
+        "esprit",
         "emmanuel",
         "reussi",
         "macron",
@@ -826,16 +827,16 @@
       "delta_hours": 3.6
     },
     {
-      "article_index": 83,
-      "matched_index": 65,
-      "score": 0.2533,
+      "article_index": 87,
+      "matched_index": 68,
+      "score": 0.2534,
       "title_jaccard": 0.1667,
       "title_overlap": 0.3,
       "description_jaccard": 0.1034,
       "shared_terms": [
         "dix",
-        "pouvoir",
         "emmanuel",
+        "pouvoir",
         "macron",
         "dernier",
         "nouvel"
@@ -855,9 +856,9 @@
       "delta_hours": 2.8
     },
     {
-      "article_index": 84,
-      "matched_index": 59,
-      "score": 0.268,
+      "article_index": 88,
+      "matched_index": 63,
+      "score": 0.2681,
       "title_jaccard": 0.2,
       "title_overlap": 0.375,
       "description_jaccard": 0.0741,
@@ -883,9 +884,9 @@
       "delta_hours": 3.6
     },
     {
-      "article_index": 84,
-      "matched_index": 65,
-      "score": 0.2535,
+      "article_index": 88,
+      "matched_index": 68,
+      "score": 0.2537,
       "title_jaccard": 0.1667,
       "title_overlap": 0.3,
       "description_jaccard": 0.08,
@@ -913,8 +914,8 @@
       "delta_hours": 2.9
     },
     {
-      "article_index": 88,
-      "matched_index": 39,
+      "article_index": 92,
+      "matched_index": 43,
       "score": 0.2784,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
@@ -941,16 +942,16 @@
       "delta_hours": 7.3
     },
     {
-      "article_index": 106,
-      "matched_index": 82,
+      "article_index": 108,
+      "matched_index": 86,
       "score": 0.3782,
       "title_jaccard": 0.3529,
       "title_overlap": 0.5455,
       "description_jaccard": 0.1455,
       "shared_terms": [
-        "brut",
         "petrole",
         "brent",
+        "brut",
         "ait",
         "iran",
         "augmente",
@@ -985,8 +986,8 @@
       "delta_hours": 3.0
     },
     {
-      "article_index": 117,
-      "matched_index": 36,
+      "article_index": 118,
+      "matched_index": 40,
       "score": 0.2845,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
@@ -1011,9 +1012,73 @@
       "delta_hours": 11.0
     },
     {
-      "article_index": 158,
-      "matched_index": 111,
-      "score": 0.2979,
+      "article_index": 149,
+      "matched_index": 14,
+      "score": 0.3027,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.1053,
+      "shared_terms": [
+        "attendue",
+        "eric",
+        "vent",
+        "pluie",
+        "france",
+        "tempete"
+      ],
+      "shared_title_terms": [
+        "eric",
+        "france",
+        "tempete"
+      ],
+      "anchor_terms": [
+        "attendue",
+        "eric",
+        "france",
+        "pluie",
+        "tempete",
+        "vent"
+      ],
+      "delta_hours": 17.6
+    },
+    {
+      "article_index": 149,
+      "matched_index": 7,
+      "score": 0.2996,
+      "title_jaccard": 0.1875,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.1212,
+      "shared_terms": [
+        "orange",
+        "departement",
+        "vigilance",
+        "eric",
+        "vent",
+        "neige",
+        "pluie",
+        "france",
+        "tempete",
+        "jour"
+      ],
+      "shared_title_terms": [
+        "eric",
+        "france",
+        "tempete"
+      ],
+      "anchor_terms": [
+        "eric",
+        "france",
+        "neige",
+        "pluie",
+        "tempete",
+        "vent"
+      ],
+      "delta_hours": 17.8
+    },
+    {
+      "article_index": 159,
+      "matched_index": 112,
+      "score": 0.298,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5455,
       "description_jaccard": 0.0175,
@@ -1023,8 +1088,8 @@
         "securite",
         "projet",
         "unis",
-        "trump",
-        "etat"
+        "etat",
+        "trump"
       ],
       "shared_title_terms": [
         "etat",
@@ -1044,8 +1109,8 @@
       "delta_hours": 5.8
     },
     {
-      "article_index": 158,
-      "matched_index": 122,
+      "article_index": 159,
+      "matched_index": 123,
       "score": 0.3537,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
@@ -1071,17 +1136,17 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 165,
-      "matched_index": 58,
-      "score": 0.3354,
+      "article_index": 166,
+      "matched_index": 62,
+      "score": 0.3353,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0882,
       "shared_terms": [
         "public",
         "service",
-        "france",
         "site",
+        "france",
         "cyberattaque"
       ],
       "shared_title_terms": [
@@ -1099,8 +1164,8 @@
       "delta_hours": 14.9
     },
     {
-      "article_index": 165,
-      "matched_index": 47,
+      "article_index": 166,
+      "matched_index": 50,
       "score": 0.2456,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
@@ -1123,8 +1188,8 @@
       "delta_hours": 16.5
     },
     {
-      "article_index": 193,
-      "matched_index": 126,
+      "article_index": 194,
+      "matched_index": 127,
       "score": 0.2708,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
@@ -1149,15 +1214,15 @@
     },
     {
       "article_index": 197,
-      "matched_index": 171,
+      "matched_index": 172,
       "score": 0.3297,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.0,
       "shared_terms": [
         "ban",
-        "legislation",
         "sign",
+        "legislation",
         "market",
         "trump"
       ],
@@ -1176,20 +1241,20 @@
     },
     {
       "article_index": 224,
-      "matched_index": 194,
-      "score": 0.4136,
+      "matched_index": 195,
+      "score": 0.4138,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1842,
       "shared_terms": [
         "tank",
         "dynamic",
+        "m1e3",
         "abram",
         "gen",
-        "m1e3",
+        "general",
         "prototype",
         "army",
-        "general",
         "land",
         "system",
         "next",
