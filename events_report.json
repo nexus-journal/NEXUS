@@ -1,28 +1,31 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-02T06:14:59.478086+00:00",
+  "generated_at": "2027-01-02T06:30:12.755703+00:00",
   "input_article_count": 263,
   "valid_unique_article_count": 263,
   "duplicate_or_invalid_article_count": 0,
-  "event_count": 16,
-  "grouped_article_count": 56,
-  "unmatched_article_count": 207,
+  "event_count": 14,
+  "grouped_article_count": 53,
+  "unmatched_article_count": 210,
   "source_count": 38,
   "threshold": 0.265,
   "window_hours": 96,
   "events": [
     {
-      "id": "24231a5d5a0c",
-      "title": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
-      "article_count": 19,
-      "source_count": 12,
+      "id": "08daa52581cc",
+      "title": "Les Etats-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe",
+      "article_count": 20,
+      "source_count": 15,
       "sources": [
         "Air & Space Forces Magazine",
         "Al Jazeera",
+        "BBC News",
         "Breaking Defense",
         "CNBC",
         "Defense News",
         "Deutsche Welle",
+        "Financial Times",
+        "franceinfo",
         "Le Figaro",
         "Le Monde",
         "Libération",
@@ -33,8 +36,8 @@
       "keywords": [
         "iran"
       ],
-      "match_score": 0.3461,
-      "match_floor": 0.2401,
+      "match_score": 0.3399,
+      "match_floor": 0.2404,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -58,8 +61,8 @@
       "match_label": "Signal textuel fort"
     },
     {
-      "id": "82284eb46fb4",
-      "title": "Pourquoi Trump a-t-il attaqué l’Iran ?",
+      "id": "eb9e6f40b37c",
+      "title": "Trump, dans une interview, dit qu’il veut la victoire sur l’Iran, pas un accord",
       "article_count": 4,
       "source_count": 4,
       "sources": [
@@ -69,55 +72,49 @@
         "The New York Times"
       ],
       "keywords": [
-        "trump",
         "iran",
+        "trump",
         "frappe"
       ],
-      "match_score": 0.2684,
-      "match_floor": 0.2455,
+      "match_score": 0.2686,
+      "match_floor": 0.2458,
       "match_label": "À vérifier"
     },
     {
-      "id": "5a1dc209d325",
-      "title": "Au Congrès, les démocrates prêts à sortir les griffes contre l’administration Trump",
+      "id": "032be3dc2ca7",
+      "title": "EN DIRECT - Tempête Eric : 550.000 foyers privés d’électricité, cinq blessés",
       "article_count": 4,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
-        "Financial Times",
+        "France 24",
         "Le Figaro",
-        "Libération",
-        "The New York Times"
+        "Libération"
       ],
       "keywords": [
-        "democrate",
-        "congre",
-        "trump"
+        "eric",
+        "tempete"
       ],
-      "match_score": 0.3006,
-      "match_floor": 0.2417,
-      "match_label": "À vérifier"
+      "match_score": 0.3963,
+      "match_floor": 0.2751,
+      "match_label": "Signal textuel modéré"
     },
     {
-      "id": "54a82065e664",
-      "title": "Crise au Moyen-Orient en direct: le guide suprême iranien Mojtaba Khamenei aurait été ciblé; les États-Unis déploient la «mère de toutes les bombes» dans des attaques",
+      "id": "b85d41b042d6",
+      "title": "Les démocrates promettent une poussée du Congrès contre les nouvelles attaques américano-israéliennes contre l’Iran",
       "article_count": 2,
       "source_count": 2,
       "sources": [
-        "Le Figaro",
-        "The Guardian"
+        "Al Jazeera",
+        "Deutsche Welle"
       ],
       "keywords": [
-        "mere",
-        "bombe",
-        "cible",
-        "supreme",
-        "guide",
-        "lance",
-        "israel",
-        "contre"
+        "americano",
+        "israelienne",
+        "iran",
+        "nouvelle"
       ],
-      "match_score": 0.2935,
-      "match_floor": 0.2935,
+      "match_score": 0.2999,
+      "match_floor": 0.2999,
       "match_label": "À vérifier"
     },
     {
@@ -132,15 +129,15 @@
       "keywords": [
         "renseignement",
         "havane",
-        "service",
         "menace",
+        "service",
         "drone",
         "americaine",
         "americain",
         "frappe"
       ],
-      "match_score": 0.289,
-      "match_floor": 0.289,
+      "match_score": 0.2893,
+      "match_floor": 0.2893,
       "match_label": "À vérifier"
     },
     {
@@ -153,8 +150,8 @@
         "NPR"
       ],
       "keywords": [
-        "coulee",
         "boue",
+        "coulee",
         "californie",
         "neige",
         "tempete",
@@ -175,17 +172,17 @@
         "The Verge"
       ],
       "keywords": [
-        "fraude",
         "chat",
-        "claude",
+        "fraude",
         "involontairement",
-        "anthropic",
+        "claude",
         "titre",
+        "anthropic",
         "donnee",
         "declare"
       ],
-      "match_score": 0.3969,
-      "match_floor": 0.3969,
+      "match_score": 0.397,
+      "match_floor": 0.397,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -199,61 +196,17 @@
       ],
       "keywords": [
         "plaud",
+        "resume",
         "transcription",
         "enregistrement",
-        "resume",
         "violation"
       ],
-      "match_score": 0.2985,
-      "match_floor": 0.2985,
+      "match_score": 0.2984,
+      "match_floor": 0.2984,
       "match_label": "À vérifier"
     },
     {
-      "id": "359353a6aec2",
-      "title": "La tempête Eric perturbe les voyages du Nouvel An et coupe le courant en France",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Deutsche Welle",
-        "France 24"
-      ],
-      "keywords": [
-        "violent",
-        "eric",
-        "vent",
-        "forte",
-        "neige",
-        "tempete",
-        "france"
-      ],
-      "match_score": 0.2799,
-      "match_floor": 0.2799,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "c26722dccee8",
-      "title": "Tempête Eric : les Landes et la Gironde en vigilance rouge, 550 000 foyers privés d’électricité en France ce vendredi soir",
-      "article_count": 2,
-      "source_count": 2,
-      "sources": [
-        "France 24",
-        "Libération"
-      ],
-      "keywords": [
-        "foyer",
-        "prive",
-        "000",
-        "eric",
-        "electricite",
-        "tempete",
-        "france"
-      ],
-      "match_score": 0.4394,
-      "match_floor": 0.4394,
-      "match_label": "Signal textuel modéré"
-    },
-    {
-      "id": "6529019f1abc",
+      "id": "0087657763e6",
       "title": "Les avalanches au Cachemire tuent au moins 72 personnes",
       "article_count": 2,
       "source_count": 2,
@@ -263,16 +216,16 @@
       ],
       "keywords": [
         "avalanche",
+        "tuent",
         "indienne",
         "nombre",
-        "tuent",
         "cachemire",
         "sauvetage",
-        "village",
-        "administration"
+        "mort",
+        "village"
       ],
-      "match_score": 0.2875,
-      "match_floor": 0.2875,
+      "match_score": 0.3196,
+      "match_floor": 0.3196,
       "match_label": "À vérifier"
     },
     {
@@ -307,8 +260,8 @@
         "consommation",
         "troisieme",
         "electrique",
-        "electricite",
         "vehicule",
+        "electricite",
         "augmente",
         "apre"
       ],
@@ -326,17 +279,17 @@
         "The Guardian"
       ],
       "keywords": [
-        "brut",
-        "petrole",
         "brent",
+        "petrole",
+        "brut",
         "ait",
         "prix",
         "augmente",
         "donald",
         "president"
       ],
-      "match_score": 0.3768,
-      "match_floor": 0.3768,
+      "match_score": 0.377,
+      "match_floor": 0.377,
       "match_label": "À vérifier"
     },
     {
@@ -362,290 +315,186 @@
   ],
   "review_candidates": [
     {
-      "article_index": 17,
-      "matched_index": 9,
-      "score": 0.3579,
-      "title_jaccard": 0.1875,
-      "title_overlap": 0.3333,
-      "description_jaccard": 0.3571,
+      "article_index": 21,
+      "matched_index": 0,
+      "score": 0.3744,
+      "title_jaccard": 0.375,
+      "title_overlap": 0.6667,
+      "description_jaccard": 0.0244,
       "shared_terms": [
-        "arabie",
-        "emirat",
-        "koweit",
-        "saoudite",
-        "revendique",
-        "rarement",
-        "moderne",
         "bombardement",
-        "missile",
-        "vue",
-        "militaire",
-        "attaque"
+        "teheran",
+        "israel",
+        "contre",
+        "unis",
+        "iran",
+        "frappe",
+        "etat",
+        "nouvelle"
       ],
       "shared_title_terms": [
         "bombardement",
+        "contre",
+        "etat",
         "iran",
-        "israel"
+        "israel",
+        "unis"
       ],
       "anchor_terms": [
-        "arabie",
-        "attaque",
         "bombardement",
-        "donald",
-        "emirat",
+        "contre",
         "etat",
         "frappe",
         "iran",
+        "israel"
+      ],
+      "delta_hours": 0.5
+    },
+    {
+      "article_index": 28,
+      "matched_index": 1,
+      "score": 0.2769,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0,
+      "shared_terms": [
         "israel",
-        "koweit",
-        "militaire",
-        "moderne",
-        "rarement",
-        "revendique",
-        "saoudite",
-        "trump"
+        "strike",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "israel",
+        "strike"
+      ],
+      "anchor_terms": [
+        "iran",
+        "israel",
+        "strike"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 28,
+      "matched_index": 11,
+      "score": 0.2999,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "americano",
+        "israelienne",
+        "iran",
+        "nouvelle"
+      ],
+      "shared_title_terms": [
+        "americano",
+        "iran",
+        "israelienne",
+        "nouvelle"
+      ],
+      "anchor_terms": [
+        "americano",
+        "iran",
+        "israelienne"
       ],
       "delta_hours": 0.4
     },
     {
-      "article_index": 22,
-      "matched_index": 8,
-      "score": 0.2935,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4615,
-      "description_jaccard": 0.1538,
+      "article_index": 45,
+      "matched_index": 21,
+      "score": 0.2816,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.093,
       "shared_terms": [
-        "mere",
-        "bombe",
-        "cible",
-        "supreme",
-        "guide",
-        "lance",
+        "teheran",
+        "missile",
+        "attaque",
         "israel",
-        "contre",
         "unis",
         "iran",
         "etat"
       ],
       "shared_title_terms": [
-        "bombe",
-        "cible",
-        "guide",
-        "iran",
-        "mere",
-        "supreme"
-      ],
-      "anchor_terms": [
-        "bombe",
-        "cible",
-        "contre",
         "etat",
-        "guide",
         "iran",
         "israel",
-        "lance",
-        "mere",
-        "supreme"
+        "unis"
       ],
-      "delta_hours": 0.8
+      "anchor_terms": [
+        "attaque",
+        "etat",
+        "iran",
+        "israel",
+        "missile",
+        "teheran"
+      ],
+      "delta_hours": 1.3
     },
     {
-      "article_index": 40,
-      "matched_index": 16,
-      "score": 0.3204,
+      "article_index": 45,
+      "matched_index": 0,
+      "score": 0.253,
+      "title_jaccard": 0.2222,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "golfe",
+        "teheran",
+        "israel",
+        "unis",
+        "iran",
+        "etat"
+      ],
+      "shared_title_terms": [
+        "etat",
+        "iran",
+        "israel",
+        "unis"
+      ],
+      "anchor_terms": [
+        "etat",
+        "iran",
+        "israel"
+      ],
+      "delta_hours": 1.8
+    },
+    {
+      "article_index": 45,
+      "matched_index": 1,
+      "score": 0.301,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
-      "description_jaccard": 0.0,
+      "description_jaccard": 0.0417,
       "shared_terms": [
-        "americano",
-        "israelienne",
-        "iran",
-        "frappe"
+        "know",
+        "israel",
+        "iran"
       ],
       "shared_title_terms": [
-        "americano",
-        "frappe",
         "iran",
-        "israelienne"
+        "israel",
+        "know"
       ],
       "anchor_terms": [
-        "americano",
-        "frappe",
         "iran",
-        "israelienne"
+        "israel",
+        "know"
       ],
-      "delta_hours": 1.5
+      "delta_hours": 1.8
     },
     {
-      "article_index": 42,
-      "matched_index": 32,
-      "score": 0.3185,
-      "title_jaccard": 0.25,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.0385,
-      "shared_terms": [
-        "democrate",
-        "congre",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "congre",
-        "trump"
-      ],
-      "anchor_terms": [
-        "congre",
-        "democrate",
-        "trump"
-      ],
-      "delta_hours": 1.1
-    },
-    {
-      "article_index": 46,
-      "matched_index": 42,
-      "score": 0.3244,
-      "title_jaccard": 0.25,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.0526,
-      "shared_terms": [
-        "democrate",
-        "congre",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "congre",
-        "trump"
-      ],
-      "anchor_terms": [
-        "congre",
-        "democrate",
-        "trump"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 46,
-      "matched_index": 32,
-      "score": 0.2434,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.0606,
-      "shared_terms": [
-        "majorite",
-        "democrate",
-        "congre",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "congre",
-        "democrate",
-        "trump"
-      ],
-      "anchor_terms": [
-        "congre",
-        "democrate",
-        "majorite",
-        "trump"
-      ],
-      "delta_hours": 1.4
-    },
-    {
-      "article_index": 50,
-      "matched_index": 40,
-      "score": 0.2717,
-      "title_jaccard": 0.2667,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0357,
-      "shared_terms": [
-        "americano",
-        "israelienne",
-        "iran",
-        "frappe"
-      ],
-      "shared_title_terms": [
-        "americano",
-        "frappe",
-        "iran",
-        "israelienne"
-      ],
-      "anchor_terms": [
-        "americano",
-        "frappe",
-        "iran",
-        "israelienne"
-      ],
-      "delta_hours": 1.2
-    },
-    {
-      "article_index": 50,
-      "matched_index": 16,
-      "score": 0.2619,
-      "title_jaccard": 0.2667,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "americano",
-        "israelienne",
-        "iran",
-        "frappe"
-      ],
-      "shared_title_terms": [
-        "americano",
-        "frappe",
-        "iran",
-        "israelienne"
-      ],
-      "anchor_terms": [
-        "americano",
-        "frappe",
-        "iran",
-        "israelienne"
-      ],
-      "delta_hours": 2.7
-    },
-    {
-      "article_index": 50,
-      "matched_index": 43,
-      "score": 0.2909,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4444,
-      "description_jaccard": 0.0357,
-      "shared_terms": [
-        "jalili",
-        "negociateur",
-        "tue",
-        "americano",
-        "ancien",
-        "nucleaire",
-        "supreme",
-        "israelienne",
-        "iran",
-        "frappe"
-      ],
-      "shared_title_terms": [
-        "americano",
-        "frappe",
-        "iran",
-        "israelienne"
-      ],
-      "anchor_terms": [
-        "americano",
-        "frappe",
-        "iran",
-        "israelienne"
-      ],
-      "delta_hours": 1.0
-    },
-    {
-      "article_index": 54,
-      "matched_index": 14,
+      "article_index": 58,
+      "matched_index": 26,
       "score": 0.2801,
       "title_jaccard": 0.2,
       "title_overlap": 0.5,
       "description_jaccard": 0.0833,
       "shared_terms": [
         "derniere",
-        "trump",
         "iran",
+        "trump",
         "frappe"
       ],
       "shared_title_terms": [
@@ -661,9 +510,9 @@
       "delta_hours": 3.4
     },
     {
-      "article_index": 55,
-      "matched_index": 9,
-      "score": 0.3843,
+      "article_index": 59,
+      "matched_index": 21,
+      "score": 0.3844,
       "title_jaccard": 0.4286,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1607,
@@ -673,13 +522,13 @@
         "aerienne",
         "militaire",
         "attaque",
-        "israel",
         "donald",
+        "israel",
         "contre",
         "unis",
         "iran",
-        "etat",
-        "trump"
+        "trump",
+        "frappe"
       ],
       "shared_title_terms": [
         "contre",
@@ -706,48 +555,44 @@
       "delta_hours": 3.7
     },
     {
-      "article_index": 55,
-      "matched_index": 17,
-      "score": 0.2925,
-      "title_jaccard": 0.2353,
-      "title_overlap": 0.4,
-      "description_jaccard": 0.2444,
+      "article_index": 59,
+      "matched_index": 0,
+      "score": 0.2813,
+      "title_jaccard": 0.2632,
+      "title_overlap": 0.4545,
+      "description_jaccard": 0.0513,
       "shared_terms": [
-        "lancee",
-        "militaire",
-        "attaque",
+        "golfe",
+        "teheran",
+        "lance",
         "israel",
-        "donald",
+        "contre",
         "unis",
         "iran",
-        "etat",
-        "trump",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
-        "frappe",
+        "contre",
+        "etat",
         "iran",
         "israel",
-        "trump"
+        "unis"
       ],
       "anchor_terms": [
-        "attaque",
-        "donald",
+        "contre",
         "etat",
         "frappe",
         "iran",
-        "israel",
-        "lancee",
-        "militaire",
-        "trump"
+        "israel"
       ],
-      "delta_hours": 3.3
+      "delta_hours": 4.2
     },
     {
-      "article_index": 57,
-      "matched_index": 55,
-      "score": 0.4279,
+      "article_index": 61,
+      "matched_index": 59,
+      "score": 0.428,
       "title_jaccard": 0.5385,
       "title_overlap": 0.7778,
       "description_jaccard": 0.119,
@@ -759,9 +604,9 @@
         "contre",
         "unis",
         "iran",
-        "etat",
         "trump",
-        "frappe"
+        "frappe",
+        "etat"
       ],
       "shared_title_terms": [
         "aerienne",
@@ -785,9 +630,40 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 57,
-      "matched_index": 9,
-      "score": 0.2894,
+      "article_index": 61,
+      "matched_index": 0,
+      "score": 0.2944,
+      "title_jaccard": 0.2941,
+      "title_overlap": 0.5556,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "teheran",
+        "lance",
+        "contre",
+        "unis",
+        "iran",
+        "frappe",
+        "etat"
+      ],
+      "shared_title_terms": [
+        "contre",
+        "etat",
+        "iran",
+        "lance",
+        "unis"
+      ],
+      "anchor_terms": [
+        "contre",
+        "etat",
+        "iran",
+        "lance"
+      ],
+      "delta_hours": 4.6
+    },
+    {
+      "article_index": 61,
+      "matched_index": 21,
+      "score": 0.2895,
       "title_jaccard": 0.2857,
       "title_overlap": 0.4444,
       "description_jaccard": 0.1163,
@@ -798,9 +674,9 @@
         "contre",
         "unis",
         "iran",
-        "etat",
         "trump",
-        "frappe"
+        "frappe",
+        "etat"
       ],
       "shared_title_terms": [
         "contre",
@@ -819,9 +695,9 @@
       "delta_hours": 4.1
     },
     {
-      "article_index": 59,
-      "matched_index": 9,
-      "score": 0.3843,
+      "article_index": 63,
+      "matched_index": 21,
+      "score": 0.3845,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5714,
       "description_jaccard": 0.1739,
@@ -832,12 +708,12 @@
         "vue",
         "militaire",
         "attaque",
-        "israel",
         "donald",
+        "israel",
         "unis",
         "iran",
-        "etat",
-        "trump"
+        "trump",
+        "frappe"
       ],
       "shared_title_terms": [
         "etat",
@@ -860,9 +736,9 @@
       "delta_hours": 4.4
     },
     {
-      "article_index": 59,
-      "matched_index": 55,
-      "score": 0.3766,
+      "article_index": 63,
+      "matched_index": 59,
+      "score": 0.3769,
       "title_jaccard": 0.3846,
       "title_overlap": 0.7143,
       "description_jaccard": 0.1522,
@@ -871,13 +747,13 @@
         "teheran",
         "militaire",
         "attaque",
-        "israel",
         "donald",
+        "israel",
         "unis",
         "iran",
-        "etat",
         "trump",
-        "frappe"
+        "frappe",
+        "etat"
       ],
       "shared_title_terms": [
         "etat",
@@ -901,47 +777,41 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 59,
-      "matched_index": 17,
-      "score": 0.342,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.25,
+      "article_index": 63,
+      "matched_index": 0,
+      "score": 0.3759,
+      "title_jaccard": 0.3333,
+      "title_overlap": 0.7143,
+      "description_jaccard": 0.0,
       "shared_terms": [
-        "rarement",
-        "ere",
-        "moderne",
-        "vue",
-        "militaire",
-        "attaque",
+        "riposte",
+        "nuit",
+        "teheran",
+        "pays",
         "israel",
-        "donald",
         "unis",
         "iran",
-        "etat",
-        "trump"
+        "frappe",
+        "etat"
       ],
       "shared_title_terms": [
-        "frappe",
-        "iran",
-        "israel"
-      ],
-      "anchor_terms": [
-        "attaque",
-        "donald",
-        "frappe",
+        "etat",
         "iran",
         "israel",
-        "militaire",
-        "moderne",
-        "rarement",
-        "trump"
+        "nuit",
+        "unis"
       ],
-      "delta_hours": 4.0
+      "anchor_terms": [
+        "etat",
+        "iran",
+        "israel",
+        "nuit"
+      ],
+      "delta_hours": 4.9
     },
     {
-      "article_index": 60,
-      "matched_index": 55,
+      "article_index": 64,
+      "matched_index": 59,
       "score": 0.4065,
       "title_jaccard": 0.4706,
       "title_overlap": 0.7273,
@@ -949,15 +819,15 @@
       "shared_terms": [
         "majeure",
         "lancent",
-        "aerienne",
         "operation",
+        "aerienne",
         "lance",
         "israel",
         "contre",
         "unis",
         "iran",
-        "etat",
-        "frappe"
+        "frappe",
+        "etat"
       ],
       "shared_title_terms": [
         "aerienne",
@@ -984,8 +854,8 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 60,
-      "matched_index": 9,
+      "article_index": 64,
+      "matched_index": 21,
       "score": 0.3298,
       "title_jaccard": 0.3529,
       "title_overlap": 0.6667,
@@ -997,8 +867,8 @@
         "contre",
         "unis",
         "iran",
-        "etat",
-        "frappe"
+        "frappe",
+        "etat"
       ],
       "shared_title_terms": [
         "contre",
@@ -1020,9 +890,9 @@
       "delta_hours": 4.5
     },
     {
-      "article_index": 60,
-      "matched_index": 57,
-      "score": 0.3297,
+      "article_index": 64,
+      "matched_index": 61,
+      "score": 0.3296,
       "title_jaccard": 0.3529,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0426,
@@ -1032,8 +902,8 @@
         "contre",
         "unis",
         "iran",
-        "etat",
-        "frappe"
+        "frappe",
+        "etat"
       ],
       "shared_title_terms": [
         "aerienne",
@@ -1053,105 +923,24 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 61,
-      "matched_index": 42,
-      "score": 0.3549,
-      "title_jaccard": 0.2222,
-      "title_overlap": 1.0,
-      "description_jaccard": 0.0952,
-      "shared_terms": [
-        "democrate",
-        "congre",
-        "president",
-        "iran",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "congre",
-        "trump"
-      ],
-      "anchor_terms": [
-        "congre",
-        "democrate",
-        "president",
-        "trump"
-      ],
-      "delta_hours": 2.6
-    },
-    {
-      "article_index": 61,
-      "matched_index": 32,
-      "score": 0.3206,
-      "title_jaccard": 0.3077,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0556,
-      "shared_terms": [
-        "majorite",
-        "democrate",
-        "congre",
-        "contre",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "congre",
-        "contre",
-        "democrate",
-        "trump"
-      ],
-      "anchor_terms": [
-        "congre",
-        "contre",
-        "democrate",
-        "majorite",
-        "trump"
-      ],
-      "delta_hours": 3.7
-    },
-    {
-      "article_index": 61,
-      "matched_index": 46,
-      "score": 0.2417,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.069,
-      "shared_terms": [
-        "majorite",
-        "democrate",
-        "congre",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "congre",
-        "democrate",
-        "trump"
-      ],
-      "anchor_terms": [
-        "congre",
-        "democrate",
-        "majorite",
-        "trump"
-      ],
-      "delta_hours": 2.3
-    },
-    {
-      "article_index": 64,
-      "matched_index": 55,
+      "article_index": 67,
+      "matched_index": 59,
       "score": 0.4319,
       "title_jaccard": 0.5,
       "title_overlap": 0.7273,
       "description_jaccard": 0.2051,
       "shared_terms": [
         "majeure",
-        "mois",
         "lancent",
+        "mois",
         "aerienne",
         "militaire",
         "israel",
         "contre",
         "unis",
         "iran",
-        "etat",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -1179,9 +968,9 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 64,
-      "matched_index": 60,
-      "score": 0.4251,
+      "article_index": 67,
+      "matched_index": 64,
+      "score": 0.4252,
       "title_jaccard": 0.4211,
       "title_overlap": 0.6154,
       "description_jaccard": 0.1667,
@@ -1195,8 +984,8 @@
         "contre",
         "unis",
         "iran",
-        "etat",
-        "frappe"
+        "frappe",
+        "etat"
       ],
       "shared_title_terms": [
         "aerienne",
@@ -1222,9 +1011,9 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 64,
-      "matched_index": 9,
-      "score": 0.3968,
+      "article_index": 67,
+      "matched_index": 21,
+      "score": 0.3969,
       "title_jaccard": 0.4667,
       "title_overlap": 0.7778,
       "description_jaccard": 0.0909,
@@ -1236,8 +1025,8 @@
         "contre",
         "unis",
         "iran",
-        "etat",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -1261,9 +1050,9 @@
       "delta_hours": 4.8
     },
     {
-      "article_index": 65,
-      "matched_index": 64,
-      "score": 0.3929,
+      "article_index": 68,
+      "matched_index": 67,
+      "score": 0.3931,
       "title_jaccard": 0.4118,
       "title_overlap": 0.6364,
       "description_jaccard": 0.0455,
@@ -1272,8 +1061,8 @@
         "israel",
         "unis",
         "iran",
-        "etat",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -1295,9 +1084,9 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 65,
-      "matched_index": 55,
-      "score": 0.3634,
+      "article_index": 68,
+      "matched_index": 59,
+      "score": 0.3636,
       "title_jaccard": 0.4667,
       "title_overlap": 0.6364,
       "description_jaccard": 0.0256,
@@ -1307,8 +1096,8 @@
         "israel",
         "unis",
         "iran",
-        "etat",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -1331,9 +1120,9 @@
       "delta_hours": 1.5
     },
     {
-      "article_index": 65,
-      "matched_index": 9,
-      "score": 0.3445,
+      "article_index": 68,
+      "matched_index": 21,
+      "score": 0.3446,
       "title_jaccard": 0.4286,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0,
@@ -1342,8 +1131,8 @@
         "israel",
         "unis",
         "iran",
-        "etat",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -1363,8 +1152,8 @@
       "delta_hours": 5.2
     },
     {
-      "article_index": 67,
-      "matched_index": 55,
+      "article_index": 70,
+      "matched_index": 59,
       "score": 0.5223,
       "title_jaccard": 0.5833,
       "title_overlap": 0.875,
@@ -1378,8 +1167,8 @@
         "contre",
         "unis",
         "iran",
-        "etat",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -1405,9 +1194,9 @@
       "delta_hours": 2.4
     },
     {
-      "article_index": 67,
-      "matched_index": 64,
-      "score": 0.4896,
+      "article_index": 70,
+      "matched_index": 67,
+      "score": 0.4897,
       "title_jaccard": 0.6154,
       "title_overlap": 1.0,
       "description_jaccard": 0.1379,
@@ -1417,8 +1206,8 @@
         "contre",
         "unis",
         "iran",
-        "etat",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -1442,22 +1231,22 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 67,
-      "matched_index": 9,
+      "article_index": 70,
+      "matched_index": 21,
       "score": 0.4843,
       "title_jaccard": 0.7,
       "title_overlap": 0.875,
       "description_jaccard": 0.0851,
       "shared_terms": [
         "teheran",
-        "missile",
         "lancent",
+        "missile",
         "israel",
         "contre",
         "unis",
         "iran",
-        "etat",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -1481,9 +1270,9 @@
       "delta_hours": 6.0
     },
     {
-      "article_index": 68,
-      "matched_index": 67,
-      "score": 0.5842,
+      "article_index": 71,
+      "matched_index": 70,
+      "score": 0.5843,
       "title_jaccard": 0.7778,
       "title_overlap": 0.875,
       "description_jaccard": 0.1481,
@@ -1492,8 +1281,8 @@
         "contre",
         "unis",
         "iran",
-        "etat",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -1515,23 +1304,23 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 68,
-      "matched_index": 55,
-      "score": 0.4961,
+      "article_index": 71,
+      "matched_index": 59,
+      "score": 0.4964,
       "title_jaccard": 0.4615,
       "title_overlap": 0.75,
       "description_jaccard": 0.3235,
       "shared_terms": [
         "provoquant",
-        "lance",
         "militaire",
+        "lance",
         "attaque",
         "israel",
         "contre",
         "unis",
         "iran",
-        "etat",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -1556,9 +1345,9 @@
       "delta_hours": 2.4
     },
     {
-      "article_index": 68,
-      "matched_index": 64,
-      "score": 0.4671,
+      "article_index": 71,
+      "matched_index": 67,
+      "score": 0.4675,
       "title_jaccard": 0.5,
       "title_overlap": 0.875,
       "description_jaccard": 0.2727,
@@ -1568,8 +1357,8 @@
         "contre",
         "unis",
         "iran",
-        "etat",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -1592,9 +1381,9 @@
       "delta_hours": 1.3
     },
     {
-      "article_index": 69,
-      "matched_index": 20,
-      "score": 0.2869,
+      "article_index": 72,
+      "matched_index": 6,
+      "score": 0.2871,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
       "description_jaccard": 0.0769,
@@ -1616,12 +1405,12 @@
         "iran",
         "trump"
       ],
-      "delta_hours": 5.7
+      "delta_hours": 6.5
     },
     {
-      "article_index": 70,
-      "matched_index": 67,
-      "score": 0.533,
+      "article_index": 73,
+      "matched_index": 70,
+      "score": 0.5332,
       "title_jaccard": 0.8333,
       "title_overlap": 1.0,
       "description_jaccard": 0.0556,
@@ -1648,9 +1437,9 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 70,
-      "matched_index": 65,
-      "score": 0.4706,
+      "article_index": 73,
+      "matched_index": 68,
+      "score": 0.471,
       "title_jaccard": 0.5556,
       "title_overlap": 0.8333,
       "description_jaccard": 0.0417,
@@ -1677,9 +1466,9 @@
       "delta_hours": 1.2
     },
     {
-      "article_index": 70,
-      "matched_index": 64,
-      "score": 0.4687,
+      "article_index": 73,
+      "matched_index": 67,
+      "score": 0.4688,
       "title_jaccard": 0.4667,
       "title_overlap": 0.7778,
       "description_jaccard": 0.1935,
@@ -1690,8 +1479,8 @@
         "apre",
         "unis",
         "iran",
-        "etat",
         "frappe",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -1714,9 +1503,9 @@
       "delta_hours": 1.6
     },
     {
-      "article_index": 72,
-      "matched_index": 55,
-      "score": 0.4271,
+      "article_index": 75,
+      "matched_index": 59,
+      "score": 0.4273,
       "title_jaccard": 0.5,
       "title_overlap": 0.7,
       "description_jaccard": 0.0682,
@@ -1725,9 +1514,9 @@
         "israel",
         "unis",
         "iran",
-        "etat",
         "trump",
-        "frappe"
+        "frappe",
+        "etat"
       ],
       "shared_title_terms": [
         "etat",
@@ -1749,9 +1538,9 @@
       "delta_hours": 3.5
     },
     {
-      "article_index": 72,
-      "matched_index": 68,
-      "score": 0.3871,
+      "article_index": 75,
+      "matched_index": 71,
+      "score": 0.3873,
       "title_jaccard": 0.3846,
       "title_overlap": 0.625,
       "description_jaccard": 0.12,
@@ -1759,8 +1548,8 @@
         "israel",
         "unis",
         "iran",
-        "etat",
-        "frappe"
+        "frappe",
+        "etat"
       ],
       "shared_title_terms": [
         "etat",
@@ -1778,9 +1567,9 @@
       "delta_hours": 1.0
     },
     {
-      "article_index": 72,
-      "matched_index": 70,
-      "score": 0.3722,
+      "article_index": 75,
+      "matched_index": 73,
+      "score": 0.3724,
       "title_jaccard": 0.4615,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0882,
@@ -1789,8 +1578,8 @@
         "israel",
         "unis",
         "iran",
-        "etat",
-        "frappe"
+        "frappe",
+        "etat"
       ],
       "shared_title_terms": [
         "etat",
@@ -1810,15 +1599,52 @@
       "delta_hours": 0.7
     },
     {
+      "article_index": 90,
+      "matched_index": 2,
+      "score": 0.451,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.7778,
+      "description_jaccard": 0.0303,
+      "shared_terms": [
+        "550",
+        "foyer",
+        "rafale",
+        "vigilance",
+        "eric",
+        "prive",
+        "000",
+        "electricite",
+        "tempete"
+      ],
+      "shared_title_terms": [
+        "000",
+        "550",
+        "electricite",
+        "eric",
+        "foyer",
+        "prive",
+        "tempete"
+      ],
+      "anchor_terms": [
+        "electricite",
+        "eric",
+        "foyer",
+        "prive",
+        "rafale",
+        "tempete"
+      ],
+      "delta_hours": 11.0
+    },
+    {
       "article_index": 98,
-      "matched_index": 73,
+      "matched_index": 76,
       "score": 0.3322,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
       "description_jaccard": 0.093,
       "shared_terms": [
-        "coulee",
         "boue",
+        "coulee",
         "californie",
         "neige",
         "tempete",
@@ -1842,17 +1668,17 @@
     },
     {
       "article_index": 102,
-      "matched_index": 74,
-      "score": 0.3969,
+      "matched_index": 77,
+      "score": 0.397,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5556,
       "description_jaccard": 0.1892,
       "shared_terms": [
-        "sent",
-        "fraud",
         "title",
-        "unintentionally",
+        "fraud",
         "chat",
+        "unintentionally",
+        "sent",
         "claude",
         "location",
         "anthropic",
@@ -1883,16 +1709,16 @@
     },
     {
       "article_index": 103,
-      "matched_index": 81,
-      "score": 0.2985,
+      "matched_index": 84,
+      "score": 0.2984,
       "title_jaccard": 0.25,
       "title_overlap": 0.4286,
       "description_jaccard": 0.037,
       "shared_terms": [
         "plaud",
         "accessed",
-        "recording",
         "transcription",
+        "recording",
         "breach"
       ],
       "shared_title_terms": [
@@ -1910,16 +1736,16 @@
     },
     {
       "article_index": 115,
-      "matched_index": 45,
-      "score": 0.289,
+      "matched_index": 53,
+      "score": 0.2893,
       "title_jaccard": 0.1765,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1875,
       "shared_terms": [
         "renseignement",
         "havane",
-        "service",
         "menace",
+        "service",
         "drone",
         "americaine",
         "americain",
@@ -1943,16 +1769,52 @@
     },
     {
       "article_index": 121,
-      "matched_index": 88,
-      "score": 0.4394,
+      "matched_index": 2,
+      "score": 0.5115,
+      "title_jaccard": 0.6,
+      "title_overlap": 0.8571,
+      "description_jaccard": 0.0882,
+      "shared_terms": [
+        "foyer",
+        "ouest",
+        "eric",
+        "prive",
+        "000",
+        "electricite",
+        "vent",
+        "tempete"
+      ],
+      "shared_title_terms": [
+        "000",
+        "electricite",
+        "eric",
+        "foyer",
+        "prive",
+        "tempete"
+      ],
+      "anchor_terms": [
+        "electricite",
+        "eric",
+        "foyer",
+        "ouest",
+        "prive",
+        "tempete",
+        "vent"
+      ],
+      "delta_hours": 16.9
+    },
+    {
+      "article_index": 121,
+      "matched_index": 90,
+      "score": 0.4386,
       "title_jaccard": 0.4615,
       "title_overlap": 0.8571,
       "description_jaccard": 0.0,
       "shared_terms": [
         "foyer",
+        "eric",
         "prive",
         "000",
-        "eric",
         "electricite",
         "tempete",
         "france"
@@ -1976,7 +1838,7 @@
     },
     {
       "article_index": 127,
-      "matched_index": 57,
+      "matched_index": 61,
       "score": 0.2724,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
@@ -1986,8 +1848,8 @@
         "contre",
         "unis",
         "iran",
-        "etat",
-        "trump"
+        "trump",
+        "etat"
       ],
       "shared_title_terms": [
         "contre",
@@ -2006,8 +1868,8 @@
     },
     {
       "article_index": 127,
-      "matched_index": 67,
-      "score": 0.269,
+      "matched_index": 70,
+      "score": 0.2689,
       "title_jaccard": 0.1875,
       "title_overlap": 0.375,
       "description_jaccard": 0.1154,
@@ -2032,8 +1894,8 @@
     },
     {
       "article_index": 127,
-      "matched_index": 55,
-      "score": 0.2451,
+      "matched_index": 59,
+      "score": 0.245,
       "title_jaccard": 0.1579,
       "title_overlap": 0.2727,
       "description_jaccard": 0.1026,
@@ -2043,8 +1905,8 @@
         "contre",
         "unis",
         "iran",
-        "etat",
         "trump",
+        "etat",
         "nouvelle"
       ],
       "shared_title_terms": [
@@ -2061,18 +1923,82 @@
       "delta_hours": 13.9
     },
     {
-      "article_index": 133,
-      "matched_index": 85,
-      "score": 0.2799,
-      "title_jaccard": 0.25,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.1316,
+      "article_index": 127,
+      "matched_index": 4,
+      "score": 0.2827,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.5714,
+      "description_jaccard": 0.0,
       "shared_terms": [
-        "violent",
+        "contre",
+        "iran",
+        "trump",
+        "nouvelle"
+      ],
+      "shared_title_terms": [
+        "contre",
+        "iran",
+        "nouvelle",
+        "trump"
+      ],
+      "anchor_terms": [
+        "contre",
+        "iran",
+        "trump"
+      ],
+      "delta_hours": 17.9
+    },
+    {
+      "article_index": 133,
+      "matched_index": 2,
+      "score": 0.3055,
+      "title_jaccard": 0.1429,
+      "title_overlap": 0.2857,
+      "description_jaccard": 0.3226,
+      "shared_terms": [
+        "130",
+        "orange",
+        "rafale",
+        "vigilance",
+        "departement",
+        "ouest",
         "eric",
         "vent",
-        "forte",
-        "neige",
+        "place",
+        "tempete",
+        "jusqu"
+      ],
+      "shared_title_terms": [
+        "eric",
+        "tempete"
+      ],
+      "anchor_terms": [
+        "departement",
+        "eric",
+        "jusqu",
+        "orange",
+        "ouest",
+        "place",
+        "rafale",
+        "tempete",
+        "vent",
+        "vigilance"
+      ],
+      "delta_hours": 18.8
+    },
+    {
+      "article_index": 133,
+      "matched_index": 90,
+      "score": 0.2751,
+      "title_jaccard": 0.1875,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.0541,
+      "shared_terms": [
+        "transport",
+        "rafale",
+        "vigilance",
+        "eric",
+        "cote",
         "tempete",
         "france"
       ],
@@ -2082,33 +2008,65 @@
         "tempete"
       ],
       "anchor_terms": [
+        "cote",
         "eric",
-        "forte",
         "france",
-        "neige",
-        "tempete",
-        "vent",
-        "violent"
+        "rafale",
+        "tempete"
       ],
-      "delta_hours": 8.5
+      "delta_hours": 7.8
     },
     {
       "article_index": 139,
-      "matched_index": 92,
-      "score": 0.2875,
+      "matched_index": 78,
+      "score": 0.2918,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.1458,
+      "shared_terms": [
+        "indienne",
+        "cachemire",
+        "sauvetage",
+        "chute",
+        "administration",
+        "forte",
+        "neige",
+        "sous"
+      ],
+      "shared_title_terms": [
+        "cachemire",
+        "neige",
+        "sauvetage"
+      ],
+      "anchor_terms": [
+        "administration",
+        "cachemire",
+        "chute",
+        "forte",
+        "indienne",
+        "neige",
+        "sauvetage",
+        "sous"
+      ],
+      "delta_hours": 12.6
+    },
+    {
+      "article_index": 139,
+      "matched_index": 93,
+      "score": 0.3196,
       "title_jaccard": 0.1818,
       "title_overlap": 0.5,
       "description_jaccard": 0.1522,
       "shared_terms": [
         "avalanche",
+        "tuent",
         "indienne",
         "nombre",
-        "tuent",
         "cachemire",
         "sauvetage",
+        "mort",
         "village",
         "administration",
-        "mort",
         "personne",
         "sous"
       ],
@@ -2136,8 +2094,8 @@
       "title_overlap": 0.6667,
       "description_jaccard": 0.0312,
       "shared_terms": [
-        "start",
         "make",
+        "start",
         "new"
       ],
       "shared_title_terms": [
@@ -2157,13 +2115,13 @@
       "title_overlap": 0.3333,
       "description_jaccard": 0.15,
       "shared_terms": [
-        "row",
         "carbon",
+        "row",
         "evs",
-        "electricity",
         "electric",
-        "brief",
+        "electricity",
         "third",
+        "brief",
         "vehicle",
         "use",
         "after"
@@ -2193,8 +2151,8 @@
       "description_jaccard": 0.0,
       "shared_terms": [
         "trade",
-        "auto",
         "canada",
+        "auto",
         "tariff",
         "war",
         "trump"
@@ -2217,7 +2175,7 @@
     {
       "article_index": 162,
       "matched_index": 156,
-      "score": 0.4897,
+      "score": 0.4899,
       "title_jaccard": 0.5556,
       "title_overlap": 1.0,
       "description_jaccard": 0.0,
@@ -2247,7 +2205,7 @@
     {
       "article_index": 162,
       "matched_index": 145,
-      "score": 0.3558,
+      "score": 0.3555,
       "title_jaccard": 0.25,
       "title_overlap": 0.6,
       "description_jaccard": 0.28,
@@ -2255,11 +2213,11 @@
         "canadian",
         "auto",
         "canada",
-        "tariff",
         "white",
+        "tariff",
         "house",
-        "against",
         "latest",
+        "against",
         "trump"
       ],
       "shared_title_terms": [
@@ -2282,23 +2240,23 @@
     {
       "article_index": 163,
       "matched_index": 145,
-      "score": 0.6158,
+      "score": 0.6161,
       "title_jaccard": 0.8333,
       "title_overlap": 0.9091,
       "description_jaccard": 0.3333,
       "shared_terms": [
         "relance",
         "douane",
+        "voiture",
+        "canadienne",
+        "canada",
         "piece",
         "commerciale",
-        "canada",
-        "canadienne",
-        "voiture",
         "blanche",
-        "automobile",
         "droit",
+        "automobile",
         "avait",
-        "augmente"
+        "maison"
       ],
       "shared_title_terms": [
         "automobile",
@@ -2342,8 +2300,8 @@
       "shared_terms": [
         "automotive",
         "trade",
-        "auto",
         "canada",
+        "auto",
         "tariff",
         "raise",
         "war",
@@ -2405,14 +2363,14 @@
     {
       "article_index": 164,
       "matched_index": 162,
-      "score": 0.4029,
+      "score": 0.4028,
       "title_jaccard": 0.375,
       "title_overlap": 0.6,
       "description_jaccard": 0.1579,
       "shared_terms": [
         "canadian",
-        "auto",
         "canada",
+        "auto",
         "tariff",
         "latest"
       ],
@@ -2438,8 +2396,8 @@
       "title_overlap": 0.6667,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "auto",
         "canada",
+        "auto",
         "tariff",
         "raise"
       ],
@@ -2467,12 +2425,12 @@
       "shared_terms": [
         "import",
         "canadian",
-        "auto",
         "canada",
-        "tariff",
+        "auto",
         "vehicle",
-        "part",
-        "raise"
+        "tariff",
+        "raise",
+        "part"
       ],
       "shared_title_terms": [
         "auto",
@@ -2492,8 +2450,8 @@
     },
     {
       "article_index": 170,
-      "matched_index": 68,
-      "score": 0.2977,
+      "matched_index": 71,
+      "score": 0.2978,
       "title_jaccard": 0.2941,
       "title_overlap": 0.625,
       "description_jaccard": 0.025,
@@ -2521,8 +2479,8 @@
     },
     {
       "article_index": 170,
-      "matched_index": 57,
-      "score": 0.2826,
+      "matched_index": 61,
+      "score": 0.2827,
       "title_jaccard": 0.2778,
       "title_overlap": 0.5556,
       "description_jaccard": 0.0238,
@@ -2552,7 +2510,7 @@
     },
     {
       "article_index": 170,
-      "matched_index": 67,
+      "matched_index": 70,
       "score": 0.2654,
       "title_jaccard": 0.2,
       "title_overlap": 0.6,
@@ -2578,14 +2536,14 @@
     {
       "article_index": 181,
       "matched_index": 171,
-      "score": 0.3768,
+      "score": 0.377,
       "title_jaccard": 0.3529,
       "title_overlap": 0.5455,
       "description_jaccard": 0.1455,
       "shared_terms": [
-        "brut",
-        "petrole",
         "brent",
+        "petrole",
+        "brut",
         "ait",
         "prix",
         "augmente",
