@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-02T20:30:10.321290+00:00",
+  "generated_at": "2027-01-02T20:45:10.064935+00:00",
   "input_article_count": 261,
   "valid_unique_article_count": 261,
   "duplicate_or_invalid_article_count": 0,
@@ -12,9 +12,9 @@
   "window_hours": 96,
   "events": [
     {
-      "id": "d3958f4c5cdc",
-      "title": "Mises à jour en direct: Trump dit que le chef suprême de l’Iran a été tué dans des grèves",
-      "article_count": 23,
+      "id": "88e1171fd4ab",
+      "title": "Après la nouvelle offensive américano-israélienne en Iran, Téhéran promet une riposte «sans aucune limite»",
+      "article_count": 27,
       "source_count": 13,
       "sources": [
         "Al Jazeera",
@@ -34,9 +34,9 @@
       "keywords": [
         "iran"
       ],
-      "match_score": 0.3231,
+      "match_score": 0.3179,
       "match_floor": 0.2404,
-      "match_label": "Signal textuel modéré"
+      "match_label": "À vérifier"
     },
     {
       "id": "ca6836bda810",
@@ -54,36 +54,17 @@
         "The War Zone"
       ],
       "keywords": [
-        "caine",
-        "negocion",
-        "gen",
-        "arsenal",
-        "blast",
         "gbu",
-        "frappent",
-        "deploiement"
+        "negocion",
+        "blast",
+        "arsenal",
+        "caine",
+        "puissante",
+        "gen",
+        "frappent"
       ],
       "match_score": 0.3029,
       "match_floor": 0.2403,
-      "match_label": "À vérifier"
-    },
-    {
-      "id": "c14eb7d23931",
-      "title": "EN DIRECT - Guerre au Moyen-Orient : nouvelles frappes en cours sur l’Iran, Eisenkot avertit les Israéliens que «des jours difficiles les attendent»",
-      "article_count": 6,
-      "source_count": 5,
-      "sources": [
-        "Al Jazeera",
-        "CNBC",
-        "franceinfo",
-        "Le Figaro",
-        "The New York Times"
-      ],
-      "keywords": [
-        "iran"
-      ],
-      "match_score": 0.2876,
-      "match_floor": 0.2521,
       "match_label": "À vérifier"
     },
     {
@@ -98,11 +79,11 @@
         "The Guardian"
       ],
       "keywords": [
-        "canada",
-        "automobile"
+        "automobile",
+        "canada"
       ],
-      "match_score": 0.4035,
-      "match_floor": 0.2918,
+      "match_score": 0.4033,
+      "match_floor": 0.2915,
       "match_label": "Signal textuel modéré"
     },
     {
@@ -115,10 +96,10 @@
         "RFI"
       ],
       "keywords": [
-        "senegal",
-        "sonko",
-        "ousmane",
         "candidature",
+        "senegal",
+        "ousmane",
+        "sonko",
         "election",
         "opposition",
         "presidentielle",
@@ -127,6 +108,28 @@
       "match_score": 0.5632,
       "match_floor": 0.5632,
       "match_label": "Signal textuel fort"
+    },
+    {
+      "id": "acd2f1b4ef33",
+      "title": "Guerre au Moyen-Orient : l'armée israélienne annonce qu'elle a lancé de nouvelles frappes sur plusieurs cibles à travers l'Iran",
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "CNBC",
+        "franceinfo"
+      ],
+      "keywords": [
+        "traver",
+        "orient",
+        "moyen",
+        "israelienne",
+        "unis",
+        "frappe",
+        "iran"
+      ],
+      "match_score": 0.2971,
+      "match_floor": 0.2971,
+      "match_label": "À vérifier"
     },
     {
       "id": "c72479ab4d5a",
@@ -147,8 +150,8 @@
         "americain",
         "frappe"
       ],
-      "match_score": 0.2882,
-      "match_floor": 0.2882,
+      "match_score": 0.2881,
+      "match_floor": 0.2881,
       "match_label": "À vérifier"
     },
     {
@@ -162,11 +165,11 @@
       ],
       "keywords": [
         "nos",
-        "nouvelle",
-        "annee"
+        "annee",
+        "nouvelle"
       ],
-      "match_score": 0.27,
-      "match_floor": 0.27,
+      "match_score": 0.2702,
+      "match_floor": 0.2702,
       "match_label": "À vérifier"
     },
     {
@@ -185,61 +188,96 @@
         "unis",
         "etat"
       ],
-      "match_score": 0.3528,
-      "match_floor": 0.3528,
+      "match_score": 0.3529,
+      "match_floor": 0.3529,
       "match_label": "À vérifier"
     }
   ],
   "review_candidates": [
     {
-      "article_index": 4,
-      "matched_index": 2,
-      "score": 0.3742,
-      "title_jaccard": 0.4545,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.0357,
+      "article_index": 5,
+      "matched_index": 0,
+      "score": 0.2873,
+      "title_jaccard": 0.2667,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0667,
       "shared_terms": [
-        "israeli",
+        "riposte",
+        "americano",
+        "israelienne",
+        "israel",
+        "apre",
+        "unis",
+        "nouvelle",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "americano",
+        "iran",
+        "israelienne",
+        "nouvelle"
+      ],
+      "anchor_terms": [
+        "americano",
+        "iran",
+        "israel",
+        "israelienne"
+      ],
+      "delta_hours": 0.2
+    },
+    {
+      "article_index": 10,
+      "matched_index": 3,
+      "score": 0.3844,
+      "title_jaccard": 0.4167,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.0854,
+      "shared_terms": [
         "killed",
-        "mojtaba",
+        "supreme",
         "khamenei",
+        "mojtaba",
+        "leader",
         "says",
-        "strike",
+        "israel",
         "president",
         "trump",
         "iran"
       ],
       "shared_title_terms": [
         "iran",
-        "killed",
+        "leader",
         "says",
-        "strike",
+        "supreme",
         "trump"
       ],
       "anchor_terms": [
         "iran",
-        "killed",
+        "israel",
+        "khamenei",
+        "leader",
+        "mojtaba",
         "president",
         "says",
-        "strike",
+        "supreme",
         "trump"
       ],
-      "delta_hours": 0.1
+      "delta_hours": 0.2
     },
     {
-      "article_index": 13,
-      "matched_index": 6,
-      "score": 0.3317,
+      "article_index": 20,
+      "matched_index": 15,
+      "score": 0.3319,
       "title_jaccard": 0.25,
       "title_overlap": 0.4545,
       "description_jaccard": 0.1915,
       "shared_terms": [
         "teheran",
         "guide",
-        "supreme",
         "annonce",
-        "mojtaba",
+        "supreme",
         "khamenei",
+        "mojtaba",
         "mort",
         "israel",
         "president",
@@ -270,17 +308,17 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 14,
-      "matched_index": 9,
+      "article_index": 21,
+      "matched_index": 16,
       "score": 0.5632,
       "title_jaccard": 0.6667,
       "title_overlap": 1.0,
       "description_jaccard": 0.0,
       "shared_terms": [
-        "senegal",
-        "sonko",
-        "ousmane",
         "candidature",
+        "senegal",
+        "ousmane",
+        "sonko",
         "election",
         "opposition",
         "presidentielle",
@@ -306,15 +344,95 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 20,
-      "matched_index": 4,
+      "article_index": 25,
+      "matched_index": 3,
+      "score": 0.2919,
+      "title_jaccard": 0.1579,
+      "title_overlap": 0.3,
+      "description_jaccard": 0.3333,
+      "shared_terms": [
+        "israelien",
+        "confirme",
+        "ministre",
+        "annonce",
+        "supreme",
+        "khamenei",
+        "mojtaba",
+        "mort",
+        "premier",
+        "president",
+        "americain",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "supreme",
+        "trump"
+      ],
+      "anchor_terms": [
+        "americain",
+        "confirme",
+        "iran",
+        "israelien",
+        "khamenei",
+        "ministre",
+        "mojtaba",
+        "mort",
+        "president",
+        "supreme",
+        "trump"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 25,
+      "matched_index": 10,
+      "score": 0.2803,
+      "title_jaccard": 0.2778,
+      "title_overlap": 0.4545,
+      "description_jaccard": 0.0847,
+      "shared_terms": [
+        "supreme",
+        "khamenei",
+        "mojtaba",
+        "mort",
+        "americaine",
+        "president",
+        "americain",
+        "trump",
+        "frappe",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "americaine",
+        "iran",
+        "mort",
+        "supreme",
+        "trump"
+      ],
+      "anchor_terms": [
+        "americain",
+        "americaine",
+        "iran",
+        "khamenei",
+        "mojtaba",
+        "mort",
+        "president",
+        "supreme",
+        "trump"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 25,
+      "matched_index": 13,
       "score": 0.3005,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5556,
       "description_jaccard": 0.0385,
       "shared_terms": [
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "president",
         "trump",
         "frappe",
@@ -338,50 +456,9 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 20,
-      "matched_index": 2,
-      "score": 0.2916,
-      "title_jaccard": 0.1579,
-      "title_overlap": 0.3,
-      "description_jaccard": 0.3333,
-      "shared_terms": [
-        "israelien",
-        "confirme",
-        "ministre",
-        "annonce",
-        "supreme",
-        "mojtaba",
-        "khamenei",
-        "mort",
-        "president",
-        "premier",
-        "americain",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "iran",
-        "supreme",
-        "trump"
-      ],
-      "anchor_terms": [
-        "americain",
-        "confirme",
-        "iran",
-        "israelien",
-        "khamenei",
-        "ministre",
-        "mojtaba",
-        "mort",
-        "president",
-        "supreme",
-        "trump"
-      ],
-      "delta_hours": 0.6
-    },
-    {
-      "article_index": 20,
-      "matched_index": 6,
-      "score": 0.4458,
+      "article_index": 25,
+      "matched_index": 15,
+      "score": 0.4459,
       "title_jaccard": 0.4375,
       "title_overlap": 0.6364,
       "description_jaccard": 0.1951,
@@ -391,8 +468,8 @@
         "guide",
         "annonce",
         "supreme",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "mort",
         "donald",
         "president",
@@ -424,9 +501,9 @@
       "delta_hours": 0.5
     },
     {
-      "article_index": 20,
-      "matched_index": 13,
-      "score": 0.3487,
+      "article_index": 25,
+      "matched_index": 20,
+      "score": 0.349,
       "title_jaccard": 0.3,
       "title_overlap": 0.5,
       "description_jaccard": 0.1622,
@@ -434,8 +511,8 @@
         "guide",
         "annonce",
         "supreme",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "mort",
         "president",
         "americain",
@@ -465,233 +542,29 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 23,
-      "matched_index": 4,
-      "score": 0.279,
-      "title_jaccard": 0.3077,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0,
+      "article_index": 28,
+      "matched_index": 10,
+      "score": 0.3003,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.0649,
       "shared_terms": [
-        "mojtaba",
-        "khamenei",
-        "trump",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "iran",
+        "dead",
         "khamenei",
         "mojtaba",
-        "trump"
-      ],
-      "anchor_terms": [
-        "iran",
-        "khamenei",
-        "mojtaba",
-        "trump"
-      ],
-      "delta_hours": 0.6
-    },
-    {
-      "article_index": 23,
-      "matched_index": 2,
-      "score": 0.2411,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.0606,
-      "shared_terms": [
-        "supreme",
-        "mojtaba",
-        "khamenei",
-        "trump",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "iran",
-        "supreme",
-        "trump"
-      ],
-      "anchor_terms": [
-        "iran",
-        "khamenei",
-        "supreme",
-        "trump"
-      ],
-      "delta_hours": 0.7
-    },
-    {
-      "article_index": 23,
-      "matched_index": 20,
-      "score": 0.515,
-      "title_jaccard": 0.6154,
-      "title_overlap": 0.8889,
-      "description_jaccard": 0.0645,
-      "shared_terms": [
-        "guide",
-        "annonce",
-        "supreme",
-        "mojtaba",
-        "khamenei",
-        "mort",
-        "donald",
-        "trump",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "annonce",
-        "donald",
-        "guide",
-        "iran",
-        "khamenei",
-        "mojtaba",
-        "supreme",
-        "trump"
-      ],
-      "anchor_terms": [
-        "annonce",
-        "donald",
-        "guide",
-        "iran",
-        "khamenei",
-        "mojtaba",
-        "mort",
-        "supreme",
-        "trump"
-      ],
-      "delta_hours": 0.1
-    },
-    {
-      "article_index": 23,
-      "matched_index": 6,
-      "score": 0.4336,
-      "title_jaccard": 0.4286,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.122,
-      "shared_terms": [
-        "invisible",
-        "pere",
-        "teheran",
-        "guide",
-        "annonce",
-        "supreme",
-        "mojtaba",
-        "khamenei",
-        "mort",
-        "donald",
-        "trump",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "annonce",
-        "guide",
-        "iran",
-        "khamenei",
-        "mojtaba",
-        "supreme"
-      ],
-      "anchor_terms": [
-        "annonce",
-        "guide",
-        "invisible",
-        "iran",
-        "khamenei",
-        "mojtaba",
-        "mort",
-        "pere",
-        "supreme",
-        "teheran"
-      ],
-      "delta_hours": 0.6
-    },
-    {
-      "article_index": 23,
-      "matched_index": 13,
-      "score": 0.3355,
-      "title_jaccard": 0.2778,
-      "title_overlap": 0.5556,
-      "description_jaccard": 0.0811,
-      "shared_terms": [
-        "teheran",
-        "guide",
-        "annonce",
-        "supreme",
-        "mojtaba",
-        "khamenei",
-        "mort",
-        "trump",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "annonce",
-        "guide",
-        "iran",
-        "supreme",
-        "trump"
-      ],
-      "anchor_terms": [
-        "annonce",
-        "guide",
-        "iran",
-        "khamenei",
-        "mort",
-        "supreme",
-        "teheran",
-        "trump"
-      ],
-      "delta_hours": 0.3
-    },
-    {
-      "article_index": 24,
-      "matched_index": 4,
-      "score": 0.3576,
-      "title_jaccard": 0.4167,
-      "title_overlap": 0.625,
-      "description_jaccard": 0.0476,
-      "shared_terms": [
-        "mojtaba",
-        "khamenei",
         "says",
         "president",
         "trump",
         "iran"
       ],
       "shared_title_terms": [
-        "iran",
-        "khamenei",
-        "mojtaba",
-        "says",
-        "trump"
-      ],
-      "anchor_terms": [
-        "iran",
-        "khamenei",
-        "mojtaba",
-        "president",
-        "says",
-        "trump"
-      ],
-      "delta_hours": 0.7
-    },
-    {
-      "article_index": 24,
-      "matched_index": 2,
-      "score": 0.2908,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.1379,
-      "shared_terms": [
-        "mojtaba",
-        "khamenei",
-        "says",
-        "president",
-        "trump",
-        "iran"
-      ],
-      "shared_title_terms": [
+        "dead",
         "iran",
         "says",
         "trump"
       ],
       "anchor_terms": [
+        "dead",
         "iran",
         "khamenei",
         "mojtaba",
@@ -702,16 +575,78 @@
       "delta_hours": 0.8
     },
     {
-      "article_index": 24,
-      "matched_index": 20,
-      "score": 0.3729,
+      "article_index": 28,
+      "matched_index": 3,
+      "score": 0.2908,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.1379,
+      "shared_terms": [
+        "khamenei",
+        "mojtaba",
+        "says",
+        "president",
+        "trump",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "says",
+        "trump"
+      ],
+      "anchor_terms": [
+        "iran",
+        "khamenei",
+        "mojtaba",
+        "president",
+        "says",
+        "trump"
+      ],
+      "delta_hours": 1.0
+    },
+    {
+      "article_index": 28,
+      "matched_index": 13,
+      "score": 0.3577,
+      "title_jaccard": 0.4167,
+      "title_overlap": 0.625,
+      "description_jaccard": 0.0476,
+      "shared_terms": [
+        "khamenei",
+        "mojtaba",
+        "says",
+        "president",
+        "trump",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "khamenei",
+        "mojtaba",
+        "says",
+        "trump"
+      ],
+      "anchor_terms": [
+        "iran",
+        "khamenei",
+        "mojtaba",
+        "president",
+        "says",
+        "trump"
+      ],
+      "delta_hours": 0.7
+    },
+    {
+      "article_index": 28,
+      "matched_index": 25,
+      "score": 0.3731,
       "title_jaccard": 0.375,
       "title_overlap": 0.6,
       "description_jaccard": 0.2308,
       "shared_terms": [
         "annonce",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "mort",
         "donald",
         "president",
@@ -740,18 +675,18 @@
       "delta_hours": 0.2
     },
     {
-      "article_index": 24,
-      "matched_index": 6,
-      "score": 0.3505,
+      "article_index": 28,
+      "matched_index": 15,
+      "score": 0.3506,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
       "description_jaccard": 0.2857,
       "shared_terms": [
-        "etait",
         "teheran",
+        "etait",
         "annonce",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "mort",
         "donald",
         "president",
@@ -782,44 +717,46 @@
       "delta_hours": 0.6
     },
     {
-      "article_index": 24,
-      "matched_index": 23,
-      "score": 0.3422,
-      "title_jaccard": 0.3571,
-      "title_overlap": 0.5556,
-      "description_jaccard": 0.1154,
+      "article_index": 28,
+      "matched_index": 20,
+      "score": 0.2774,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.2188,
       "shared_terms": [
         "teheran",
         "annonce",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "mort",
-        "donald",
+        "president",
+        "americain",
         "trump",
         "iran"
       ],
       "shared_title_terms": [
         "annonce",
         "iran",
-        "khamenei",
-        "mojtaba",
+        "mort",
         "trump"
       ],
       "anchor_terms": [
+        "americain",
         "annonce",
         "iran",
         "khamenei",
         "mojtaba",
         "mort",
+        "president",
         "teheran",
         "trump"
       ],
-      "delta_hours": 0.0
+      "delta_hours": 0.3
     },
     {
-      "article_index": 27,
-      "matched_index": 7,
-      "score": 0.2699,
+      "article_index": 31,
+      "matched_index": 4,
+      "score": 0.2697,
       "title_jaccard": 0.1818,
       "title_overlap": 0.3077,
       "description_jaccard": 0.1379,
@@ -830,8 +767,8 @@
         "trump",
         "unis",
         "etat",
-        "nouvelle",
         "frappe",
+        "nouvelle",
         "iran"
       ],
       "shared_title_terms": [
@@ -847,12 +784,12 @@
         "iran",
         "israel"
       ],
-      "delta_hours": 0.7
+      "delta_hours": 1.0
     },
     {
-      "article_index": 28,
-      "matched_index": 18,
-      "score": 0.3125,
+      "article_index": 32,
+      "matched_index": 24,
+      "score": 0.3126,
       "title_jaccard": 0.2778,
       "title_overlap": 0.4545,
       "description_jaccard": 0.0909,
@@ -885,9 +822,9 @@
       "delta_hours": 0.3
     },
     {
-      "article_index": 29,
-      "matched_index": 6,
-      "score": 0.3752,
+      "article_index": 33,
+      "matched_index": 15,
+      "score": 0.3753,
       "title_jaccard": 0.2857,
       "title_overlap": 0.5714,
       "description_jaccard": 0.22,
@@ -895,10 +832,10 @@
         "reste",
         "teheran",
         "guide",
-        "israelienne",
         "supreme",
-        "mojtaba",
+        "israelienne",
         "khamenei",
+        "mojtaba",
         "mort",
         "donald",
         "trump",
@@ -928,9 +865,9 @@
       "delta_hours": 0.7
     },
     {
-      "article_index": 29,
-      "matched_index": 13,
-      "score": 0.3182,
+      "article_index": 33,
+      "matched_index": 20,
+      "score": 0.3185,
       "title_jaccard": 0.2353,
       "title_overlap": 0.5714,
       "description_jaccard": 0.1,
@@ -938,8 +875,8 @@
         "teheran",
         "guide",
         "supreme",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "mort",
         "trump",
         "iran"
@@ -962,42 +899,70 @@
       "delta_hours": 0.4
     },
     {
-      "article_index": 29,
-      "matched_index": 23,
-      "score": 0.307,
-      "title_jaccard": 0.2308,
+      "article_index": 33,
+      "matched_index": 28,
+      "score": 0.2795,
+      "title_jaccard": 0.2143,
       "title_overlap": 0.4286,
-      "description_jaccard": 0.125,
+      "description_jaccard": 0.1892,
       "shared_terms": [
         "teheran",
-        "guide",
-        "supreme",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "mort",
         "donald",
+        "apre",
         "trump",
         "iran"
       ],
       "shared_title_terms": [
-        "guide",
+        "apre",
         "iran",
-        "supreme"
+        "mort"
       ],
       "anchor_terms": [
-        "guide",
+        "apre",
+        "donald",
         "iran",
         "khamenei",
+        "mojtaba",
         "mort",
-        "supreme",
-        "teheran"
+        "teheran",
+        "trump"
       ],
-      "delta_hours": 0.2
+      "delta_hours": 0.1
     },
     {
-      "article_index": 39,
-      "matched_index": 35,
-      "score": 0.2941,
+      "article_index": 38,
+      "matched_index": 13,
+      "score": 0.2737,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.05,
+      "shared_terms": [
+        "israelienne",
+        "president",
+        "trump",
+        "frappe",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "frappe",
+        "iran",
+        "israelienne"
+      ],
+      "anchor_terms": [
+        "frappe",
+        "iran",
+        "israelienne",
+        "president"
+      ],
+      "delta_hours": 0.9
+    },
+    {
+      "article_index": 40,
+      "matched_index": 37,
+      "score": 0.294,
       "title_jaccard": 0.2632,
       "title_overlap": 0.5556,
       "description_jaccard": 0.0682,
@@ -1005,8 +970,8 @@
         "campagne",
         "tue",
         "supreme",
-        "israel",
         "contre",
+        "israel",
         "unis",
         "etat",
         "frappe",
@@ -1030,62 +995,9 @@
       "delta_hours": 0.1
     },
     {
-      "article_index": 41,
+      "article_index": 42,
       "matched_index": 4,
-      "score": 0.2831,
-      "title_jaccard": 0.3077,
-      "title_overlap": 0.5,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "israeli",
-        "says",
-        "strike",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "iran",
-        "israeli",
-        "says",
-        "strike"
-      ],
-      "anchor_terms": [
-        "iran",
-        "israeli",
-        "says",
-        "strike"
-      ],
-      "delta_hours": 1.1
-    },
-    {
-      "article_index": 41,
-      "matched_index": 2,
-      "score": 0.2676,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.375,
-      "description_jaccard": 0.0667,
-      "shared_terms": [
-        "israeli",
-        "says",
-        "strike",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "iran",
-        "says",
-        "strike"
-      ],
-      "anchor_terms": [
-        "iran",
-        "israeli",
-        "says",
-        "strike"
-      ],
-      "delta_hours": 1.2
-    },
-    {
-      "article_index": 41,
-      "matched_index": 7,
-      "score": 0.3049,
+      "score": 0.3051,
       "title_jaccard": 0.3,
       "title_overlap": 0.4615,
       "description_jaccard": 0.1379,
@@ -1094,8 +1006,8 @@
         "israelien",
         "ministre",
         "guerre",
-        "nouvelle",
         "frappe",
+        "nouvelle",
         "iran"
       ],
       "shared_title_terms": [
@@ -1114,12 +1026,12 @@
         "israelien",
         "ministre"
       ],
-      "delta_hours": 1.0
+      "delta_hours": 1.3
     },
     {
-      "article_index": 41,
-      "matched_index": 27,
-      "score": 0.2785,
+      "article_index": 42,
+      "matched_index": 31,
+      "score": 0.2784,
       "title_jaccard": 0.3,
       "title_overlap": 0.4615,
       "description_jaccard": 0.0323,
@@ -1127,8 +1039,8 @@
         "guerre",
         "contre",
         "apre",
-        "nouvelle",
         "frappe",
+        "nouvelle",
         "iran"
       ],
       "shared_title_terms": [
@@ -1150,108 +1062,78 @@
     },
     {
       "article_index": 46,
-      "matched_index": 29,
-      "score": 0.3077,
-      "title_jaccard": 0.2727,
+      "matched_index": 3,
+      "score": 0.3407,
+      "title_jaccard": 0.25,
       "title_overlap": 0.4286,
-      "description_jaccard": 0.2222,
+      "description_jaccard": 0.2692,
       "shared_terms": [
-        "guide",
-        "israelienne",
         "supreme",
-        "mojtaba",
         "khamenei",
-        "americaine",
-        "apre",
-        "frappe",
+        "mojtaba",
+        "leader",
+        "israel",
+        "strike",
         "iran"
       ],
       "shared_title_terms": [
-        "guide",
         "iran",
+        "leader",
         "supreme"
       ],
       "anchor_terms": [
-        "americaine",
-        "frappe",
-        "guide",
         "iran",
-        "israelienne",
+        "israel",
         "khamenei",
+        "leader",
         "mojtaba",
+        "strike",
         "supreme"
       ],
-      "delta_hours": 0.6
+      "delta_hours": 1.7
     },
     {
       "article_index": 46,
-      "matched_index": 23,
-      "score": 0.2687,
+      "matched_index": 10,
+      "score": 0.2828,
       "title_jaccard": 0.2308,
       "title_overlap": 0.4286,
-      "description_jaccard": 0.1154,
+      "description_jaccard": 0.0933,
       "shared_terms": [
-        "guide",
         "supreme",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
+        "leader",
+        "israel",
+        "continue",
         "iran"
       ],
       "shared_title_terms": [
-        "guide",
         "iran",
+        "leader",
         "supreme"
       ],
       "anchor_terms": [
-        "guide",
+        "continue",
         "iran",
+        "israel",
         "khamenei",
-        "supreme"
-      ],
-      "delta_hours": 0.7
-    },
-    {
-      "article_index": 46,
-      "matched_index": 6,
-      "score": 0.2622,
-      "title_jaccard": 0.2,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.125,
-      "shared_terms": [
-        "guide",
-        "israelienne",
-        "supreme",
-        "mojtaba",
-        "khamenei",
-        "frappe",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "guide",
-        "iran",
-        "supreme"
-      ],
-      "anchor_terms": [
-        "frappe",
-        "guide",
-        "iran",
-        "israelienne",
-        "khamenei",
+        "leader",
         "mojtaba",
         "supreme"
       ],
-      "delta_hours": 1.3
+      "delta_hours": 1.5
     },
     {
       "article_index": 47,
-      "matched_index": 24,
-      "score": 0.3081,
+      "matched_index": 28,
+      "score": 0.3082,
       "title_jaccard": 0.2727,
       "title_overlap": 0.6,
       "description_jaccard": 0.1154,
       "shared_terms": [
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "iran"
       ],
       "shared_title_terms": [
@@ -1268,43 +1150,18 @@
     },
     {
       "article_index": 47,
-      "matched_index": 23,
-      "score": 0.2959,
-      "title_jaccard": 0.2727,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.069,
-      "shared_terms": [
-        "ali",
-        "mojtaba",
-        "khamenei",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "iran",
-        "khamenei",
-        "mojtaba"
-      ],
-      "anchor_terms": [
-        "iran",
-        "khamenei",
-        "mojtaba"
-      ],
-      "delta_hours": 0.7
-    },
-    {
-      "article_index": 47,
-      "matched_index": 6,
-      "score": 0.2933,
+      "matched_index": 15,
+      "score": 0.2931,
       "title_jaccard": 0.2143,
       "title_overlap": 0.5,
       "description_jaccard": 0.2,
       "shared_terms": [
         "pere",
-        "americano",
         "tue",
+        "americano",
         "israelienne",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "ete",
         "iran"
       ],
@@ -1324,9 +1181,117 @@
       "delta_hours": 1.3
     },
     {
+      "article_index": 47,
+      "matched_index": 25,
+      "score": 0.2523,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0968,
+      "shared_terms": [
+        "khamenei",
+        "mojtaba",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "khamenei",
+        "mojtaba"
+      ],
+      "anchor_terms": [
+        "iran",
+        "khamenei",
+        "mojtaba"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 49,
+      "matched_index": 46,
+      "score": 0.314,
+      "title_jaccard": 0.3,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1579,
+      "shared_terms": [
+        "supreme",
+        "khamenei",
+        "mojtaba",
+        "leader",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "leader",
+        "supreme"
+      ],
+      "anchor_terms": [
+        "iran",
+        "khamenei",
+        "leader",
+        "mojtaba",
+        "supreme"
+      ],
+      "delta_hours": 0.1
+    },
+    {
+      "article_index": 49,
+      "matched_index": 3,
+      "score": 0.2918,
+      "title_jaccard": 0.2727,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1154,
+      "shared_terms": [
+        "supreme",
+        "khamenei",
+        "mojtaba",
+        "leader",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "leader",
+        "supreme"
+      ],
+      "anchor_terms": [
+        "iran",
+        "khamenei",
+        "leader",
+        "mojtaba",
+        "supreme"
+      ],
+      "delta_hours": 1.7
+    },
+    {
+      "article_index": 49,
+      "matched_index": 10,
+      "score": 0.2599,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.04,
+      "shared_terms": [
+        "supreme",
+        "khamenei",
+        "mojtaba",
+        "leader",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "leader",
+        "supreme"
+      ],
+      "anchor_terms": [
+        "iran",
+        "khamenei",
+        "leader",
+        "mojtaba",
+        "supreme"
+      ],
+      "delta_hours": 1.5
+    },
+    {
       "article_index": 51,
-      "matched_index": 2,
-      "score": 0.5041,
+      "matched_index": 3,
+      "score": 0.5043,
       "title_jaccard": 0.5,
       "title_overlap": 0.7,
       "description_jaccard": 0.2727,
@@ -1334,15 +1299,15 @@
         "meurtre",
         "ayatollah",
         "tue",
-        "chef",
         "dit",
+        "chef",
         "supreme",
-        "mojtaba",
         "khamenei",
-        "jour",
+        "mojtaba",
         "mort",
-        "president",
-        "premier"
+        "jour",
+        "premier",
+        "president"
       ],
       "shared_title_terms": [
         "chef",
@@ -1367,113 +1332,95 @@
         "supreme",
         "trump"
       ],
-      "delta_hours": 1.6
+      "delta_hours": 1.8
     },
     {
       "article_index": 51,
-      "matched_index": 4,
-      "score": 0.4083,
-      "title_jaccard": 0.5455,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.0566,
+      "matched_index": 46,
+      "score": 0.296,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.4286,
+      "description_jaccard": 0.1321,
       "shared_terms": [
-        "killed",
-        "military",
-        "mojtaba",
+        "supreme",
         "khamenei",
-        "says",
-        "president",
+        "mojtaba",
+        "leader",
+        "after",
         "continue",
-        "trump",
         "iran"
       ],
       "shared_title_terms": [
         "iran",
-        "khamenei",
-        "killed",
-        "mojtaba",
-        "says",
-        "trump"
+        "leader",
+        "supreme"
       ],
       "anchor_terms": [
+        "after",
         "continue",
         "iran",
         "khamenei",
-        "killed",
-        "military",
+        "leader",
         "mojtaba",
-        "president",
-        "says",
-        "trump"
+        "supreme"
       ],
-      "delta_hours": 1.5
+      "delta_hours": 0.2
     },
     {
-      "article_index": 55,
-      "matched_index": 4,
-      "score": 0.4476,
-      "title_jaccard": 0.5833,
-      "title_overlap": 0.7778,
-      "description_jaccard": 0.0667,
+      "article_index": 51,
+      "matched_index": 49,
+      "score": 0.2667,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0566,
       "shared_terms": [
-        "militaire",
-        "americano",
-        "dit",
-        "israelienne",
-        "mojtaba",
+        "supreme",
         "khamenei",
-        "president",
-        "trump",
-        "frappe",
+        "mojtaba",
+        "leader",
         "iran"
       ],
       "shared_title_terms": [
-        "americano",
-        "dit",
-        "frappe",
         "iran",
-        "israelienne",
-        "khamenei",
-        "trump"
+        "leader",
+        "supreme"
       ],
       "anchor_terms": [
-        "americano",
-        "frappe",
         "iran",
-        "israelienne",
         "khamenei",
-        "militaire",
-        "president",
-        "trump"
+        "leader",
+        "mojtaba",
+        "supreme"
       ],
-      "delta_hours": 1.8
+      "delta_hours": 0.1
     },
     {
       "article_index": 55,
       "matched_index": 51,
-      "score": 0.3903,
-      "title_jaccard": 0.3125,
-      "title_overlap": 0.5,
+      "score": 0.4332,
+      "title_jaccard": 0.4,
+      "title_overlap": 0.6,
       "description_jaccard": 0.2391,
       "shared_terms": [
         "generaux",
-        "ayatollah",
         "dit",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "mort",
         "declare",
         "donald",
         "president",
         "americain",
         "apre",
-        "trump"
+        "trump",
+        "ete"
       ],
       "shared_title_terms": [
         "dit",
         "frappe",
         "iran",
         "khamenei",
+        "mojtaba",
         "trump"
       ],
       "anchor_terms": [
@@ -1493,18 +1440,17 @@
     },
     {
       "article_index": 55,
-      "matched_index": 2,
-      "score": 0.3787,
+      "matched_index": 3,
+      "score": 0.3727,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.2059,
       "shared_terms": [
-        "ayatollah",
         "death",
         "israeli",
         "killed",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "says",
         "strike",
         "president",
@@ -1528,19 +1474,135 @@
         "strike",
         "trump"
       ],
+      "delta_hours": 2.1
+    },
+    {
+      "article_index": 55,
+      "matched_index": 10,
+      "score": 0.3222,
+      "title_jaccard": 0.2353,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.1897,
+      "shared_terms": [
+        "generaux",
+        "tues",
+        "nombreux",
+        "militaire",
+        "dit",
+        "khamenei",
+        "mojtaba",
+        "mort",
+        "president",
+        "americain",
+        "trump",
+        "ete"
+      ],
+      "shared_title_terms": [
+        "dit",
+        "iran",
+        "mort",
+        "trump"
+      ],
+      "anchor_terms": [
+        "americain",
+        "frappe",
+        "generaux",
+        "iran",
+        "khamenei",
+        "mojtaba",
+        "mort",
+        "nombreux",
+        "president",
+        "trump",
+        "tues"
+      ],
       "delta_hours": 1.9
     },
     {
       "article_index": 55,
-      "matched_index": 24,
-      "score": 0.4883,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.6667,
+      "matched_index": 13,
+      "score": 0.5113,
+      "title_jaccard": 0.7273,
+      "title_overlap": 0.8889,
+      "description_jaccard": 0.0667,
+      "shared_terms": [
+        "militaire",
+        "americano",
+        "dit",
+        "israelienne",
+        "khamenei",
+        "mojtaba",
+        "president",
+        "trump",
+        "frappe",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "americano",
+        "dit",
+        "frappe",
+        "iran",
+        "israelienne",
+        "khamenei",
+        "mojtaba",
+        "trump"
+      ],
+      "anchor_terms": [
+        "americano",
+        "frappe",
+        "iran",
+        "israelienne",
+        "khamenei",
+        "militaire",
+        "mojtaba",
+        "president",
+        "trump"
+      ],
+      "delta_hours": 1.8
+    },
+    {
+      "article_index": 55,
+      "matched_index": 38,
+      "score": 0.3174,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.129,
+      "shared_terms": [
+        "israelienne",
+        "donald",
+        "president",
+        "americain",
+        "trump",
+        "frappe",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "frappe",
+        "iran",
+        "israelienne"
+      ],
+      "anchor_terms": [
+        "americain",
+        "donald",
+        "frappe",
+        "iran",
+        "israelienne",
+        "president",
+        "trump"
+      ],
+      "delta_hours": 0.8
+    },
+    {
+      "article_index": 55,
+      "matched_index": 28,
+      "score": 0.5573,
+      "title_jaccard": 0.6364,
+      "title_overlap": 0.7778,
       "description_jaccard": 0.2593,
       "shared_terms": [
         "dead",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "says",
         "donald",
         "said",
@@ -1554,6 +1616,7 @@
         "dead",
         "iran",
         "khamenei",
+        "mojtaba",
         "says",
         "trump"
       ],
@@ -1573,14 +1636,14 @@
     },
     {
       "article_index": 55,
-      "matched_index": 20,
-      "score": 0.3153,
-      "title_jaccard": 0.2941,
-      "title_overlap": 0.5,
+      "matched_index": 25,
+      "score": 0.3571,
+      "title_jaccard": 0.375,
+      "title_overlap": 0.6,
       "description_jaccard": 0.1714,
       "shared_terms": [
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "mort",
         "donald",
         "president",
@@ -1593,6 +1656,7 @@
         "frappe",
         "iran",
         "khamenei",
+        "mojtaba",
         "mort",
         "trump"
       ],
@@ -1610,31 +1674,34 @@
     },
     {
       "article_index": 55,
-      "matched_index": 29,
-      "score": 0.2927,
-      "title_jaccard": 0.2143,
-      "title_overlap": 0.4286,
-      "description_jaccard": 0.2326,
+      "matched_index": 15,
+      "score": 0.3071,
+      "title_jaccard": 0.2353,
+      "title_overlap": 0.4,
+      "description_jaccard": 0.2857,
       "shared_terms": [
-        "tues",
+        "americano",
         "israelienne",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "mort",
         "donald",
-        "apre",
+        "president",
+        "americain",
         "trump",
         "ete",
         "frappe",
         "iran"
       ],
       "shared_title_terms": [
-        "apre",
         "iran",
+        "khamenei",
+        "mojtaba",
         "mort"
       ],
       "anchor_terms": [
-        "apre",
+        "americain",
+        "americano",
         "donald",
         "frappe",
         "iran",
@@ -1642,24 +1709,137 @@
         "khamenei",
         "mojtaba",
         "mort",
-        "trump",
-        "tues"
+        "president",
+        "trump"
       ],
-      "delta_hours": 1.0
+      "delta_hours": 1.7
     },
     {
       "article_index": 57,
-      "matched_index": 4,
-      "score": 0.5489,
+      "matched_index": 3,
+      "score": 0.4633,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.75,
+      "description_jaccard": 0.1739,
+      "shared_terms": [
+        "confirmed",
+        "ayatollah",
+        "death",
+        "israeli",
+        "killed",
+        "supreme",
+        "khamenei",
+        "mojtaba",
+        "leader",
+        "strike",
+        "president",
+        "trump"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "killed",
+        "leader",
+        "strike",
+        "supreme",
+        "trump"
+      ],
+      "anchor_terms": [
+        "ayatollah",
+        "confirmed",
+        "death",
+        "iran",
+        "killed",
+        "leader",
+        "president",
+        "strike",
+        "supreme",
+        "trump"
+      ],
+      "delta_hours": 2.4
+    },
+    {
+      "article_index": 57,
+      "matched_index": 51,
+      "score": 0.4366,
+      "title_jaccard": 0.5833,
+      "title_overlap": 0.7778,
+      "description_jaccard": 0.08,
+      "shared_terms": [
+        "ayatollah",
+        "social",
+        "killed",
+        "supreme",
+        "khamenei",
+        "mojtaba",
+        "leader",
+        "post",
+        "president",
+        "trump",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "khamenei",
+        "killed",
+        "leader",
+        "mojtaba",
+        "supreme",
+        "trump"
+      ],
+      "anchor_terms": [
+        "ayatollah",
+        "iran",
+        "khamenei",
+        "killed",
+        "leader",
+        "mojtaba",
+        "post",
+        "president",
+        "social",
+        "supreme",
+        "trump"
+      ],
+      "delta_hours": 0.6
+    },
+    {
+      "article_index": 57,
+      "matched_index": 49,
+      "score": 0.2957,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "supreme",
+        "khamenei",
+        "mojtaba",
+        "leader",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "leader",
+        "supreme"
+      ],
+      "anchor_terms": [
+        "iran",
+        "leader",
+        "supreme"
+      ],
+      "delta_hours": 0.7
+    },
+    {
+      "article_index": 57,
+      "matched_index": 13,
+      "score": 0.5484,
       "title_jaccard": 0.6667,
       "title_overlap": 0.8889,
       "description_jaccard": 0.0625,
       "shared_terms": [
-        "americano",
         "tue",
+        "americano",
         "israelienne",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "president",
         "trump",
         "frappe",
@@ -1689,90 +1869,32 @@
     },
     {
       "article_index": 57,
-      "matched_index": 2,
-      "score": 0.4631,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.75,
-      "description_jaccard": 0.1739,
+      "matched_index": 38,
+      "score": 0.2774,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.1111,
       "shared_terms": [
-        "confirmed",
-        "ayatollah",
-        "death",
-        "israeli",
-        "killed",
-        "supreme",
-        "mojtaba",
-        "khamenei",
-        "leader",
-        "strike",
+        "israelienne",
         "president",
-        "trump"
-      ],
-      "shared_title_terms": [
-        "iran",
-        "killed",
-        "leader",
-        "strike",
-        "supreme",
-        "trump"
-      ],
-      "anchor_terms": [
-        "ayatollah",
-        "confirmed",
-        "death",
-        "iran",
-        "killed",
-        "leader",
-        "president",
-        "strike",
-        "supreme",
-        "trump"
-      ],
-      "delta_hours": 2.2
-    },
-    {
-      "article_index": 57,
-      "matched_index": 51,
-      "score": 0.4363,
-      "title_jaccard": 0.5833,
-      "title_overlap": 0.7778,
-      "description_jaccard": 0.08,
-      "shared_terms": [
-        "ayatollah",
-        "social",
-        "killed",
-        "supreme",
-        "mojtaba",
-        "khamenei",
-        "leader",
-        "post",
-        "president",
+        "americain",
         "trump",
+        "frappe",
         "iran"
       ],
       "shared_title_terms": [
+        "frappe",
         "iran",
-        "khamenei",
-        "killed",
-        "leader",
-        "mojtaba",
-        "supreme",
-        "trump"
+        "israelienne"
       ],
       "anchor_terms": [
-        "ayatollah",
+        "americain",
+        "frappe",
         "iran",
-        "khamenei",
-        "killed",
-        "leader",
-        "mojtaba",
-        "post",
-        "president",
-        "social",
-        "supreme",
-        "trump"
+        "israelienne",
+        "president"
       ],
-      "delta_hours": 0.6
+      "delta_hours": 1.2
     },
     {
       "article_index": 60,
@@ -1786,8 +1908,8 @@
         "tue",
         "chef",
         "supreme",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "mort",
         "declare",
         "donald",
@@ -1824,48 +1946,7 @@
     },
     {
       "article_index": 60,
-      "matched_index": 57,
-      "score": 0.4762,
-      "title_jaccard": 0.5833,
-      "title_overlap": 0.7778,
-      "description_jaccard": 0.1111,
-      "shared_terms": [
-        "death",
-        "killed",
-        "supreme",
-        "mojtaba",
-        "khamenei",
-        "leader",
-        "strike",
-        "president",
-        "trump",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "iran",
-        "khamenei",
-        "killed",
-        "leader",
-        "mojtaba",
-        "supreme",
-        "trump"
-      ],
-      "anchor_terms": [
-        "death",
-        "iran",
-        "khamenei",
-        "killed",
-        "leader",
-        "mojtaba",
-        "president",
-        "supreme",
-        "trump"
-      ],
-      "delta_hours": 0.2
-    },
-    {
-      "article_index": 60,
-      "matched_index": 2,
+      "matched_index": 3,
       "score": 0.4523,
       "title_jaccard": 0.4167,
       "title_overlap": 0.625,
@@ -1874,8 +1955,8 @@
         "death",
         "killed",
         "supreme",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "leader",
         "israel",
         "strike",
@@ -1900,20 +1981,92 @@
         "supreme",
         "trump"
       ],
+      "delta_hours": 2.6
+    },
+    {
+      "article_index": 60,
+      "matched_index": 10,
+      "score": 0.3065,
+      "title_jaccard": 0.2857,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.0789,
+      "shared_terms": [
+        "killed",
+        "supreme",
+        "khamenei",
+        "mojtaba",
+        "leader",
+        "israel",
+        "president",
+        "trump",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "leader",
+        "supreme",
+        "trump"
+      ],
+      "anchor_terms": [
+        "iran",
+        "killed",
+        "leader",
+        "president",
+        "supreme",
+        "trump"
+      ],
       "delta_hours": 2.4
     },
     {
       "article_index": 61,
+      "matched_index": 10,
+      "score": 0.4057,
+      "title_jaccard": 0.5,
+      "title_overlap": 0.8333,
+      "description_jaccard": 0.0976,
+      "shared_terms": [
+        "dead",
+        "killed",
+        "supreme",
+        "khamenei",
+        "mojtaba",
+        "leader",
+        "president",
+        "trump",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "dead",
+        "iran",
+        "leader",
+        "supreme",
+        "trump"
+      ],
+      "anchor_terms": [
+        "dead",
+        "iran",
+        "khamenei",
+        "killed",
+        "leader",
+        "mojtaba",
+        "president",
+        "supreme",
+        "trump"
+      ],
+      "delta_hours": 2.5
+    },
+    {
+      "article_index": 61,
       "matched_index": 60,
-      "score": 0.3816,
+      "score": 0.3819,
       "title_jaccard": 0.3636,
       "title_overlap": 0.6667,
       "description_jaccard": 0.2143,
       "shared_terms": [
         "killed",
         "supreme",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "leader",
         "president",
         "trump",
@@ -1937,16 +2090,16 @@
     },
     {
       "article_index": 61,
-      "matched_index": 2,
-      "score": 0.376,
+      "matched_index": 3,
+      "score": 0.3761,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1714,
       "shared_terms": [
         "killed",
         "supreme",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "leader",
         "president",
         "trump",
@@ -1967,90 +2120,12 @@
         "supreme",
         "trump"
       ],
-      "delta_hours": 2.5
-    },
-    {
-      "article_index": 61,
-      "matched_index": 51,
-      "score": 0.3647,
-      "title_jaccard": 0.3077,
-      "title_overlap": 0.6667,
-      "description_jaccard": 0.2128,
-      "shared_terms": [
-        "tue",
-        "chef",
-        "dit",
-        "supreme",
-        "mojtaba",
-        "khamenei",
-        "mort",
-        "declare",
-        "president",
-        "premier",
-        "trump",
-        "ete"
-      ],
-      "shared_title_terms": [
-        "chef",
-        "iran",
-        "supreme",
-        "trump"
-      ],
-      "anchor_terms": [
-        "chef",
-        "declare",
-        "iran",
-        "khamenei",
-        "mojtaba",
-        "mort",
-        "president",
-        "supreme",
-        "trump"
-      ],
-      "delta_hours": 0.9
-    },
-    {
-      "article_index": 61,
-      "matched_index": 8,
-      "score": 0.4056,
-      "title_jaccard": 0.5,
-      "title_overlap": 0.8333,
-      "description_jaccard": 0.0976,
-      "shared_terms": [
-        "dead",
-        "killed",
-        "supreme",
-        "mojtaba",
-        "khamenei",
-        "leader",
-        "president",
-        "trump",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "dead",
-        "iran",
-        "leader",
-        "supreme",
-        "trump"
-      ],
-      "anchor_terms": [
-        "dead",
-        "iran",
-        "khamenei",
-        "killed",
-        "leader",
-        "mojtaba",
-        "president",
-        "supreme",
-        "trump"
-      ],
-      "delta_hours": 2.3
+      "delta_hours": 2.7
     },
     {
       "article_index": 66,
-      "matched_index": 36,
-      "score": 0.2776,
+      "matched_index": 38,
+      "score": 0.2775,
       "title_jaccard": 0.2308,
       "title_overlap": 0.5,
       "description_jaccard": 0.0,
@@ -2074,9 +2149,109 @@
       "delta_hours": 1.9
     },
     {
+      "article_index": 66,
+      "matched_index": 13,
+      "score": 0.2503,
+      "title_jaccard": 0.2667,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "americano",
+        "israelienne",
+        "frappe",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "americano",
+        "frappe",
+        "iran",
+        "israelienne"
+      ],
+      "anchor_terms": [
+        "americano",
+        "frappe",
+        "iran",
+        "israelienne"
+      ],
+      "delta_hours": 2.8
+    },
+    {
+      "article_index": 70,
+      "matched_index": 0,
+      "score": 0.3216,
+      "title_jaccard": 0.375,
+      "title_overlap": 0.5455,
+      "description_jaccard": 0.0455,
+      "shared_terms": [
+        "riposte",
+        "missile",
+        "teheran",
+        "americano",
+        "drone",
+        "israelienne",
+        "apre",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "americano",
+        "apre",
+        "iran",
+        "israelienne",
+        "riposte",
+        "teheran"
+      ],
+      "anchor_terms": [
+        "americano",
+        "apre",
+        "drone",
+        "iran",
+        "israelienne",
+        "missile",
+        "riposte",
+        "teheran"
+      ],
+      "delta_hours": 3.6
+    },
+    {
+      "article_index": 70,
+      "matched_index": 5,
+      "score": 0.2993,
+      "title_jaccard": 0.1875,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.1579,
+      "shared_terms": [
+        "riposte",
+        "mois",
+        "americano",
+        "attaque",
+        "israelienne",
+        "pays",
+        "guerre",
+        "contre",
+        "apre",
+        "frappe",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "americano",
+        "iran",
+        "israelienne"
+      ],
+      "anchor_terms": [
+        "americano",
+        "apre",
+        "frappe",
+        "guerre",
+        "iran",
+        "israelienne",
+        "mois"
+      ],
+      "delta_hours": 3.4
+    },
+    {
       "article_index": 70,
       "matched_index": 55,
-      "score": 0.3263,
+      "score": 0.3265,
       "title_jaccard": 0.3125,
       "title_overlap": 0.5,
       "description_jaccard": 0.0833,
@@ -2107,7 +2282,7 @@
     {
       "article_index": 70,
       "matched_index": 47,
-      "score": 0.2503,
+      "score": 0.25,
       "title_jaccard": 0.1333,
       "title_overlap": 0.3333,
       "description_jaccard": 0.122,
@@ -2136,7 +2311,7 @@
     {
       "article_index": 77,
       "matched_index": 76,
-      "score": 0.3502,
+      "score": 0.3501,
       "title_jaccard": 0.4,
       "title_overlap": 0.5714,
       "description_jaccard": 0.1071,
@@ -2167,7 +2342,7 @@
     },
     {
       "article_index": 88,
-      "matched_index": 35,
+      "matched_index": 37,
       "score": 0.3354,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
@@ -2175,8 +2350,8 @@
       "shared_terms": [
         "campagne",
         "aerienne",
-        "israel",
         "contre",
+        "israel",
         "unis",
         "etat",
         "frappe",
@@ -2201,8 +2376,8 @@
     },
     {
       "article_index": 88,
-      "matched_index": 39,
-      "score": 0.2835,
+      "matched_index": 40,
+      "score": 0.2833,
       "title_jaccard": 0.2105,
       "title_overlap": 0.5,
       "description_jaccard": 0.1471,
@@ -2235,7 +2410,7 @@
     },
     {
       "article_index": 90,
-      "matched_index": 36,
+      "matched_index": 38,
       "score": 0.2936,
       "title_jaccard": 0.2857,
       "title_overlap": 0.6667,
@@ -2268,8 +2443,8 @@
       "title_overlap": 0.4,
       "description_jaccard": 0.069,
       "shared_terms": [
-        "destination",
         "compagnie",
+        "destination",
         "vols",
         "reprise",
         "orient",
@@ -2300,8 +2475,8 @@
     },
     {
       "article_index": 90,
-      "matched_index": 40,
-      "score": 0.2972,
+      "matched_index": 41,
+      "score": 0.2971,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5,
       "description_jaccard": 0.0312,
@@ -2335,7 +2510,7 @@
     {
       "article_index": 91,
       "matched_index": 77,
-      "score": 0.4468,
+      "score": 0.447,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6,
       "description_jaccard": 0.3214,
@@ -2397,73 +2572,17 @@
     },
     {
       "article_index": 92,
-      "matched_index": 57,
-      "score": 0.2964,
-      "title_jaccard": 0.2308,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "americano",
-        "guide",
-        "israelienne",
-        "supreme",
-        "mojtaba",
-        "khamenei",
-        "frappe",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "americano",
-        "frappe",
-        "israelienne"
-      ],
-      "anchor_terms": [
-        "americano",
-        "frappe",
-        "israelienne"
-      ],
-      "delta_hours": 3.1
-    },
-    {
-      "article_index": 92,
-      "matched_index": 4,
-      "score": 0.2959,
-      "title_jaccard": 0.2727,
-      "title_overlap": 0.6,
-      "description_jaccard": 0.0,
-      "shared_terms": [
-        "americano",
-        "israelienne",
-        "mojtaba",
-        "khamenei",
-        "frappe",
-        "iran"
-      ],
-      "shared_title_terms": [
-        "americano",
-        "frappe",
-        "israelienne"
-      ],
-      "anchor_terms": [
-        "americano",
-        "frappe",
-        "israelienne"
-      ],
-      "delta_hours": 5.2
-    },
-    {
-      "article_index": 92,
-      "matched_index": 2,
-      "score": 0.2679,
+      "matched_index": 3,
+      "score": 0.2678,
       "title_jaccard": 0.0909,
       "title_overlap": 0.25,
       "description_jaccard": 0.2692,
       "shared_terms": [
         "israeli",
         "supreme",
+        "khamenei",
         "mojtaba",
         "leader",
-        "khamenei",
         "says",
         "israel",
         "strike",
@@ -2481,20 +2600,130 @@
         "strike",
         "supreme"
       ],
-      "delta_hours": 5.3
+      "delta_hours": 5.5
+    },
+    {
+      "article_index": 92,
+      "matched_index": 60,
+      "score": 0.2491,
+      "title_jaccard": 0.0833,
+      "title_overlap": 0.25,
+      "description_jaccard": 0.1818,
+      "shared_terms": [
+        "supreme",
+        "khamenei",
+        "mojtaba",
+        "leader",
+        "israel",
+        "strike",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "israel"
+      ],
+      "anchor_terms": [
+        "iran",
+        "israel",
+        "leader",
+        "strike",
+        "supreme"
+      ],
+      "delta_hours": 3.0
+    },
+    {
+      "article_index": 92,
+      "matched_index": 66,
+      "score": 0.3049,
+      "title_jaccard": 0.25,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0351,
+      "shared_terms": [
+        "americano",
+        "israelienne",
+        "frappe",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "americano",
+        "frappe",
+        "israelienne"
+      ],
+      "anchor_terms": [
+        "americano",
+        "frappe",
+        "iran",
+        "israelienne"
+      ],
+      "delta_hours": 2.4
+    },
+    {
+      "article_index": 92,
+      "matched_index": 57,
+      "score": 0.2962,
+      "title_jaccard": 0.2308,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "americano",
+        "guide",
+        "supreme",
+        "israelienne",
+        "khamenei",
+        "mojtaba",
+        "frappe",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "americano",
+        "frappe",
+        "israelienne"
+      ],
+      "anchor_terms": [
+        "americano",
+        "frappe",
+        "israelienne"
+      ],
+      "delta_hours": 3.1
+    },
+    {
+      "article_index": 92,
+      "matched_index": 13,
+      "score": 0.2957,
+      "title_jaccard": 0.2727,
+      "title_overlap": 0.6,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "americano",
+        "israelienne",
+        "khamenei",
+        "mojtaba",
+        "frappe",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "americano",
+        "frappe",
+        "israelienne"
+      ],
+      "anchor_terms": [
+        "americano",
+        "frappe",
+        "israelienne"
+      ],
+      "delta_hours": 5.2
     },
     {
       "article_index": 92,
       "matched_index": 55,
-      "score": 0.3423,
+      "score": 0.3429,
       "title_jaccard": 0.25,
       "title_overlap": 0.6,
       "description_jaccard": 0.1515,
       "shared_terms": [
         "americano",
         "israelienne",
-        "mojtaba",
         "khamenei",
+        "mojtaba",
         "frappe",
         "iran"
       ],
@@ -2516,13 +2745,13 @@
     {
       "article_index": 92,
       "matched_index": 70,
-      "score": 0.3179,
+      "score": 0.3176,
       "title_jaccard": 0.2308,
       "title_overlap": 0.6,
       "description_jaccard": 0.1,
       "shared_terms": [
-        "americano",
         "cible",
+        "americano",
         "israelienne",
         "frappe",
         "iran"
@@ -2570,7 +2799,7 @@
     {
       "article_index": 93,
       "matched_index": 77,
-      "score": 0.4282,
+      "score": 0.4284,
       "title_jaccard": 0.4444,
       "title_overlap": 0.6667,
       "description_jaccard": 0.2571,
@@ -2610,7 +2839,7 @@
     {
       "article_index": 93,
       "matched_index": 91,
-      "score": 0.3904,
+      "score": 0.3906,
       "title_jaccard": 0.375,
       "title_overlap": 0.6,
       "description_jaccard": 0.25,
@@ -2669,8 +2898,8 @@
     },
     {
       "article_index": 94,
-      "matched_index": 2,
-      "score": 0.2405,
+      "matched_index": 3,
+      "score": 0.2404,
       "title_jaccard": 0.1667,
       "title_overlap": 0.3333,
       "description_jaccard": 0.0588,
@@ -2689,7 +2918,7 @@
         "night",
         "strike"
       ],
-      "delta_hours": 6.4
+      "delta_hours": 6.6
     },
     {
       "article_index": 94,
@@ -2721,7 +2950,7 @@
     {
       "article_index": 94,
       "matched_index": 92,
-      "score": 0.2659,
+      "score": 0.2658,
       "title_jaccard": 0.25,
       "title_overlap": 0.5,
       "description_jaccard": 0.0357,
@@ -2743,7 +2972,7 @@
     },
     {
       "article_index": 94,
-      "matched_index": 6,
+      "matched_index": 15,
       "score": 0.263,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
@@ -2769,7 +2998,7 @@
     },
     {
       "article_index": 94,
-      "matched_index": 35,
+      "matched_index": 37,
       "score": 0.3272,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
@@ -2798,7 +3027,7 @@
     },
     {
       "article_index": 94,
-      "matched_index": 39,
+      "matched_index": 40,
       "score": 0.2456,
       "title_jaccard": 0.2105,
       "title_overlap": 0.5,
@@ -2823,15 +3052,129 @@
       "delta_hours": 5.3
     },
     {
+      "article_index": 96,
+      "matched_index": 10,
+      "score": 0.307,
+      "title_jaccard": 0.3077,
+      "title_overlap": 0.5,
+      "description_jaccard": 0.0244,
+      "shared_terms": [
+        "secretary",
+        "attack",
+        "says",
+        "continue",
+        "trump",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "continue",
+        "iran",
+        "says",
+        "trump"
+      ],
+      "anchor_terms": [
+        "attack",
+        "continue",
+        "iran",
+        "says",
+        "secretary",
+        "trump"
+      ],
+      "delta_hours": 7.4
+    },
+    {
+      "article_index": 96,
+      "matched_index": 51,
+      "score": 0.2625,
+      "title_jaccard": 0.2143,
+      "title_overlap": 0.375,
+      "description_jaccard": 0.0333,
+      "shared_terms": [
+        "victory",
+        "renewed",
+        "says",
+        "said",
+        "continue",
+        "trump",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "iran",
+        "says",
+        "trump"
+      ],
+      "anchor_terms": [
+        "iran",
+        "renewed",
+        "said",
+        "says",
+        "trump"
+      ],
+      "delta_hours": 5.8
+    },
+    {
+      "article_index": 108,
+      "matched_index": 60,
+      "score": 0.27,
+      "title_jaccard": 0.2353,
+      "title_overlap": 0.4444,
+      "description_jaccard": 0.0,
+      "shared_terms": [
+        "israel",
+        "unis",
+        "etat",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "etat",
+        "iran",
+        "israel",
+        "unis"
+      ],
+      "anchor_terms": [
+        "etat",
+        "iran",
+        "israel"
+      ],
+      "delta_hours": 6.8
+    },
+    {
+      "article_index": 108,
+      "matched_index": 96,
+      "score": 0.2572,
+      "title_jaccard": 0.2,
+      "title_overlap": 0.3333,
+      "description_jaccard": 0.0857,
+      "shared_terms": [
+        "menace",
+        "attaque",
+        "contre",
+        "nouvelle",
+        "iran"
+      ],
+      "shared_title_terms": [
+        "attaque",
+        "contre",
+        "iran"
+      ],
+      "anchor_terms": [
+        "attaque",
+        "contre",
+        "iran",
+        "menace"
+      ],
+      "delta_hours": 1.9
+    },
+    {
       "article_index": 108,
       "matched_index": 70,
-      "score": 0.2763,
+      "score": 0.2762,
       "title_jaccard": 0.1818,
       "title_overlap": 0.4,
       "description_jaccard": 0.1186,
       "shared_terms": [
-        "bahrain",
         "arabia",
+        "bahrain",
         "saudi",
         "wave",
         "missile",
@@ -2857,7 +3200,7 @@
     },
     {
       "article_index": 108,
-      "matched_index": 6,
+      "matched_index": 15,
       "score": 0.248,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
@@ -2883,14 +3226,14 @@
     },
     {
       "article_index": 108,
-      "matched_index": 35,
+      "matched_index": 37,
       "score": 0.3545,
       "title_jaccard": 0.3846,
       "title_overlap": 0.5556,
       "description_jaccard": 0.0455,
       "shared_terms": [
-        "israel",
         "contre",
+        "israel",
         "unis",
         "etat",
         "nouvelle",
@@ -2913,7 +3256,7 @@
     {
       "article_index": 108,
       "matched_index": 94,
-      "score": 0.3107,
+      "score": 0.3108,
       "title_jaccard": 0.3077,
       "title_overlap": 0.5,
       "description_jaccard": 0.0263,
@@ -2939,7 +3282,7 @@
     },
     {
       "article_index": 108,
-      "matched_index": 39,
+      "matched_index": 40,
       "score": 0.2748,
       "title_jaccard": 0.2632,
       "title_overlap": 0.5556,
@@ -2971,7 +3314,7 @@
     {
       "article_index": 128,
       "matched_index": 93,
-      "score": 0.3008,
+      "score": 0.3009,
       "title_jaccard": 0.2308,
       "title_overlap": 0.5,
       "description_jaccard": 0.1,
@@ -3021,7 +3364,7 @@
     {
       "article_index": 128,
       "matched_index": 76,
-      "score": 0.2863,
+      "score": 0.2862,
       "title_jaccard": 0.2143,
       "title_overlap": 0.4286,
       "description_jaccard": 0.069,
@@ -3047,7 +3390,7 @@
     },
     {
       "article_index": 131,
-      "matched_index": 35,
+      "matched_index": 37,
       "score": 0.3509,
       "title_jaccard": 0.3529,
       "title_overlap": 0.6667,
@@ -3055,8 +3398,8 @@
       "shared_terms": [
         "lance",
         "aerienne",
-        "israel",
         "contre",
+        "israel",
         "unis",
         "etat",
         "frappe",
@@ -3092,8 +3435,8 @@
         "operation",
         "traver",
         "aerienne",
-        "israel",
         "contre",
+        "israel",
         "unis",
         "etat",
         "frappe",
@@ -3118,15 +3461,15 @@
     },
     {
       "article_index": 131,
-      "matched_index": 39,
-      "score": 0.2874,
+      "matched_index": 40,
+      "score": 0.2873,
       "title_jaccard": 0.3182,
       "title_overlap": 0.5,
       "description_jaccard": 0.0364,
       "shared_terms": [
         "massive",
-        "israel",
         "contre",
+        "israel",
         "unis",
         "etat",
         "frappe",
@@ -3154,7 +3497,7 @@
     {
       "article_index": 131,
       "matched_index": 93,
-      "score": 0.4011,
+      "score": 0.4012,
       "title_jaccard": 0.3125,
       "title_overlap": 0.7143,
       "description_jaccard": 0.2128,
@@ -3162,8 +3505,8 @@
         "massive",
         "mere",
         "bombe",
-        "air",
         "grande",
+        "air",
         "contre",
         "unis",
         "etat",
@@ -3192,7 +3535,7 @@
     {
       "article_index": 131,
       "matched_index": 76,
-      "score": 0.3741,
+      "score": 0.3742,
       "title_jaccard": 0.3571,
       "title_overlap": 0.7143,
       "description_jaccard": 0.0238,
@@ -3228,8 +3571,8 @@
       "title_overlap": 0.5714,
       "description_jaccard": 0.18,
       "shared_terms": [
-        "massive",
         "combat",
+        "massive",
         "mere",
         "bombe",
         "air",
@@ -3262,8 +3605,8 @@
     },
     {
       "article_index": 134,
-      "matched_index": 35,
-      "score": 0.3532,
+      "matched_index": 37,
+      "score": 0.3531,
       "title_jaccard": 0.4286,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0323,
@@ -3271,8 +3614,8 @@
         "israel",
         "unis",
         "etat",
-        "nouvelle",
         "frappe",
+        "nouvelle",
         "iran"
       ],
       "shared_title_terms": [
@@ -3294,7 +3637,7 @@
     {
       "article_index": 134,
       "matched_index": 88,
-      "score": 0.307,
+      "score": 0.3069,
       "title_jaccard": 0.2667,
       "title_overlap": 0.5,
       "description_jaccard": 0.0435,
@@ -3321,7 +3664,7 @@
     {
       "article_index": 134,
       "matched_index": 108,
-      "score": 0.2987,
+      "score": 0.2988,
       "title_jaccard": 0.3333,
       "title_overlap": 0.5556,
       "description_jaccard": 0.0,
@@ -3375,8 +3718,8 @@
     },
     {
       "article_index": 135,
-      "matched_index": 6,
-      "score": 0.2582,
+      "matched_index": 15,
+      "score": 0.2581,
       "title_jaccard": 0.25,
       "title_overlap": 0.4444,
       "description_jaccard": 0.06,
@@ -3427,7 +3770,7 @@
     {
       "article_index": 135,
       "matched_index": 134,
-      "score": 0.4715,
+      "score": 0.4714,
       "title_jaccard": 0.5556,
       "title_overlap": 0.8333,
       "description_jaccard": 0.0417,
@@ -3455,8 +3798,8 @@
     },
     {
       "article_index": 135,
-      "matched_index": 35,
-      "score": 0.401,
+      "matched_index": 37,
+      "score": 0.4009,
       "title_jaccard": 0.5,
       "title_overlap": 0.6667,
       "description_jaccard": 0.1795,
@@ -3465,8 +3808,8 @@
         "israel",
         "unis",
         "etat",
-        "nouvelle",
         "frappe",
+        "nouvelle",
         "iran"
       ],
       "shared_title_terms": [
@@ -3520,7 +3863,7 @@
     {
       "article_index": 156,
       "matched_index": 129,
-      "score": 0.2882,
+      "score": 0.2881,
       "title_jaccard": 0.1765,
       "title_overlap": 0.3333,
       "description_jaccard": 0.1875,
@@ -3553,7 +3896,7 @@
     {
       "article_index": 174,
       "matched_index": 165,
-      "score": 0.27,
+      "score": 0.2702,
       "title_jaccard": 0.1818,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0312,
@@ -3574,15 +3917,15 @@
     {
       "article_index": 186,
       "matched_index": 178,
-      "score": 0.3332,
+      "score": 0.333,
       "title_jaccard": 0.3846,
       "title_overlap": 0.625,
       "description_jaccard": 0.0,
       "shared_terms": [
         "trade",
-        "canada",
         "auto",
         "tariff",
+        "canada",
         "war",
         "trump"
       ],
@@ -3604,7 +3947,7 @@
     {
       "article_index": 191,
       "matched_index": 178,
-      "score": 0.6165,
+      "score": 0.6163,
       "title_jaccard": 0.8333,
       "title_overlap": 0.9091,
       "description_jaccard": 0.3333,
@@ -3612,13 +3955,13 @@
         "canadienne",
         "relance",
         "commerciale",
-        "canada",
-        "piece",
         "douane",
+        "piece",
         "blanche",
         "voiture",
         "droit",
         "automobile",
+        "canada",
         "augmente",
         "maison"
       ],
@@ -3657,17 +4000,17 @@
     {
       "article_index": 191,
       "matched_index": 186,
-      "score": 0.429,
+      "score": 0.4289,
       "title_jaccard": 0.5,
       "title_overlap": 0.75,
       "description_jaccard": 0.0169,
       "shared_terms": [
         "automotive",
         "trade",
-        "canada",
         "auto",
-        "tariff",
         "raise",
+        "tariff",
+        "canada",
         "war",
         "trump"
       ],
@@ -3692,15 +4035,15 @@
     {
       "article_index": 192,
       "matched_index": 186,
-      "score": 0.3806,
+      "score": 0.3802,
       "title_jaccard": 0.4,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0,
       "shared_terms": [
         "auto",
-        "canada",
+        "tariff",
         "raise",
-        "tariff"
+        "canada"
       ],
       "shared_title_terms": [
         "auto",
@@ -3719,18 +4062,18 @@
     {
       "article_index": 192,
       "matched_index": 191,
-      "score": 0.3699,
+      "score": 0.3698,
       "title_jaccard": 0.3333,
       "title_overlap": 0.6667,
       "description_jaccard": 0.0588,
       "shared_terms": [
         "import",
         "canadian",
-        "canada",
         "auto",
-        "tariff",
-        "raise",
         "vehicle",
+        "raise",
+        "tariff",
+        "canada",
         "part"
       ],
       "shared_title_terms": [
@@ -3752,15 +4095,15 @@
     {
       "article_index": 192,
       "matched_index": 178,
-      "score": 0.2918,
+      "score": 0.2915,
       "title_jaccard": 0.2308,
       "title_overlap": 0.5,
       "description_jaccard": 0.0909,
       "shared_terms": [
         "canadian",
-        "canada",
         "auto",
         "tariff",
+        "canada",
         "part",
         "latest"
       ],
@@ -3780,7 +4123,7 @@
     {
       "article_index": 217,
       "matched_index": 205,
-      "score": 0.3528,
+      "score": 0.3529,
       "title_jaccard": 0.3077,
       "title_overlap": 0.6667,
       "description_jaccard": 0.087,
